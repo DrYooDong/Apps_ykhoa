@@ -315,7 +315,11 @@ export const PROBLEM_LABELS_VI: Record<string, string> = {
   'rrt-prediction': 'Tiên lượng nhu cầu lọc máu (RRT)',
   'septic-shock-prehospital': 'Sốc nhiễm khuẩn tiền viện (MICU)',
   'resuscitation-bundle-1h': 'Gói hồi sức 1 giờ (SSC Bundle)',
-  'protocol-adherence': 'Tuân thủ phác đồ thực địa'
+  'protocol-adherence': 'Tuân thủ phác đồ thực địa',
+  'dengue-thrombocytopenia': 'Giảm tiểu cầu trong Dengue',
+  'platelet-dynamics': 'Động học tiểu cầu (MPV/PCT/P-LCR)',
+  'prophylactic-platelet-transfusion': 'Truyền tiểu cầu dự phòng',
+  'viral-load-ct': 'Tải lượng virus (NS5 Ct)'
 };
 
 export const POPULATION_TAGS_VI: Record<string, string> = {
@@ -392,7 +396,10 @@ export const TOPIC_TAGS_VI: Record<string, string> = {
   'qua-tai-dich': 'Hội chứng tích tụ dịch (FAS)',
   'soc-nhiem-khuan': 'Sốc nhiễm khuẩn (Septic Shock)',
   'cap-cuu-tien-vien': 'Cấp cứu tiền viện (Prehospital)',
-  'goi-hoi-suc-1-gio': 'Gói hồi sức 1 giờ (1h Bundle)'
+  'goi-hoi-suc-1-gio': 'Gói hồi sức 1 giờ (1h Bundle)',
+  'giam-tieu-cau': 'Giảm tiểu cầu (Thrombocytopenia)',
+  'truyen-tieu-cau': 'Truyền tiểu cầu dự phòng',
+  'tai-luong-virus': 'Tải lượng virus (Ct NS5)'
 };
 
 export const FUNDING_LABELS: Record<string, { label: string; tone: LabelTone }> = {
