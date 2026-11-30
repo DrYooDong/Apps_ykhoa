@@ -3,7 +3,7 @@
  * Path: src/content/ebm/research/js/research-registry.ts
  *
  * AUTO-GENERATED FROM MDX FRONTMATTER (Single Source of Truth)
- * Total Research Studies: 11
+ * Total Research Studies: 12
  * DO NOT EDIT MANUALLY — Run: npm run sync:research
  */
 
@@ -1548,6 +1548,140 @@ export const KHO_RESEARCH_STATIC: ResearchStudyRecord[] = [
       }
     ],
     "updatedAt": "2026-11-28"
+  },
+  {
+    "id": "2017-plosone-hba1c-radiology-pulmonary-tb-diabetes",
+    "slug": "2017-plosone-hba1c-radiology-pulmonary-tb-diabetes",
+    "code": "STUDY-2017-PLOSONE-HBA1C-PTB-DM",
+    "trialAcronym": "HbA1c-PTB-Radiology",
+    "title": "PLoS ONE 2017: Tác Động Của Mức Kiểm Soát Đường Huyết (HbA1c) Lên Hình Ảnh Học Của Lao Phổi Ở Bệnh Nhân Đái Tháo Đường — Phân Tích CXR & CT Ngực",
+    "titleEn": "The impact of glycemic status on radiological manifestations of pulmonary tuberculosis in diabetic patients",
+    "authors": "Huang LK, Wang HH, Lai YC, Chang SC",
+    "journal": "PLoS ONE",
+    "organization": "PLoS ONE / National Yang-Ming University Hospital (Đài Loan)",
+    "year": 2017,
+    "doi": "10.1371/journal.pone.0179750",
+    "sourceUrl": "https://doi.org/10.1371/journal.pone.0179750",
+    "file": "2017-plosone-hba1c-radiology-pulmonary-tb-diabetes.mdx",
+    "specialty": "infect",
+    "specialty2": "pulmo",
+    "conditionKey": "tb",
+    "problemLabels": [
+      "tb-diabetes-comorbidity",
+      "atypical-radiology-ptb",
+      "hba1c-glycemic-control",
+      "cxr-ct-chest"
+    ],
+    "icd10": [
+      "A15.0",
+      "A15.3",
+      "E11.9"
+    ],
+    "design": "retrospective-cohort",
+    "phase": "Single-Center Retrospective Matched Comparative Study (CXR + CT)",
+    "blinding": "open-label",
+    "centerScope": "single-center",
+    "hypothesisType": "diagnostic-prognostic-synthesis",
+    "sampleSize": 428,
+    "followUpDuration": "Hồi cứu 01/01/2010 – 21/12/2015; đánh giá hình ảnh CXR/CT trước điều trị",
+    "asianData": true,
+    "populationTags": [
+      "asian-cohort",
+      "t2dm",
+      "adults"
+    ],
+    "population": "428 bệnh nhân lao phổi có cấy Mycobacterium tuberculosis dương tính và có CXR trước điều trị tại Bệnh viện Đại học Quốc lập Dương Minh (Đài Loan): 214 bệnh nhân ĐTĐ (nhóm TB DM; 123 người có CT ngực) và 214 bệnh nhân không ĐTĐ ghép cặp 1:1 theo tuổi, giới (nhóm TB). Nhóm TB DM chia theo HbA1c ≤ 8.0% (N = 101 CXR / 51 CT) và > 8.0% (N = 113 CXR / 72 CT).",
+    "interventionClass": "biomarker-diagnostics",
+    "drug": "Phân tích hình ảnh học CXR & CT ngực theo mức HbA1c (cutoff 8.0%)",
+    "intervention": "Đối chiếu biểu hiện hình ảnh học (dạng điển hình/không điển hình, mức lan rộng NTRDA, đông đặc, hạch, tràn dịch màng phổi, nốt/khối, đa hang, vị trí tổn thương) giữa lao phổi có ĐTĐ và không ĐTĐ, rồi giữa hai phân nhóm kiểm soát đường huyết.",
+    "comparatorType": "severity-strata",
+    "primaryEndpointCategory": "severity-prognosis",
+    "primaryEndpoint": "Tỷ lệ biểu hiện không điển hình trên CXR và mức độ lan rộng tổn thương; tiêu chí phụ: các dấu hiệu CT ngực không điển hình (đông đặc phân thùy/thùy, hạch, tràn dịch, nốt/khối > 1 cm, > 1 hang, vị trí tổn thương).",
+    "outcomeDirection": "harm-negative",
+    "impactVerdict": "practice-informing",
+    "keyResults": "CXR không điển hình: ĐTĐ 28.0% vs không ĐTĐ 17.3% (P = 0.011); tiến triển xa 9.3% vs 2.3% (P = 0.003) | Trong ĐTĐ, HbA1c > 8.0% vs ≤ 8.0%: CXR không điển hình 36.3% vs 18.8% (P < 0.001), tiến triển xa 15.0% vs 3.0% (P < 0.001) | CT: > 1 hang 31.9% vs 5.9% (P < 0.001), hạch 23.6% vs 7.8% (P = 0.028), thâm nhiễm toàn bộ các thùy 48.6% vs 29.4% (P = 0.041) | CT chỉ giúp xác định lao ngay ở 4/11 ca (36.4%) có CXR không điển hình và HbA1c > 8.0%.",
+    "primaryMetric": {
+      "measure": "Tỷ lệ CXR không điển hình",
+      "interventionRate": "HbA1c > 8.0%: 36.3% (41/113)",
+      "controlRate": "HbA1c ≤ 8.0%: 18.8% (19/101)",
+      "rawDiffText": "Chênh lệch tuyệt đối 17.5 điểm % (gấp ~1.9 lần); ĐTĐ vs không ĐTĐ: 28.0% vs 17.3%",
+      "pValue": "< 0.001"
+    },
+    "safetyHighlight": "Chậm nghĩ tới lao ở bệnh nhân ĐTĐ kiểm soát kém có thể khiến tổn thương tiến triển xa (15.0% ở HbA1c > 8.0%) và kéo dài lây nhiễm cộng đồng; nghiên cứu không ghi nhận biến cố an toàn của can thiệp vì là nghiên cứu hình ảnh quan sát.",
+    "robOverall": "some-concerns",
+    "gradeCertainty": "low",
+    "fragilityIndex": null,
+    "fundingSource": "unknown",
+    "topicTags": [
+      "lao-khoa",
+      "dau-an-sinh-hoc",
+      "tien-luong"
+    ],
+    "tags": [
+      "PLoS ONE",
+      "2017",
+      "Pulmonary Tuberculosis",
+      "Diabetes Mellitus",
+      "HbA1c",
+      "Chest Radiograph",
+      "Chest CT",
+      "Atypical Radiology",
+      "Evidence-Based Medicine"
+    ],
+    "summary": "Nghiên cứu hồi cứu ghép cặp tại Đài Loan cho thấy lao phổi ở bệnh nhân đái tháo đường có hình ảnh không điển hình và lan rộng hơn nhóm không ĐTĐ. Hiệu ứng rõ nhất ở HbA1c > 8.0%: CXR không điển hình 36.3% (so với 18.8%), đa hang 31.9% (so với 5.9%) và thâm nhiễm toàn bộ các thùy 48.6% (so với 29.4%).",
+    "detailedConclusion": "Không loại trừ lao phổi ở bệnh nhân đái tháo đường chỉ vì tổn thương nằm ở vị trí 'không điển hình' (thùy dưới, thùy giữa, đông đặc, tràn dịch màng phổi). Khi HbA1c > 8.0%, cần chủ động làm xét nghiệm vi sinh (AFB, Xpert MTB/RIF, cấy) ngay từ đầu. Bằng chứng đến từ một trung tâm hồi cứu ở vùng dịch tễ lao cao nên cần thận trọng khi ngoại suy.",
+    "description": "Phân tích nghiên cứu của Huang và cs (PLoS ONE 2017, N = 428): ĐTĐ, đặc biệt HbA1c > 8.0%, làm tăng biểu hiện không điển hình và lan rộng của lao phổi trên CXR và CT ngực.",
+    "keyRecommendations": [
+      "Bệnh nhân ĐTĐ có tổn thương phổi: duy trì chỉ số nghi ngờ lao cao, kể cả khi tổn thương ở thùy dưới, thùy giữa, đông đặc thùy hoặc kèm tràn dịch màng phổi.",
+      "HbA1c > 8.0% làm tăng gấp ~1.9 lần biểu hiện không điển hình trên CXR (36.3% vs 18.8%) và tăng tổn thương tiến triển xa (15.0% vs 3.0%).",
+      "Làm sớm xét nghiệm vi sinh trực tiếp (soi đờm AFB, Xpert MTB/RIF, cấy) thay vì chỉ điều trị như viêm phổi cộng đồng.",
+      "CT ngực không thay thế được vi sinh: chỉ cho chẩn đoán xác định ngay ở 4/11 ca (36.4%) CXR không điển hình có HbA1c > 8.0%."
+    ],
+    "clinicalPearls": [
+      "Ở ĐTĐ kiểm soát kém, lao phổi có thể 'giống viêm phổi thùy': đông đặc thùy dưới, tràn dịch màng phổi, thiếu hình ảnh xơ nốt/hang đỉnh phổi.",
+      "Ngưỡng HbA1c 8.0% trong nghiên cứu chia rõ hai kiểu hình ảnh: ≤ 8.0% thiên về lao sau sơ nhiễm điển hình (81.2%), > 8.0% thiên về không điển hình, rải rác và đa hang.",
+      "Nhóm ĐTĐ có thâm nhiễm toàn bộ các thùy ở 40.7% (CT), cao hơn nhóm không ĐTĐ (22.8%): đừng dừng lại ở một vùng tổn thương trên CXR.",
+      "Tối ưu hóa đường huyết là một phần của điều trị lao, nhưng nghiên cứu này chưa chứng minh hiệu quả của can thiệp đó trên hình ảnh học."
+    ],
+    "sections": [
+      {
+        "id": "sec-1",
+        "number": 1,
+        "title": "Phần 1: Tình Huống & Ca Lâm Sàng Thực Hành",
+        "icon": "fa-solid fa-user-doctor"
+      },
+      {
+        "id": "sec-2",
+        "number": 2,
+        "title": "Phần 2.I: Bối Cảnh & Động Lực Nghiên Cứu",
+        "icon": "fa-solid fa-book-medical"
+      },
+      {
+        "id": "sec-3",
+        "number": 3,
+        "title": "Phần 2.II: Thiết Kế, Quần Thể & Phân Loại Hình Ảnh",
+        "icon": "fa-solid fa-diagram-project"
+      },
+      {
+        "id": "sec-4",
+        "number": 4,
+        "title": "Phần 2.III: Kết Quả CXR & CT Theo ĐTĐ Và HbA1c",
+        "icon": "fa-solid fa-chart-column"
+      },
+      {
+        "id": "sec-5",
+        "number": 5,
+        "title": "Phần 2.IV: Phản Biện Học Thuật & Thẩm Định RoB",
+        "icon": "fa-solid fa-scale-balanced"
+      },
+      {
+        "id": "sec-6",
+        "number": 6,
+        "title": "Phần 3: Kết Luận & Giải Quyết Ca Lâm Sàng",
+        "icon": "fa-solid fa-gavel"
+      }
+    ],
+    "updatedAt": "2026-11-30"
   }
 ];
 
