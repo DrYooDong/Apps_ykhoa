@@ -928,6 +928,47 @@ export const INFECTIOUS_DISEASES: HandbookDisease[] = [
           { id: 'sec-case-study', number: 7, title: 'Ca Lâm Sàng Thực Chiến: Thất Bại Sớm Do Pseudomonas Đa Kháng & Viêm Mủ Màng Phổi', icon: 'fa-user-doctor' },
           { id: 'sec-quiz-references', number: 8, title: 'Câu Hỏi Lượng Giá Tự Học & Tài Liệu Tham Khảo (Chuẩn AMA)', icon: 'fa-book-bookmark' }
         ]
+      },
+      {
+        id: 'vp-03-hinh-anh-xquang-goi-y-tac-nhan-viem-phoi',
+        slug: 'vp-03-hinh-anh-xquang-goi-y-tac-nhan-viem-phoi',
+        diseaseId: 'viem-phoi-cong-dong',
+        specialtyId: 'truyen-nhiem',
+        title: 'Các Hình Ảnh Gợi Ý Tác Nhân Viêm Phổi Trên X-quang Ngực: Từ Dấu Hiệu X-quang Đến Quyết Định Điều Trị',
+        subtitle: '4 mẫu hình tổn thương, bảng đối chiếu 8 nhóm tác nhân, CA-MRSA/PVL, thang điểm PES, ATS/IDSA vs CURB-65 vs PSI và ca viêm phổi hoại tử sau cúm A',
+        description: 'Hướng dẫn đọc X-quang ngực để định hướng tác nhân vi sinh trong viêm phổi: đông đặc phế nang, phế quản phổi, mô kẽ, hoại tử hang/bóng khí; bảng đối chiếu phế cầu, tụ cầu/CA-MRSA, Klebsiella, Pseudomonas, Haemophilus, Mycoplasma, Legionella, virus; cơ chế độc tố PVL, thang điểm PES, giới hạn của X-quang (CT, siêu âm màng phổi), giá trị tiên lượng ATS/IDSA và phác đồ Linezolid/Vancomycin + IVIG + dẫn lưu màng phổi.',
+        estimatedMinutes: 25,
+        tags: [
+          'X-quang ngực & tác nhân vi sinh',
+          'Viêm phổi cộng đồng nặng',
+          'CA-MRSA & độc tố PVL',
+          'Viêm phổi hoại tử',
+          'Bóng khí (pneumatocele)',
+          'Thang điểm PES (MDR)',
+          'ATS/IDSA vs CURB-65 vs PSI',
+          'Linezolid & Vancomycin',
+          'IVIG & dẫn lưu màng phổi',
+          'Viêm phổi sau cúm',
+          'EBM 2026'
+        ],
+        keyTakeaway: 'Hang hoại tử/bóng khí biến đổi nhanh trên X-quang ở CAP nặng sau cúm là báo động đỏ CA-MRSA/PVL: phủ ngay Linezolid hoặc Vancomycin (không chờ cấy), phối hợp kháng virus, dẫn lưu triệt để ổ mủ màng phổi; X-quang có thể âm tính giả nên cần CT và siêu âm màng phổi bổ trợ.',
+        order: 3,
+        filePath: 'truyen-nhiem/viem-phoi/vp-03-hinh-anh-xquang-goi-y-tac-nhan-viem-phoi.mdx',
+        isFeatured: false,
+        lastUpdated: '2026-11-30',
+        evidenceLevel: 'EBM 2026 • ATS/IDSA 2019 • GLIMP 2016 • Hội Hô hấp VN 2023–2025 • ASHP/IDSA 2020',
+        sections: [
+          { id: 'sec-takeaway', number: 1, title: 'Đúc Kết 30 Giây & Hai Câu Hỏi Lâm Sàng Then Chốt', icon: 'fa-bolt' },
+          { id: 'sec-xray-patterns', number: 2, title: 'Bốn Mẫu Hình Tổn Thương X-quang Ngực & Định Hướng Vi Sinh', icon: 'fa-x-ray' },
+          { id: 'sec-xray-matrix', number: 3, title: 'Bảng Đối Chiếu Đặc Điểm X-quang Theo Tám Nhóm Tác Nhân', icon: 'fa-table-list' },
+          { id: 'sec-mrsa-pvl', number: 4, title: 'CA-MRSA, Độc Tố Panton-Valentine (PVL) & Thang Điểm PES', icon: 'fa-biohazard' },
+          { id: 'sec-limitations', number: 5, title: 'Giới Hạn Của X-quang Ngực & Vai Trò Bắt Buộc Của CT, Siêu Âm Màng Phổi', icon: 'fa-magnifying-glass-chart' },
+          { id: 'sec-prognostic-scores', number: 6, title: 'Giá Trị Tiên Lượng: ATS/IDSA So Với CURB-65 Và PSI', icon: 'fa-chart-line' },
+          { id: 'sec-treatment', number: 7, title: 'Quyết Định Điều Trị Viêm Phổi Hoại Tử Nghi CA-MRSA: Bốn Trụ Cột', icon: 'fa-pills' },
+          { id: 'sec-pitfalls', number: 8, title: 'Lưới Cạm Bẫy Lâm Sàng Khi Đọc X-quang Ngực Viêm Phổi', icon: 'fa-triangle-exclamation' },
+          { id: 'sec-case-study', number: 9, title: 'Ca Lâm Sàng Thực Chiến: Viêm Phổi Hoại Tử Kịch Phát Sau Cúm A', icon: 'fa-user-doctor' },
+          { id: 'sec-references', number: 10, title: 'Tài Liệu Tham Khảo (Chuẩn AMA)', icon: 'fa-book-bookmark' }
+        ]
       }
     ]
   },
