@@ -16,7 +16,7 @@ export const HANDBOOK_SPECIALTIES: HandbookSpecialty[] = [
     icon: 'fa-virus-covid',
     color: '#0284c7',
     bgColor: 'rgba(2, 132, 199, 0.1)',
-    badge: '10 Bệnh lý Trọng tâm',
+    badge: '15 Bệnh lý Trọng tâm',
     description: 'Đúc kết lâm sàng thực chiến từ chẩn đoán huyết thanh học, bẫy xét nghiệm, phác đồ điều trị và nghệ thuật kiểm soát biến chứng truyền nhiễm tại Việt Nam.',
     order: 1,
     diseases: [] // Populated below
@@ -116,6 +116,67 @@ export const HANDBOOK_SPECIALTIES: HandbookSpecialty[] = [
 
 // Danh sách các bệnh lý thuộc chuyên khoa Truyền Nhiễm
 export const INFECTIOUS_DISEASES: HandbookDisease[] = [
+  {
+    id: 'viem-gan-a',
+    slug: 'viem-gan-a',
+    specialtyId: 'truyen-nhiem',
+    name: 'Viêm Gan Siêu Vi A (HAV)',
+    nameEn: 'Acute Hepatitis A Virus Infection',
+    icd10: 'B15',
+    icon: 'fa-virus',
+    color: '#f59e0b',
+    badge: 'EBM 2026 • Phòng Ngừa Suy Gan Cấp',
+    summary: 'Đúc kết lâm sàng nhận diện viêm gan A cấp, 3 thể lâm sàng đặc biệt (tái phát, ứ mật kéo dài, suy gan tối cấp), động học Anti-HAV IgM/IgG/RNA, bẫy bội nhiễm HAV trên nền HBV mạn và chiến lược PEP ≤ 14 ngày & tiêm vắc xin chủ động.',
+    keyPearlsPreview: [
+      'Đỉnh thải vi rút HAV trong phân xảy ra 1–2 tuần TRƯỚC khi vàng da; > 70% trẻ < 6 tuổi không triệu chứng nhưng là nguồn lây thầm lặng',
+      'Anti-HAV IgM (+) là tiêu chuẩn vàng chẩn đoán cấp — chỉ chỉ định khi có triệu chứng/tăng men gan để tránh ~13% dương tính giả kéo dài',
+      'Bệnh nhân mang HBsAg vào viện vì ALT > 2.000 U/L nhưng HBV DNA thấp: luôn loại trừ bội nhiễm HAV cấp trước khi kê NAs vội vã',
+      'Cửa sổ vàng dự phòng sau phơi nhiễm (PEP) là ≤ 14 ngày; tiêm vắc xin HepA 2 mũi là chỉ định bắt buộc cho 100% bệnh nhân bệnh gan mạn nền'
+    ],
+    guidelines: ['Quyết định 5447/QĐ-BYT (2014)', 'CDC Yellow Book 2026 / ACIP', 'WHO Hepatitis A Position Paper (2023–2025)'],
+    order: 1,
+    articles: [
+      {
+        id: 'hav-01-khi-nao-can-nghi-toi-viem-gan-sieu-vi-a',
+        slug: 'hav-01-khi-nao-can-nghi-toi-viem-gan-sieu-vi-a',
+        diseaseId: 'viem-gan-a',
+        specialtyId: 'truyen-nhiem',
+        title: 'Khi Nào Cần Nghĩ Tới Viêm Gan Siêu Vi A?',
+        subtitle: 'Khung bệnh sinh – dịch tễ phân tử HAV, 3 thể lâm sàng đặc biệt, động học Anti-HAV IgM/IgG/RNA, ma trận CĐPB 8 nguyên nhân, ca bội nhiễm trên nền HBV và phác đồ PEP / tiêm chủng',
+        description: 'Phân tích toàn diện cấu trúc & sức đề kháng HAV, 5 nhóm nguy cơ cao, nhận diện thể tái phát – ứ mật kéo dài – suy gan tối cấp, động học dấu ấn huyết thanh học, ca thực chiến bội nhiễm HAV trên người mang HBsAg không hoạt động và chiến lược PEP ≤ 14 ngày.',
+        estimatedMinutes: 22,
+        tags: [
+          'HAV',
+          'Viêm gan siêu vi A',
+          'Hepatovirus A',
+          'Anti-HAV IgM',
+          'Suy gan cấp',
+          'Bội nhiễm HAV trên nền HBV',
+          'Thể ứ mật kéo dài',
+          'Thể tái phát',
+          'Dự phòng sau phơi nhiễm (PEP)',
+          'Vắc xin viêm gan A',
+          'QĐ 5447/QĐ-BYT',
+          'CDC Yellow Book 2026'
+        ],
+        keyTakeaway: 'Phá bỏ định kiến "bệnh lành tính": bội nhiễm HAV ở người > 40 tuổi hoặc bệnh gan mạn nền dễ gây suy gan tối cấp; luôn kiểm tra Anti-HAV IgM khi BN mang HBsAg tăng ALT dữ dội nhưng HBV DNA thấp; triển khai PEP ≤ 14 ngày và tiêm vắc xin HepA chủ động.',
+        order: 1,
+        filePath: 'truyen-nhiem/viem-gan-a/hav-01-khi-nao-can-nghi-toi-viem-gan-sieu-vi-a.mdx',
+        isFeatured: true,
+        lastUpdated: '2026-11-30',
+        evidenceLevel: 'EBM 2026 • QĐ 5447/QĐ-BYT • CDC Yellow Book 2026 / ACIP • WHO 2025',
+        sections: [
+          { id: 'sec-takeaway', number: 1, title: 'Đúc Kết 30 Giây, Khung Bệnh Sinh & Dịch Tễ Học Phân Tử HAV', icon: 'fa-bolt' },
+          { id: 'sec-clinical-suspect', number: 2, title: 'Chỉ Định Lâm Sàng: Khi Nào Nghi Ngờ & 3 Thể Lâm Sàng Đặc Biệt', icon: 'fa-magnifying-glass' },
+          { id: 'sec-serology-kinetics', number: 3, title: 'Biện Luận Xét Nghiệm Vi Rút Học & Ma Trận Chẩn Đoán Phân Biệt', icon: 'fa-vial-virus' },
+          { id: 'sec-pitfalls', number: 4, title: 'Lưới Cạm Bẫy Lâm Sàng & Xét Nghiệm Sống Còn Cần Tránh', icon: 'fa-triangle-exclamation' },
+          { id: 'sec-case-study', number: 5, title: 'Ca Lâm Sàng Thực Chiến: Bội Nhiễm HAV Trên Nền HBV Không Hoạt Động', icon: 'fa-user-doctor' },
+          { id: 'sec-management-prevention', number: 6, title: 'Điều Trị Hỗ Trợ, Dự Phòng Sau Phơi Nhiễm (PEP) & Tiêm Chủng Chủ Động', icon: 'fa-shield-halved' },
+          { id: 'sec-references', number: 7, title: 'Tài Liệu Tham Khảo (Theo Chuẩn AMA)', icon: 'fa-book-bookmark' }
+        ]
+      }
+    ]
+  },
   {
     id: 'viem-gan-b',
     slug: 'viem-gan-b',
