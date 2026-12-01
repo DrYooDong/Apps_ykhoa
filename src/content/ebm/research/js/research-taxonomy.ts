@@ -256,6 +256,7 @@ export const RESEARCH_CONDITIONS: Record<string, string> = {
   ards: 'Hội chứng suy hô hấp cấp (ARDS)',
   sepsis: 'Nhiễm khuẩn huyết & Sốc nhiễm khuẩn (Sepsis)',
   'aki-fluid-overload': 'Tổn thương thận cấp (AKI) & Quá tải dịch ICU',
+  'esrd-hemodialysis': 'Bệnh thận giai đoạn cuối & Lọc máu chu kỳ (ESKD/HD)',
   'metabolic-acidosis': 'Toan chuyển hóa nặng & AKI tại ICU',
   'dengue-fever': 'Sốt xuất huyết Dengue',
   'amr-mrsa': 'Vi khuẩn kháng thuốc (MRSA / Đa kháng)',
@@ -319,7 +320,14 @@ export const PROBLEM_LABELS_VI: Record<string, string> = {
   'dengue-thrombocytopenia': 'Giảm tiểu cầu trong Dengue',
   'platelet-dynamics': 'Động học tiểu cầu (MPV/PCT/P-LCR)',
   'prophylactic-platelet-transfusion': 'Truyền tiểu cầu dự phòng',
-  'viral-load-ct': 'Tải lượng virus (NS5 Ct)'
+  'viral-load-ct': 'Tải lượng virus (NS5 Ct)',
+  'hemodialysis-infection': 'Nhiễm trùng ở BN lọc máu chu kỳ',
+  'uremic-chronic-inflammation': 'Viêm mạn tính u-rê huyết',
+  'crp-nlr-combined': 'Phối hợp CRP + NLR (Thuật toán QUEST)',
+  'procalcitonin-cutoff': 'Ngưỡng cắt Procalcitonin (PCT)',
+  'lcr-biomarker': 'Chỉ số Lympho/CRP (LCR)',
+  'mics-syndrome': 'Hội chứng Suy dinh dưỡng - Viêm - Tiêu mòn (MICS)',
+  'all-cause-mortality': 'Tử vong do mọi nguyên nhân'
 };
 
 export const POPULATION_TAGS_VI: Record<string, string> = {
@@ -348,7 +356,8 @@ export const POPULATION_TAGS_VI: Record<string, string> = {
   'aki-fluid-overload': 'AKI & Quá tải dịch ICU',
   'resolving-septic-shock': 'Sốc nhiễm khuẩn giai đoạn ổn định',
   'prehospital-micu': 'Cấp cứu tiền viện (MICU / SAMU)',
-  'septic-shock': 'Sốc nhiễm khuẩn (Septic Shock)'
+  'septic-shock': 'Sốc nhiễm khuẩn (Septic Shock)',
+  'maintenance-hemodialysis': 'BN lọc máu chu kỳ (ESKD/HD)'
 };
 
 export const TOPIC_TAGS_VI: Record<string, string> = {
@@ -399,7 +408,12 @@ export const TOPIC_TAGS_VI: Record<string, string> = {
   'goi-hoi-suc-1-gio': 'Gói hồi sức 1 giờ (1h Bundle)',
   'giam-tieu-cau': 'Giảm tiểu cầu (Thrombocytopenia)',
   'truyen-tieu-cau': 'Truyền tiểu cầu dự phòng',
-  'tai-luong-virus': 'Tải lượng virus (Ct NS5)'
+  'tai-luong-virus': 'Tải lượng virus (Ct NS5)',
+  'loc-mau-chu-ky': 'Lọc máu chu kỳ (HD/ESKD)',
+  'viem-man-ure-huyet': 'Viêm mạn u-rê huyết',
+  procalcitonin: 'Procalcitonin (PCT)',
+  'chi-so-lcr': 'Chỉ số LCR (Lympho/CRP)',
+  'hoi-chung-mics': 'Hội chứng MICS'
 };
 
 export const FUNDING_LABELS: Record<string, { label: string; tone: LabelTone }> = {

@@ -1,0 +1,906 @@
+---
+id: "2023-frontimmunol-lcr-mortality-hemodialysis-cohort"
+slug: "2023-frontimmunol-lcr-mortality-hemodialysis-cohort"
+trialAcronym: "LCR-BEIJING-HD"
+title: "Frontiers in Immunology 2023: Chỉ Số Lymphocyte/CRP (LCR) Tiên Lượng Tử Vong Do Mọi Nguyên Nhân Ở Bệnh Nhân Lọc Máu Chu Kỳ — Đoàn Hệ Đa Trung Tâm (N = 3.856)"
+titleEn: "Lymphocyte-to-C reactive protein ratio as novel inflammatory marker for predicting outcomes in hemodialysis patients: A multicenter observational study"
+authors: "Chen X, Guo W, Diao Z, Huang H, Liu W"
+journal: "Front Immunol"
+organization: "Frontiers in Immunology / Beijing Hemodialysis Quality Control and Improvement Project (138 Trung tâm)"
+year: 2023
+code: "STUDY-2023-FRONTIMMUNOL-LCR-HD"
+doi: "10.3389/fimmu.2023.1101222"
+sourceUrl: "https://doi.org/10.3389/fimmu.2023.1101222"
+category: "research"
+status: "published"
+version: "1.0.0"
+updatedAt: "2026-12-01"
+
+specialty: "renal"
+specialty2: "cardio"
+conditionKey: "esrd-hemodialysis"
+problemLabels: ["lcr-biomarker", "mics-syndrome", "uremic-chronic-inflammation", "all-cause-mortality"]
+icd10: ["N18.6", "Z99.2", "E46"]
+
+design: "retrospective-cohort"
+phase: "Multicenter Retrospective Cohort Study (138 Centers • Beijing HD Registry • 7:3 Internal Validation)"
+blinding: "open-label"
+centerScope: "multicenter-national"
+hypothesisType: "diagnostic-prognostic-synthesis"
+sampleSize: 3856
+followUpDuration: "Theo dõi trung vị 75.1 tháng (01/01/2012 – 31/12/2019; 1.129 ca tử vong)"
+asianData: true
+
+populationTags: ["maintenance-hemodialysis", "asian-cohort", "adults"]
+population: "3.856 bệnh nhân bệnh thận giai đoạn cuối (ESRD) lọc máu chu kỳ (tuyển từ 6.126 ca ban đầu tại 138 trung tâm lọc máu thuộc Dự án Quản lý Chất lượng Lọc máu Bắc Kinh, 2012–2019); tuổi trung vị 62 (IQR 53–73), 41.0% nữ; loại trừ lọc máu < 3 tháng, thẩm phân phúc mạc, ghép tạng, ác tính, tự miễn và nhiễm trùng cấp/mạn."
+interventionClass: "prognostic-scoring"
+drug: "Chỉ số Tỷ lệ Lymphocyte trên CRP nền — LCR = [Lympho (10⁹/L) / CRP (mg/L)] × 10⁴ (ngưỡng cắt 1513.1)"
+intervention: "Đánh giá mối quan hệ phi tuyến dạng chữ L (Restricted Cubic Spline) và phân tầng nguy cơ tử vong theo điểm cắt tối ưu LCR = 1513.1 (surv_cutpoint) kết hợp mô hình hồi quy Cox đa biến hiệu chỉnh 14 biến nhiễu lâm sàng và xét nghiệm."
+comparatorType: "severity-strata"
+primaryEndpointCategory: "mortality"
+primaryEndpoint: "Tỷ lệ sống còn toàn bộ / tử vong do mọi nguyên nhân (All-cause mortality) dài hạn (tử vong tích lũy 60 tháng đạt 38.1%; tỷ suất 93.41 ca/1.000 bệnh nhân-năm) và năng lực phân biệt AUC theo thời gian (1, 3, 5, 7 năm)."
+
+outcomeDirection: "positive-superior"
+impactVerdict: "practice-informing"
+keyResults: "Mối quan hệ phi tuyến dạng chữ L (RCS) | Mô hình Cox đa biến B (hiệu chỉnh 14 biến): LCR ≥ 1513.1 (n = 2.633) vs LCR < 1513.1 (n = 1.223) giảm 25% nguy cơ tử vong với Adj HR 0.75 (95% CI 0.66–0.85; P < 0.001) — tương đương LCR thấp tăng 33% nguy cơ tử vong | Biến liên tục (mỗi +1 SD): Adj HR 0.85 (0.75–0.95; P = 0.006) | Tứ phân vị (Ref Q1 < 1054.3): Q2 HR 0.78 (0.66–0.92), Q3 HR 0.73 (0.62–0.87), Q4 HR 0.76 (0.64–0.91); P for trend = 0.003 | Phân tích nhạy loại tử vong < 6 tháng: Adj HR 0.74 (0.65–0.85) | Kiểm chứng nội bộ 7:3: Tập A HR 0.76 (P = 0.008), Tập B HR 0.70 (P = 0.003) | Time-dependent AUC: 62.0% (1 năm), 56.5% (3 năm), 58.3% (5 năm), 54.9% (7 năm)."
+primaryMetric:
+  measure: "HR"
+  interventionRate: "LCR cao (≥ 1513.1; n = 2.633): Tiên lượng sống còn vượt trội"
+  controlRate: "LCR thấp (< 1513.1; n = 1.223): Tăng 33% nguy cơ tử vong (Ref = 1.00)"
+  effectEstimate: 0.75
+  ciLower: 0.66
+  ciUpper: 0.85
+  rawDiffText: "LCR ≥ 1513.1 vs < 1513.1: Adj HR 0.75 (95% CI 0.66–0.85; P < 0.001) | Mỗi +1 SD LCR: Adj HR 0.85 (P = 0.006)"
+  pValue: "< 0.001"
+safetyHighlight: "Chỉ đo LCR tại 1 thời điểm nền (chưa theo dõi biến thiên động học), chưa so sánh trực tiếp ROC với NLR/PLR/PNI/IL-6, thời gian phân biệt đơn độc ở mức khiêm tốn (AUC 54.9%–62.0%) và ngưỡng cắt 1513.1 thiết lập trên quần thể Trung Quốc cần kiểm chứng ngoại bộ ở các chủng tộc khác."
+
+robOverall: "some-concerns"
+gradeCertainty: "low"
+fundingSource: "public-academic"
+topicTags: ["loc-mau-chu-ky", "chi-so-lcr", "hoi-chung-mics", "viem-man-ure-huyet", "dau-an-sinh-hoc", "tien-luong"]
+tags: ["Front Immunol", "2023", "LCR", "Lymphocyte-to-CRP Ratio", "Hemodialysis", "ESRD", "MICS", "All-Cause Mortality", "Multicenter Cohort", "Evidence-Based Medicine"]
+
+description: "Phân tích đoàn hệ đa trung tâm của Chen và cs (Front Immunol 2023; 138 trung tâm, N = 3.856): LCR liên hệ hình chữ L với tử vong ở bệnh nhân lọc máu chu kỳ; LCR ≥ 1513.1 giảm 25% nguy cơ tử vong (Adj HR 0.75, P < 0.001)."
+summary: "Nghiên cứu đoàn hệ hồi cứu tại 138 trung tâm lọc máu Bắc Kinh (N = 3.856, theo dõi trung vị 75.1 tháng, 1.129 ca tử vong) lần đầu chứng minh chỉ số LCR (Lympho/CRP × 10⁴) tiên lượng độc lập tử vong do mọi nguyên nhân theo đường cong chữ L. Nhóm LCR ≥ 1513.1 đạt Adj HR = 0.75 (P < 0.001) sau hiệu chỉnh 14 biến nhiễu, ổn định qua phân tích nhạy và kiểm chứng nội bộ 7:3; ngược lại LCR < 1513.1 là cờ đỏ nhận diện hội chứng suy dinh dưỡng - viêm - tiêu mòn (MICS)."
+detailedConclusion: "Chỉ số LCR là công cụ phân tầng tiên lượng dài hạn chi phí gần như bằng 0 từ công thức máu và CRP thường quy ở bệnh nhân lọc máu chu kỳ. Mức LCR < 1513.1 (như LCR = 680 ở ca bệnh) là cờ đỏ cảnh báo nguy cơ tử vong tăng 33% và sự hiện diện âm thầm của hội chứng MICS (giảm albumin, hemoglobin, creatinine kèm tăng CRP, ferritin), định hướng can thiệp sớm đa phương diện về phác đồ lọc máu (HDF), kiểm soát thiếu máu/viêm và tối ưu dinh dưỡng."
+keyRecommendations:
+  - "Ứng dụng mốc cờ đỏ LCR < 1513.1: Bệnh nhân lọc máu chu kỳ có LCR < 1513.1 mang nguy cơ tử vong do mọi nguyên nhân cao hơn 33% so với nhóm LCR ≥ 1513.1 (Adj HR = 0.75; 95% CI 0.66–0.85; P < 0.001)."
+  - "Tầm soát hội chứng MICS ở bệnh nhân không có nhiễm trùng rầm rộ: LCR thấp gắn chặt với kiểu hình tuổi cao hơn, hemoglobin thấp (94 vs 103 g/L), albumin thấp (35.4 vs 38.0 g/L), creatinine thấp (664 vs 723 µmol/L) và CRP/ferritin tăng vọt."
+  - "Chiến lược can thiệp sớm đa phương diện khi LCR thấp: Cân nhắc tối ưu chế độ lọc máu (tăng tần suất/thời gian hoặc chuyển siêu lọc thẩm tách HDF), tối ưu dược lý chống viêm/kiểm soát thiếu máu-khoáng chất xương (Sevelamer, ACEi/ARB) và dinh dưỡng chuyên biệt."
+  - "Diễn giải trong ngữ cảnh đa yếu tố: Vì time-dependent AUC đơn độc của LCR ở mức khiêm tốn (54.9%–62.0%) và ngưỡng 1513.1 chưa được kiểm chứng ngoại bộ ngoài Trung Quốc, nên tích hợp LCR cùng đánh giá lâm sàng và dinh dưỡng toàn diện."
+clinicalPearls:
+  - "Mối quan hệ liều-đáp ứng dạng chữ L (L-shaped): Nguy cơ tử vong lao dốc rất nhanh khi LCR tăng từ vùng thấp lên ngưỡng ~1513.1 rồi đi ngang (Q2 HR 0.78, Q3 HR 0.73, Q4 HR 0.76) — hàm ý lợi ích sống còn lớn nhất nằm ở việc kéo bệnh nhân thoát khỏi vùng viêm-suy kiệt nặng (Q1 < 1054.3)."
+  - "LCR thấp phản ánh cú đánh 'kép': vừa suy kiệt miễn dịch thích ứng (giảm lympho), vừa bùng phát viêm mạn u-rê huyết (tăng CRP) dẫn tới thoái biến protein cơ (creatinine và urea máu thấp giả tạo)."
+  - "Kết quả đứng vững trước sai số ngược (reverse causality): Khi loại trừ toàn bộ bệnh nhân tử vong trong 6 tháng đầu, LCR ≥ 1513.1 vẫn giữ Adj HR = 0.74 (P < 0.001), đồng nhất ở cả tập kiểm chứng A (HR 0.76) và B (HR 0.70)."
+  - "Mô hình điểm nguy cơ tuyến tính logarit (Risk Score = −0.1669 × log(LCR)) đạt khả năng phân biệt tốt nhất ở năm đầu tiên (AUC 62.0%) và giảm dần về năm thứ 7 (54.9%), nhấn mạnh nhu cầu theo dõi LCR lặp lại theo thời gian."
+sections:
+  - id: "sec-1"
+    number: 1
+    title: "Phần 1: Tình Huống & Ca Lâm Sàng Thực Hành"
+    icon: "fa-solid fa-user-doctor"
+  - id: "sec-2"
+    number: 2
+    title: "Phần 2.I: Bối Cảnh & Sinh Lý Bệnh Hội Chứng MICS"
+    icon: "fa-solid fa-book-medical"
+  - id: "sec-3"
+    number: 3
+    title: "Phần 2.II: Thiết Kế Đa Trung Tâm, Công Thức LCR & PICO"
+    icon: "fa-solid fa-diagram-project"
+  - id: "sec-4"
+    number: 4
+    title: "Phần 2.III: Đường Cong Chữ L, Hồi Quy Cox & Kiểu Hình MICS"
+    icon: "fa-solid fa-chart-column"
+  - id: "sec-5"
+    number: 5
+    title: "Phần 2.IV: Phản Biện Học Thuật & Thẩm Định ROBINS-E"
+    icon: "fa-solid fa-scale-balanced"
+  - id: "sec-6"
+    number: 6
+    title: "Phần 3: Kết Luận & Giải Quyết Ca Lâm Sàng"
+    icon: "fa-solid fa-gavel"
+---
+
+{/* ── PEER-REVIEW ACADEMIC MASTHEAD ── */}
+<div class="res-review-masthead">
+  <div class="res-review-eyebrow">
+    <i class="fa-solid fa-microscope"></i>
+    <span>Báo Cáo Phân Tích &amp; Bình Duyệt Học Thuật Lâm Sàng</span>
+  </div>
+  <h2 class="res-review-work-title">
+    <em>Lymphocyte-to-C reactive protein ratio as novel inflammatory marker for predicting outcomes in hemodialysis patients: A multicenter observational study</em>
+  </h2>
+  <div class="res-review-meta-row">
+    <div class="res-review-meta-pill">
+      <strong>Nhóm Tác Giả</strong>
+      Xinpan Chen, Wang Guo, Zongli Diao, Hongdong Huang, Wenhu Liu (138 Trung tâm Bắc Kinh)
+    </div>
+    <div class="res-review-meta-pill">
+      <strong>Tạp Chí &amp; Năm Xuất Bản</strong>
+      <em>Frontiers in Immunology</em> (2023); 14:1101222 • Đoàn hệ đa trung tâm (N = 3.856)
+    </div>
+    <div class="res-review-meta-pill">
+      <strong>Định Danh &amp; Nguồn Gốc</strong>
+      DOI: <a href="https://doi.org/10.3389/fimmu.2023.1101222" target="_blank" rel="noopener noreferrer">10.3389/fimmu.2023.1101222</a> • Theo dõi trung vị 75.1 tháng
+    </div>
+  </div>
+</div>
+
+{/* ── EXECUTIVE QUANTITATIVE STRIP ── */}
+<section class="stats-strip theme-trial">
+  <div class="stats-grid">
+    <div class="stat-card">
+      <div class="stat-val emerald">Adj HR 0.75</div>
+      <div class="stat-lbl">LCR ≥ 1513.1 vs &lt; 1513.1 giảm 25% tử vong mọi nguyên nhân (95% CI 0.66–0.85; P &lt; 0.001)</div>
+    </div>
+    <div class="stat-card">
+      <div class="stat-val indigo">N = 3.856 • 138 TT</div>
+      <div class="stat-lbl">Đoàn hệ lọc máu Bắc Kinh • Theo dõi trung vị 75.1 tháng • 1.129 ca tử vong</div>
+    </div>
+    <div class="stat-card">
+      <div class="stat-val teal">Adj HR 0.85 / SD</div>
+      <div class="stat-lbl">Mỗi +1 SD tăng thêm của LCR giảm 15% nguy cơ tử vong (P = 0.006 • đường cong chữ L)</div>
+    </div>
+    <div class="stat-card">
+      <div class="stat-val amber">AUC 62.0% (1 năm)</div>
+      <div class="stat-lbl">Time-dependent AUC giảm còn 58.3% (5 năm) &amp; 54.9% (7 năm) • cần kiểm chứng ngoại bộ</div>
+    </div>
+  </div>
+</section>
+
+{/* ── 3 CORE CLINICAL PILLARS ── */}
+<div class="pillars">
+  <div class="pillars-inner">
+    <div class="pillar p1">
+      <div class="pillar-icon">📉</div>
+      <div>
+        <div class="pillar-title">Mối Liên Hệ Dạng Chữ L Với Sống Còn</div>
+        <div class="pillar-desc">Nguy cơ tử vong giảm mạnh khi LCR vượt mốc 1513.1 (Adj HR 0.75; P &lt; 0.001), bền vững qua phân tích nhạy (&lt; 6 tháng: HR 0.74) và kiểm chứng nội bộ 7:3.</div>
+      </div>
+    </div>
+    <div class="pillar p2">
+      <div class="pillar-icon">🔥</div>
+      <div>
+        <div class="pillar-title">Cửa Sổ Nhận Diện Hội Chứng MICS Âm Thầm</div>
+        <div class="pillar-desc">LCR &lt; 1513.1 bắt trúng bộ dấu ấn suy dinh dưỡng–viêm–tiêu mòn: albumin thấp (35.4 g/L), Hb thấp (94 g/L), creatinine thấp (664 µmol/L) và CRP/ferritin cao.</div>
+      </div>
+    </div>
+    <div class="pillar p3">
+      <div class="pillar-icon">⚖️</div>
+      <div>
+        <div class="pillar-title">Chi Phí Bằng 0 Nhưng Cần Phối Hợp Đa Biến</div>
+        <div class="pillar-desc">Khai thác hoàn toàn công thức máu và CRP thường quy; song do AUC đơn độc đạt 54.9%–62.0% và chưa có dữ liệu động học, LCR cần dùng làm cờ đỏ sàng lọc sớm.</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+{/* ── STICKY QUICK NAVIGATION ── */}
+<div class="quickmenu" id="quickmenu">
+  <div class="quickmenu-inner">
+    <a href="#sec-1" class="quickmenu-item active">Phần 1: Ca Lâm Sàng</a>
+    <a href="#sec-2" class="quickmenu-item">2.I. Bối Cảnh &amp; MICS</a>
+    <a href="#sec-3" class="quickmenu-item">2.II. Thiết Kế &amp; PICO</a>
+    <a href="#sec-4" class="quickmenu-item">2.III. Kết Quả Cox &amp; Chữ L</a>
+    <a href="#sec-5" class="quickmenu-item">2.IV. Phản Biện &amp; RoB</a>
+    <a href="#sec-6" class="quickmenu-item">Phần 3: Quyết Định Lâm Sàng</a>
+  </div>
+</div>
+
+<div class="page-content">
+
+  {/* ══════════════════════════════════════════════════════════════════════════ */}
+  {/* PHẦN 1: CLINICAL VIGNETTE                                                  */}
+  {/* ══════════════════════════════════════════════════════════════════════════ */}
+  <div class="res-part-banner part-vignette">
+    <div>
+      <div class="res-part-kicker">PHẦN 1 • TÌNH HUỐNG KHỞI ĐIỂM</div>
+      <h2 class="res-part-heading">Tình Huống &amp; Ca Lâm Sàng Thực Hành</h2>
+    </div>
+    <span class="res-part-en">CLINICAL VIGNETTE</span>
+  </div>
+
+  <div class="sec-card" id="sec-1">
+    <div class="sec-hdr">
+      <span class="sec-hdr-icon"><i class="fa-solid fa-user-doctor"></i></span>
+      <h2 class="sec-title">1. Mở Đầu (Tình Huống Lâm Sàng) &amp; Ngã Rẽ Quyết Định</h2>
+      <span class="res-sec-badge">ESRD ổn định • LCR = 680</span>
+    </div>
+    <div class="sec-body">
+      <div class="res-vignette-dossier">
+        <div class="res-patient-strip">
+          <span class="res-patient-chip"><i class="fa-solid fa-user"></i> Nam, 63 tuổi</span>
+          <span class="res-patient-chip"><i class="fa-solid fa-notes-medical"></i> ESRD lọc máu 3×/tuần (12 tháng) • ĐTĐ típ 2 ổn định</span>
+          <span class="res-patient-chip"><i class="fa-solid fa-heart-circle-check"></i> Không sốt • Không ổ nhiễm trùng cấp</span>
+          <span class="res-patient-chip"><i class="fa-solid fa-flask"></i> Lympho 0.85 × 10⁹/L • CRP 12.5 mg/L → LCR = 680</span>
+        </div>
+        <p>
+          <strong>Bệnh cảnh lâm sàng:</strong> Bệnh nhân nam, 63 tuổi, mắc <strong>bệnh thận giai đoạn cuối (ESRD)</strong> đang điều trị <strong>lọc máu chu kỳ (HD)</strong> 3 lần/tuần trong 12 tháng qua, tiền sử đái tháo đường típ 2 kiểm soát ổn định. Tại buổi khám định kỳ ở phòng khám lọc máu, bệnh nhân hoàn toàn không có biểu hiện nhiễm trùng cấp tính (không sốt, không ho, không tiểu buốt rát, đường vào mạch máu sạch không sưng đỏ), không mắc bệnh lý ác tính, không có bệnh tự miễn và chưa từng ghép tạng.
+        </p>
+        <p>
+          <strong>Xét nghiệm cận lâm sàng nền (tháng đầu đánh giá):</strong> Số lượng bạch cầu lympho = <strong>0.85 × 10⁹/L</strong> (giảm); <strong>CRP</strong> = <strong>12.5 mg/L</strong> (tăng nhẹ); <strong>Hemoglobin</strong> = <strong>95 g/L</strong>; <strong>Albumin huyết thanh</strong> = <strong>34.2 g/L</strong>; <strong>Creatinine huyết thanh</strong> = <strong>650 µmol/L</strong>.
+        </p>
+        <div class="infobox info">
+          <span class="infobox-icon">🧮</span>
+          <div>
+            <strong>Tính toán chỉ số LCR (Lymphocyte-to-C reactive protein ratio) của bệnh nhân:</strong><br />
+            <code>LCR = [Số lượng Lympho (10⁹/L) / CRP (mg/L)] × 10⁴ = (0.85 / 12.5) × 10⁴ = 680</code>
+          </div>
+        </div>
+      </div>
+
+      <h3 class="sec-subtitle">Ngã Rẽ Điều Trị &amp; Các Câu Hỏi Lâm Sàng Đặt Ra</h3>
+      <div class="res-crossroads-list">
+        <div class="res-crossroads-item">
+          <div class="res-crossroads-num">Q1</div>
+          <div>
+            <div class="res-crossroads-title">Chỉ số LCR = 680 mang giá trị tiên lượng tử vong dài hạn như thế nào?</div>
+            <div class="res-crossroads-desc">Dù bệnh nhân hoàn toàn không có triệu chứng nhiễm trùng rầm rộ, mức LCR = 680 đặt bệnh nhân vào phân tầng nguy cơ tử vong do mọi nguyên nhân nào?</div>
+          </div>
+        </div>
+        <div class="res-crossroads-item">
+          <div class="res-crossroads-num">Q2</div>
+          <div>
+            <div class="res-crossroads-title">LCR thấp phản ánh cơ chế bệnh sinh và kiểu hình lâm sàng nào đang diễn tiến âm thầm?</div>
+            <div class="res-crossroads-desc">Sự đồng hiện diện của LCR = 680 với Albumin 34.2 g/L và Hemoglobin 95 g/L có liên hệ ra sao với hội chứng suy dinh dưỡng – viêm – tiêu mòn (MICS)?</div>
+          </div>
+        </div>
+        <div class="res-crossroads-item">
+          <div class="res-crossroads-num">Q3</div>
+          <div>
+            <div class="res-crossroads-title">Nên kích hoạt chiến lược can thiệp sớm nào để cải thiện sống còn?</div>
+            <div class="res-crossroads-desc">Bác sĩ lọc máu cần điều chỉnh chế độ lọc máu, liệu pháp dược lý chống viêm và can thiệp dinh dưỡng như thế nào trước tín hiệu cờ đỏ LCR thấp?</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  {/* ══════════════════════════════════════════════════════════════════════════ */}
+  {/* PHẦN 2: STUDY ANALYSIS & PEER-REVIEW                                       */}
+  {/* ══════════════════════════════════════════════════════════════════════════ */}
+  <div class="res-part-banner part-analysis">
+    <div>
+      <div class="res-part-kicker">PHẦN 2 • GIẢI PHẪU BẰNG CHỨNG &amp; BÌNH DUYỆT</div>
+      <h2 class="res-part-heading">Nội Dung &amp; Mổ Xẻ Chuyên Sâu Nghiên Cứu</h2>
+    </div>
+    <span class="res-part-en">STUDY ANALYSIS &amp; PEER-REVIEW</span>
+  </div>
+
+  {/* SECTION 2: BỐI CẢNH */}
+  <div class="sec-card" id="sec-2">
+    <div class="sec-hdr">
+      <span class="sec-hdr-icon"><i class="fa-solid fa-book-medical"></i></span>
+      <h2 class="sec-title">I. Bối Cảnh &amp; Đặt Vấn Đề Khoa Học (Background &amp; Rationale)</h2>
+    </div>
+    <div class="sec-body">
+      <div class="updates-grid">
+        <div class="update-card">
+          <div class="update-card-accent" style="background: var(--res-rose);"></div>
+          <div class="update-card-header">
+            <div class="update-card-icon" style="background: var(--res-rose-soft); color: var(--res-rose);"><i class="fa-solid fa-fire-flame-curved"></i></div>
+            <div class="update-card-title">1. Vòng Xoắn Viêm Mạn &amp; Hội Chứng MICS</div>
+          </div>
+          <div class="update-card-body">
+            Độc tố u-rê huyết, stress oxy hóa, quá tải thể tích và tiếp xúc màng lọc thúc đẩy <strong>hội chứng suy dinh dưỡng – viêm – tiêu mòn (MICS)</strong>, gây thiếu máu, vôi hóa mạch máu và tăng mạnh tử vong do mọi nguyên nhân.
+          </div>
+        </div>
+        <div class="update-card">
+          <div class="update-card-accent" style="background: var(--res-amber);"></div>
+          <div class="update-card-header">
+            <div class="update-card-icon" style="background: var(--res-amber-soft); color: var(--res-amber);"><i class="fa-solid fa-coins"></i></div>
+            <div class="update-card-title">2. Rào Cản Của Các Cytokine Đắt Tiền</div>
+          </div>
+          <div class="update-card-body">
+            Các chỉ dấu chuyên biệt như <strong>IL-6, TNF-α, PCT, MMP-9</strong> tiên lượng tốt nhưng tốn kém và không sẵn có tại đa số phòng xét nghiệm lọc máu thường quy, đòi hỏi một chỉ dấu đơn giản từ CBC và sinh hóa cơ bản.
+          </div>
+        </div>
+        <div class="update-card">
+          <div class="update-card-accent" style="background: var(--res-emerald);"></div>
+          <div class="update-card-header">
+            <div class="update-card-icon" style="background: var(--res-emerald-soft); color: var(--res-emerald);"><i class="fa-solid fa-lightbulb"></i></div>
+            <div class="update-card-title">3. Khoảng Trống Khoa Học Về Chỉ Số LCR</div>
+          </div>
+          <div class="update-card-body">
+            <strong>LCR</strong> (tích hợp bạch cầu lympho đại diện miễn dịch tế bào và CRP đại diện viêm pha cấp) đã chứng minh tiên lượng sống còn ở nhiều ung thư biểu mô, nhưng trước <strong>Chen và cs (2023)</strong> chưa từng được khảo sát ở bệnh nhân lọc máu chu kỳ.
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  {/* SECTION 3: THIẾT KẾ & PICO */}
+  <div class="sec-card" id="sec-3">
+    <div class="sec-hdr">
+      <span class="sec-hdr-icon"><i class="fa-solid fa-diagram-project"></i></span>
+      <h2 class="sec-title">II. Thiết Kế Đoàn Hệ Đa Trung Tâm, Mô Hình Thống Kê &amp; Khung PICO</h2>
+      <span class="res-sec-badge">138 Trung tâm • N = 3.856</span>
+    </div>
+    <div class="sec-body">
+
+      <div class="res-split-grid">
+        <div class="res-split-box is-positive">
+          <div class="res-split-title">
+            <i class="fa-solid fa-circle-check"></i>
+            <span>Quần Thể Tuyển Chọn &amp; Theo Dõi (2012–2019)</span>
+          </div>
+          <ul>
+            <li><strong>Nguồn dữ liệu:</strong> Dự án Quản lý Chất lượng và Cải tiến Lọc máu Bắc Kinh tại <strong>138 trung tâm lọc máu</strong> (01/01/2012 – 31/12/2019).</li>
+            <li><strong>Quy mô mẫu:</strong> Sàng lọc <strong>6.126 bệnh nhân</strong> → loại trừ <strong>2.270 ca</strong> (lọc máu &lt; 3 tháng, thẩm phân phúc mạc, ghép tạng, ác tính, tự miễn, nhiễm trùng cấp/mạn, thiếu dữ liệu nền) → <strong>3.856 bệnh nhân</strong> phân tích chính thức.</li>
+            <li><strong>Đặc điểm nền:</strong> Tuổi trung vị <strong>62 tuổi (IQR: 53–73)</strong>; <strong>1.581 nữ (41.0%)</strong>, 2.275 nam (59.0%).</li>
+            <li><strong>Biến cố sống còn:</strong> Theo dõi trung vị <strong>75.1 tháng</strong>; ghi nhận <strong>1.129 ca tử vong</strong>; tử vong tích lũy 60 tháng đạt <strong>38.1% (95% CI: 36.0%–40.1%)</strong>, tương ứng <strong>93.41 ca/1.000 bệnh nhân-năm</strong>.</li>
+          </ul>
+        </div>
+        <div class="res-split-box is-positive">
+          <div class="res-split-title">
+            <i class="fa-solid fa-sliders"></i>
+            <span>Công Thức LCR &amp; Mô Hình Cox Đa Biến</span>
+          </div>
+          <ul>
+            <li><strong>Công thức chuẩn hóa:</strong> <code>LCR = [Lympho (10⁹/L) / CRP (mg/L)] × 10⁴</code>.</li>
+            <li><strong>Spline hình cầu hạn chế (RCS):</strong> Đánh giá mối quan hệ liều–đáp ứng phi tuyến giữa LCR liên tục và nguy cơ tử vong.</li>
+            <li><strong>Xác định điểm cắt tối ưu:</strong> Thuật toán định hướng kết cục <code>surv_cutpoint</code> (gói R <code>survminer</code>) xác định ngưỡng cắt tối ưu <strong>LCR = 1513.1</strong>.</li>
+            <li><strong>Hồi quy Cox đa biến (Mô hình B)</strong> hiệu chỉnh <strong>14 biến nhiễu</strong>: giới, tuổi, hemoglobin, tiểu cầu, bạch cầu trung tính, creatinine, urea, albumin, calcium, PTH, phosphorus, sắt (Fe), ferritin và UIBC.</li>
+          </ul>
+        </div>
+      </div>
+
+      {/* EDITORIAL INLINE SVG 1: COHORT ARCHITECTURE & L-SHAPED PATHWAY */}
+      <div class="res-svg-figure">
+        <div class="res-svg-stage">
+          <svg viewBox="0 0 860 326" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Sơ đồ đoàn hệ 3856 bệnh nhân lọc máu chu kỳ tại 138 trung tâm phân tích LCR liên tục dạng chữ L và phân nhóm theo ngưỡng cắt 1513.1">
+            <defs>
+              <marker id="lcr-arr-primary" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+                <path d="M 0 1.5 L 8 5 L 0 8.5 z" fill="var(--res-primary, #4338ca)" />
+              </marker>
+              <marker id="lcr-arr-rose" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+                <path d="M 0 1.5 L 8 5 L 0 8.5 z" fill="var(--res-rose, #be123c)" />
+              </marker>
+              <marker id="lcr-arr-emerald" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+                <path d="M 0 1.5 L 8 5 L 0 8.5 z" fill="var(--res-emerald, #047857)" />
+              </marker>
+              <marker id="lcr-arr-teal" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+                <path d="M 0 1.5 L 8 5 L 0 8.5 z" fill="var(--res-teal, #0f766e)" />
+              </marker>
+            </defs>
+
+            {/* Root */}
+            <g transform="translate(150, 12)">
+              <rect width="560" height="60" rx="12" fill="var(--res-surface-subtle, #f1f5fb)" stroke="var(--res-primary-border, rgba(67,56,202,0.35))" stroke-width="1.6" />
+              <rect x="0" y="0" width="7" height="60" rx="3" fill="var(--res-primary, #4338ca)" />
+              <text x="20" y="22" font-family="var(--res-font-mono, monospace)" font-size="10.2" font-weight="800" fill="var(--res-primary, #4338ca)">DỰ ÁN LỌC MÁU BẮC KINH (138 TRUNG TÂM • 2012–2019)</text>
+              <text x="20" y="45" font-family="var(--res-font-display, sans-serif)" font-size="14" font-weight="800" fill="var(--res-text, #0f172a)">N = 3.856 BN lọc máu (loại 2.270/6.126) • Theo dõi 75.1 tháng • 1.129 tử vong</text>
+            </g>
+
+            {/* Split */}
+            <line x1="430" y1="72" x2="430" y2="96" stroke="var(--res-primary, #4338ca)" stroke-width="1.6" />
+            <line x1="168" y1="96" x2="625" y2="96" stroke="var(--res-primary, #4338ca)" stroke-width="1.6" />
+            <line x1="168" y1="96" x2="168" y2="120" stroke="var(--res-teal, #0f766e)" stroke-width="1.8" marker-end="url(#lcr-arr-teal)" />
+            <line x1="625" y1="96" x2="625" y2="120" stroke="var(--res-primary, #4338ca)" stroke-width="1.8" marker-end="url(#lcr-arr-primary)" />
+
+            {/* Left Branch: Continuous RCS */}
+            <g transform="translate(24, 124)">
+              <rect width="288" height="184" rx="12" fill="var(--res-teal-soft, rgba(15,118,110,0.08))" stroke="var(--res-teal, #0f766e)" stroke-width="1.6" />
+              <text x="16" y="22" font-family="var(--res-font-mono, monospace)" font-size="10" font-weight="800" fill="var(--res-teal, #0f766e)">PHÂN TÍCH BIẾN LIÊN TỤC (RCS)</text>
+              <text x="16" y="46" font-family="var(--res-font-display, sans-serif)" font-size="15" font-weight="900" fill="var(--res-text, #0f172a)">Đường cong liều–đáp ứng CHỮ L</text>
+              {/* Mini L-curve schematic */}
+              <path d="M 32 72 Q 52 128 118 132 L 260 132" fill="none" stroke="var(--res-teal, #0f766e)" stroke-width="2.6" stroke-linecap="round" />
+              <line x1="26" y1="68" x2="26" y2="142" stroke="var(--res-border, #dce3f0)" stroke-width="1.2" />
+              <line x1="26" y1="142" x2="264" y2="142" stroke="var(--res-border, #dce3f0)" stroke-width="1.2" />
+              <circle cx="118" cy="132" r="4" fill="var(--res-rose, #be123c)" />
+              <text x="126" y="124" font-family="var(--res-font-mono, monospace)" font-size="9.5" font-weight="700" fill="var(--res-rose, #be123c)">Ngưỡng 1513.1</text>
+              <text x="16" y="164" font-family="var(--res-font-display, sans-serif)" font-size="12.5" font-weight="800" fill="var(--res-teal, #0f766e)">Mỗi +1 SD LCR: Adj HR 0.85 (P = 0.006)</text>
+              <text x="16" y="178" font-family="var(--res-font-body, sans-serif)" font-size="10" fill="var(--res-text-secondary, #334155)">95% CI: 0.75–0.95 (giảm 15% tử vong/SD)</text>
+            </g>
+
+            {/* Right Branch: Cutoff 1513.1 */}
+            <g transform="translate(465, 124)">
+              <rect width="320" height="48" rx="10" fill="var(--res-surface, #ffffff)" stroke="var(--res-primary, #4338ca)" stroke-width="1.5" />
+              <text x="160" y="20" text-anchor="middle" font-family="var(--res-font-mono, monospace)" font-size="10" font-weight="800" fill="var(--res-primary, #4338ca)">PHÂN NHÓM THEO SURV_CUTPOINT</text>
+              <text x="160" y="39" text-anchor="middle" font-family="var(--res-font-display, sans-serif)" font-size="13.5" font-weight="800" fill="var(--res-text, #0f172a)">Ngưỡng cắt tối ưu: LCR = 1513.1</text>
+            </g>
+
+            <line x1="625" y1="172" x2="625" y2="192" stroke="var(--res-primary, #4338ca)" stroke-width="1.6" />
+            <line x1="468" y1="192" x2="720" y2="192" stroke="var(--res-primary, #4338ca)" stroke-width="1.6" />
+            <line x1="468" y1="192" x2="468" y2="210" stroke="var(--res-rose, #be123c)" stroke-width="1.8" marker-end="url(#lcr-arr-rose)" />
+            <line x1="720" y1="192" x2="720" y2="210" stroke="var(--res-emerald, #047857)" stroke-width="1.8" marker-end="url(#lcr-arr-emerald)" />
+
+            {/* Low LCR */}
+            <g transform="translate(342, 214)">
+              <rect width="240" height="94" rx="12" fill="var(--res-rose-soft, rgba(190,18,60,0.09))" stroke="var(--res-rose, #be123c)" stroke-width="1.8" />
+              <text x="14" y="20" font-family="var(--res-font-mono, monospace)" font-size="9.6" font-weight="800" fill="var(--res-rose, #be123c)">LCR &lt; 1513.1 (n = 1.223)</text>
+              <text x="14" y="44" font-family="var(--res-font-display, sans-serif)" font-size="15" font-weight="900" fill="var(--res-rose, #be123c)">Nguy cơ tử vong cao</text>
+              <text x="14" y="64" font-family="var(--res-font-body, sans-serif)" font-size="10.8" font-weight="700" fill="var(--res-text, #0f172a)">Ref HR = 1.00 (+33% tử vong)</text>
+              <text x="14" y="82" font-family="var(--res-font-body, sans-serif)" font-size="10" fill="var(--res-text-secondary, #334155)">Ca bệnh: LCR = 680 • Kiểu hình MICS</text>
+            </g>
+
+            {/* High LCR */}
+            <g transform="translate(600, 214)">
+              <rect width="236" height="94" rx="12" fill="var(--res-emerald-soft, rgba(4,120,87,0.09))" stroke="var(--res-emerald, #047857)" stroke-width="1.8" />
+              <text x="14" y="20" font-family="var(--res-font-mono, monospace)" font-size="9.6" font-weight="800" fill="var(--res-emerald, #047857)">LCR ≥ 1513.1 (n = 2.633)</text>
+              <text x="14" y="44" font-family="var(--res-font-display, sans-serif)" font-size="15" font-weight="900" fill="var(--res-emerald, #047857)">Adj HR = 0.75 (P &lt; 0.001)</text>
+              <text x="14" y="64" font-family="var(--res-font-body, sans-serif)" font-size="10.8" fill="var(--res-text, #0f172a)">95% CI: 0.66–0.85 (Mô hình B)</text>
+              <text x="14" y="82" font-family="var(--res-font-body, sans-serif)" font-size="10" fill="var(--res-text-secondary, #334155)">Tiên lượng sống còn tốt hơn rõ rệt</text>
+            </g>
+          </svg>
+        </div>
+        <div class="res-svg-caption">
+          <strong>Hình 1. Kiến trúc phân tích đoàn hệ Bắc Kinh (N = 3.856, 138 trung tâm):</strong> đường cong liều–đáp ứng dạng chữ L (RCS) và phân tầng tiên lượng theo điểm cắt tối ưu LCR = 1513.1.
+        </div>
+      </div>
+
+      <h3 class="sec-subtitle">Khung PICO Tiên Lượng (Prognostic PICO Architecture)</h3>
+      <div class="pico-bento-grid">
+        <div class="pico-bento-card pico-p">
+          <div class="pico-bento-header">
+            <span class="pico-letter">P</span>
+            <div class="pico-title-wrap">
+              <span class="pico-name">Population (Quần thể)</span>
+              <span class="pico-sub">N = 3.856 • 138 trung tâm lọc máu</span>
+            </div>
+            <i class="fa-solid fa-users pico-icon"></i>
+          </div>
+          <div class="pico-text">
+            Bệnh nhân ESRD lọc máu chu kỳ ≥ 3 tháng không có nhiễm trùng cấp/mạn, ác tính hay bệnh tự miễn; tuổi trung vị 62 (IQR 53–73), 41.0% nữ.
+          </div>
+        </div>
+
+        <div class="pico-bento-card pico-i">
+          <div class="pico-bento-header">
+            <span class="pico-letter">I</span>
+            <div class="pico-title-wrap">
+              <span class="pico-name">Prognostic Factor (Yếu tố tiên lượng)</span>
+              <span class="pico-sub">Chỉ số LCR nền (≥ 1513.1 &amp; liên tục)</span>
+            </div>
+            <i class="fa-solid fa-chart-line pico-icon"></i>
+          </div>
+          <div class="pico-text">
+            Chỉ số <strong>LCR = [Lympho (10⁹/L) / CRP (mg/L)] × 10⁴</strong> đánh giá dưới dạng biến liên tục (+1 SD), nhị phân (≥ 1513.1) và 4 tứ phân vị (Q1–Q4).
+          </div>
+        </div>
+
+        <div class="pico-bento-card pico-c">
+          <div class="pico-bento-header">
+            <span class="pico-letter">C</span>
+            <div class="pico-title-wrap">
+              <span class="pico-name">Comparator (Nhóm tham chiếu)</span>
+              <span class="pico-sub">LCR thấp (&lt; 1513.1) • Q1 (&lt; 1054.3)</span>
+            </div>
+            <i class="fa-solid fa-scale-unbalanced pico-icon"></i>
+          </div>
+          <div class="pico-text">
+            Đối chiếu với nhóm <strong>LCR thấp &lt; 1513.1</strong> (n = 1.223) và tứ phân vị thấp nhất <strong>Q1 &lt; 1054.3</strong>, hiệu chỉnh đầy đủ 14 biến nhiễu lâm sàng/sinh hóa.
+          </div>
+        </div>
+
+        <div class="pico-bento-card pico-o">
+          <div class="pico-bento-header">
+            <span class="pico-letter">O</span>
+            <div class="pico-title-wrap">
+              <span class="pico-name">Outcomes (Kết cục sống còn)</span>
+              <span class="pico-sub">Tử vong mọi nguyên nhân • 75.1 tháng</span>
+            </div>
+            <i class="fa-solid fa-bullseye pico-icon"></i>
+          </div>
+          <div class="pico-text">
+            Tỷ lệ sống còn toàn bộ (1.129 ca tử vong; 93.41 ca/1.000 BN-năm), điểm nguy cơ logarit và diện tích dưới đường cong ROC theo thời gian (1–7 năm).
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  {/* SECTION 4: KẾT QUẢ */}
+  <div class="sec-card" id="sec-4">
+    <div class="sec-hdr">
+      <span class="sec-hdr-icon"><i class="fa-solid fa-chart-column"></i></span>
+      <h2 class="sec-title">III. Kết Quả Hồi Quy Cox, Phân Tích Nhạy &amp; Kiểu Hình Hội Chứng MICS</h2>
+      <span class="res-sec-badge">Adj HR 0.75 • P &lt; 0.001</span>
+    </div>
+    <div class="sec-body">
+
+      <h3 class="sec-subtitle">1. Tổng Hợp Hiệu Lực Tiên Lượng Tử Vong (Mô Hình Cox Đa Biến B — 14 Biến Nhiễu)</h3>
+      <div class="table-wrapper">
+        <table class="regimen-table">
+          <thead>
+            <tr>
+              <th style="width: 34%;">Phân tích / Phân tầng LCR</th>
+              <th style="width: 24%;">Adj HR (95% CI)</th>
+              <th style="width: 14%;">Giá trị P</th>
+              <th style="width: 28%;">Diễn giải lâm sàng</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>
+                <strong>LCR biến liên tục (mỗi +1 SD)</strong><br />
+                <span class="res-study-badge tone-teal">Đường cong chữ L (RCS)</span>
+              </td>
+              <td><span class="p-val sig">0.85 (0.75–0.95)</span></td>
+              <td><strong>P = 0.006</strong></td>
+              <td>Giảm độc lập 15% nguy cơ tử vong mỗi độ lệch chuẩn tăng thêm.</td>
+            </tr>
+            <tr>
+              <td>
+                <strong>LCR cao (≥ 1513.1) vs thấp (&lt; 1513.1)</strong><br />
+                <span class="res-study-badge tone-emerald">n = 2.633 vs n = 1.223</span>
+              </td>
+              <td><span class="p-val sig">0.75 (0.66–0.85)</span></td>
+              <td><strong>P &lt; 0.001</strong></td>
+              <td>LCR thấp tăng <strong>33%</strong> nguy cơ tử vong (1 / 0.75 = 1.33).</td>
+            </tr>
+            <tr>
+              <td><strong>Tứ phân vị Q2 (1054.3–3144.9) vs Q1</strong></td>
+              <td><strong>0.78</strong> (0.66–0.92)</td>
+              <td>P = 0.003</td>
+              <td rowspan="3">Hiệu ứng ngưỡng rõ: nguy cơ giảm mạnh từ Q1 sang Q2 rồi đi ngang (<strong>P for trend = 0.003</strong>).</td>
+            </tr>
+            <tr>
+              <td><strong>Tứ phân vị Q3 (3144.9–9068.6) vs Q1</strong></td>
+              <td><strong>0.73</strong> (0.62–0.87)</td>
+              <td>P &lt; 0.001</td>
+            </tr>
+            <tr>
+              <td><strong>Tứ phân vị Q4 (≥ 9068.6) vs Q1 (&lt; 1054.3)</strong></td>
+              <td><strong>0.76</strong> (0.64–0.91)</td>
+              <td>P = 0.003</td>
+            </tr>
+            <tr>
+              <td>
+                <strong>Phân tích nhạy: loại tử vong &lt; 6 tháng</strong><br />
+                <span class="res-study-badge tone-indigo">Chống sai số ngược</span>
+              </td>
+              <td><span class="p-val sig">0.74 (0.65–0.85)</span></td>
+              <td><strong>P &lt; 0.001</strong></td>
+              <td>Loại trừ khả năng tử vong sớm gây sụt giảm LCR giả tạo.</td>
+            </tr>
+            <tr>
+              <td>
+                <strong>Kiểm chứng nội bộ 7:3</strong><br />
+                <span class="res-study-badge tone-slate">Tập A (2.681) • Tập B (1.175)</span>
+              </td>
+              <td>Tập A: <strong>0.76</strong> (0.65–0.88)<br />Tập B: <strong>0.70</strong> (0.55–0.88)</td>
+              <td>P = 0.008<br />P = 0.003</td>
+              <td>Độ ổn định nội bộ nhất quán giữa hai tập độc lập.</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      {/* EDITORIAL INLINE SVG 2: FOREST PLOT OF HAZARD RATIOS */}
+      <div class="res-svg-figure">
+        <div class="res-svg-stage">
+          <svg viewBox="0 0 860 318" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Biểu đồ Forest Plot tỷ số nguy cơ hiệu chỉnh của LCR trên toàn đoàn hệ, phân tích tứ phân vị, phân tích nhạy và kiểm chứng nội bộ">
+            <rect x="12" y="12" width="836" height="294" rx="12" fill="var(--res-surface-subtle, #f1f5fb)" stroke="var(--res-border, #dce3f0)" stroke-width="1.4" />
+            <text x="30" y="38" font-family="var(--res-font-mono, monospace)" font-size="10.5" font-weight="800" fill="var(--res-primary, #4338ca)">FOREST PLOT: TỶ SỐ NGUY CƠ HIỆU CHỈNH (ADJUSTED HR &amp; 95% CI) — MÔ HÌNH COX B</text>
+
+            {/* Scale: HR 0.40 at x=310, HR 1.10 at x=730 -> 600px per 0.70 -> 857.14 px/unit; HR 1.00 at x=670 */}
+            {/* Simpler clean linear scale: HR 0.40 -> x=340, HR 1.10 -> x=690 (500px per 1.0 unit -> 50px per 0.1) */}
+            {/* HR 0.50 -> 390; 0.60 -> 440; 0.70 -> 490; 0.80 -> 540; 0.90 -> 590; 1.00 -> 640; 1.10 -> 690 */}
+            <line x1="640" y1="54" x2="640" y2="258" stroke="var(--res-rose, #be123c)" stroke-width="1.5" stroke-dasharray="4 4" />
+            <text x="640" y="274" text-anchor="middle" font-family="var(--res-font-mono, monospace)" font-size="9.5" font-weight="800" fill="var(--res-rose, #be123c)">HR = 1.00 (Vô hiệu)</text>
+            <text x="490" y="274" text-anchor="middle" font-family="var(--res-font-mono, monospace)" font-size="9.5" fill="var(--res-emerald, #047857)">← Giảm tử vong (0.70)</text>
+
+            {/* Row 1: Dichotomous 0.75 (0.66-0.85) -> x=515, CI 470..565 */}
+            <text x="30" y="76" font-family="var(--res-font-body, sans-serif)" font-size="11" font-weight="700" fill="var(--res-text, #0f172a)">LCR ≥ 1513.1 vs &lt; 1513.1 (Chính)</text>
+            <line x1="470" y1="72" x2="565" y2="72" stroke="var(--res-emerald, #047857)" stroke-width="2.4" />
+            <rect x="510" y="67" width="10" height="10" rx="2" fill="var(--res-emerald, #047857)" />
+            <text x="706" y="76" font-family="var(--res-font-mono, monospace)" font-size="10.2" font-weight="800" fill="var(--res-emerald, #047857)">0.75 (0.66–0.85)</text>
+
+            {/* Row 2: Continuous +1 SD 0.85 (0.75-0.95) -> x=565, CI 515..615 */}
+            <text x="30" y="106" font-family="var(--res-font-body, sans-serif)" font-size="11" fill="var(--res-text, #0f172a)">LCR liên tục (mỗi +1 SD)</text>
+            <line x1="515" y1="102" x2="615" y2="102" stroke="var(--res-teal, #0f766e)" stroke-width="2" />
+            <circle cx="565" cy="102" r="4.5" fill="var(--res-teal, #0f766e)" />
+            <text x="706" y="106" font-family="var(--res-font-mono, monospace)" font-size="10.2" fill="var(--res-text-secondary, #334155)">0.85 (0.75–0.95)</text>
+
+            {/* Row 3: Q2 0.78 (0.66-0.92) -> x=530, CI 470..600 */}
+            <text x="30" y="136" font-family="var(--res-font-body, sans-serif)" font-size="11" fill="var(--res-text, #0f172a)">Tứ phân vị Q2 vs Q1</text>
+            <line x1="470" y1="132" x2="600" y2="132" stroke="var(--res-primary, #4338ca)" stroke-width="2" />
+            <circle cx="530" cy="132" r="4.5" fill="var(--res-primary, #4338ca)" />
+            <text x="706" y="136" font-family="var(--res-font-mono, monospace)" font-size="10.2" fill="var(--res-text-secondary, #334155)">0.78 (0.66–0.92)</text>
+
+            {/* Row 4: Q3 0.73 (0.62-0.87) -> x=505, CI 450..575 */}
+            <text x="30" y="166" font-family="var(--res-font-body, sans-serif)" font-size="11" fill="var(--res-text, #0f172a)">Tứ phân vị Q3 vs Q1</text>
+            <line x1="450" y1="162" x2="575" y2="162" stroke="var(--res-primary, #4338ca)" stroke-width="2" />
+            <circle cx="505" cy="162" r="4.5" fill="var(--res-primary, #4338ca)" />
+            <text x="706" y="166" font-family="var(--res-font-mono, monospace)" font-size="10.2" fill="var(--res-text-secondary, #334155)">0.73 (0.62–0.87)</text>
+
+            {/* Row 5: Q4 0.76 (0.64-0.91) -> x=520, CI 460..595 */}
+            <text x="30" y="196" font-family="var(--res-font-body, sans-serif)" font-size="11" fill="var(--res-text, #0f172a)">Tứ phân vị Q4 vs Q1</text>
+            <line x1="460" y1="192" x2="595" y2="192" stroke="var(--res-primary, #4338ca)" stroke-width="2" />
+            <circle cx="520" cy="192" r="4.5" fill="var(--res-primary, #4338ca)" />
+            <text x="706" y="196" font-family="var(--res-font-mono, monospace)" font-size="10.2" fill="var(--res-text-secondary, #334155)">0.76 (0.64–0.91)</text>
+
+            {/* Row 6: Sensitivity < 6m 0.74 (0.65-0.85) -> x=510, CI 465..565 */}
+            <text x="30" y="226" font-family="var(--res-font-body, sans-serif)" font-size="11" fill="var(--res-text, #0f172a)">Nhạy (loại tử vong &lt; 6 tháng)</text>
+            <line x1="465" y1="222" x2="565" y2="222" stroke="var(--res-emerald, #047857)" stroke-width="2" />
+            <circle cx="510" cy="222" r="4.5" fill="var(--res-emerald, #047857)" />
+            <text x="706" y="226" font-family="var(--res-font-mono, monospace)" font-size="10.2" fill="var(--res-text-secondary, #334155)">0.74 (0.65–0.85)</text>
+
+            {/* Row 7: Validation B 0.70 (0.55-0.88) -> x=490, CI 415..580 */}
+            <text x="30" y="254" font-family="var(--res-font-body, sans-serif)" font-size="11" fill="var(--res-text, #0f172a)">Kiểm chứng nội bộ A / B (7:3)</text>
+            <line x1="415" y1="250" x2="580" y2="250" stroke="var(--res-amber, #b45309)" stroke-width="2" />
+            <circle cx="490" cy="250" r="4.5" fill="var(--res-amber, #b45309)" />
+            <text x="706" y="254" font-family="var(--res-font-mono, monospace)" font-size="10.2" fill="var(--res-text-secondary, #334155)">0.76 / 0.70 (B)</text>
+
+            <text x="30" y="294" font-family="var(--res-font-body, sans-serif)" font-size="10" fill="var(--res-text-muted, #5b6b82)">Nguồn: Chen và cs, Front Immunol 2023. Mọi ước lượng 95% CI đều nằm hoàn toàn bên trái đường HR = 1.00 (P ≤ 0.008).</text>
+          </svg>
+        </div>
+        <div class="res-svg-caption">
+          <strong>Hình 2. Forest Plot tổng hợp tỷ số nguy cơ hiệu chỉnh (Adj HR) của LCR trên toàn bộ các phân tích chính, tứ phân vị, phân tích nhạy và kiểm chứng nội bộ 7:3.</strong>
+        </div>
+      </div>
+
+      <h3 class="sec-subtitle">2. Kiểu Hình Hội Chứng MICS Ở Nhóm LCR Thấp (&lt; 1513.1) &amp; Mô Hình Điểm Nguy Cơ</h3>
+      <div class="table-wrapper">
+        <table class="regimen-table">
+          <thead>
+            <tr>
+              <th style="width: 34%;">Thông số lâm sàng / Xét nghiệm nền</th>
+              <th style="width: 24%;">LCR &lt; 1513.1 (n = 1.223)</th>
+              <th style="width: 24%;">LCR ≥ 1513.1 (n = 2.633)</th>
+              <th style="width: 18%;">Giá trị P</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Tuổi (trung vị)</strong></td>
+              <td><strong>65.0 tuổi</strong></td>
+              <td>61.0 tuổi</td>
+              <td><span class="p-val sig">P &lt; 0.001</span></td>
+            </tr>
+            <tr>
+              <td><strong>Hemoglobin (g/L)</strong></td>
+              <td><strong>94.0</strong> (thiếu máu nặng hơn)</td>
+              <td>103.0</td>
+              <td><span class="p-val sig">P &lt; 0.001</span></td>
+            </tr>
+            <tr>
+              <td><strong>Albumin huyết thanh (g/L)</strong></td>
+              <td><strong>35.4</strong> (suy dinh dưỡng)</td>
+              <td>38.0</td>
+              <td><span class="p-val sig">P &lt; 0.001</span></td>
+            </tr>
+            <tr>
+              <td><strong>Creatinine huyết thanh (µmol/L)</strong></td>
+              <td><strong>664.0</strong> (tiêu mòn khối cơ)</td>
+              <td>723.0</td>
+              <td><span class="p-val sig">P &lt; 0.001</span></td>
+            </tr>
+            <tr>
+              <td><strong>Urea huyết thanh (mmol/L)</strong></td>
+              <td><strong>21.10</strong></td>
+              <td>22.56</td>
+              <td><span class="p-val sig">P = 0.001</span></td>
+            </tr>
+            <tr>
+              <td><strong>CRP huyết thanh (mg/L)</strong></td>
+              <td><strong>14.34</strong> (tăng gấp &gt; 7 lần)</td>
+              <td>2.00</td>
+              <td><span class="p-val sig">P &lt; 0.001</span></td>
+            </tr>
+            <tr>
+              <td><strong>Ferritin huyết thanh (ng/mL)</strong></td>
+              <td><strong>262.20</strong> (phản ứng viêm)</td>
+              <td>216.00</td>
+              <td><span class="p-val sig">P &lt; 0.001</span></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="res-theme-grid">
+        <div class="res-theme-card">
+          <div class="res-theme-head">
+            <span class="res-theme-badge tone-rose">Cơ chế 01 • Sinh Lý Bệnh MICS</span>
+          </div>
+          <h4 class="res-theme-title">1. Tín Hiệu Kép: Suy Kiệt Miễn Dịch + Viêm U-Rê Huyết</h4>
+          <p>
+            Cytokine viêm mạn gây chán ăn, tăng tiêu hao năng lượng lúc nghỉ và thoái biến protein cơ — làm sụt giảm creatinine, urea và albumin máu. <strong>LCR thấp</strong> phản ánh đồng thời suy kiệt miễn dịch thích ứng (giảm lympho) và bùng phát viêm pha cấp (tăng CRP).
+          </p>
+        </div>
+
+        <div class="res-theme-card">
+          <div class="res-theme-head">
+            <span class="res-theme-badge tone-indigo">Cơ chế 02 • Risk Score &amp; AUC Theo Thời Gian</span>
+          </div>
+          <h4 class="res-theme-title">2. Điểm Nguy Cơ &amp; Time-Dependent AUC</h4>
+          <p>
+            Công thức: <code>Risk Score = −0.1669 × log(LCR)</code>. Diện tích dưới đường cong ROC theo thời gian đạt <strong>62.0%</strong> (1 năm), <strong>56.5%</strong> (3 năm), <strong>58.3%</strong> (5 năm) và <strong>54.9%</strong> (7 năm) — nhấn mạnh vai trò mạnh nhất trong tiên lượng ngắn–trung hạn.
+          </p>
+        </div>
+
+        <div class="res-theme-card">
+          <div class="res-theme-head">
+            <span class="res-theme-badge tone-emerald">Cơ chế 03 • Bền Vững Nội Bộ</span>
+          </div>
+          <h4 class="res-theme-title">3. Vượt Qua Kiểm Định Sai Số Ngược &amp; 7:3</h4>
+          <p>
+            Hiệu ứng bảo vệ của LCR ≥ 1513.1 giữ nguyên khi loại tử vong sớm &lt; 6 tháng (<strong>HR 0.74</strong>) và đồng nhất trên tập kiểm chứng ngẫu nhiên A (<strong>HR 0.76</strong>) và B (<strong>HR 0.70</strong>).
+          </p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  {/* SECTION 5: PHẢN BIỆN & ROBINS-E */}
+  <div class="sec-card" id="sec-5">
+    <div class="sec-hdr">
+      <span class="sec-hdr-icon"><i class="fa-solid fa-scale-balanced"></i></span>
+      <h2 class="sec-title">IV. Nhận Định Phản Biện: Điểm Mạnh, Hạn Chế &amp; Thẩm Định ROBINS-E</h2>
+      <span class="res-sec-badge">ROBINS-E / GRADE</span>
+    </div>
+    <div class="sec-body">
+
+      <div class="res-split-grid">
+        <div class="res-split-box is-positive">
+          <div class="res-split-title">
+            <i class="fa-solid fa-award"></i>
+            <span>Điểm Mạnh Khoa Học (Strengths)</span>
+          </div>
+          <ul>
+            <li><strong>Tiên phong &amp; quy mô lớn nhất:</strong> 3.856 bệnh nhân tại 138 trung tâm với thời gian theo dõi trung vị dài <strong>75.1 tháng</strong> và 1.129 biến cố tử vong.</li>
+            <li><strong>Khả thi &amp; chi phí gần như bằng 0:</strong> Tận dụng 100% hai xét nghiệm ngoại vi thường quy (công thức máu và CRP), dễ triển khai rộng rãi ở mọi đơn vị lọc máu tuyến cơ sở.</li>
+            <li><strong>Mô hình thống kê chặt chẽ:</strong> Hiệu chỉnh đầy đủ <strong>14 biến nhiễu</strong> lâm sàng–sinh hóa, kết hợp phân tích nhạy (loại tử vong &lt; 6 tháng) và kiểm chứng nội bộ hai tập độc lập 7:3.</li>
+          </ul>
+        </div>
+
+        <div class="res-split-box is-caution">
+          <div class="res-split-title">
+            <i class="fa-solid fa-triangle-exclamation"></i>
+            <span>Hạn Chế Phương Pháp Luận (Limitations)</span>
+          </div>
+          <ul>
+            <li><strong>Thiết kế đoàn hệ hồi cứu:</strong> Dù cỡ mẫu lớn, vẫn tồn tại nguy cơ nhiễu tồn dư từ các yếu tố chưa ghi nhận (ví dụ: loại đường vào mạch máu, liều lọc Kt/V, thuốc dùng nền).</li>
+            <li><strong>Chỉ đo LCR nền tại 1 thời điểm:</strong> Chưa đánh giá biến thiên động học (<em>serial LCR variability</em>) theo thời gian lọc máu; có thể lý giải vì sao time-dependent AUC giảm dần từ 62.0% xuống 54.9% sau 7 năm.</li>
+            <li><strong>Thiếu đối đầu ROC trực tiếp:</strong> Chưa so sánh song song AUC của LCR với NLR, PLR, PNI hay IL-6.</li>
+            <li><strong>Cần kiểm chứng ngoại bộ:</strong> Điểm cắt <strong>1513.1</strong> rút ra bằng <code>surv_cutpoint</code> trên quần thể Trung Quốc cần được kiểm chứng ở các chủng tộc và hệ thống y tế khác.</li>
+          </ul>
+        </div>
+      </div>
+
+      {/* QUALITY APPRAISAL CARD */}
+      <div class="rob-card">
+        <div class="rob-header">
+          <span class="rob-title"><i class="fa-solid fa-shield-halved" style="color: var(--res-primary); margin-right: 0.4rem;"></i> Thẩm Định Nguy Cơ Sai Lệch Đoàn Hệ Quan Sát (ROBINS-E / GRADE)</span>
+          <span class="res-theme-badge tone-amber">RoB: Có Quan Ngại • GRADE: Thấp (⊕⊕◯◯)</span>
+        </div>
+        <div class="rob-grid">
+          <div class="rob-domain-card some-concerns">
+            <div class="rob-domain-title">1. Nhiễu tồn dư (Confounding)</div>
+            <div class="rob-status">SOME CONCERNS</div>
+            <div>Hiệu chỉnh tốt 14 biến sinh hóa/lâm sàng cốt lõi, nhưng thiết kế hồi cứu vẫn còn nguy cơ nhiễu từ đường vào mạch máu, bệnh đồng mắc tim mạch và thuốc.</div>
+          </div>
+          <div class="rob-domain-card some-concerns">
+            <div class="rob-domain-title">2. Đo lường yếu tố tiên lượng</div>
+            <div class="rob-status">SOME CONCERNS</div>
+            <div>Chỉ đo LCR tại 1 mốc nền đầu vào, chưa khảo sát động học lặp lại trong 75.1 tháng theo dõi; mốc 1513.1 được tối ưu hóa trên cùng bộ dữ liệu.</div>
+          </div>
+          <div class="rob-domain-card">
+            <div class="rob-domain-title">3. Đo lường kết cục &amp; Sai số ngược</div>
+            <div class="rob-status">LOW RISK</div>
+            <div>Tử vong do mọi nguyên nhân là kết cục cứng khách quan; phân tích nhạy loại tử vong &lt; 6 tháng (HR 0.74) bác bỏ sai số ngược.</div>
+          </div>
+          <div class="rob-domain-card some-concerns">
+            <div class="rob-domain-title">4. Năng lực phân biệt &amp; Ngoại suy</div>
+            <div class="rob-status">SOME CONCERNS</div>
+            <div>Time-dependent AUC ở mức khiêm tốn (54.9%–62.0%), chưa đối chiếu NLR/PLR/IL-6 và cần kiểm chứng ngoại bộ ngoài Trung Quốc.</div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  {/* ══════════════════════════════════════════════════════════════════════════ */}
+  {/* PHẦN 3: KẾT LUẬN VÀ GIẢI QUYẾT CA LÂM SÀNG                               */}
+  {/* ══════════════════════════════════════════════════════════════════════════ */}
+  <div class="res-part-banner part-decision">
+    <div>
+      <div class="res-part-kicker">PHẦN 3 • CHUYỂN GIAO THỰC HÀNH</div>
+      <h2 class="res-part-heading">Kết Luận &amp; Giải Quyết Ca Lâm Sàng</h2>
+    </div>
+    <span class="res-part-en">CLINICAL DECISION &amp; CONCLUSION</span>
+  </div>
+
+  <div class="sec-card" id="sec-6">
+    <div class="sec-hdr">
+      <span class="sec-hdr-icon"><i class="fa-solid fa-gavel"></i></span>
+      <h2 class="sec-title">1. Giải Quyết Dứt Điểm Tình Huống Ca Bệnh (Phần 1) &amp; Đúc Kết Thực Hành</h2>
+    </div>
+    <div class="sec-body">
+
+      <div class="res-resolution-grid">
+        <div class="res-resolution-card">
+          <div class="res-resolution-head">
+            <span class="res-resolution-qref"><i class="fa-solid fa-circle-check" style="color: var(--res-emerald);"></i><span>Giải đáp Q1 • Tiên lượng của LCR = 680</span></span>
+            <span class="res-resolution-tag is-amber">Tăng 33% nguy cơ tử vong</span>
+          </div>
+          <p>
+            Với <strong>LCR = 680</strong> (nằm sâu dưới ngưỡng cắt <strong>1513.1</strong> và thuộc tứ phân vị nguy cơ cao nhất Q1 &lt; 1054.3), theo mô hình Cox đa biến của Chen và cs (2023), bệnh nhân mang nguy cơ tử vong do mọi nguyên nhân tăng <strong>33%</strong> (tương ứng 1/0.75 = 1.33; P &lt; 0.001) so với nhóm LCR ≥ 1513.1.
+          </p>
+        </div>
+        <div class="res-resolution-card">
+          <div class="res-resolution-head">
+            <span class="res-resolution-qref"><i class="fa-solid fa-circle-check" style="color: var(--res-emerald);"></i><span>Giải đáp Q2 • Nhận diện hội chứng MICS âm thầm</span></span>
+            <span class="res-resolution-tag is-amber">Cờ đỏ MICS + Viêm u-rê huyết</span>
+          </div>
+          <p>
+            Dù hoàn toàn không sốt hay có ổ nhiễm cấp tính, mức <strong>LCR = 680</strong> đi kèm <strong>Albumin 34.2 g/L</strong>, <strong>Hemoglobin 95 g/L</strong> và <strong>Creatinine 650 µmol/L</strong> khớp chặt với kiểu hình <strong>viêm mạn tính u-rê huyết mức độ cao kết hợp hội chứng MICS</strong> — cảnh báo thoái biến protein–năng lượng đang diễn tiến âm thầm.
+          </p>
+        </div>
+        <div class="res-resolution-card">
+          <div class="res-resolution-head">
+            <span class="res-resolution-qref"><i class="fa-solid fa-circle-check" style="color: var(--res-emerald);"></i><span>Giải đáp Q3 • Chiến lược can thiệp tích cực 3 trụ cột</span></span>
+            <span class="res-resolution-tag">Tối ưu HDF • Dược lý • Dinh dưỡng</span>
+          </div>
+          <p>
+            (1) <strong>Tối ưu lọc máu:</strong> Cân nhắc tăng tần suất/thời gian lọc hoặc chuyển <strong>siêu lọc thẩm tách (HDF)</strong> để tăng đào thải chất trung gian viêm và độc tố u-rê huyết; (2) <strong>Dược lý:</strong> Kiểm soát chặt thiếu máu &amp; khoáng chất xương, xem xét thuốc gắn phosphate không chứa canxi (<strong>Sevelamer</strong>) hoặc <strong>ACEi/ARB</strong> hỗ trợ giảm viêm; (3) <strong>Dinh dưỡng &amp; vận động:</strong> Tăng cường dinh dưỡng chuyên biệt chống tiêu mòn protein–năng lượng và tập luyện phù hợp.
+          </p>
+        </div>
+      </div>
+
+      <h3 class="sec-subtitle">2. Đúc Kết Giá Trị Ứng Dụng Cốt Lõi (Clinical Take-home Messages)</h3>
+      <div class="updates-grid">
+        <div class="update-card">
+          <div class="update-card-accent" style="background: var(--res-emerald);"></div>
+          <div class="update-card-header">
+            <div class="update-card-icon" style="background: var(--res-emerald-soft); color: var(--res-emerald);">
+              <i class="fa-solid fa-heart-pulse"></i>
+            </div>
+            <div class="update-card-title">1. Chỉ Dấu Tiên Lượng Đơn Giản &amp; Đắc Lực</div>
+          </div>
+          <div class="update-card-body">
+            <strong>LCR</strong> là công cụ lâm sàng chi phí gần như bằng 0 từ CBC và CRP thường quy, giúp phân tầng nguy cơ tử vong do mọi nguyên nhân dài hạn ngay từ giai đoạn sớm điều trị lọc máu chu kỳ.
+          </div>
+        </div>
+
+        <div class="update-card">
+          <div class="update-card-accent" style="background: var(--res-rose);"></div>
+          <div class="update-card-header">
+            <div class="update-card-icon" style="background: var(--res-rose-soft); color: var(--res-rose);">
+              <i class="fa-solid fa-flag"></i>
+            </div>
+            <div class="update-card-title">2. Ngưỡng Cờ Đỏ LCR &lt; 1513.1</div>
+          </div>
+          <div class="update-card-body">
+            Mức <strong>LCR &lt; 1513.1</strong> đóng vai trò dấu hiệu cảnh báo sớm nguy cơ tử vong tăng 33% và sự hiện diện của <strong>hội chứng MICS</strong> dù không có biểu hiện nhiễm trùng lâm sàng.
+          </div>
+        </div>
+
+        <div class="update-card">
+          <div class="update-card-accent" style="background: var(--res-primary);"></div>
+          <div class="update-card-header">
+            <div class="update-card-icon" style="background: var(--res-primary-soft); color: var(--res-primary);">
+              <i class="fa-solid fa-layer-group"></i>
+            </div>
+            <div class="update-card-title">3. Kích Hoạt Can Thiệp Sớm Đa Phương Diện</div>
+          </div>
+          <div class="update-card-body">
+            Sử dụng tín hiệu LCR thấp làm động lực tối ưu phác đồ lọc máu (HDF), điều chỉnh thiếu máu–khoáng chất xương và can thiệp dinh dưỡng sớm, kết hợp theo dõi định kỳ.
+          </div>
+        </div>
+      </div>
+
+      <div class="verdict-box">
+        <div class="verdict-badge">
+          <i class="fa-solid fa-bolt"></i> ĐÚC KẾT GIÁ TRỊ THỰC HÀNH (CLINICAL VERDICT)
+        </div>
+        <p>
+          Nghiên cứu đoàn hệ đa trung tâm của <strong>Chen và cs (<em>Front Immunol</em> 2023; 138 trung tâm, N = 3.856)</strong> xác lập chỉ số <strong>LCR</strong> như một dấu ấn tiên lượng sống còn dài hạn độc lập, chi phí thấp ở bệnh nhân lọc máu chu kỳ theo đường cong chữ L: <strong>LCR ≥ 1513.1</strong> giảm 25% nguy cơ tử vong (Adj HR <strong>0.75</strong>; P &lt; 0.001). Mức <strong>LCR &lt; 1513.1</strong> là tín hiệu cờ đỏ nhận diện hội chứng MICS âm thầm, giúp bác sĩ thận nhân tạo kích hoạt sớm các can thiệp toàn diện về lọc máu, dược lý và dinh dưỡng — lưu ý vẫn cần theo dõi đa yếu tố và chờ kiểm chứng ngoại bộ ở các quần thể ngoài Trung Quốc.
+        </p>
+      </div>
+
+      <div class="infobox info">
+        <span class="infobox-icon">📚</span>
+        <div>
+          <strong>Tài liệu tham khảo (AMA 11th Edition):</strong><br />
+          1. Chen X, Guo W, Diao Z, Huang H, Liu W. Lymphocyte-to-C reactive protein ratio as novel inflammatory marker for predicting outcomes in hemodialysis patients: A multicenter observational study. <em>Front Immunol</em>. 2023;14:1101222. <a href="https://doi.org/10.3389/fimmu.2023.1101222" target="_blank" rel="noopener noreferrer">doi:10.3389/fimmu.2023.1101222</a>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+</div>
