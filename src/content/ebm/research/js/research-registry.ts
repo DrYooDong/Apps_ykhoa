@@ -3,7 +3,7 @@
  * Path: src/content/ebm/research/js/research-registry.ts
  *
  * AUTO-GENERATED FROM MDX FRONTMATTER (Single Source of Truth)
- * Total Research Studies: 15
+ * Total Research Studies: 18
  * DO NOT EDIT MANUALLY — Run: npm run sync:research
  */
 
@@ -854,6 +854,148 @@ export const KHO_RESEARCH_STATIC: ResearchStudyRecord[] = [
     "updatedAt": "2026-11-29"
   },
   {
+    "id": "2025-virulence-dengue-antiviral-immunomodulatory-platelet-sr",
+    "slug": "2025-virulence-dengue-antiviral-immunomodulatory-platelet-sr",
+    "code": "STUDY-2025-VIRULENCE-DENGUE-THERAPEUTICS-SR",
+    "trialAcronym": "DENGUE-RX SR",
+    "title": "Virulence 2025: Hiệu Quả Của Thuốc Kháng Virus, Điều Hòa Miễn Dịch Và Tăng Tiểu Cầu Trong Điều Trị Sốt Xuất Huyết Dengue Người Lớn — Tổng Quan Hệ Thống PRISMA",
+    "titleEn": "Effectiveness of antiviral, immunomodulatory and platelet-enhancing agents for treatment of dengue infection: A systematic review",
+    "authors": "D. G. A. Mersha, F. Duijff, T. Langerak, M. S. Hakim, B. Martina, M. Goeijenbier, V. A. S. H. Dalm, S. F. L. van Lelyveld, E. C. M. van Gorp",
+    "journal": "Virulence",
+    "organization": "Virulence / Erasmus MC Rotterdam (Hà Lan) — PRISMA Systematic Review",
+    "year": 2025,
+    "doi": "10.1080/21505594.2025.2587491",
+    "sourceUrl": "https://doi.org/10.1080/21505594.2025.2587491",
+    "file": "2025-virulence-dengue-antiviral-immunomodulatory-platelet-sr.mdx",
+    "specialty": "infect",
+    "specialty2": "hema",
+    "conditionKey": "dengue-fever",
+    "problemLabels": [
+      "dengue-antiviral-therapy",
+      "dengue-thrombocytopenia",
+      "length-of-stay",
+      "severe-dengue-prognosis"
+    ],
+    "icd10": [
+      "A97.0",
+      "A97.1",
+      "A97.2",
+      "D69.6"
+    ],
+    "design": "systematic-review",
+    "phase": "PRISMA Systematic Review (26 Clinical Studies: 22 RCTs + 4 Observational)",
+    "blinding": "mixed",
+    "centerScope": "multicenter-intl",
+    "hypothesisType": "therapeutic-evidence-synthesis",
+    "sampleSize": null,
+    "followUpDuration": "Tìm kiếm 4 CSDL từ khởi tạo đến 02/09/2024 • 26 nghiên cứu (2009–2024) tại Châu Á & Mỹ La-tinh",
+    "asianData": true,
+    "populationTags": [
+      "hospitalized-dengue",
+      "adults-pooled",
+      "asian-cohort",
+      "endemic-population"
+    ],
+    "population": "26 nghiên cứu lâm sàng (22 thử nghiệm đối chứng ngẫu nhiên RCTs và 4 nghiên cứu quan sát; giai đoạn 2009–2024 tại Châu Á và Mỹ La-tinh) trên bệnh nhân người lớn nhiễm DENV xác định (PCR, IgM hoặc NS1); loại trừ nghiên cứu thuần nhi khoa, cỡ mẫu < 25 bệnh nhân và các can thiệp hỗ trợ thuần túy (bù dịch, truyền tiểu cầu, vitamin).",
+    "interventionClass": "antiviral-immunomodulatory",
+    "drug": "Doxycycline ± Carica papaya, Ivermectin, Celgosivir, Balapiravir, Chloroquine, Lovastatin, Oseltamivir, Ganjhuvirr, Propoelix™, Corticosteroids, Rupatadine, Montelukast, Eltrombopag, Anti-D, rhIL-11",
+    "intervention": "Tổng hợp hệ thống 3 nhóm can thiệp dược lý (kháng virus/kháng khuẩn/thảo dược, điều hòa miễn dịch và kích thích tạo tiểu cầu) đánh giá trên 2 tiêu chí chính (thời gian nằm viện, phục hồi tiểu cầu) và 3 tiêu chí phụ (IL-6, thời gian thải sạch NS1, giảm tải lượng virus VLR), thẩm định bằng Cochrane RoB 2.0 và ROBINS-I.",
+    "comparatorType": "placebo-or-standard",
+    "primaryEndpointCategory": "clinical-recovery",
+    "primaryEndpoint": "Tiêu chí chính: Thời gian nằm viện (10 nghiên cứu) và sự cải thiện số lượng tiểu cầu (16 nghiên cứu); Tiêu chí phụ: Nồng độ IL-6 (4 nghiên cứu), thời gian thải sạch NS1 (4 nghiên cứu) và giảm tải lượng virus theo log (VLR — 2 nghiên cứu).",
+    "outcomeDirection": "mixed-coprimary",
+    "impactVerdict": "practice-informing",
+    "keyResults": "Doxycycline + Carica papaya: Rút ngắn nằm viện còn 7,3 ngày vs 8,2 ngày Doxy đơn độc (p < 0,01) vs 9,1 ngày chứng (p = 0,01) và tăng tiểu cầu N7 +145,1 × 10⁹/L (cuối 179,3 ± 26,8) vs +104,7 vs +66,0 (p = 0,04) | Ganjhuvirr: LOS 3,65 ± 0,97 vs 6,20 ± 0,98 ngày (p < 0,01) • Propoelix™: 4,69 vs 5,46 ngày (p < 0,05) | Rupatadine (chẹn PAF): PLT N7 129,77 vs 103,20 × 10⁹/L (p = 0,01) | Eltrombopag (25–50 mg/ngày): PLT N7 332–371 vs 194 × 10⁹/L (p < 0,001) • Anti-D/rhIL-11 tăng PLT sau 12–24h | Ivermectin: KHÔNG giảm LOS/VLR (−2,38 vs −2,45 log10/ngày) nhưng rút ngắn thải sạch NS1 còn 71,5h vs 95,8h (p < 0,05) | Corticosteroids toàn thân (Dexamethasone, Prednisolone): THẤT BẠI hoàn toàn trên tiểu cầu & NS1 | RoB 2.0 trên 22 RCTs: chỉ 4 thấp (18,2%), 7 trung bình (31,8%) và 11 nguy cơ sai lệch cao (50,0%).",
+    "primaryMetric": {
+      "measure": "MD",
+      "interventionRate": "Doxy + Carica papaya: LOS 7,3 ngày • PLT N7 +145,1 × 10⁹/L | Eltrombopag: 332–371 × 10⁹/L",
+      "controlRate": "Đối chứng: LOS 9,1 ngày • PLT N7 +66,0 × 10⁹/L | Eltrombopag chứng: 194 × 10⁹/L",
+      "rawDiffText": "Doxy + Carica papaya giảm 1,8 ngày nằm viện (p = 0,01) & tăng PLT (p = 0,04) | Rupatadine: PLT N7 129,77 vs 103,20 (p = 0,01) | Steroid: Vô hiệu | 11/22 RCTs High RoB",
+      "pValue": "< 0,01 đến 0,04 (chỉ số thay thế) • NS (Steroids, Celgosivir, VLR)"
+    },
+    "safetyHighlight": "11/22 RCTs (50%) có nguy cơ sai lệch cao theo Cochrane RoB 2.0, chủ yếu đánh giá tiêu chí thay thế (số lượng tiểu cầu) thay vì kết cục lâm sàng cứng (xuất huyết nặng, thoát huyết tương, tử vong). Corticosteroids toàn thân hoàn toàn vô hiệu; hiện chưa có thuốc điều trị đặc hiệu nào đủ chuẩn đưa vào phác đồ quốc tế.",
+    "robOverall": "high",
+    "gradeCertainty": "low",
+    "fragilityIndex": null,
+    "fundingSource": "public-academic",
+    "topicTags": [
+      "dengue",
+      "khang-virus-dengue",
+      "corticoid-dengue",
+      "giam-tieu-cau",
+      "tong-quan-prisma"
+    ],
+    "tags": [
+      "Virulence",
+      "2025",
+      "Dengue",
+      "Systematic Review",
+      "PRISMA",
+      "Doxycycline",
+      "Carica papaya",
+      "Rupatadine",
+      "Ivermectin",
+      "Eltrombopag",
+      "Corticosteroids",
+      "RoB 2.0",
+      "Evidence-Based Medicine"
+    ],
+    "summary": "Bài tổng quan hệ thống tuân thủ PRISMA của Mersha và cộng sự (Virulence 2025; 26 nghiên cứu gồm 22 RCTs và 4 nghiên cứu quan sát ở người lớn, loại trừ thuần nhi khoa và cỡ mẫu < 25) đánh giá toàn diện 3 nhóm thuốc kháng virus, điều hòa miễn dịch và kích thích tạo tiểu cầu trong Dengue. Dù phối hợp Doxycycline + Carica papaya (LOS 7,3 vs 9,1 ngày; PLT N7 +145,1 × 10⁹/L), Rupatadine (PLT 129,77 vs 103,20) và Eltrombopag cải thiện các chỉ số thay thế, việc 50% RCTs có nguy cơ sai lệch cao, thiếu kết cục lâm sàng cứng và thất bại hoàn toàn của Corticosteroids khẳng định bù dịch theo WHO vẫn là nền tảng cốt lõi.",
+    "detailedConclusion": "Hiện chưa có bất kỳ liệu pháp dược lý đặc hiệu nào đủ chất lượng bằng chứng để khuyến cáo thường quy trong điều trị sốt xuất huyết Dengue người lớn. Tuyệt đối không sử dụng Corticosteroids toàn thân (Dexamethasone, Prednisolone) vì đã chứng minh vô hiệu; không lạm dụng chất kích thích tiểu cầu đắt tiền (Eltrombopag, rhIL-11) khi chưa chứng minh giảm xuất huyết thực tế; và bám sát theo dõi dấu hiệu cảnh báo cùng bù dịch chuẩn WHO.",
+    "description": "Tổng quan hệ thống PRISMA của Mersha et al. (Virulence 2025; 26 nghiên cứu: 22 RCTs + 4 quan sát): Doxycycline + Carica papaya, Rupatadine và Eltrombopag cải thiện chỉ số thay thế, Corticosteroids thất bại hoàn toàn, nhưng 11/22 RCTs có RoB cao nên chưa có thuốc đặc hiệu chuẩn.",
+    "keyRecommendations": [
+      "Tuyệt đối KHÔNG chỉ định Corticosteroids đường toàn thân (Dexamethasone liều thấp/cao, Prednisolone): Các thử nghiệm RCT khẳng định thuốc hoàn toàn không làm tăng tiểu cầu hay rút ngắn thời gian thải sạch kháng nguyên NS1.",
+      "Các tín hiệu hứa hẹn nhất trên chỉ số thay thế thuộc về phối hợp Doxycycline + Carica papaya (rút ngắn nằm viện 7,3 vs 9,1 ngày, p = 0,01; tiểu cầu ngày 7 tăng +145,1 vs +66,0 × 10⁹/L, p = 0,04; giảm IL-6) và thuốc chẹn thụ thể PAF Rupatadine (tiểu cầu ngày 7 đạt 129,77 vs 103,20 × 10⁹/L, p = 0,01).",
+      "Ivermectin rút ngắn thời gian thải sạch NS1 (71,5 vs 95,8 giờ; p < 0,05) nhưng KHÔNG rút ngắn thời gian nằm viện hay giảm tải lượng virus VLR (−2,38 vs −2,45 log10 copies/mL/ngày); Celgosivir, Lovastatin và Carica papaya đơn độc đều không giảm nằm viện.",
+      "Thận trọng với chất lượng bằng chứng gốc: Chỉ 4/22 RCTs đạt nguy cơ sai lệch thấp theo Cochrane RoB 2.0 (11/22 RCTs có nguy cơ sai lệch cao) và hầu hết chưa đánh giá kết cục lâm sàng cứng — do đó bù dịch và theo dõi sát theo WHO vẫn là phác đồ bắt buộc."
+    ],
+    "clinicalPearls": [
+      "Cơ chế cộng hưởng Doxycycline + Carica papaya: Doxycycline vừa ức chế nhân lên DENV vừa ức chế men metalloproteinase MMP-9 và giảm IL-6 huyết thanh, trong khi hoạt chất Carpaine trong lá đu đủ kích thích sản sinh thrombopoietin (TPO).",
+      "Bẫy 'điều trị con số tiểu cầu' (Treating the number): Eltrombopag (332–371 vs 194 × 10⁹/L; p < 0,001), Anti-D và rhIL-11 đẩy tiểu cầu tăng vọt nhanh chóng nhưng chi phí rất cao và chưa chứng minh làm giảm nguy cơ xuất huyết thực sự trên lâm sàng.",
+      "Lý giải thất bại của thuốc kháng virus kinh điển (Celgosivir, Balapiravir, Ivermectin trên VLR): Cửa sổ điều trị trễ (Delayed Treatment Window) — tải lượng DENV giảm tự nhiên rất nhanh ngay sau 2 ngày đầu khởi phát, nên nhập viện vào ngày 3–4 đã qua mất thời điểm vàng kháng virus.",
+      "Không hoảng loạn trước mức tiểu cầu 42 × 10⁹/L đơn độc ở ngày 3 khi chưa có xuất huyết hay dấu hiệu cảnh báo; tuyệt đối không truyền tiểu cầu dự phòng và cần giải thích rõ cho gia đình bệnh nhân về bằng chứng EBM."
+    ],
+    "sections": [
+      {
+        "id": "sec-1",
+        "number": 1,
+        "title": "Phần 1: Tình Huống & Ca Lâm Sàng Thực Hành",
+        "icon": "fa-solid fa-user-doctor"
+      },
+      {
+        "id": "sec-2",
+        "number": 2,
+        "title": "Phần 2.I: Bối Cảnh Toàn Cầu & Khoảng Trống Thuốc Đặc Hiệu",
+        "icon": "fa-solid fa-book-medical"
+      },
+      {
+        "id": "sec-3",
+        "number": 3,
+        "title": "Phần 2.II: Thiết Kế PRISMA, 3 Nhóm Can Thiệp & Khung PICO",
+        "icon": "fa-solid fa-diagram-project"
+      },
+      {
+        "id": "sec-4",
+        "number": 4,
+        "title": "Phần 2.III: Kết Quả Hiệu Quả Theo 3 Nhóm Thuốc & Biểu Đồ So Sánh",
+        "icon": "fa-solid fa-chart-column"
+      },
+      {
+        "id": "sec-5",
+        "number": 5,
+        "title": "Phần 2.IV: Phản Biện Học Thuật, Cochrane RoB 2.0 & Cửa Sổ Trễ",
+        "icon": "fa-solid fa-scale-balanced"
+      },
+      {
+        "id": "sec-6",
+        "number": 6,
+        "title": "Phần 3: Kết Luận & Giải Quyết Ca Lâm Sàng",
+        "icon": "fa-solid fa-gavel"
+      }
+    ],
+    "updatedAt": "2026-12-02"
+  },
+  {
     "id": "2024-medicine-lactate-bicarbonate-ratio-pediatric-dss",
     "slug": "2024-medicine-lactate-bicarbonate-ratio-pediatric-dss",
     "code": "STUDY-2024-MEDICINE-LB-RATIO-DSS",
@@ -1419,6 +1561,143 @@ export const KHO_RESEARCH_STATIC: ResearchStudyRecord[] = [
     "updatedAt": "2026-12-01"
   },
   {
+    "id": "2023-jmcr-blood-transfusion-severe-dengue-series",
+    "slug": "2023-jmcr-blood-transfusion-severe-dengue-series",
+    "code": "STUDY-2023-JMCR-DENGUE-TRANSFUSION",
+    "trialAcronym": "PERADENIYA TRANSFUSION",
+    "title": "J Med Case Rep 2023: Liệu Pháp Truyền Máu Kịp Thời Trong Sốt Xuất Huyết Dengue Nặng Có Xuất Huyết Ẩn, Toan Lactic Và Hoại Tử Gan Cấp — Chuỗi Ca Tiến Cứu & Thang Điểm 20 Điểm",
+    "titleEn": "Blood transfusion in severe dengue infection: a case series",
+    "authors": "S. A. M. Kularatne, C. Dalugama, M. Rajapakse, S. Warnasooriya, M. Pathirage, U. Ralapanawa, T. Jayalath",
+    "journal": "J Med Case Rep",
+    "organization": "Journal of Medical Case Reports / Teaching Hospital Peradeniya (Sri Lanka)",
+    "year": 2023,
+    "doi": "10.1186/s13256-022-03716-w",
+    "sourceUrl": "https://doi.org/10.1186/s13256-022-03716-w",
+    "file": "2023-jmcr-blood-transfusion-severe-dengue-series.mdx",
+    "specialty": "infect",
+    "specialty2": "icu",
+    "conditionKey": "dengue-fever",
+    "problemLabels": [
+      "blood-transfusion-dengue",
+      "occult-bleeding-dengue",
+      "severe-dengue-prognosis"
+    ],
+    "icd10": [
+      "A97.2",
+      "E87.2",
+      "K72.0"
+    ],
+    "design": "prospective-cohort",
+    "phase": "Single-Center Prospective Case Series (Teaching Hospital Peradeniya, Sri Lanka 2017–2019)",
+    "blinding": "open-label",
+    "centerScope": "single-center",
+    "hypothesisType": "therapeutic-rescue-case-series",
+    "sampleSize": 10,
+    "followUpDuration": "Theo dõi nội trú trước và sau truyền máu toàn giai đoạn nguy kịch (2017–2019)",
+    "asianData": true,
+    "populationTags": [
+      "hospitalized-dengue",
+      "asian-cohort",
+      "endemic-population",
+      "adults"
+    ],
+    "population": "10 bệnh nhân sốt xuất huyết Dengue nặng (7 nữ, 3 nam; độ tuổi trung vị 36 tuổi, dao động 12–53 tuổi) nhập viện tại Bệnh viện Giảng dạy Peradeniya (Sri Lanka, 2017–2019) được chỉ định truyền máu toàn phần hoặc khối hồng cầu (250–400 mL) vì xuất huyết ẩn sụt HCT, toan chuyển hóa lactic dai dẳng dù HCT đứng yên/tăng, hoại tử gan cấp hoặc viêm cơ tim thứ phát.",
+    "interventionClass": "transfusion-resuscitation",
+    "drug": "Truyền máu toàn phần / Khối hồng cầu (Whole Blood / Packed Red Blood Cells: 250–400 mL)",
+    "intervention": "Chỉ định truyền kịp thời 250–400 mL máu toàn phần hoặc khối hồng cầu vượt ngoài ranh giới xuất huyết rõ kinh điển khi có xuất huyết ẩn (HCT sụt bất ngờ kèm rối loạn huyết động), toan chuyển hóa nặng (Lactate > 3 mmol/L, HCO3− < 15 mmol/L dù HCT không giảm), hoại tử gan cấp hoặc viêm cơ tim thứ phát; lượng hóa đáp ứng bằng Thang điểm Mức độ Nặng 20 điểm (8 nhóm tiêu chí).",
+    "comparatorType": "pre-post-self-control",
+    "primaryEndpointCategory": "organ-protection",
+    "primaryEndpoint": "Thay đổi Thang điểm Mức độ Nặng (Clinical Severity Score — tối đa 20 điểm trên 8 nhóm tiêu chí) cùng phục hồi dung tích hồng cầu (HCT), ổn định huyết động, độ thanh thải Lactate, hồi phục Bicarbonate và thoái lui tổn thương gan/cơ tim trước và sau truyền máu.",
+    "outcomeDirection": "positive-superior",
+    "impactVerdict": "hypothesis-generating",
+    "keyResults": "10/10 bệnh nhân giảm dứt điểm Clinical Severity Score (thang 20 điểm): Ca 8 từ 14 → 2 điểm; Ca 7 từ 12 → 0 điểm; Ca 6 từ 10 → 1 điểm; Ca 1 từ 10 → 1 điểm | Nhóm Xuất huyết ẩn (5 ca: 1, 2, 6, 9, 10): truyền 250–400 mL giúp HCT phục hồi nhanh (Ca 1: 34% → 38%, HA 110/70 mmHg; Ca 2: 31% → 40%, Lactate 4,5 → 2,4 mmol/L sau 1 giờ) | Nhóm Toan chuyển hóa dù HCT không giảm (4 ca: 3, 4, 7, 8; Lactate > 3, HCO3− < 15): Ca 3 sau 400 mL máu hồi phục Bicarbonate từ 12 → 24 mmol/L | Hoại tử gan cấp (Ca 7: AST 27.220 / ALT 11.100; Ca 8: AST 30.617 / ALT 6.542; Lactate 5,8–14,5): Ca 7 giảm Lactate 5,8 → 3,2 mmol/L | Viêm cơ tim thứ phát (Ca 9, 10): nâng HCT lên 36–38% cải thiện tưới máu cơ tim không gây quá tải thể tích.",
+    "primaryMetric": {
+      "measure": "Pre-Post Score",
+      "interventionRate": "Sau truyền máu: Severity Score giảm còn 0–2 điểm (10/10 ca cải thiện)",
+      "controlRate": "Trước truyền máu: Severity Score 10–14/20 điểm (Ca 1, 6, 7, 8)",
+      "rawDiffText": "Severity Score: Ca 7 (12→0), Ca 8 (14→2), Ca 6 & Ca 1 (10→1) | Ca 2 Lactate 4,5→2,4 mmol/L (1h) | Ca 3 HCO3− 12→24 mmol/L | Ca 7 Lactate 5,8→3,2 mmol/L",
+      "pValue": "N/A (Chuỗi ca tiến cứu không đối chứng • n = 10)"
+    },
+    "safetyHighlight": "Mô hình chuỗi ca bệnh cỡ mẫu rất nhỏ (n = 10), không có nhóm chứng ngẫu nhiên nên độ tin cậy GRADE ở mức Rất thấp. Cần cảnh giác cao độ với nguy cơ quá tải thể tích / phù phổi cấp (đặc biệt pha tái hấp thu dịch hoặc viêm cơ tim) cùng các phản ứng bất lợi sau truyền máu (sốt, dị ứng, đồng miễn dịch).",
+    "robOverall": "high",
+    "gradeCertainty": "very-low",
+    "fragilityIndex": null,
+    "fundingSource": "public-academic",
+    "topicTags": [
+      "dengue",
+      "truyen-mau-dengue",
+      "xuat-huyet-an",
+      "tien-luong"
+    ],
+    "tags": [
+      "J Med Case Rep",
+      "2023",
+      "Severe Dengue",
+      "Blood Transfusion",
+      "Occult Bleeding",
+      "Lactic Acidosis",
+      "Acute Hepatic Necrosis",
+      "Myocarditis",
+      "Clinical Severity Score",
+      "Case Series",
+      "Evidence-Based Medicine"
+    ],
+    "summary": "Nghiên cứu chuỗi ca tiến cứu tại Bệnh viện Giảng dạy Peradeniya, Sri Lanka (Kularatne et al., J Med Case Rep 2023; n = 10 bệnh nhân Dengue nặng, trung vị 36 tuổi) đề xuất Thang điểm Mức độ Nặng 20 điểm (8 hệ cơ quan) và chứng minh hiệu quả cứu sống của truyền 250–400 mL máu toàn phần/khối hồng cầu trong 3 kiểu hình phức tạp ngoài chỉ định xuất huyết rõ kinh điển: xuất huyết ẩn sụt HCT (5 ca), toan chuyển hóa nặng dù HCT không giảm (4 ca) và hoại tử gan cấp/viêm cơ tim (4 ca), giúp cả 10/10 ca đảo ngược suy sụp vi tuần hoàn và giảm điểm nặng từ 10–14 xuống 0–2.",
+    "detailedConclusion": "Bác sĩ lâm sàng không nên thụ động chờ đợi xuất huyết rõ ra ngoài (overt bleeding) trước khi truyền máu ở bệnh nhân Dengue nặng đang suy sụp huyết động kèm sụt HCT bất ngờ hoặc toan chuyển hóa lactic dai dẳng. Truyền kịp thời 250–400 mL máu toàn phần/khối hồng cầu giúp khôi phục khả năng vận chuyển oxy mô, áp lực keo và tưới máu tạng; tuy nhiên do bằng chứng chỉ ở mức chuỗi ca nhỏ (n = 10), quyết định bắt buộc phải cá thể hóa và kiểm soát chặt tốc độ truyền để tránh phù phổi cấp.",
+    "description": "Chuỗi ca tiến cứu tại Bệnh viện Peradeniya, Sri Lanka (Kularatne et al., J Med Case Rep 2023; n = 10 Dengue nặng): Truyền 250–400 mL máu kịp thời cho xuất huyết ẩn, toan lactic dù HCT không giảm và hoại tử gan cấp giúp 10/10 ca giảm mạnh thang điểm nặng (10–14 xuống 0–2).",
+    "keyRecommendations": [
+      "Cảnh giác cao độ với xuất huyết ẩn (occult blood loss): Khi bệnh nhân Dengue trong pha nguy kịch tụt huyết áp, mạch nhanh kèm sụt giảm HCT bất thường (ví dụ 40% → 34%) dù không nôn máu/tiêu phân đen, chỉ định truyền 250–400 mL máu toàn phần/khối hồng cầu ngay là giải pháp cứu sống.",
+      "Nhận diện kiểu hình toan chuyển hóa dù HCT không giảm (Lactate > 3 mmol/L, Bicarbonate < 15 mmol/L): Truyền hồng cầu cải thiện khả năng vận chuyển oxy mô và áp lực keo huyết tương, giúp đảo ngược toan lactic (Ca 3 hồi phục HCO3− từ 12 → 24 mmol/L).",
+      "Trong hoại tử gan cấp nặng (AST/ALT > 27.000–30.000 U/L; Lactate 5,8–14,5 mmol/L) hoặc viêm cơ tim thứ phát, truyền máu kiểm soát nâng HCT về 36–38% giúp giảm thiếu máu cục bộ mô gan/cơ tim mà không gây quá tải thể tích.",
+      "Thận trọng giải thích mức độ bằng chứng và kiểm soát rủi ro: Chuỗi ca nhỏ (n = 10) chưa có nhóm đối chứng ngẫu nhiên — cần theo dõi cực sát dấu hiệu quá tải thể tích/phù phổi cấp (nhất là pha tái hấp thu dịch hoặc viêm cơ tim) và phản ứng sau truyền máu."
+    ],
+    "clinicalPearls": [
+      "HCT 'đứng yên' hoặc không giảm không bao giờ loại trừ thiếu oxy mô nặng ở Dengue nặng: Có tới 4/10 ca trong chuỗi bị toan lactic nặng (Lactate > 3 mmol/L, HCO3− < 15 mmol/L) dù HCT đứng yên hoặc tăng — khí máu tĩnh mạch (Lactate/HCO3−) là chìa khóa nhận diện.",
+      "Phản hồi sinh lý cực nhanh sau truyền máu đúng chỉ định: Ở Ca 2 (xuất huyết ẩn, HCT 38% → 31%), Lactate máu tụt gần một nửa từ 4,5 xuống 2,4 mmol/L chỉ sau 1 giờ truyền máu và HCT hồi phục lên 40%.",
+      "Hoại tử gan cấp trong Dengue nặng (AST lên tới 27.220–30.617 U/L) có cơ chế thiếu máu cục bộ gan (hepatic ischemia) đóng vai trò lớn; cải thiện tưới máu và oxy hóa bằng hồng cầu giúp hạ Lactate (5,8 → 3,2 mmol/L) và đảo ngược điểm nặng từ 12 xuống 0.",
+      "Luôn kiểm soát tốc độ và thể tích truyền máu (250–400 mL từng đợt có đánh giá lại) khi bệnh nhân có viêm cơ tim hoặc bước gần pha tái hấp thu để giữ ranh giới an toàn trước nguy cơ phù phổi cấp."
+    ],
+    "sections": [
+      {
+        "id": "sec-1",
+        "number": 1,
+        "title": "Phần 1: Tình Huống & Ca Lâm Sàng Thực Hành",
+        "icon": "fa-solid fa-user-doctor"
+      },
+      {
+        "id": "sec-2",
+        "number": 2,
+        "title": "Phần 2.I: Bối Cảnh Xuất Huyết Ẩn & Khoảng Trống Chỉ Định WHO",
+        "icon": "fa-solid fa-book-medical"
+      },
+      {
+        "id": "sec-3",
+        "number": 3,
+        "title": "Phần 2.II: Thiết Kế Chuỗi Ca Peradeniya, Thang Điểm 20 & PICO",
+        "icon": "fa-solid fa-diagram-project"
+      },
+      {
+        "id": "sec-4",
+        "number": 4,
+        "title": "Phần 2.III: Kết Quả 3 Kiểu Hình Truyền Máu & Biểu Đồ Trước–Sau",
+        "icon": "fa-solid fa-chart-column"
+      },
+      {
+        "id": "sec-5",
+        "number": 5,
+        "title": "Phần 2.IV: Phản Biện Học Thuật, Rủi Ro Quá Tải & Thẩm Định GRADE",
+        "icon": "fa-solid fa-scale-balanced"
+      },
+      {
+        "id": "sec-6",
+        "number": 6,
+        "title": "Phần 3: Kết Luận & Giải Quyết Ca Lâm Sàng",
+        "icon": "fa-solid fa-gavel"
+      }
+    ],
+    "updatedAt": "2026-12-02"
+  },
+  {
     "id": "2023-scirep-crp-nlr-hemodialysis-infection",
     "slug": "2023-scirep-crp-nlr-hemodialysis-infection",
     "code": "STUDY-2023-SCIREP-CRP-NLR-HD",
@@ -1698,6 +1977,145 @@ export const KHO_RESEARCH_STATIC: ResearchStudyRecord[] = [
       }
     ],
     "updatedAt": "2026-11-28"
+  },
+  {
+    "id": "2022-plosntd-dengue-nonvariceal-ugib-risk",
+    "slug": "2022-plosntd-dengue-nonvariceal-ugib-risk",
+    "code": "STUDY-2022-PLOSNTD-DENGUE-UGIB",
+    "trialAcronym": "NHIRD DENGUE-UGIB",
+    "title": "PLOS NTD 2022: Nguy Cơ Xuất Huyết Tiêu Hóa Trên Không Do Tăng Áp Lực Tĩnh Mạch Cửa Ngắn, Trung Và Dài Hạn Sau Nhiễm Dengue — Cửa Sổ 30 Ngày Tái Khởi Động Chống Huyết Khối",
+    "titleEn": "Short-term, medium-term, and long-term risks of nonvariceal upper gastrointestinal bleeding after dengue virus infection",
+    "authors": "Y. W. Chien, H. N. Chuang, Y. P. Wang, G. C. Perng, C. Y. Chi, H. I. Shih",
+    "journal": "PLoS Negl Trop Dis",
+    "organization": "PLOS Neglected Tropical Diseases / National Health Insurance Research Database (NHIRD, Đài Loan)",
+    "year": 2022,
+    "doi": "10.1371/journal.pntd.0010039",
+    "sourceUrl": "https://doi.org/10.1371/journal.pntd.0010039",
+    "file": "2022-plosntd-dengue-nonvariceal-ugib-risk.mdx",
+    "specialty": "infect",
+    "specialty2": "gi",
+    "conditionKey": "dengue-fever",
+    "problemLabels": [
+      "nonvariceal-ugib",
+      "antithrombotic-resumption",
+      "severe-dengue-prognosis"
+    ],
+    "icd10": [
+      "A97.1",
+      "A97.2",
+      "K92.2"
+    ],
+    "design": "retrospective-cohort",
+    "phase": "National Population-Based Matched Retrospective Cohort (NHIRD Đài Loan 2002–2012)",
+    "blinding": "not-applicable",
+    "centerScope": "multicenter-national",
+    "hypothesisType": "time-stratified-risk-trajectory",
+    "sampleSize": 66335,
+    "followUpDuration": "Trung vị 8,11 năm (phân tầng ≤ 30 ngày, 31–365 ngày & > 365 ngày • NHIRD Đài Loan 2002–2012)",
+    "asianData": true,
+    "populationTags": [
+      "asian-cohort",
+      "endemic-population",
+      "adults"
+    ],
+    "population": "66.335 người từ Cơ sở dữ liệu Bảo hiểm Y tế Quốc gia Đài Loan (NHIRD) kết hợp Hệ thống Bệnh truyền nhiễm phải báo cáo (2002–2012): gồm 13.267 bệnh nhân nhiễm Dengue xác định phòng thí nghiệm (RT-PCR, cô lập virus hoặc IgM/IgG; nhóm ≥ 65 tuổi chiếm 14,2%) bắt cặp ngẫu nhiên 1:4 theo tuổi, giới, vùng cư trú và năm/tháng khởi phát với 53.068 đối chứng không mắc Dengue; loại trừ tiền sử xuất huyết tiêu hóa, ung thư tiêu hóa, bệnh mạch máu ruột hoặc rối loạn đông máu trước ngày chỉ số.",
+    "interventionClass": "prognostic-scoring",
+    "drug": "Phơi nhiễm Nhiễm virus Dengue xác định phòng thí nghiệm (DENV) & Đánh giá an toàn tái khởi động thuốc chống huyết khối (Aspirin / Kháng đông)",
+    "intervention": "Phân tích động học nguy cơ xuất huyết tiêu hóa trên không do tăng áp lực tĩnh mạch cửa (NVUGIB) qua 3 cửa sổ thời gian (≤ 30 ngày, 31–365 ngày, > 365 ngày) bằng hồi quy Cox đa biến và mô hình rủi ro phân bố phụ Fine & Gray kiểm soát tử vong cạnh tranh, hiệu chỉnh bệnh đồng mắc và thuốc nền trong 6 tháng trước.",
+    "comparatorType": "matched-non-dengue",
+    "primaryEndpointCategory": "severity-prognosis",
+    "primaryEndpoint": "Nhập viện vì xuất huyết tiêu hóa trên không do tăng áp lực tĩnh mạch cửa (nonvariceal upper GI bleeding — NVUGIB) xác định theo mã chẩn đoán ICD-9-CM chuẩn hóa trong 3 giai đoạn thời gian (≤ 30 ngày, 31–365 ngày và > 365 ngày).",
+    "outcomeDirection": "mixed-coprimary",
+    "impactVerdict": "practice-informing",
+    "keyResults": "Giai đoạn cấp (≤ 30 ngày): 15,14 vs 0,27 ca/1.000 người-tháng → aHR 55,40 (95% CI 32,17–95,42; p < 0,0001); Fine & Gray aSHR 55,34 (32,10–95,44; p < 0,0001); tỷ lệ mắc tuyệt đối 30 ngày = 1,47% (195/13.267) | Trung hạn (31–365 ngày): 0,16 vs 0,19/1.000 người-tháng → aHR 0,80 (0,51–1,26; p = 0,338) | Dài hạn (> 365 ngày): 0,19 vs 0,18/1.000 người-tháng → aHR 0,99 (0,86–1,15; p = 0,936) | Tổng sau 30 ngày: aHR 0,97 (0,84–1,12; p = 0,692) | Nhóm đã từng bị XHTH cấp (n = 195): trung hạn aHR 0,55 (0,05–6,18; p = 0,631), dài hạn aHR 1,78 (0,89–3,55; p = 0,103) — không tăng có ý nghĩa | Phân tầng tuổi pha cấp: tỷ lệ tuyệt đối cao nhất ở ≥ 65t (31,27/1.000 người-tháng) nhưng aHR cao nhất ở ≤ 50t (85,42 vs 73,68 ở 51–64t vs 31,78 ở ≥ 65t); sau 30 ngày mọi nhóm tuổi đều trở về mức nền.",
+    "primaryMetric": {
+      "measure": "aHR",
+      "interventionRate": "Cấp (≤30d): 15,14/1.000 người-tháng (1,47%) • Sau 30d: 0,16–0,19",
+      "controlRate": "Cấp (≤30d): 0,27/1.000 người-tháng • Sau 30d: 0,18–0,19",
+      "effectEstimate": 0.97,
+      "ciLower": 0.84,
+      "ciUpper": 1.12,
+      "rawDiffText": "Cấp (≤30d): aHR 55,40 (32,17–95,42; p < 0,0001) | Trung hạn: aHR 0,80 | Dài hạn: aHR 0,99 | Tổng sau 30d: aHR 0,97 (0,84–1,12; p = 0,692)",
+      "pValue": "< 0,0001 (≤30d) • 0,692 (>30d)"
+    },
+    "safetyHighlight": "Cửa sổ nguy cơ xuất huyết tiêu hóa trên bùng nổ hoàn toàn gói gọn trong 30 ngày đầu (aHR 55,40; tỷ lệ tuyệt đối 1,47%, riêng ≥ 65 tuổi đạt 31,27/1.000 người-tháng). Sau mốc 30 ngày, nguy cơ trở về mức nền quần thể ở mọi nhóm tuổi — ngay cả ở 195 bệnh nhân từng bị XHTH cấp.",
+    "robOverall": "some-concerns",
+    "gradeCertainty": "moderate",
+    "fragilityIndex": null,
+    "fundingSource": "public-academic",
+    "topicTags": [
+      "dengue",
+      "xuat-huyet-tieu-hoa",
+      "chong-huyet-khoi",
+      "tien-luong"
+    ],
+    "tags": [
+      "PLoS Negl Trop Dis",
+      "2022",
+      "Dengue",
+      "NVUGIB",
+      "Upper GI Bleeding",
+      "NHIRD Taiwan",
+      "Fine and Gray",
+      "Aspirin",
+      "Antithrombotic",
+      "Retrospective Cohort",
+      "Evidence-Based Medicine"
+    ],
+    "summary": "Nghiên cứu đoàn hệ hồi cứu quy mô quốc gia tại Đài Loan (Chien et al., PLoS Negl Trop Dis 2022; 13.267 ca Dengue xác định xét nghiệm bắt cặp 1:4 với 53.068 đối chứng, trung vị theo dõi 8,11 năm) chứng minh nguy cơ xuất huyết tiêu hóa trên không do tăng áp lực tĩnh mạch cửa (NVUGIB) tăng đột biến 55 lần trong 30 ngày đầu (aHR 55,40; aSHR 55,34; tỷ lệ tuyệt đối 1,47%), nhưng hoàn toàn trở về mức nền quần thể ở giai đoạn trung hạn (31–365 ngày: aHR 0,80) và dài hạn (> 365 ngày: aHR 0,99; tổng sau 30 ngày aHR 0,97), kể cả ở nhóm đã từng bị XHTH cấp tính.",
+    "detailedConclusion": "Gia tăng nguy cơ xuất huyết tiêu hóa trên sau nhiễm virus Dengue là một biến cố ngắn hạn khu trú hoàn toàn trong cửa sổ 30 ngày đầu. Tại mốc 30 ngày sau khởi phát khi xuất huyết cấp đã kiểm soát ổn định và tiểu cầu hồi phục, bác sĩ lâm sàng hoàn toàn có căn cứ dịch tễ học vững chắc để tái khởi động liệu pháp kháng tiểu cầu (Aspirin) hoặc kháng đông nhằm dự phòng biến cố huyết khối tắc stent/mạch máu mà không làm tăng nguy cơ tái xuất huyết tiêu hóa trung và dài hạn.",
+    "description": "Đoàn hệ quốc gia Đài Loan NHIRD (Chien et al., PLoS Negl Trop Dis 2022; N = 66.335, theo dõi 8,11 năm): Dengue làm tăng vọt NVUGIB trong ≤ 30 ngày (aHR 55,40), nhưng sau 30 ngày nguy cơ hoàn toàn trở về mức nền (aHR 0,97; p = 0,692) — căn cứ an toàn tái khởi động Aspirin/kháng đông.",
+    "keyRecommendations": [
+      "Cửa sổ nguy cơ NVUGIB bùng nổ chỉ giới hạn trong giai đoạn cấp ≤ 30 ngày (15,14 vs 0,27 ca/1.000 người-tháng; aHR 55,40; aSHR Fine & Gray 55,34; p < 0,0001), với tỷ lệ mắc tuyệt đối toàn quần thể là 1,47% (195/13.267).",
+      "Sau mốc 30 ngày, nguy cơ NVUGIB hoàn toàn trở về mức nền ở cả giai đoạn trung hạn 31–365 ngày (aHR 0,80; p = 0,338) và dài hạn > 365 ngày (aHR 0,99; p = 0,936; tổng thể > 30 ngày: aHR 0,97; p = 0,692).",
+      "Ngay cả ở phân nhóm 195 bệnh nhân Dengue đã trải qua XHTH cấp trong 30 ngày đầu, nguy cơ tái xuất huyết trung hạn (aHR 0,55; p = 0,631) và dài hạn (aHR 1,78; 95% CI 0,89–3,55; p = 0,103) đều không tăng có ý nghĩa thống kê.",
+      "Phân tầng tuổi chỉ rõ nghịch lý dịch tễ: người cao tuổi ≥ 65 tuổi chịu gánh nặng tỷ lệ tuyệt đối cao nhất pha cấp (31,27/1.000 người-tháng) dù aHR tương đối thấp hơn người trẻ (31,78 vs 85,42 ở ≤ 50 tuổi); nhưng mọi lứa tuổi đều an toàn sau 30 ngày, ủng hộ tái khởi động Aspirin/kháng đông đúng thời điểm."
+    ],
+    "clinicalPearls": [
+      "Phân biệt rõ nguy cơ tuyệt đối và nguy cơ tương đối theo tuổi: Bệnh nhân ≥ 65 tuổi có nền bệnh mạch máu/loét tiêu hóa cao sẵn nên tỷ số aHR pha cấp thấp hơn (31,78 vs 85,42 ở ≤ 50 tuổi), nhưng tỷ lệ xuất huyết thực tế cao gấp đôi toàn đoàn hệ (31,27 vs 15,14/1.000 người-tháng) — cần giám sát xuất huyết cực chặt trong 30 ngày đầu.",
+      "Tác động cạnh tranh của tử vong (competing risk) đã được kiểm chứng bằng mô hình Fine & Gray (aSHR 55,34 gần như trùng khớp aHR 55,40), xác nhận kết quả không bị bóp méo do sai lệch sống sót.",
+      "Ở bệnh nhân có stent phủ thuốc (DES) từng bị NVUGIB trong đợt Dengue cấp, việc trì hoãn tái khởi động Aspirin quá 30 ngày sau khi đã hồi phục hoàn toàn mang lại rủi ro huyết khối tắc stent vượt xa nguy cơ xuất huyết dài hạn vốn đã trở về mức nền (aHR 0,97).",
+      "Lưu ý ranh giới dữ liệu bảo hiểm (NHIRD): Cần cá thể hóa đánh giá tổn thương nội soi dạ dày-tá tràng (nếu có) và duy trì bảo vệ niêm mạc bằng PPI theo chỉ định tiêu chuẩn khi tái khởi động kháng tiểu cầu ở người cao tuổi."
+    ],
+    "sections": [
+      {
+        "id": "sec-1",
+        "number": 1,
+        "title": "Phần 1: Tình Huống & Ca Lâm Sàng Thực Hành",
+        "icon": "fa-solid fa-user-doctor"
+      },
+      {
+        "id": "sec-2",
+        "number": 2,
+        "title": "Phần 2.I: Bối Cảnh & Khoảng Trống Tái Khởi Động Chống Huyết Khối",
+        "icon": "fa-solid fa-book-medical"
+      },
+      {
+        "id": "sec-3",
+        "number": 3,
+        "title": "Phần 2.II: Thiết Kế Đoàn Hệ NHIRD, Fine & Gray & Khung PICO",
+        "icon": "fa-solid fa-diagram-project"
+      },
+      {
+        "id": "sec-4",
+        "number": 4,
+        "title": "Phần 2.III: Động Học Nguy Cơ 3 Giai Đoạn & Phân Tầng Tuổi",
+        "icon": "fa-solid fa-chart-column"
+      },
+      {
+        "id": "sec-5",
+        "number": 5,
+        "title": "Phần 2.IV: Phản Biện Học Thuật & Thẩm Định ROBINS-I",
+        "icon": "fa-solid fa-scale-balanced"
+      },
+      {
+        "id": "sec-6",
+        "number": 6,
+        "title": "Phần 3: Kết Luận & Giải Quyết Ca Lâm Sàng",
+        "icon": "fa-solid fa-gavel"
+      }
+    ],
+    "updatedAt": "2026-12-02"
   },
   {
     "id": "2022-renfail-procalcitonin-hemodialysis-infection-meta",

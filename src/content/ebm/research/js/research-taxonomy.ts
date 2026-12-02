@@ -222,7 +222,9 @@ export const INTERVENTION_CLASSES: Record<string, string> = {
   'nutrition-microbiome': 'Can thiệp Dinh dưỡng & Hệ vi sinh',
   'neuro-critical-care': 'Điều trị Thần kinh & Chống co thắt',
   'hepatology-portal': 'Quản lý Bệnh gan, Cổ trướng & Đồng nhiễm',
-  'vaccine-immunization': 'Vắc-xin & Miễn dịch dự phòng'
+  'vaccine-immunization': 'Vắc-xin & Miễn dịch dự phòng',
+  'antiviral-immunomodulatory': 'Kháng virus, Điều hòa Miễn dịch & Tăng Tiểu cầu',
+  'transfusion-resuscitation': 'Truyền máu & Hồi sức Vi tuần hoàn'
 };
 
 export const COMPARATOR_TYPES: Record<string, string> = {
@@ -233,7 +235,9 @@ export const COMPARATOR_TYPES: Record<string, string> = {
   'severity-strata': 'Phân tầng theo mức độ nặng',
   'normal-electrolytes': 'Nhóm điện giải bình thường',
   'crp-wbc-standard': 'Xét nghiệm chuẩn (WBC / CRP)',
-  'placebo-and-active-coadmin': 'Giả dược & Tiêm đơn độc đối chứng'
+  'placebo-and-active-coadmin': 'Giả dược & Tiêm đơn độc đối chứng',
+  'matched-non-dengue': 'Đối chứng không mắc Dengue (Bắt cặp 1:4)',
+  'pre-post-self-control': 'Đối chứng tự thân Trước – Sau can thiệp'
 };
 
 export const ENDPOINT_CATEGORIES: Record<string, string> = {
@@ -327,7 +331,12 @@ export const PROBLEM_LABELS_VI: Record<string, string> = {
   'procalcitonin-cutoff': 'Ngưỡng cắt Procalcitonin (PCT)',
   'lcr-biomarker': 'Chỉ số Lympho/CRP (LCR)',
   'mics-syndrome': 'Hội chứng Suy dinh dưỡng - Viêm - Tiêu mòn (MICS)',
-  'all-cause-mortality': 'Tử vong do mọi nguyên nhân'
+  'all-cause-mortality': 'Tử vong do mọi nguyên nhân',
+  'nonvariceal-ugib': 'Xuất huyết tiêu hóa trên không do giãn TMTQ',
+  'antithrombotic-resumption': 'Tái khởi động chống huyết khối / kháng tiểu cầu',
+  'dengue-antiviral-therapy': 'Thuốc kháng virus & điều hòa miễn dịch Dengue',
+  'occult-bleeding-dengue': 'Xuất huyết ẩn & toan lactic trong Dengue nặng',
+  'blood-transfusion-dengue': 'Truyền máu cứu sống trong Dengue nặng'
 };
 
 export const POPULATION_TAGS_VI: Record<string, string> = {
@@ -413,7 +422,13 @@ export const TOPIC_TAGS_VI: Record<string, string> = {
   'viem-man-ure-huyet': 'Viêm mạn u-rê huyết',
   procalcitonin: 'Procalcitonin (PCT)',
   'chi-so-lcr': 'Chỉ số LCR (Lympho/CRP)',
-  'hoi-chung-mics': 'Hội chứng MICS'
+  'hoi-chung-mics': 'Hội chứng MICS',
+  'xuat-huyet-tieu-hoa': 'Xuất huyết tiêu hóa trên (NVUGIB)',
+  'chong-huyet-khoi': 'Thuốc chống huyết khối / Aspirin',
+  'khang-virus-dengue': 'Thuốc kháng virus / Tái sử dụng thuốc',
+  'corticoid-dengue': 'Corticosteroids trong Dengue',
+  'truyen-mau-dengue': 'Truyền máu toàn phần / Khối hồng cầu',
+  'xuat-huyet-an': 'Xuất huyết ẩn & Toan lactic'
 };
 
 export const FUNDING_LABELS: Record<string, { label: string; tone: LabelTone }> = {
