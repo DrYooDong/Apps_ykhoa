@@ -972,6 +972,7 @@ export function initClinicalCheatsheetsEngine(): void {
   let focusedCardId: string | null = null;
   const expandedCards = new Set<string>();
   const calcModeCards = new Set<string>();
+  const diagramOpenCards = new Set<string>();
   let pinnedIds: string[] = [];
 
   try {
@@ -1112,11 +1113,16 @@ export function initClinicalCheatsheetsEngine(): void {
         .map(item => {
           const isPinned = pinnedIds.includes(item.id);
           const isFocus = focusedCardId === item.id;
+          const isTheory = item.category === 'Lý thuyết nhanh';
           const isExpanded = isFocus || !compactMode || expandedCards.has(item.id) || currentQuery.trim().length >= 2;
           const hasCalc = Boolean(item.calcType);
           const isCalcView = hasCalc && calcModeCards.has(item.id);
+          const hasDiagram = Boolean(item.diagramSvg);
+          const showDiagram = hasDiagram && (isFocus || diagramOpenCards.has(item.id));
 
-          const visibleDosing = isExpanded ? item.details.dosing : item.details.dosing.slice(0, 2);
+          const visibleDosing = isExpanded
+            ? item.details.dosing
+            : item.details.dosing.slice(0, isTheory ? 5 : 2);
           const hiddenCount =
             (item.details.dosing.length - visibleDosing.length) +
             (!isExpanded && item.details.secondary ? item.details.secondary.length : 0);
@@ -1129,7 +1135,7 @@ export function initClinicalCheatsheetsEngine(): void {
             isExpanded && item.details.secondary && item.details.secondary.length > 0
               ? `
                 <div class="cheatsheet-secondary-box">
-                  <span class="cheatsheet-secondary-title"><i class="fa-solid fa-circle-exclamation"></i> Lưu ý &amp; Hướng dẫn lâm sàng:</span>
+                  <span class="cheatsheet-secondary-title"><i class="fa-solid fa-circle-exclamation"></i> ${isTheory ? 'Mẹo nhớ &amp; Cạm bẫy dễ nhầm:' : 'Lưu ý &amp; Hướng dẫn lâm sàng:'}</span>
                   <ul class="cheatsheet-secondary-list">
                     ${item.details.secondary.map(s => `<li>${highlightMatch(s, currentQuery)}</li>`).join('')}
                   </ul>
@@ -1143,8 +1149,17 @@ export function initClinicalCheatsheetsEngine(): void {
                   ${
                     isExpanded
                       ? '<i class="fa-solid fa-chevron-up"></i> Thu gọn'
-                      : `<i class="fa-solid fa-chevron-down"></i> Xem đầy đủ (+${hiddenCount} mục)`
+                      : isTheory
+                        ? `<i class="fa-solid fa-lightbulb"></i> Mẹo nhớ &amp; Cạm bẫy (+${hiddenCount})`
+                        : `<i class="fa-solid fa-chevron-down"></i> Xem đầy đủ (+${hiddenCount} mục)`
                   }
+                </button>`
+              : '';
+
+          const diagramToggleHtml =
+            hasDiagram && !isFocus
+              ? `<button type="button" class="cs-diagram-toggle-btn ${showDiagram ? 'active' : ''}" data-diagram-id="${item.id}">
+                  <i class="fa-solid fa-diagram-project"></i> ${showDiagram ? 'Ẩn sơ đồ' : 'Xem sơ đồ'}
                 </button>`
               : '';
 
@@ -1176,32 +1191,32 @@ export function initClinicalCheatsheetsEngine(): void {
             : '';
 
           return `
-            <div class="cheatsheet-card ${isFocus ? 'cs-card-focused' : ''} ${isCalcView ? 'cs-card-calc-active' : ''}" data-id="${item.id}">
+            <div class="cheatsheet-card ${isFocus ? 'cs-card-focused' : ''} ${isCalcView ? 'cs-card-calc-active' : ''} ${isTheory ? 'cs-card-theory' : ''}" data-id="${item.id}">
               <div class="cheatsheet-card-top">
-                <div class="cheatsheet-card-title-group">
-                  <div class="cheatsheet-icon-box">
-                    <i class="fa-solid ${item.icon}"></i>
-                  </div>
-                  <div>
-                    <h4>${highlightMatch(item.title, currentQuery)}</h4>
+                <div class="cs-card-meta-row">
+                  <div class="cs-card-meta-left">
+                    <div class="cheatsheet-icon-box">
+                      <i class="fa-solid ${item.icon}"></i>
+                    </div>
+                    <span class="cheatsheet-badge ${item.badgeClass}">${escapeHtml(item.badge)}</span>
                     <span class="cheatsheet-card-category">${escapeHtml(item.category)}</span>
                   </div>
+                  <div class="cs-card-top-right">
+                    <button type="button" class="cs-icon-btn" data-focus-id="${item.id}" title="${isFocus ? 'Thu nhỏ về lưới' : 'Phóng to Focus Mode'}">
+                      <i class="fa-solid ${isFocus ? 'fa-compress' : 'fa-expand'}"></i>
+                    </button>
+                    <button type="button" class="cheatsheet-pin-btn ${isPinned ? 'pinned' : ''}" data-pin-id="${item.id}" title="${isPinned ? 'Bỏ ghim' : 'Ghim lên đầu'}">
+                      <i class="${isPinned ? 'fa-solid' : 'fa-regular'} fa-star"></i>
+                    </button>
+                  </div>
                 </div>
-                <div class="cs-card-top-right">
-                  <span class="cheatsheet-badge ${item.badgeClass}">${escapeHtml(item.badge)}</span>
-                  <button type="button" class="cs-icon-btn" data-focus-id="${item.id}" title="${isFocus ? 'Thu nhỏ về lưới' : 'Phóng to Focus Mode'}">
-                    <i class="fa-solid ${isFocus ? 'fa-compress' : 'fa-expand'}"></i>
-                  </button>
-                  <button type="button" class="cheatsheet-pin-btn ${isPinned ? 'pinned' : ''}" data-pin-id="${item.id}" title="${isPinned ? 'Bỏ ghim' : 'Ghim lên đầu'}">
-                    <i class="${isPinned ? 'fa-solid' : 'fa-regular'} fa-star"></i>
-                  </button>
-                </div>
+                <h4 class="cs-card-title">${highlightMatch(item.title, currentQuery)}</h4>
               </div>
 
               <p class="cheatsheet-summary">${highlightMatch(item.summary, currentQuery)}</p>
 
               ${
-                item.diagramSvg
+                showDiagram
                   ? `
                     <div class="cs-diagram-card ${isFocus ? 'cs-diagram-focused' : ''}" data-focus-id="${item.id}" title="${isFocus ? 'Đang xem phóng to' : 'Bấm để phóng to sơ đồ'}">
                       <div class="cs-diagram-head">
@@ -1225,7 +1240,10 @@ export function initClinicalCheatsheetsEngine(): void {
                       <span class="cheatsheet-first-line">${highlightMatch(item.details.firstLine, currentQuery)}</span>
                       <ul class="cheatsheet-dosing-list">${dosingHtml}</ul>
                       ${secondaryHtml}
-                      ${expandToggleHtml}
+                      <div class="cs-card-inline-actions">
+                        ${expandToggleHtml}
+                        ${diagramToggleHtml}
+                      </div>
                     </div>
                   `
               }
@@ -1298,6 +1316,18 @@ export function initClinicalCheatsheetsEngine(): void {
         if (!id) return;
         if (expandedCards.has(id)) expandedCards.delete(id);
         else expandedCards.add(id);
+        renderCheatsheets();
+      });
+    });
+
+    // Diagram toggle per card (keeps Quick Theory cards uncluttered by default)
+    grid.querySelectorAll('[data-diagram-id]').forEach(btn => {
+      btn.addEventListener('click', e => {
+        e.stopPropagation();
+        const id = btn.getAttribute('data-diagram-id');
+        if (!id) return;
+        if (diagramOpenCards.has(id)) diagramOpenCards.delete(id);
+        else diagramOpenCards.add(id);
         renderCheatsheets();
       });
     });

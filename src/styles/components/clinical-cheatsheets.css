@@ -347,9 +347,23 @@
 ------------------------------------------------------------ */
 .cheatsheet-card-top {
   display: flex;
+  flex-direction: column;
+  gap: 0.55rem;
+}
+
+.cs-card-meta-row {
+  display: flex;
   justify-content: space-between;
-  align-items: flex-start;
-  gap: 0.75rem;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.cs-card-meta-left {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  min-width: 0;
+  flex-wrap: wrap;
 }
 
 .cheatsheet-card-title-group {
@@ -360,15 +374,15 @@
 }
 
 .cheatsheet-icon-box {
-  width: 42px;
-  height: 42px;
-  border-radius: var(--radius-md, 12px);
+  width: 34px;
+  height: 34px;
+  border-radius: var(--radius-md, 10px);
   background: var(--color-primary-hl, #e0f2fe);
   color: var(--color-primary, #0284c7);
   display: flex;
   align-items: center;
   justify-content: center;
-  font-size: 1.15rem;
+  font-size: 0.95rem;
   flex-shrink: 0;
 }
 
@@ -377,16 +391,18 @@
   color: #38bdf8;
 }
 
-.cheatsheet-card-title-group h4 {
+.cheatsheet-card-title-group h4,
+.cs-card-title {
   font-family: var(--font-display, 'Lexend', sans-serif);
-  font-size: 1.05rem;
+  font-size: 1.02rem;
   font-weight: 700;
   color: var(--color-text, #0f172a);
-  margin: 0 0 0.25rem 0;
+  margin: 0;
   line-height: 1.35;
 }
 
-[data-theme="dark"] .cheatsheet-card-title-group h4 {
+[data-theme="dark"] .cheatsheet-card-title-group h4,
+[data-theme="dark"] .cs-card-title {
   color: #f8fafc;
 }
 
@@ -1550,7 +1566,56 @@
 }
 
 .cs-diagram-focused .cs-diagram-svg {
-  max-height: 360px;
+  max-height: 460px;
+}
+
+/* Inline action row inside details box (Expand + Optional Diagram toggle) */
+.cs-card-inline-actions {
+  display: flex;
+  align-items: center;
+  gap: 0.45rem;
+  flex-wrap: wrap;
+}
+
+.cs-card-inline-actions:empty {
+  display: none;
+}
+
+.cs-diagram-toggle-btn {
+  margin-top: 0.55rem;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  padding: 0.34rem 0.7rem;
+  border-radius: 8px;
+  border: 1px dashed var(--color-border, #cbd5e1);
+  background: var(--color-surface, #ffffff);
+  color: var(--color-text-muted, #475569);
+  font-size: 0.74rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.18s ease;
+}
+
+.cs-diagram-toggle-btn:hover,
+.cs-diagram-toggle-btn.active {
+  border-style: solid;
+  border-color: var(--color-primary, #0284c7);
+  color: var(--color-primary, #0284c7);
+  background: rgba(2, 132, 199, 0.08);
+}
+
+[data-theme="dark"] .cs-diagram-toggle-btn {
+  background: rgba(15, 23, 42, 0.65);
+  border-color: rgba(255, 255, 255, 0.16);
+  color: #cbd5e1;
+}
+
+[data-theme="dark"] .cs-diagram-toggle-btn:hover,
+[data-theme="dark"] .cs-diagram-toggle-btn.active {
+  border-color: #38bdf8;
+  color: #38bdf8;
+  background: rgba(56, 189, 248, 0.14);
 }
 
 @media (max-width: 480px) {

@@ -12,7 +12,7 @@
       badge: "THEORY \u2022 BIOMARKER",
       badgeClass: "badge-primary",
       icon: "fa-chart-line",
-      summary: "C\u1EEDa s\u1ED5 \u0111\u1ED9ng h\u1ECDc sinh h\u1ECDc (IG% \u221224h \u2192 PCT 2\u20134h \u2192 CRP 6\u20138h), m\xF4 h\xECnh ph\u1ED1i h\u1EE3p CRP + PCT (AUC 0.91, Sn 92%, Sp 93%) v\xE0 thu\u1EADt to\xE1n ng\u1EEBng kh\xE1ng sinh theo SSC 2021.",
+      summary: "M\u1ED1c th\u1EDDi gian t\u0103ng/\u0111\u1EC9nh/T\xBD c\u1EE7a IG% \u2192 PCT \u2192 CRP, ng\u01B0\u1EE1ng c\u1EAFt nhi\u1EC5m khu\u1EA9n v\xE0 quy t\u1EAFc ng\u1EEBng kh\xE1ng sinh SSC 2021.",
       diagramCaption: "\u0110\u1ED9ng h\u1ECDc t\u01B0\u01A1ng \u0111\u1ED1i IG% \u2022 PCT \u2022 CRP theo th\u1EDDi gian t\u1EEB k\xEDch th\xEDch vi\xEAm (\u221224h \u0111\u1EBFn >48h)",
       diagramSvg: `<svg class="cs-diagram-svg" viewBox="0 0 920 356" xmlns="http://www.w3.org/2000/svg" font-family="'Plus Jakarta Sans', -apple-system, sans-serif">
       <defs>
@@ -77,24 +77,138 @@
       <text x="475" y="338" text-anchor="middle" font-size="11.5" font-weight="700" fill="var(--color-text, #0f172a)">Th\u1EDDi gian t\u1EEB khi k\xEDch th\xEDch vi\xEAm / ch\u1EA9n \u0111o\xE1n l\xE2m s\xE0ng (gi\u1EDD)</text>
     </svg>`,
       details: {
-        firstLine: "So s\xE1nh \u0111\u1ED9ng h\u1ECDc & ng\u01B0\u1EE1ng c\u1EAFt c\u1ED1t l\xF5i (EBM 2026 \u2022 16 RCTs):",
+        firstLine: "M\u1ED1c \u0111\u1ED9ng h\u1ECDc & ng\u01B0\u1EE1ng c\u1EAFt d\u1EC5 qu\xEAn:",
         dosing: [
-          "Procalcitonin (PCT \u2014 M\xF4 ngo\xE0i gi\xE1p, b\u1ECB \u1EE9c ch\u1EBF b\u1EDFi IFN-\u03B3 trong nhi\u1EC5m virus): Kh\u1EDFi t\u0103ng 2\u20134h, \u0111\u1EC9nh 6\u201312h, T\xBD 18\u201324h. Cut-off > 0.5 ng/mL (ph\xE2n bi\u1EC7t LRTI vi khu\u1EA9n vs virus: Sn 85%, Sp 90%, AUC 0.88).",
-          "C-Reactive Protein (CRP \u2014 T\u1ED5ng h\u1EE3p t\u1EA1i gan qua IL-6): Kh\u1EDFi t\u0103ng 6\u20138h (ho\u1EB7c 12\u201324h), \u0111\u1EC9nh 24\u201348h, T\xBD ~19h. \u0110\u1ED9 nh\u1EA1y cao nh\u01B0ng \u0111\u1EB7c hi\u1EC7u th\u1EA5p (~62\u201365%); Cut-off > 48\u201350 mg/L (~90% li\xEAn quan nhi\u1EC5m khu\u1EA9n).",
-          "Ph\u1ED1i h\u1EE3p CRP + PCT (Combined Strategy): \u0110\u1EA9y hi\u1EC7u su\u1EA5t ch\u1EA9n \u0111o\xE1n LRTI l\xEAn Sn 92% \u2022 Sp 93% \u2022 PPV 97% \u2022 NPV 91% \u2022 AUC 0.91.",
-          "Marker c\xF4ng th\u1EE9c m\xE1u s\u1EDBm: IG% t\u0103ng s\u1EDBm \u221224h tr\u01B0\u1EDBc Sepsis-3 (AUC 0.818, cut-off > 0.45\u20131.0%); NLR \u2265 6 c\u1EA3nh b\xE1o t\u1EED vong s\u1EDBm 72h (NPV 97%)."
+          "IG% (CTM s\u1EDBm): T\u0103ng s\u1EDBm \u221224h tr\u01B0\u1EDBc Sepsis-3 (cut-off > 0.45\u20131.0%); NLR \u2265 6 c\u1EA3nh b\xE1o t\u1EED vong 72h.",
+          "PCT (b\u1ECB \u1EE9c ch\u1EBF b\u1EDFi IFN-\u03B3 trong virus): T\u0103ng 2\u20134h \u2022 \u0110\u1EC9nh 6\u201312h \u2022 T\xBD 18\u201324h. Cut-off > 0.5 ng/mL g\u1EE3i \xFD vi khu\u1EA9n (Sp ~90%).",
+          "CRP (gan t\u1ED5ng h\u1EE3p qua IL-6): T\u0103ng 6\u20138h \u2022 \u0110\u1EC9nh 24\u201348h \u2022 T\xBD ~19h. Nh\u1EA1y cao, \u0111\u1EB7c hi\u1EC7u th\u1EA5p (~65%); > 50 mg/L (~90% nhi\u1EC5m khu\u1EA9n).",
+          "Ph\u1ED1i h\u1EE3p CRP + PCT: \u0110\u1EA9y hi\u1EC7u su\u1EA5t ch\u1EA9n \u0111o\xE1n l\xEAn AUC 0.91 (Sn 92%, Sp 93%)."
         ],
         secondary: [
-          "Qu\u1EA3n l\xFD kh\xE1ng sinh (SSC 2021): KH\xD4NG d\xF9ng \u0111\u01A1n \u0111\u1ED9c PCT \u0111\u1EC3 tr\xEC ho\xE3n kh\u1EDFi tr\u1ECB kh\xE1ng sinh (m\u1ED7i gi\u1EDD ch\u1EADm t\u0103ng +7\u201310% t\u1EED vong); \u1EE6NG H\u1ED8 d\xF9ng \u0111\u1ED9ng h\u1ECDc PCT \u0111\u1EC3 NG\u1EEANG kh\xE1ng sinh khi gi\u1EA3m \u2265 80\u201390% so v\u1EDBi n\u1EC1n ho\u1EB7c < 0.5 ng/mL (gi\u1EA3m 1.79\u20132.58 ng\xE0y KS, kh\xF4ng t\u0103ng t\u1EED vong).",
-          "Ph\xE2n t\u1EA7ng CRP (C\u1EA3nh gi\xE1c \u0111\u01A1n v\u1ECB 10x: 5.0 mg/dL = 50 mg/L): B\xECnh th\u01B0\u1EDDng < 3 mg/L; Nh\u1EB9 3\u201310; Trung b\xECnh 10\u2013100 (SLE, NMCT, vi\xEAm t\u1EE5y); R\xF5 r\u1EC7t > 100 mg/L (nhi\u1EC5m khu\u1EA9n c\u1EA5p, ch\u1EA5n th\u01B0\u01A1ng l\u1EDBn).",
-          "C\u1EA1m b\u1EABy b\u1EA5t t\u01B0\u01A1ng h\u1EE3p (WBC b\xECnh th\u01B0\u1EDDng + PCT t\u0103ng nh\u1EB9 + CRP r\u1EA5t cao): C\u1EDD \u0111\u1ECF c\u1EE7a \u1ED5 \xE1p xe khu tr\xFA k\xEDn ho\u1EB7c \u1EA3nh h\u01B0\u1EDFng kh\xE1ng sinh tr\u01B0\u1EDBc \u0111\xF3 \u2192 ch\u1EC9 \u0111\u1ECBnh ch\u1EA9n \u0111o\xE1n h\xECnh \u1EA3nh s\u1EDBm \u0111\u1EC3 d\u1EABn l\u01B0u (source control)."
+          "SSC 2021: KH\xD4NG d\xF9ng \u0111\u01A1n \u0111\u1ED9c PCT \u0111\u1EC3 tr\xEC ho\xE3n kh\u1EDFi tr\u1ECB KS; D\xD9NG PCT \u0111\u1EC3 NG\u1EEANG KS khi gi\u1EA3m \u2265 80\u201390% so v\u1EDBi \u0111\u1EC9nh ho\u1EB7c < 0.5 ng/mL.",
+          "C\u1EA1m b\u1EABy \u0111\u01A1n v\u1ECB 10x: 5.0 mg/dL = 50 mg/L (B\xECnh th\u01B0\u1EDDng < 3 mg/L; Nh\u1EB9 3\u201310; V\u1EEBa 10\u2013100; R\xF5 r\u1EC7t > 100 mg/L).",
+          "B\u1EA5t t\u01B0\u01A1ng h\u1EE3p (CRP r\u1EA5t cao + PCT th\u1EA5p): Ngh\u0129 2 nh\xF3m \u2014 vi\xEAm kh\xF4ng nhi\u1EC5m tr\xF9ng (SLE, vi\xEAm t\u1EE5y, NMCT) HO\u1EB6C \u1ED5 \xE1p xe khu tr\xFA k\xEDn."
         ]
       },
       tags: ["CRP", "PCT", "Procalcitonin", "IG%", "NLR", "Marker vi\xEAm", "Sepsis", "SSC 2021"],
       synonyms: ["dong hoc crp", "dong hoc pct", "marker viem", "nhiem khuan", "viem nhiem", "presepsin", "mdw", "ly thuyet"],
       actionUrl: "#/clinical-handbook/truyen-nhiem/sot-crnn/fuo-04-gia-tri-dong-hoc-marker-viem-nhiem",
-      actionText: "\u0110\u1ECDc b\xE0i \u0111\u1EA7y \u0111\u1EE7",
-      calcType: "crp-pct"
+      actionText: "\u0110\u1ECDc b\xE0i \u0111\u1EA7y \u0111\u1EE7"
+    },
+    {
+      id: "theory-antibiotic-moa",
+      title: "Ph\xE2n Lo\u1EA1i Kh\xE1ng Sinh Theo C\u01A1 Ch\u1EBF T\xE1c \u0110\u1ED9ng",
+      category: "L\xFD thuy\u1EBFt nhanh",
+      badge: "THEORY \u2022 KH\xC1NG SINH",
+      badgeClass: "badge-purple",
+      icon: "fa-capsules",
+      summary: "5 \u0111\xEDch t\xE1c \u0111\u1ED9ng ph\xE2n t\u1EED tr\xEAn t\u1EBF b\xE0o vi khu\u1EA9n, ph\xE2n bi\u1EC7t Di\u1EC7t khu\u1EA9n vs K\xECm khu\u1EA9n v\xE0 c\xE1c ngo\u1EA1i l\u1EC7 kinh \u0111i\u1EC3n d\u1EC5 nh\u1EA7m.",
+      diagramCaption: "B\u1EA3n \u0111\u1ED3 5 \u0111\xEDch t\xE1c \u0111\u1ED9ng ph\xE2n t\u1EED c\u1EE7a kh\xE1ng sinh tr\xEAn t\u1EBF b\xE0o vi khu\u1EA9n",
+      diagramSvg: `<svg class="cs-diagram-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 470" font-family="'Plus Jakarta Sans', -apple-system, sans-serif">
+      <rect x="6" y="6" width="988" height="458" rx="12" fill="var(--color-surface, #ffffff)" stroke="var(--color-border, #cbd5e1)" stroke-width="1.2" />
+      <text x="500" y="36" text-anchor="middle" font-size="18" font-weight="800" fill="var(--color-text, #0f172a)">5 \u0110\xCDCH T\xC1C \u0110\u1ED8NG PH\xC2N T\u1EEC C\u1EE6A KH\xC1NG SINH</text>
+      <text x="500" y="56" text-anchor="middle" font-size="12" font-weight="600" fill="var(--color-text-muted, #64748b)">Xanh l\xE1: Di\u1EC7t khu\u1EA9n (Bactericidal)  \u2022  V\xE0ng cam: K\xECm khu\u1EA9n (Bacteriostatic)</text>
+
+      <g transform="translate(24, 74)">
+        <rect x="0" y="0" width="302" height="176" rx="10" fill="rgba(2, 132, 199, 0.08)" stroke="#0284c7" stroke-width="1.4" />
+        <rect x="10" y="10" width="282" height="28" rx="6" fill="#0284c7" />
+        <text x="151" y="29" text-anchor="middle" font-size="12.5" font-weight="800" fill="#ffffff">1. \u1EE8C CH\u1EBE V\xC1CH T\u1EBE B\xC0O</text>
+        <text x="151" y="58" text-anchor="middle" font-size="11.5" font-weight="700" fill="var(--color-text, #0f172a)">\u0110\xEDch: PBP (Transpeptidase) &amp; D-Ala-D-Ala</text>
+        <line x1="16" y1="68" x2="286" y2="68" stroke="var(--color-border, #cbd5e1)" stroke-width="1" />
+        <text x="20" y="88" font-size="11" font-weight="700" fill="#0284c7">\u2022 Beta-lactam:</text>
+        <text x="28" y="104" font-size="10.5" fill="var(--color-text-muted, #64748b)">Penicillin, Cepha, Carbapenem, Aztreonam</text>
+        <text x="20" y="124" font-size="11" font-weight="700" fill="#0284c7">\u2022 Glycopeptide:</text>
+        <text x="28" y="140" font-size="10.5" fill="var(--color-text-muted, #64748b)">Vancomycin, Teicoplanin</text>
+        <text x="20" y="162" font-size="11" font-weight="800" fill="#059669">\u2713 Di\u1EC7t khu\u1EA9n (Vanco k\xECm khu\u1EA9n Enterococcus)</text>
+      </g>
+
+      <g transform="translate(349, 74)">
+        <rect x="0" y="0" width="302" height="176" rx="10" fill="rgba(139, 92, 246, 0.08)" stroke="#8b5cf6" stroke-width="1.4" />
+        <rect x="10" y="10" width="282" height="28" rx="6" fill="#8b5cf6" />
+        <text x="151" y="29" text-anchor="middle" font-size="12.5" font-weight="800" fill="#ffffff">2. \u1EE8C CH\u1EBE PROTEIN (RIBOSOME)</text>
+        <text x="151" y="58" text-anchor="middle" font-size="11.5" font-weight="700" fill="var(--color-text, #0f172a)">\u0110\xEDch: Ti\u1EC3u ph\u1EA7n 30S ho\u1EB7c 50S (70S)</text>
+        <line x1="16" y1="68" x2="286" y2="68" stroke="var(--color-border, #cbd5e1)" stroke-width="1" />
+        <text x="20" y="88" font-size="11" font-weight="700" fill="#7c3aed">\u2022 30S ("AT"):</text>
+        <text x="28" y="104" font-size="10.5" fill="var(--color-text-muted, #64748b)">Aminoglycoside (di\u1EC7t), Tetracycline (k\xECm)</text>
+        <text x="20" y="124" font-size="11" font-weight="700" fill="#7c3aed">\u2022 50S ("CELL"):</text>
+        <text x="28" y="140" font-size="10.5" fill="var(--color-text-muted, #64748b)">Cloramphenicol, Macrolide, Linezolid, Clinda</text>
+        <text x="20" y="162" font-size="11" font-weight="800" fill="#d97706">\u2713 \u0110a s\u1ED1 k\xECm khu\u1EA9n (Tr\u1EEB Aminoglycoside)</text>
+      </g>
+
+      <g transform="translate(674, 74)">
+        <rect x="0" y="0" width="302" height="176" rx="10" fill="rgba(239, 68, 68, 0.08)" stroke="#ef4444" stroke-width="1.4" />
+        <rect x="10" y="10" width="282" height="28" rx="6" fill="#ef4444" />
+        <text x="151" y="29" text-anchor="middle" font-size="12.5" font-weight="800" fill="#ffffff">3. \u1EE8C CH\u1EBE ACID NUCLEIC</text>
+        <text x="151" y="58" text-anchor="middle" font-size="11.5" font-weight="700" fill="var(--color-text, #0f172a)">\u0110\xEDch: DNA Gyrase / Topo IV \u2022 RNA Pol</text>
+        <line x1="16" y1="68" x2="286" y2="68" stroke="var(--color-border, #cbd5e1)" stroke-width="1" />
+        <text x="20" y="88" font-size="11" font-weight="700" fill="#dc2626">\u2022 Fluoroquinolone:</text>
+        <text x="28" y="104" font-size="10.5" fill="var(--color-text-muted, #64748b)">Cipro, Levo, Moxifloxacin (DNA Gyrase/IV)</text>
+        <text x="20" y="124" font-size="11" font-weight="700" fill="#dc2626">\u2022 Rifampin &amp; Metronidazole:</text>
+        <text x="28" y="140" font-size="10.5" fill="var(--color-text-muted, #64748b)">RNA Polymerase \u2022 Ph\xE1 xo\u1EAFn DNA k\u1EF5 kh\xED</text>
+        <text x="20" y="162" font-size="11" font-weight="800" fill="#059669">\u2713 Di\u1EC7t khu\u1EA9n (ph\u1EE5 thu\u1ED9c n\u1ED3ng \u0111\u1ED9)</text>
+      </g>
+
+      <g transform="translate(150, 270)">
+        <rect x="0" y="0" width="335" height="176" rx="10" fill="rgba(245, 158, 11, 0.08)" stroke="#f59e0b" stroke-width="1.4" />
+        <rect x="10" y="10" width="315" height="28" rx="6" fill="#f59e0b" />
+        <text x="167" y="29" text-anchor="middle" font-size="12.5" font-weight="800" fill="#ffffff">4. \u1EE8C CH\u1EBE CHUY\u1EC2N H\xD3A FOLIC ACID</text>
+        <text x="167" y="58" text-anchor="middle" font-size="11.5" font-weight="700" fill="var(--color-text, #0f172a)">\u0110\xEDch: Dihydropteroate Synthase &amp; DHFR</text>
+        <line x1="16" y1="68" x2="319" y2="68" stroke="var(--color-border, #cbd5e1)" stroke-width="1" />
+        <text x="20" y="88" font-size="11" font-weight="700" fill="#d97706">\u2022 Sulfamethoxazole (SMX):</text>
+        <text x="28" y="104" font-size="10.5" fill="var(--color-text-muted, #64748b)">C\u1EA1nh tranh PABA (b\u01B0\u1EDBc 1 t\u1ED5ng h\u1EE3p DHF)</text>
+        <text x="20" y="124" font-size="11" font-weight="700" fill="#d97706">\u2022 Trimethoprim (TMP):</text>
+        <text x="28" y="140" font-size="10.5" fill="var(--color-text-muted, #64748b)">\u1EE8c ch\u1EBF DHFR (b\u01B0\u1EDBc 2 t\u1EA1o THF ho\u1EA1t t\xEDnh)</text>
+        <text x="20" y="162" font-size="11" font-weight="800" fill="#059669">\u2713 \u0110\u01A1n \u0111\u1ED9c: K\xECm khu\u1EA9n \u2022 Ph\u1ED1i h\u1EE3p (1:5): Di\u1EC7t khu\u1EA9n</text>
+      </g>
+
+      <g transform="translate(515, 270)">
+        <rect x="0" y="0" width="335" height="176" rx="10" fill="rgba(16, 185, 129, 0.08)" stroke="#10b981" stroke-width="1.4" />
+        <rect x="10" y="10" width="315" height="28" rx="6" fill="#10b981" />
+        <text x="167" y="29" text-anchor="middle" font-size="12.5" font-weight="800" fill="#ffffff">5. PH\xC1 H\u1EE6Y M\xC0NG T\u1EBE B\xC0O CH\u1EA4T</text>
+        <text x="167" y="58" text-anchor="middle" font-size="11.5" font-weight="700" fill="var(--color-text, #0f172a)">\u0110\xEDch: LPS m\xE0ng ngo\xE0i Gram (\u2212) \u2022 Kh\u1EED c\u1EF1c Gram (+)</text>
+        <line x1="16" y1="68" x2="319" y2="68" stroke="var(--color-border, #cbd5e1)" stroke-width="1" />
+        <text x="20" y="88" font-size="11" font-weight="700" fill="#059669">\u2022 Polymyxin (Colistin, Polymyxin B):</text>
+        <text x="28" y="104" font-size="10.5" fill="var(--color-text-muted, #64748b)">Ph\xE1 m\xE0ng ngo\xE0i Gram (\u2212) \u0111a kh\xE1ng (CRE, CRAB)</text>
+        <text x="20" y="124" font-size="11" font-weight="700" fill="#059669">\u2022 Lipopeptide (Daptomycin):</text>
+        <text x="28" y="140" font-size="10.5" fill="var(--color-text-muted, #64748b)">R\xF2 r\u1EC9 K\u207A kh\u1EED c\u1EF1c m\xE0ng Gram (+) (MRSA, VRE)</text>
+        <text x="20" y="162" font-size="11" font-weight="800" fill="#dc2626">\u2713 Di\u1EC7t khu\u1EA9n nhanh \u2022 KH\xD4NG d\xF9ng Dapto cho vi\xEAm ph\u1ED5i</text>
+      </g>
+    </svg>`,
+      details: {
+        firstLine: "5 \u0111\xEDch t\xE1c \u0111\u1ED9ng c\u1ED1t l\xF5i (C\u01A1 ch\u1EBF \u2192 Nh\xF3m thu\u1ED1c \u2192 Di\u1EC7t/K\xECm khu\u1EA9n):",
+        dosing: [
+          "1. V\xE1ch t\u1EBF b\xE0o (PBP / D-Ala-D-Ala) [DI\u1EC6T KHU\u1EA8N]: Beta-lactam (Penicillin, Cepha, Carbapenem, Aztreonam), Glycopeptide (Vancomycin, Teicoplanin).",
+          "2. Ribosome 30S: Aminoglycoside (Gentamicin, Amikacin \u2014 DI\u1EC6T KHU\u1EA8N); Tetracycline/Glycylcycline (Doxycycline, Tigecycline \u2014 K\xCCM KHU\u1EA8N).",
+          "3. Ribosome 50S [K\xCCM KHU\u1EA8N]: Macrolide (Azithro, Clarithro), Lincosamide (Clindamycin), Oxazolidinone (Linezolid), Cloramphenicol.",
+          "4. Acid Nucleic [DI\u1EC6T KHU\u1EA8N]: Fluoroquinolone (Cipro, Levo, Moxi \u2014 DNA Gyrase/Topo IV), Rifampin (RNA Pol), Metronidazole (ph\xE1 xo\u1EAFn DNA k\u1EF5 kh\xED).",
+          "5. Chuy\u1EC3n h\xF3a Folic & M\xE0ng t\u1EBF b\xE0o [DI\u1EC6T KHU\u1EA8N]: TMP-SMX (ch\u1EB7n 2 b\u01B0\u1EDBc PABA & DHFR); Colistin/Polymyxin B (m\xE0ng LPS Gram \u2212); Daptomycin (kh\u1EED c\u1EF1c m\xE0ng Gram +)."
+        ],
+        secondary: [
+          'M\u1EB9o nh\u1EDB Ribosome 30S vs 50S: "Mua AT \u1EDF 30, CELL \u1EDF 50" \u2014 A (Aminoglycoside), T (Tetracycline) = 30S; C (Cloramphenicol), E (Erythro/Macrolide), L (Linezolid), L (cLindamycin) = 50S.',
+          "3 ngo\u1EA1i l\u1EC7 Di\u1EC7t/K\xECm khu\u1EA9n d\u1EC5 nh\u1EA7m: (1) Aminoglycoside \u1EE9c ch\u1EBF 30S nh\u01B0ng DI\u1EC6T KHU\u1EA8N; (2) TMP v\xE0 SMX \u0111\u01A1n \u0111\u1ED9c k\xECm khu\u1EA9n nh\u01B0ng ph\u1ED1i h\u1EE3p 1:5 DI\u1EC6T KHU\u1EA8N hi\u1EC7p \u0111\u1ED3ng; (3) Vancomycin ch\u1EC9 K\xCCM KHU\u1EA8N tr\xEAn Enterococcus.",
+          "C\u1EA1m b\u1EABy kinh \u0111i\u1EC3n: KH\xD4NG d\xF9ng Daptomycin \u0111i\u1EC1u tr\u1ECB vi\xEAm ph\u1ED5i v\xEC b\u1ECB surfactant ph\u1EBF nang b\u1EA5t ho\u1EA1t ho\xE0n to\xE0n."
+        ]
+      },
+      tags: ["Kh\xE1ng sinh", "C\u01A1 ch\u1EBF t\xE1c \u0111\u1ED9ng", "Beta-lactam", "Ribosome 30S/50S", "Di\u1EC7t khu\u1EA9n", "K\xECm khu\u1EA9n", "AWaRe"],
+      synonyms: [
+        "khang sinh",
+        "co che tac dong",
+        "phan loai khang sinh",
+        "diet khuan",
+        "kim khuan",
+        "beta lactam",
+        "aminoglycoside",
+        "quinolone",
+        "macrolide",
+        "tetracycline",
+        "vancomycin",
+        "daptomycin",
+        "colistin",
+        "linezolid",
+        "moa"
+      ],
+      actionUrl: "#/basic-medical/antibiotics/module2-phan-loai-aware/ks-2-1-co-che-tac-dung-cau-truc-hoa-hoc",
+      actionText: "\u0110\u1ECDc b\xE0i \u0111\u1EA7y \u0111\u1EE7"
     },
     // ══════════════════════════════════════════════════════════
     // NHÓM 1: PHÁC ĐỒ NHANH (10 PHÁC ĐỒ CẤP CỨU CỐT LÕI)
@@ -1832,6 +1946,7 @@
     let focusedCardId = null;
     const expandedCards = /* @__PURE__ */ new Set();
     const calcModeCards = /* @__PURE__ */ new Set();
+    const diagramOpenCards = /* @__PURE__ */ new Set();
     let pinnedIds = [];
     try {
       pinnedIds = JSON.parse(localStorage.getItem("cliniportal_pinned_cheatsheets") || "[]");
@@ -1952,22 +2067,28 @@
       grid.innerHTML = focusBanner + items.map((item) => {
         const isPinned = pinnedIds.includes(item.id);
         const isFocus = focusedCardId === item.id;
+        const isTheory = item.category === "L\xFD thuy\u1EBFt nhanh";
         const isExpanded = isFocus || !compactMode || expandedCards.has(item.id) || currentQuery.trim().length >= 2;
         const hasCalc = Boolean(item.calcType);
         const isCalcView = hasCalc && calcModeCards.has(item.id);
-        const visibleDosing = isExpanded ? item.details.dosing : item.details.dosing.slice(0, 2);
+        const hasDiagram = Boolean(item.diagramSvg);
+        const showDiagram = hasDiagram && (isFocus || diagramOpenCards.has(item.id));
+        const visibleDosing = isExpanded ? item.details.dosing : item.details.dosing.slice(0, isTheory ? 5 : 2);
         const hiddenCount = item.details.dosing.length - visibleDosing.length + (!isExpanded && item.details.secondary ? item.details.secondary.length : 0);
         const dosingHtml = visibleDosing.map((d) => `<li>${highlightMatch(d, currentQuery)}</li>`).join("");
         const secondaryHtml = isExpanded && item.details.secondary && item.details.secondary.length > 0 ? `
                 <div class="cheatsheet-secondary-box">
-                  <span class="cheatsheet-secondary-title"><i class="fa-solid fa-circle-exclamation"></i> L\u01B0u \xFD &amp; H\u01B0\u1EDBng d\u1EABn l\xE2m s\xE0ng:</span>
+                  <span class="cheatsheet-secondary-title"><i class="fa-solid fa-circle-exclamation"></i> ${isTheory ? "M\u1EB9o nh\u1EDB &amp; C\u1EA1m b\u1EABy d\u1EC5 nh\u1EA7m:" : "L\u01B0u \xFD &amp; H\u01B0\u1EDBng d\u1EABn l\xE2m s\xE0ng:"}</span>
                   <ul class="cheatsheet-secondary-list">
                     ${item.details.secondary.map((s) => `<li>${highlightMatch(s, currentQuery)}</li>`).join("")}
                   </ul>
                 </div>
               ` : "";
         const expandToggleHtml = !isFocus && (hiddenCount > 0 || compactMode && expandedCards.has(item.id)) ? `<button type="button" class="cs-expand-btn" data-expand-id="${item.id}">
-                  ${isExpanded ? '<i class="fa-solid fa-chevron-up"></i> Thu g\u1ECDn' : `<i class="fa-solid fa-chevron-down"></i> Xem \u0111\u1EA7y \u0111\u1EE7 (+${hiddenCount} m\u1EE5c)`}
+                  ${isExpanded ? '<i class="fa-solid fa-chevron-up"></i> Thu g\u1ECDn' : isTheory ? `<i class="fa-solid fa-lightbulb"></i> M\u1EB9o nh\u1EDB &amp; C\u1EA1m b\u1EABy (+${hiddenCount})` : `<i class="fa-solid fa-chevron-down"></i> Xem \u0111\u1EA7y \u0111\u1EE7 (+${hiddenCount} m\u1EE5c)`}
+                </button>` : "";
+        const diagramToggleHtml = hasDiagram && !isFocus ? `<button type="button" class="cs-diagram-toggle-btn ${showDiagram ? "active" : ""}" data-diagram-id="${item.id}">
+                  <i class="fa-solid fa-diagram-project"></i> ${showDiagram ? "\u1EA8n s\u01A1 \u0111\u1ED3" : "Xem s\u01A1 \u0111\u1ED3"}
                 </button>` : "";
         const modeSwitchHtml = hasCalc ? `
               <div class="cs-mode-switch" role="tablist">
@@ -1987,31 +2108,31 @@
               </a>
             ` : "";
         return `
-            <div class="cheatsheet-card ${isFocus ? "cs-card-focused" : ""} ${isCalcView ? "cs-card-calc-active" : ""}" data-id="${item.id}">
+            <div class="cheatsheet-card ${isFocus ? "cs-card-focused" : ""} ${isCalcView ? "cs-card-calc-active" : ""} ${isTheory ? "cs-card-theory" : ""}" data-id="${item.id}">
               <div class="cheatsheet-card-top">
-                <div class="cheatsheet-card-title-group">
-                  <div class="cheatsheet-icon-box">
-                    <i class="fa-solid ${item.icon}"></i>
-                  </div>
-                  <div>
-                    <h4>${highlightMatch(item.title, currentQuery)}</h4>
+                <div class="cs-card-meta-row">
+                  <div class="cs-card-meta-left">
+                    <div class="cheatsheet-icon-box">
+                      <i class="fa-solid ${item.icon}"></i>
+                    </div>
+                    <span class="cheatsheet-badge ${item.badgeClass}">${escapeHtml(item.badge)}</span>
                     <span class="cheatsheet-card-category">${escapeHtml(item.category)}</span>
                   </div>
+                  <div class="cs-card-top-right">
+                    <button type="button" class="cs-icon-btn" data-focus-id="${item.id}" title="${isFocus ? "Thu nh\u1ECF v\u1EC1 l\u01B0\u1EDBi" : "Ph\xF3ng to Focus Mode"}">
+                      <i class="fa-solid ${isFocus ? "fa-compress" : "fa-expand"}"></i>
+                    </button>
+                    <button type="button" class="cheatsheet-pin-btn ${isPinned ? "pinned" : ""}" data-pin-id="${item.id}" title="${isPinned ? "B\u1ECF ghim" : "Ghim l\xEAn \u0111\u1EA7u"}">
+                      <i class="${isPinned ? "fa-solid" : "fa-regular"} fa-star"></i>
+                    </button>
+                  </div>
                 </div>
-                <div class="cs-card-top-right">
-                  <span class="cheatsheet-badge ${item.badgeClass}">${escapeHtml(item.badge)}</span>
-                  <button type="button" class="cs-icon-btn" data-focus-id="${item.id}" title="${isFocus ? "Thu nh\u1ECF v\u1EC1 l\u01B0\u1EDBi" : "Ph\xF3ng to Focus Mode"}">
-                    <i class="fa-solid ${isFocus ? "fa-compress" : "fa-expand"}"></i>
-                  </button>
-                  <button type="button" class="cheatsheet-pin-btn ${isPinned ? "pinned" : ""}" data-pin-id="${item.id}" title="${isPinned ? "B\u1ECF ghim" : "Ghim l\xEAn \u0111\u1EA7u"}">
-                    <i class="${isPinned ? "fa-solid" : "fa-regular"} fa-star"></i>
-                  </button>
-                </div>
+                <h4 class="cs-card-title">${highlightMatch(item.title, currentQuery)}</h4>
               </div>
 
               <p class="cheatsheet-summary">${highlightMatch(item.summary, currentQuery)}</p>
 
-              ${item.diagramSvg ? `
+              ${showDiagram ? `
                     <div class="cs-diagram-card ${isFocus ? "cs-diagram-focused" : ""}" data-focus-id="${item.id}" title="${isFocus ? "\u0110ang xem ph\xF3ng to" : "B\u1EA5m \u0111\u1EC3 ph\xF3ng to s\u01A1 \u0111\u1ED3"}">
                       <div class="cs-diagram-head">
                         <span><i class="fa-solid fa-diagram-project"></i> ${escapeHtml(item.diagramCaption || "S\u01A1 \u0111\u1ED3 tr\u1EF1c quan")}</span>
@@ -2029,7 +2150,10 @@
                       <span class="cheatsheet-first-line">${highlightMatch(item.details.firstLine, currentQuery)}</span>
                       <ul class="cheatsheet-dosing-list">${dosingHtml}</ul>
                       ${secondaryHtml}
-                      ${expandToggleHtml}
+                      <div class="cs-card-inline-actions">
+                        ${expandToggleHtml}
+                        ${diagramToggleHtml}
+                      </div>
                     </div>
                   `}
 
@@ -2089,6 +2213,16 @@
           if (!id) return;
           if (expandedCards.has(id)) expandedCards.delete(id);
           else expandedCards.add(id);
+          renderCheatsheets();
+        });
+      });
+      grid.querySelectorAll("[data-diagram-id]").forEach((btn) => {
+        btn.addEventListener("click", (e) => {
+          e.stopPropagation();
+          const id = btn.getAttribute("data-diagram-id");
+          if (!id) return;
+          if (diagramOpenCards.has(id)) diagramOpenCards.delete(id);
+          else diagramOpenCards.add(id);
           renderCheatsheets();
         });
       });

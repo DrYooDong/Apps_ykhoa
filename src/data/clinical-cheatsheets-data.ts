@@ -83,7 +83,7 @@ export const CLINICAL_CHEATSHEETS_DATA: ClinicalCheatsheetItem[] = [
     badgeClass: 'badge-primary',
     icon: 'fa-chart-line',
     summary:
-      'Cửa sổ động học sinh học (IG% −24h → PCT 2–4h → CRP 6–8h), mô hình phối hợp CRP + PCT (AUC 0.91, Sn 92%, Sp 93%) và thuật toán ngừng kháng sinh theo SSC 2021.',
+      'Mốc thời gian tăng/đỉnh/T½ của IG% → PCT → CRP, ngưỡng cắt nhiễm khuẩn và quy tắc ngừng kháng sinh SSC 2021.',
     diagramCaption: 'Động học tương đối IG% • PCT • CRP theo thời gian từ kích thích viêm (−24h đến >48h)',
     diagramSvg: `<svg class="cs-diagram-svg" viewBox="0 0 920 356" xmlns="http://www.w3.org/2000/svg" font-family="'Plus Jakarta Sans', -apple-system, sans-serif">
       <defs>
@@ -148,24 +148,139 @@ export const CLINICAL_CHEATSHEETS_DATA: ClinicalCheatsheetItem[] = [
       <text x="475" y="338" text-anchor="middle" font-size="11.5" font-weight="700" fill="var(--color-text, #0f172a)">Thời gian từ khi kích thích viêm / chẩn đoán lâm sàng (giờ)</text>
     </svg>`,
     details: {
-      firstLine: 'So sánh động học & ngưỡng cắt cốt lõi (EBM 2026 • 16 RCTs):',
+      firstLine: 'Mốc động học & ngưỡng cắt dễ quên:',
       dosing: [
-        'Procalcitonin (PCT — Mô ngoài giáp, bị ức chế bởi IFN-γ trong nhiễm virus): Khởi tăng 2–4h, đỉnh 6–12h, T½ 18–24h. Cut-off > 0.5 ng/mL (phân biệt LRTI vi khuẩn vs virus: Sn 85%, Sp 90%, AUC 0.88).',
-        'C-Reactive Protein (CRP — Tổng hợp tại gan qua IL-6): Khởi tăng 6–8h (hoặc 12–24h), đỉnh 24–48h, T½ ~19h. Độ nhạy cao nhưng đặc hiệu thấp (~62–65%); Cut-off > 48–50 mg/L (~90% liên quan nhiễm khuẩn).',
-        'Phối hợp CRP + PCT (Combined Strategy): Đẩy hiệu suất chẩn đoán LRTI lên Sn 92% • Sp 93% • PPV 97% • NPV 91% • AUC 0.91.',
-        'Marker công thức máu sớm: IG% tăng sớm −24h trước Sepsis-3 (AUC 0.818, cut-off > 0.45–1.0%); NLR ≥ 6 cảnh báo tử vong sớm 72h (NPV 97%).'
+        'IG% (CTM sớm): Tăng sớm −24h trước Sepsis-3 (cut-off > 0.45–1.0%); NLR ≥ 6 cảnh báo tử vong 72h.',
+        'PCT (bị ức chế bởi IFN-γ trong virus): Tăng 2–4h • Đỉnh 6–12h • T½ 18–24h. Cut-off > 0.5 ng/mL gợi ý vi khuẩn (Sp ~90%).',
+        'CRP (gan tổng hợp qua IL-6): Tăng 6–8h • Đỉnh 24–48h • T½ ~19h. Nhạy cao, đặc hiệu thấp (~65%); > 50 mg/L (~90% nhiễm khuẩn).',
+        'Phối hợp CRP + PCT: Đẩy hiệu suất chẩn đoán lên AUC 0.91 (Sn 92%, Sp 93%).'
       ],
       secondary: [
-        'Quản lý kháng sinh (SSC 2021): KHÔNG dùng đơn độc PCT để trì hoãn khởi trị kháng sinh (mỗi giờ chậm tăng +7–10% tử vong); ỦNG HỘ dùng động học PCT để NGỪNG kháng sinh khi giảm ≥ 80–90% so với nền hoặc < 0.5 ng/mL (giảm 1.79–2.58 ngày KS, không tăng tử vong).',
-        'Phân tầng CRP (Cảnh giác đơn vị 10x: 5.0 mg/dL = 50 mg/L): Bình thường < 3 mg/L; Nhẹ 3–10; Trung bình 10–100 (SLE, NMCT, viêm tụy); Rõ rệt > 100 mg/L (nhiễm khuẩn cấp, chấn thương lớn).',
-        'Cạm bẫy bất tương hợp (WBC bình thường + PCT tăng nhẹ + CRP rất cao): Cờ đỏ của ổ áp xe khu trú kín hoặc ảnh hưởng kháng sinh trước đó → chỉ định chẩn đoán hình ảnh sớm để dẫn lưu (source control).'
+        'SSC 2021: KHÔNG dùng đơn độc PCT để trì hoãn khởi trị KS; DÙNG PCT để NGỪNG KS khi giảm ≥ 80–90% so với đỉnh hoặc < 0.5 ng/mL.',
+        'Cạm bẫy đơn vị 10x: 5.0 mg/dL = 50 mg/L (Bình thường < 3 mg/L; Nhẹ 3–10; Vừa 10–100; Rõ rệt > 100 mg/L).',
+        'Bất tương hợp (CRP rất cao + PCT thấp): Nghĩ 2 nhóm — viêm không nhiễm trùng (SLE, viêm tụy, NMCT) HOẶC ổ áp xe khu trú kín.'
       ]
     },
     tags: ['CRP', 'PCT', 'Procalcitonin', 'IG%', 'NLR', 'Marker viêm', 'Sepsis', 'SSC 2021'],
     synonyms: ['dong hoc crp', 'dong hoc pct', 'marker viem', 'nhiem khuan', 'viem nhiem', 'presepsin', 'mdw', 'ly thuyet'],
     actionUrl: '#/clinical-handbook/truyen-nhiem/sot-crnn/fuo-04-gia-tri-dong-hoc-marker-viem-nhiem',
-    actionText: 'Đọc bài đầy đủ',
-    calcType: 'crp-pct'
+    actionText: 'Đọc bài đầy đủ'
+  },
+  {
+    id: 'theory-antibiotic-moa',
+    title: 'Phân Loại Kháng Sinh Theo Cơ Chế Tác Động',
+    category: 'Lý thuyết nhanh',
+    badge: 'THEORY • KHÁNG SINH',
+    badgeClass: 'badge-purple',
+    icon: 'fa-capsules',
+    summary:
+      '5 đích tác động phân tử trên tế bào vi khuẩn, phân biệt Diệt khuẩn vs Kìm khuẩn và các ngoại lệ kinh điển dễ nhầm.',
+    diagramCaption: 'Bản đồ 5 đích tác động phân tử của kháng sinh trên tế bào vi khuẩn',
+    diagramSvg: `<svg class="cs-diagram-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 470" font-family="'Plus Jakarta Sans', -apple-system, sans-serif">
+      <rect x="6" y="6" width="988" height="458" rx="12" fill="var(--color-surface, #ffffff)" stroke="var(--color-border, #cbd5e1)" stroke-width="1.2" />
+      <text x="500" y="36" text-anchor="middle" font-size="18" font-weight="800" fill="var(--color-text, #0f172a)">5 ĐÍCH TÁC ĐỘNG PHÂN TỬ CỦA KHÁNG SINH</text>
+      <text x="500" y="56" text-anchor="middle" font-size="12" font-weight="600" fill="var(--color-text-muted, #64748b)">Xanh lá: Diệt khuẩn (Bactericidal)  •  Vàng cam: Kìm khuẩn (Bacteriostatic)</text>
+
+      <g transform="translate(24, 74)">
+        <rect x="0" y="0" width="302" height="176" rx="10" fill="rgba(2, 132, 199, 0.08)" stroke="#0284c7" stroke-width="1.4" />
+        <rect x="10" y="10" width="282" height="28" rx="6" fill="#0284c7" />
+        <text x="151" y="29" text-anchor="middle" font-size="12.5" font-weight="800" fill="#ffffff">1. ỨC CHẾ VÁCH TẾ BÀO</text>
+        <text x="151" y="58" text-anchor="middle" font-size="11.5" font-weight="700" fill="var(--color-text, #0f172a)">Đích: PBP (Transpeptidase) &amp; D-Ala-D-Ala</text>
+        <line x1="16" y1="68" x2="286" y2="68" stroke="var(--color-border, #cbd5e1)" stroke-width="1" />
+        <text x="20" y="88" font-size="11" font-weight="700" fill="#0284c7">• Beta-lactam:</text>
+        <text x="28" y="104" font-size="10.5" fill="var(--color-text-muted, #64748b)">Penicillin, Cepha, Carbapenem, Aztreonam</text>
+        <text x="20" y="124" font-size="11" font-weight="700" fill="#0284c7">• Glycopeptide:</text>
+        <text x="28" y="140" font-size="10.5" fill="var(--color-text-muted, #64748b)">Vancomycin, Teicoplanin</text>
+        <text x="20" y="162" font-size="11" font-weight="800" fill="#059669">✓ Diệt khuẩn (Vanco kìm khuẩn Enterococcus)</text>
+      </g>
+
+      <g transform="translate(349, 74)">
+        <rect x="0" y="0" width="302" height="176" rx="10" fill="rgba(139, 92, 246, 0.08)" stroke="#8b5cf6" stroke-width="1.4" />
+        <rect x="10" y="10" width="282" height="28" rx="6" fill="#8b5cf6" />
+        <text x="151" y="29" text-anchor="middle" font-size="12.5" font-weight="800" fill="#ffffff">2. ỨC CHẾ PROTEIN (RIBOSOME)</text>
+        <text x="151" y="58" text-anchor="middle" font-size="11.5" font-weight="700" fill="var(--color-text, #0f172a)">Đích: Tiểu phần 30S hoặc 50S (70S)</text>
+        <line x1="16" y1="68" x2="286" y2="68" stroke="var(--color-border, #cbd5e1)" stroke-width="1" />
+        <text x="20" y="88" font-size="11" font-weight="700" fill="#7c3aed">• 30S ("AT"):</text>
+        <text x="28" y="104" font-size="10.5" fill="var(--color-text-muted, #64748b)">Aminoglycoside (diệt), Tetracycline (kìm)</text>
+        <text x="20" y="124" font-size="11" font-weight="700" fill="#7c3aed">• 50S ("CELL"):</text>
+        <text x="28" y="140" font-size="10.5" fill="var(--color-text-muted, #64748b)">Cloramphenicol, Macrolide, Linezolid, Clinda</text>
+        <text x="20" y="162" font-size="11" font-weight="800" fill="#d97706">✓ Đa số kìm khuẩn (Trừ Aminoglycoside)</text>
+      </g>
+
+      <g transform="translate(674, 74)">
+        <rect x="0" y="0" width="302" height="176" rx="10" fill="rgba(239, 68, 68, 0.08)" stroke="#ef4444" stroke-width="1.4" />
+        <rect x="10" y="10" width="282" height="28" rx="6" fill="#ef4444" />
+        <text x="151" y="29" text-anchor="middle" font-size="12.5" font-weight="800" fill="#ffffff">3. ỨC CHẾ ACID NUCLEIC</text>
+        <text x="151" y="58" text-anchor="middle" font-size="11.5" font-weight="700" fill="var(--color-text, #0f172a)">Đích: DNA Gyrase / Topo IV • RNA Pol</text>
+        <line x1="16" y1="68" x2="286" y2="68" stroke="var(--color-border, #cbd5e1)" stroke-width="1" />
+        <text x="20" y="88" font-size="11" font-weight="700" fill="#dc2626">• Fluoroquinolone:</text>
+        <text x="28" y="104" font-size="10.5" fill="var(--color-text-muted, #64748b)">Cipro, Levo, Moxifloxacin (DNA Gyrase/IV)</text>
+        <text x="20" y="124" font-size="11" font-weight="700" fill="#dc2626">• Rifampin &amp; Metronidazole:</text>
+        <text x="28" y="140" font-size="10.5" fill="var(--color-text-muted, #64748b)">RNA Polymerase • Phá xoắn DNA kỵ khí</text>
+        <text x="20" y="162" font-size="11" font-weight="800" fill="#059669">✓ Diệt khuẩn (phụ thuộc nồng độ)</text>
+      </g>
+
+      <g transform="translate(150, 270)">
+        <rect x="0" y="0" width="335" height="176" rx="10" fill="rgba(245, 158, 11, 0.08)" stroke="#f59e0b" stroke-width="1.4" />
+        <rect x="10" y="10" width="315" height="28" rx="6" fill="#f59e0b" />
+        <text x="167" y="29" text-anchor="middle" font-size="12.5" font-weight="800" fill="#ffffff">4. ỨC CHẾ CHUYỂN HÓA FOLIC ACID</text>
+        <text x="167" y="58" text-anchor="middle" font-size="11.5" font-weight="700" fill="var(--color-text, #0f172a)">Đích: Dihydropteroate Synthase &amp; DHFR</text>
+        <line x1="16" y1="68" x2="319" y2="68" stroke="var(--color-border, #cbd5e1)" stroke-width="1" />
+        <text x="20" y="88" font-size="11" font-weight="700" fill="#d97706">• Sulfamethoxazole (SMX):</text>
+        <text x="28" y="104" font-size="10.5" fill="var(--color-text-muted, #64748b)">Cạnh tranh PABA (bước 1 tổng hợp DHF)</text>
+        <text x="20" y="124" font-size="11" font-weight="700" fill="#d97706">• Trimethoprim (TMP):</text>
+        <text x="28" y="140" font-size="10.5" fill="var(--color-text-muted, #64748b)">Ức chế DHFR (bước 2 tạo THF hoạt tính)</text>
+        <text x="20" y="162" font-size="11" font-weight="800" fill="#059669">✓ Đơn độc: Kìm khuẩn • Phối hợp (1:5): Diệt khuẩn</text>
+      </g>
+
+      <g transform="translate(515, 270)">
+        <rect x="0" y="0" width="335" height="176" rx="10" fill="rgba(16, 185, 129, 0.08)" stroke="#10b981" stroke-width="1.4" />
+        <rect x="10" y="10" width="315" height="28" rx="6" fill="#10b981" />
+        <text x="167" y="29" text-anchor="middle" font-size="12.5" font-weight="800" fill="#ffffff">5. PHÁ HỦY MÀNG TẾ BÀO CHẤT</text>
+        <text x="167" y="58" text-anchor="middle" font-size="11.5" font-weight="700" fill="var(--color-text, #0f172a)">Đích: LPS màng ngoài Gram (−) • Khử cực Gram (+)</text>
+        <line x1="16" y1="68" x2="319" y2="68" stroke="var(--color-border, #cbd5e1)" stroke-width="1" />
+        <text x="20" y="88" font-size="11" font-weight="700" fill="#059669">• Polymyxin (Colistin, Polymyxin B):</text>
+        <text x="28" y="104" font-size="10.5" fill="var(--color-text-muted, #64748b)">Phá màng ngoài Gram (−) đa kháng (CRE, CRAB)</text>
+        <text x="20" y="124" font-size="11" font-weight="700" fill="#059669">• Lipopeptide (Daptomycin):</text>
+        <text x="28" y="140" font-size="10.5" fill="var(--color-text-muted, #64748b)">Rò rỉ K⁺ khử cực màng Gram (+) (MRSA, VRE)</text>
+        <text x="20" y="162" font-size="11" font-weight="800" fill="#dc2626">✓ Diệt khuẩn nhanh • KHÔNG dùng Dapto cho viêm phổi</text>
+      </g>
+    </svg>`,
+    details: {
+      firstLine: '5 đích tác động cốt lõi (Cơ chế → Nhóm thuốc → Diệt/Kìm khuẩn):',
+      dosing: [
+        '1. Vách tế bào (PBP / D-Ala-D-Ala) [DIỆT KHUẨN]: Beta-lactam (Penicillin, Cepha, Carbapenem, Aztreonam), Glycopeptide (Vancomycin, Teicoplanin).',
+        '2. Ribosome 30S: Aminoglycoside (Gentamicin, Amikacin — DIỆT KHUẨN); Tetracycline/Glycylcycline (Doxycycline, Tigecycline — KÌM KHUẨN).',
+        '3. Ribosome 50S [KÌM KHUẨN]: Macrolide (Azithro, Clarithro), Lincosamide (Clindamycin), Oxazolidinone (Linezolid), Cloramphenicol.',
+        '4. Acid Nucleic [DIỆT KHUẨN]: Fluoroquinolone (Cipro, Levo, Moxi — DNA Gyrase/Topo IV), Rifampin (RNA Pol), Metronidazole (phá xoắn DNA kỵ khí).',
+        '5. Chuyển hóa Folic & Màng tế bào [DIỆT KHUẨN]: TMP-SMX (chặn 2 bước PABA & DHFR); Colistin/Polymyxin B (màng LPS Gram −); Daptomycin (khử cực màng Gram +).'
+      ],
+      secondary: [
+        'Mẹo nhớ Ribosome 30S vs 50S: "Mua AT ở 30, CELL ở 50" — A (Aminoglycoside), T (Tetracycline) = 30S; C (Cloramphenicol), E (Erythro/Macrolide), L (Linezolid), L (cLindamycin) = 50S.',
+        '3 ngoại lệ Diệt/Kìm khuẩn dễ nhầm: (1) Aminoglycoside ức chế 30S nhưng DIỆT KHUẨN; (2) TMP và SMX đơn độc kìm khuẩn nhưng phối hợp 1:5 DIỆT KHUẨN hiệp đồng; (3) Vancomycin chỉ KÌM KHUẨN trên Enterococcus.',
+        'Cạm bẫy kinh điển: KHÔNG dùng Daptomycin điều trị viêm phổi vì bị surfactant phế nang bất hoạt hoàn toàn.'
+      ]
+    },
+    tags: ['Kháng sinh', 'Cơ chế tác động', 'Beta-lactam', 'Ribosome 30S/50S', 'Diệt khuẩn', 'Kìm khuẩn', 'AWaRe'],
+    synonyms: [
+      'khang sinh',
+      'co che tac dong',
+      'phan loai khang sinh',
+      'diet khuan',
+      'kim khuan',
+      'beta lactam',
+      'aminoglycoside',
+      'quinolone',
+      'macrolide',
+      'tetracycline',
+      'vancomycin',
+      'daptomycin',
+      'colistin',
+      'linezolid',
+      'moa'
+    ],
+    actionUrl: '#/basic-medical/antibiotics/module2-phan-loai-aware/ks-2-1-co-che-tac-dung-cau-truc-hoa-hoc',
+    actionText: 'Đọc bài đầy đủ'
   },
 
   // ══════════════════════════════════════════════════════════
