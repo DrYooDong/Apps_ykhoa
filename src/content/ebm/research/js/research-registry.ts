@@ -3,7 +3,7 @@
  * Path: src/content/ebm/research/js/research-registry.ts
  *
  * AUTO-GENERATED FROM MDX FRONTMATTER (Single Source of Truth)
- * Total Research Studies: 21
+ * Total Research Studies: 22
  * DO NOT EDIT MANUALLY — Run: npm run sync:research
  */
 
@@ -2114,6 +2114,148 @@ export const KHO_RESEARCH_STATIC: ResearchStudyRecord[] = [
       }
     ],
     "updatedAt": "2026-11-28"
+  },
+  {
+    "id": "2022-microorganisms-atypical-pathogens-adult-cap",
+    "slug": "2022-microorganisms-atypical-pathogens-adult-cap",
+    "code": "STUDY-2022-MICROORGANISMS-ATYPICAL-CAP",
+    "trialAcronym": "Garin 2022 CAP Review",
+    "title": "Microorganisms 2022 (Garin et al.): Vi Khuẩn Không Điển Hình Trong Viêm Phổi Cộng Đồng Người Lớn & Chiến Lược Kháng Sinh Kinh Nghiệm",
+    "titleEn": "Atypical Pathogens in Adult Community-Acquired Pneumonia and Implications for Empiric Antibiotic Treatment: A Narrative Review",
+    "authors": "Nicolas Garin, Christophe Marti, Amine Skali Lami, Virginie Prendki",
+    "journal": "Microorganisms",
+    "organization": "Microorganisms (MDPI) • Geneva University Hospitals (HUG), Thụy Sĩ",
+    "year": 2022,
+    "doi": "10.3390/microorganisms10122326",
+    "sourceUrl": "https://doi.org/10.3390/microorganisms10122326",
+    "file": "2022-microorganisms-atypical-pathogens-adult-cap.mdx",
+    "specialty": "pulmo",
+    "specialty2": "infect",
+    "conditionKey": "pneumonia",
+    "problemLabels": [
+      "atypical-cap-pathogens",
+      "empiric-antibiotic-cap",
+      "macrolide-resistance",
+      "beta-lactam-monotherapy-vs-combination",
+      "antimicrobial-de-escalation"
+    ],
+    "icd10": [
+      "J18.9",
+      "J15.7",
+      "A48.1"
+    ],
+    "design": "clinical-review",
+    "phase": "State-of-the-Art Narrative Review & Critical Appraisal of Landmark RCTs",
+    "blinding": "not-applicable",
+    "centerScope": "multicenter-intl",
+    "hypothesisType": "conceptual-framework",
+    "sampleSize": null,
+    "followUpDuration": "Tổng hợp bằng chứng đến 2022 (ổn định lâm sàng ngày 7 [BiCAP] & tử vong 90 ngày [CAP-START])",
+    "asianData": true,
+    "populationTags": [
+      "adults",
+      "hospitalized-cap",
+      "severe-cap-icu"
+    ],
+    "population": "Bệnh nhân người lớn mắc Viêm phổi mắc phải cộng đồng (CAP) từ mức độ nhẹ–trung bình nhập khoa nội tổng quát đến CAP nặng điều trị tại ICU/HDU.",
+    "interventionClass": "antimicrobial-pkpd",
+    "drug": "Beta-lactam (Ceftriaxone, Amoxicillin/clavulanate) phối hợp Macrolide (Azithromycin) / Doxycycline hoặc Fluoroquinolone hô hấp",
+    "intervention": "Khởi trị kháng sinh kinh nghiệm bao phủ vi khuẩn không điển hình (Beta-lactam + Macrolide/Doxycycline hoặc Fluoroquinolone hô hấp) kết hợp chiến lược xuống thang (de-escalation) sau 48–72 giờ khi PCR/vi sinh âm tính và lâm sàng ổn định.",
+    "comparatorType": "active-control",
+    "primaryEndpointCategory": "clinical-recovery",
+    "primaryEndpoint": "Tỷ lệ đạt ổn định lâm sàng tại ngày 7 (BiCAP), tỷ lệ tử vong chung / tử vong 90 ngày (Eliakim-Raz 2012, CAP-START) và hiệu năng chẩn đoán hội chứng / Multiplex PCR.",
+    "outcomeDirection": "mixed-coprimary",
+    "impactVerdict": "practice-informing",
+    "keyResults": "Gánh nặng toàn cầu 2019: ~600 triệu ca LRTI/CAP & 2,5 triệu tử vong; > 50% không xác định được tác nhân | Dịch tễ nội viện: M. pneumoniae 5–8% (kháng Macrolide 53% Tây Thái Bình Dương, 10% Đông Nam Á, 8% Châu Mỹ, 5% Châu Âu), Legionella spp. 3–5%, C. pneumoniae < 1% (PCR) | Tiếp cận hội chứng thất bại (dự đoán < 50% căn nguyên) | Eliakim-Raz (28 RCTs): tử vong chung RR 1,14 (95% CI 0,84–1,55) | BiCAP (N = 580): đơn trị Beta-lactam thất bại non-inferiority ổn định lâm sàng ngày 7 (chênh tuyệt đối 7,6%; 95% CI -0,8% đến 16%; phân nhóm không điển hình HR 0,33; 95% CI 0,13–0,85) | CAP-START: tử vong 90 ngày 9,0% vs 11,1% vs 8,8% nhưng 39% nhánh Beta-lactam vi phạm phác đồ.",
+    "primaryMetric": {
+      "measure": "RR",
+      "interventionRate": "BiCAP (N = 580): chênh ổn định ngày 7 +7,6% nghiêng về phối hợp; HR 0,33 ở nhóm không điển hình",
+      "controlRate": "CAP-START tử vong 90d: 9,0% Beta-lactam vs 11,1% BL+Macrolide vs 8,8% FQ",
+      "effectEstimate": 1.14,
+      "ciLower": 0.84,
+      "ciUpper": 1.55,
+      "rawDiffText": "Eliakim-Raz (28 RCTs) tử vong chung: RR 1,14 (95% CI 0,84–1,55) | BiCAP (N = 580): chênh ổn định ngày 7 +7,6% (95% CI -0,8% đến 16%); phân nhóm không điển hình HR 0,33 (95% CI 0,13–0,85)",
+      "pValue": "Phân hóa theo thiết kế RCT & mức độ nặng CAP"
+    },
+    "safetyHighlight": "Bỏ sót bao phủ không điển hình gây nguy cơ tử vong cao ở CAP nặng (đặc biệt Legionella spp.). Xét nghiệm kháng nguyên Legionella niệu âm tính chỉ loại trừ L. pneumophila serogroup 1, không loại trừ L. longbeachae (có thể kháng Doxycycline). Tỷ lệ kháng Macrolide của M. pneumoniae đã lên tới 53% tại Tây Thái Bình Dương và 10% tại Đông Nam Á.",
+    "robOverall": "not-applicable",
+    "gradeCertainty": "moderate",
+    "fragilityIndex": null,
+    "fundingSource": "public-academic",
+    "topicTags": [
+      "viem-phoi-cong-dong",
+      "vi-khuan-khong-dien-hinh",
+      "khang-sinh-kinh-nghiem",
+      "de-khang-macrolide",
+      "xuong-thang-khang-sinh"
+    ],
+    "tags": [
+      "Microorganisms",
+      "2022",
+      "Garin",
+      "CAP",
+      "Atypical Pathogens",
+      "Mycoplasma pneumoniae",
+      "Legionella",
+      "BiCAP",
+      "CAP-START",
+      "Antimicrobial Stewardship",
+      "Evidence-Based Medicine"
+    ],
+    "summary": "Bài tổng quan của Nicolas Garin và cộng sự (Microorganisms 2022) mổ xẻ vai trò của vi khuẩn không điển hình (M. pneumoniae 5–8%, Legionella 3–5%, C. pneumoniae < 1%) trong viêm phổi cộng đồng (CAP) người lớn. Tác giả chứng minh tiếp cận theo hội chứng hoàn toàn thất bại (< 50% chính xác), giải mã mâu thuẫn giữa BiCAP (đơn trị Beta-lactam thất bại non-inferiority, chênh ổn định ngày 7 là 7,6%) và CAP-START (39% vi phạm phác đồ), đồng thời khẳng định đồng thuận tuyệt đối phải phủ không điển hình ở CAP nặng và chiến lược xuống thang sau 48–72 giờ ở CAP trung bình.",
+    "detailedConclusion": "Không được dựa vào biểu hiện lâm sàng, X-quang ngực hay test nhanh kháng nguyên Legionella niệu âm tính để loại trừ vi khuẩn không điển hình. Mọi bệnh nhân CAP nặng nhập ICU/HDU bắt buộc bao phủ không điển hình ngay từ đầu. Ở CAP mức độ trung bình nhập viện khoa phòng thông thường, khởi đầu phối hợp Beta-lactam IV + Macrolide (hoặc Doxycycline, có cân nhắc dịch tễ đề kháng Macrolide) giúp rút ngắn thời gian đạt ổn định lâm sàng, sau đó chủ động xuống thang (de-escalation) về đơn trị Beta-lactam sau 48–72 giờ khi PCR/vi sinh âm tính và lâm sàng ổn định.",
+    "description": "Phân tích chuyên sâu tổng quan của Garin et al. (Microorganisms 2022): Dịch tễ vi khuẩn không điển hình trong CAP người lớn, thất bại của tiếp cận hội chứng, đối chiếu BiCAP vs CAP-START và chiến lược kháng sinh kinh nghiệm – xuống thang.",
+    "keyRecommendations": [
+      "Loại bỏ hoàn toàn tư duy tiếp cận theo hội chứng (syndromic approach): Triệu chứng lâm sàng và hình ảnh X-quang chỉ dự đoán chính xác < 50% tác nhân gây CAP và không đủ độ tin cậy để bỏ kháng sinh phủ vi khuẩn không điển hình.",
+      "Đồng thuận tuyệt đối ở CAP nặng (nhập ICU/HDU): Mọi hướng dẫn lớn (ATS/IDSA 2019, NICE 2019, ERS/ESCMID 2011, JRS 2016) đều bắt buộc bao phủ vi khuẩn không điển hình ngay từ thời điểm nhập viện do nguy cơ tử vong rất cao từ Legionella.",
+      "CAP mức độ trung bình nhập viện khoa phòng: Khởi trị phối hợp Beta-lactam IV (Ceftriaxone 1–2 g/ngày hoặc Amoxicillin/clavulanate 1,2 g x 3 lần/ngày) kết hợp Macrolide (Azithromycin 500 mg/ngày) hoặc Doxycycline (100 mg x 2 lần/ngày), sau đó xuống thang về đơn trị Beta-lactam sau 48–72 giờ nếu PCR/vi sinh âm tính và bệnh nhân ổn định.",
+      "Cảnh giác đề kháng Macrolide toàn cầu của M. pneumoniae (53% Tây Thái Bình Dương, 10% Đông Nam Á) và giới hạn của test kháng nguyên Legionella niệu (chỉ phát hiện tốt L. pneumophila serogroup 1, bỏ sót L. longbeachae vốn có thể kháng Doxycycline)."
+    ],
+    "clinicalPearls": [
+      "Toàn bộ nhóm vi khuẩn không điển hình (M. pneumoniae, Legionella spp., Chlamydia spp., C. burnetii) đều kháng tự nhiên tuyệt đối với Beta-lactam do không có vách peptidoglycan hoặc chỉ chứa lượng rất nhỏ.",
+      "Kết quả test nhanh kháng nguyên Legionella trong nước tiểu âm tính chỉ giúp loại trừ L. pneumophila serogroup 1, hoàn toàn không loại trừ được M. pneumoniae (5–8% ca nội viện) hay L. longbeachae.",
+      "CAP-START kết luận đơn trị Beta-lactam không kém hơn nhưng mang 3 hạn chế chí mạng: biên độ không kém hơn 3% quá rộng (chấp nhận tăng tương đối 33% tử vong), tỷ lệ tác nhân không điển hình cực thấp (2,1%), và tới 39% bệnh nhân nhánh Beta-lactam vi phạm phác đồ được thêm thuốc phủ không điển hình.",
+      "Multiplex PCR đẩy tỷ lệ phát hiện tác nhân lên 87% (so với 39% của nuôi cấy), nhưng bác sĩ cần thận trọng phân biệt nhiễm trùng cấp tính với tình trạng mang vi khuẩn không triệu chứng (asymptomatic carriage) kéo dài nhiều tuần."
+    ],
+    "sections": [
+      {
+        "id": "sec-1",
+        "number": 1,
+        "title": "Phần 1: Tình Huống & Ca Lâm Sàng Thực Hành",
+        "icon": "fa-solid fa-user-doctor"
+      },
+      {
+        "id": "sec-2",
+        "number": 2,
+        "title": "Phần 2.I: Gánh Nặng CAP & Dịch Tễ Vi Khuẩn Không Điển Hình",
+        "icon": "fa-solid fa-book-medical"
+      },
+      {
+        "id": "sec-3",
+        "number": 3,
+        "title": "Phần 2.II: Thất Bại Tiếp Cận Hội Chứng, PCR & Khung PICO",
+        "icon": "fa-solid fa-diagram-project"
+      },
+      {
+        "id": "sec-4",
+        "number": 4,
+        "title": "Phần 2.III: Phản Biện Bằng Chứng RCTs & Hướng Dẫn Quốc Tế",
+        "icon": "fa-solid fa-chart-column"
+      },
+      {
+        "id": "sec-5",
+        "number": 5,
+        "title": "Phần 2.IV: Nhận Định Phản Biện & Thẩm Định GRADE",
+        "icon": "fa-solid fa-scale-balanced"
+      },
+      {
+        "id": "sec-6",
+        "number": 6,
+        "title": "Phần 3: Giải Quyết Ca Bệnh & Đúc Kết Thực Hành",
+        "icon": "fa-solid fa-gavel"
+      }
+    ],
+    "updatedAt": "2026-12-19"
   },
   {
     "id": "2022-plosntd-dengue-nonvariceal-ugib-risk",

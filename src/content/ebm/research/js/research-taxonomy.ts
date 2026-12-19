@@ -336,7 +336,12 @@ export const PROBLEM_LABELS_VI: Record<string, string> = {
   'antithrombotic-resumption': 'Tái khởi động chống huyết khối / kháng tiểu cầu',
   'dengue-antiviral-therapy': 'Thuốc kháng virus & điều hòa miễn dịch Dengue',
   'occult-bleeding-dengue': 'Xuất huyết ẩn & toan lactic trong Dengue nặng',
-  'blood-transfusion-dengue': 'Truyền máu cứu sống trong Dengue nặng'
+  'blood-transfusion-dengue': 'Truyền máu cứu sống trong Dengue nặng',
+  'atypical-cap-pathogens': 'Vi khuẩn không điển hình trong CAP',
+  'empiric-antibiotic-cap': 'Kháng sinh kinh nghiệm CAP',
+  'macrolide-resistance': 'Đề kháng Macrolide (M. pneumoniae)',
+  'beta-lactam-monotherapy-vs-combination': 'Đơn trị Beta-lactam vs Phối hợp',
+  'antimicrobial-de-escalation': 'Xuống thang kháng sinh (De-escalation)'
 };
 
 export const POPULATION_TAGS_VI: Record<string, string> = {
@@ -366,7 +371,9 @@ export const POPULATION_TAGS_VI: Record<string, string> = {
   'resolving-septic-shock': 'Sốc nhiễm khuẩn giai đoạn ổn định',
   'prehospital-micu': 'Cấp cứu tiền viện (MICU / SAMU)',
   'septic-shock': 'Sốc nhiễm khuẩn (Septic Shock)',
-  'maintenance-hemodialysis': 'BN lọc máu chu kỳ (ESKD/HD)'
+  'maintenance-hemodialysis': 'BN lọc máu chu kỳ (ESKD/HD)',
+  'hospitalized-cap': 'CAP người lớn nhập viện nội khoa',
+  'severe-cap-icu': 'CAP nặng điều trị ICU / HDU'
 };
 
 export const TOPIC_TAGS_VI: Record<string, string> = {
@@ -428,7 +435,11 @@ export const TOPIC_TAGS_VI: Record<string, string> = {
   'khang-virus-dengue': 'Thuốc kháng virus / Tái sử dụng thuốc',
   'corticoid-dengue': 'Corticosteroids trong Dengue',
   'truyen-mau-dengue': 'Truyền máu toàn phần / Khối hồng cầu',
-  'xuat-huyet-an': 'Xuất huyết ẩn & Toan lactic'
+  'xuat-huyet-an': 'Xuất huyết ẩn & Toan lactic',
+  'vi-khuan-khong-dien-hinh': 'Vi khuẩn không điển hình',
+  'khang-sinh-kinh-nghiem': 'Kháng sinh kinh nghiệm',
+  'de-khang-macrolide': 'Đề kháng Macrolide',
+  'xuong-thang-khang-sinh': 'Xuống thang kháng sinh'
 };
 
 export const FUNDING_LABELS: Record<string, { label: string; tone: LabelTone }> = {

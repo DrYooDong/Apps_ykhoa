@@ -133,7 +133,7 @@ export function renderHeaderHtml(projectRoot = './'): string {
             <i class="fa-solid fa-moon"></i>
           </button>
 
-          <button id="header-cheatsheets-btn" class="header-settings-btn open-cheatsheet-btn" title="Tra Cứu Siêu Tốc (Clinical Cheatsheets)" aria-label="Tra cứu siêu tốc">
+          <button id="header-cheatsheets-btn" class="header-settings-btn open-cheatsheet-btn" title="Tra Cứu Nhanh Lâm Sàng &amp; Mini-Calc (Alt+Q)" aria-label="Tra cứu nhanh lâm sàng">
             <i class="fa-solid fa-bolt" style="color: var(--color-primary);"></i>
           </button>
 

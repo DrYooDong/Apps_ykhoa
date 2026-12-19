@@ -1,17 +1,56 @@
 /**
  * Clinical Cheatsheets & Quick Reference Data Bundle (clinical-cheatsheets-data.ts)
  * Path: src/data/clinical-cheatsheets-data.ts
- * 
- * Bộ dữ liệu Tra cứu Nhanh chuẩn Y học Chứng cứ (EBM):
- * 1. Phác đồ nhanh: Phản vệ - BYT, NSTEMI, STEMI
- * 2. Công cụ: BMI, CrCl, eGFR
- * 3. Thang điểm: NEWS2, SOFA, qSOFA, SIRS, PSI, CURB65
+ *
+ * CliniPortal 2.0 — Bedside Command Center (34 thẻ chuẩn EBM):
+ * 1. Phác đồ nhanh (10): Phản vệ BYT, NSTEMI, STEMI, Sepsis Hour-1, Đột quỵ rTPA,
+ *    Tăng HA cấp cứu, DKA, Tăng Kali máu, Hen nguy kịch, ACLS Ngừng tuần hoàn.
+ * 2. Thuốc & Pha BTĐ (7): Noradrenaline, Adrenaline, Dobutamine, Nicardipine,
+ *    Nitroglycerin, Insulin IV, Liều cấp cứu Nhi khoa (PALS).
+ * 3. Xét nghiệm & Báo động (5): Điện giải, ABG & Lactate, Huyết học & Đông máu,
+ *    Sinh hóa Tim-Thận-Gan, Quy đổi đơn vị & Hiệu chỉnh điện giải.
+ * 4. Công cụ (4): BMI/IBW/ABW, CrCl (Cockcroft-Gault), eGFR (CKD-EPI 2021),
+ *    Dịch truyền duy trì (4-2-1) & Bỏng (Parkland).
+ * 5. Thang điểm (8): NEWS2, qSOFA, CURB-65, SIRS, SOFA, PSI, CHA2DS2-VASc, GCS.
  */
+
+export type CheatsheetCategory =
+  | 'Phác đồ nhanh'
+  | 'Lý thuyết nhanh'
+  | 'Thuốc & Pha BTĐ'
+  | 'Xét nghiệm & Báo động'
+  | 'Công cụ'
+  | 'Thang điểm';
+
+export type CheatsheetCalcType =
+  | 'bmi'
+  | 'crcl'
+  | 'egfr'
+  | 'unit'
+  | 'fluid'
+  | 'vasopressor'
+  | 'peds'
+  | 'weight-bolus'
+  | 'rtpa'
+  | 'insulin'
+  | 'qsofa'
+  | 'curb65'
+  | 'sirs'
+  | 'cha2ds2'
+  | 'gcs'
+  | 'news2'
+  | 'crp-pct';
+
+export interface CheatsheetTimerPreset {
+  label: string;
+  seconds: number;
+  eventLabel?: string;
+}
 
 export interface ClinicalCheatsheetItem {
   id: string;
   title: string;
-  category: 'Phác đồ nhanh' | 'Công cụ' | 'Thang điểm';
+  category: CheatsheetCategory;
   badge: string;
   badgeClass: string;
   icon: string;
@@ -22,330 +61,1052 @@ export interface ClinicalCheatsheetItem {
     secondary?: string[];
   };
   tags: string[];
+  synonyms?: string[];
   actionUrl?: string;
   actionText?: string;
+  calcType?: CheatsheetCalcType;
+  calcConfig?: Record<string, any>;
+  timerPresets?: CheatsheetTimerPreset[];
+  diagramSvg?: string;
+  diagramCaption?: string;
 }
 
 export const CLINICAL_CHEATSHEETS_DATA: ClinicalCheatsheetItem[] = [
   // ══════════════════════════════════════════════════════════
-  // NHÓM 1: PHÁC ĐỒ NHANH (3 PHÁC ĐỒ)
+  // NHÓM 0: LÝ THUYẾT NHANH (SƠ ĐỒ & KIẾN THỨC CỐT LÕI 15 GIÂY)
   // ══════════════════════════════════════════════════════════
   {
-    id: "anaphylaxis-protocol-byt",
-    title: "Phác đồ Cấp cứu Phản vệ (Thông tư 51/2017/TT-BYT)",
-    category: "Phác đồ nhanh",
-    badge: "EMERGENCY • BYT",
-    badgeClass: "badge-danger",
-    icon: "fa-triangle-exclamation",
-    summary: "Xử trí khẩn cấp phản vệ từ độ II trở lên. Adrenaline 1mg/1ml (1:1000) tiêm bắp ngay lập tức là thuốc thiết yếu sống còn hàng đầu.",
+    id: 'theory-crp-pct-kinetics',
+    title: 'Động Học & Giá Trị Lâm Sàng CRP, PCT (và IG%)',
+    category: 'Lý thuyết nhanh',
+    badge: 'THEORY • BIOMARKER',
+    badgeClass: 'badge-primary',
+    icon: 'fa-chart-line',
+    summary:
+      'Cửa sổ động học sinh học (IG% −24h → PCT 2–4h → CRP 6–8h), mô hình phối hợp CRP + PCT (AUC 0.91, Sn 92%, Sp 93%) và thuật toán ngừng kháng sinh theo SSC 2021.',
+    diagramCaption: 'Động học tương đối IG% • PCT • CRP theo thời gian từ kích thích viêm (−24h đến >48h)',
+    diagramSvg: `<svg class="cs-diagram-svg" viewBox="0 0 920 356" xmlns="http://www.w3.org/2000/svg" font-family="'Plus Jakarta Sans', -apple-system, sans-serif">
+      <defs>
+        <linearGradient id="csIgGrad" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0%" stop-color="#8b5cf6" stop-opacity="0.22" />
+          <stop offset="100%" stop-color="#8b5cf6" stop-opacity="0.02" />
+        </linearGradient>
+        <linearGradient id="csPctGrad" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0%" stop-color="#0284c7" stop-opacity="0.22" />
+          <stop offset="100%" stop-color="#0284c7" stop-opacity="0.02" />
+        </linearGradient>
+        <linearGradient id="csCrpGrad" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0%" stop-color="#f59e0b" stop-opacity="0.22" />
+          <stop offset="100%" stop-color="#f59e0b" stop-opacity="0.02" />
+        </linearGradient>
+      </defs>
+      <rect x="70" y="28" width="810" height="256" rx="10" fill="var(--color-surface, #ffffff)" stroke="var(--color-border, #cbd5e1)" stroke-width="1.2" />
+      <line x1="70" y1="92" x2="880" y2="92" stroke="var(--color-border, #cbd5e1)" stroke-width="0.9" stroke-dasharray="4 4" opacity="0.55" />
+      <line x1="70" y1="156" x2="880" y2="156" stroke="var(--color-border, #cbd5e1)" stroke-width="0.9" stroke-dasharray="4 4" opacity="0.55" />
+      <line x1="70" y1="220" x2="880" y2="220" stroke="var(--color-border, #cbd5e1)" stroke-width="0.9" stroke-dasharray="4 4" opacity="0.55" />
+      <line x1="210" y1="28" x2="210" y2="284" stroke="#ef4444" stroke-width="1.6" stroke-dasharray="6 4" />
+      <rect x="148" y="36" width="124" height="22" rx="11" fill="rgba(239, 68, 68, 0.14)" stroke="#ef4444" stroke-width="1" />
+      <text x="210" y="51" text-anchor="middle" font-size="11" font-weight="800" fill="#dc2626">0h: Kích thích / sepsis</text>
+      <line x1="330" y1="64" x2="330" y2="284" stroke="#0284c7" stroke-width="1.1" stroke-dasharray="3 4" opacity="0.6" />
+      <line x1="450" y1="64" x2="450" y2="284" stroke="#f59e0b" stroke-width="1.1" stroke-dasharray="3 4" opacity="0.6" />
+      <line x1="710" y1="64" x2="710" y2="284" stroke="#f59e0b" stroke-width="1.1" stroke-dasharray="3 4" opacity="0.6" />
+      <path d="M 95 272 C 125 262, 155 149, 200 126 C 250 102, 300 114, 390 159 C 480 204, 620 244, 860 266 L 860 284 L 95 284 Z" fill="url(#csIgGrad)" />
+      <path d="M 95 272 C 125 262, 155 149, 200 126 C 250 102, 300 114, 390 159 C 480 204, 620 244, 860 266" fill="none" stroke="#8b5cf6" stroke-width="3" stroke-linecap="round" />
+      <path d="M 210 278 C 255 276, 295 252, 330 192 C 365 132, 405 78, 465 76 C 535 74, 610 106, 685 176 C 745 232, 805 258, 860 268 L 860 284 L 210 284 Z" fill="url(#csPctGrad)" />
+      <path d="M 210 278 C 255 276, 295 252, 330 192 C 365 132, 405 78, 465 76 C 535 74, 610 106, 685 176 C 745 232, 805 258, 860 268" fill="none" stroke="#0284c7" stroke-width="3.2" stroke-linecap="round" />
+      <path d="M 210 281 C 320 280, 400 274, 450 242 C 520 196, 595 88, 710 80 C 785 75, 825 129, 865 184 L 865 284 L 210 284 Z" fill="url(#csCrpGrad)" />
+      <path d="M 210 281 C 320 280, 400 274, 450 242 C 520 196, 595 88, 710 80 C 785 75, 825 129, 865 184" fill="none" stroke="#f59e0b" stroke-width="3.2" stroke-linecap="round" />
+      <circle cx="155" cy="176" r="5" fill="#8b5cf6" stroke="#ffffff" stroke-width="2" />
+      <circle cx="330" cy="192" r="5.5" fill="#0284c7" stroke="#ffffff" stroke-width="2" />
+      <circle cx="465" cy="76" r="6" fill="#0284c7" stroke="#ffffff" stroke-width="2" />
+      <circle cx="450" cy="242" r="5.5" fill="#f59e0b" stroke="#ffffff" stroke-width="2" />
+      <circle cx="710" cy="80" r="6" fill="#f59e0b" stroke="#ffffff" stroke-width="2" />
+      <rect x="82" y="96" width="118" height="44" rx="7" fill="var(--color-surface, #ffffff)" stroke="#8b5cf6" stroke-width="1.3" />
+      <text x="141" y="113" text-anchor="middle" font-size="11.5" font-weight="800" fill="#7c3aed">IG% sớm −24h</text>
+      <text x="141" y="130" text-anchor="middle" font-size="10.2" font-weight="600" fill="var(--color-text-muted, #64748b)">AUC 0.818 trước LS</text>
+      <rect x="378" y="32" width="184" height="36" rx="7" fill="var(--color-surface, #ffffff)" stroke="#0284c7" stroke-width="1.4" />
+      <text x="470" y="47" text-anchor="middle" font-size="11.5" font-weight="800" fill="#0284c7">Đỉnh PCT: 6–12 giờ</text>
+      <text x="470" y="61" text-anchor="middle" font-size="10" font-weight="600" fill="var(--color-text-muted, #64748b)">Duy trì 8–24h • T½: 18–24h</text>
+      <rect x="612" y="32" width="214" height="36" rx="7" fill="var(--color-surface, #ffffff)" stroke="#f59e0b" stroke-width="1.4" />
+      <text x="719" y="47" text-anchor="middle" font-size="11.5" font-weight="800" fill="#d97706">Đỉnh CRP: 24–48 giờ</text>
+      <text x="719" y="61" text-anchor="middle" font-size="10" font-weight="600" fill="var(--color-text-muted, #64748b)">Bán thải huyết thanh ~19 giờ</text>
+      <rect x="238" y="176" width="136" height="34" rx="6" fill="var(--color-surface, #ffffff)" stroke="#0284c7" stroke-width="1.1" />
+      <text x="306" y="190" text-anchor="middle" font-size="10.5" font-weight="800" fill="#0284c7">PCT bắt đầu tăng</text>
+      <text x="306" y="204" text-anchor="middle" font-size="9.8" font-weight="600" fill="var(--color-text-muted, #64748b)">2–4h (tăng nhanh 2–6h)</text>
+      <rect x="462" y="226" width="142" height="34" rx="6" fill="var(--color-surface, #ffffff)" stroke="#f59e0b" stroke-width="1.1" />
+      <text x="533" y="240" text-anchor="middle" font-size="10.5" font-weight="800" fill="#d97706">CRP bắt đầu tăng</text>
+      <text x="533" y="254" text-anchor="middle" font-size="9.8" font-weight="600" fill="var(--color-text-muted, #64748b)">6–8h (hoặc 12–24h)</text>
+      <text x="34" y="159" text-anchor="middle" font-size="11.5" font-weight="700" fill="var(--color-text-muted, #64748b)" transform="rotate(-90 34 159)">Mức độ tăng tương đối</text>
+      <line x1="70" y1="284" x2="880" y2="284" stroke="var(--color-text, #0f172a)" stroke-width="1.4" opacity="0.6" />
+      <text x="118" y="308" text-anchor="middle" font-size="11.5" font-weight="700" fill="#7c3aed">−24h</text>
+      <text x="210" y="308" text-anchor="middle" font-size="12" font-weight="800" fill="#dc2626">0h</text>
+      <text x="330" y="308" text-anchor="middle" font-size="11.5" font-weight="700" fill="#0284c7">2–4h</text>
+      <text x="450" y="308" text-anchor="middle" font-size="11.5" font-weight="700" fill="#d97706">6–8h</text>
+      <text x="580" y="308" text-anchor="middle" font-size="11.5" font-weight="700" fill="var(--color-text-muted, #64748b)">12–24h</text>
+      <text x="710" y="308" text-anchor="middle" font-size="11.5" font-weight="700" fill="#d97706">24–48h</text>
+      <text x="840" y="308" text-anchor="middle" font-size="11.5" font-weight="700" fill="var(--color-text-muted, #64748b)">&gt; 48h</text>
+      <text x="475" y="338" text-anchor="middle" font-size="11.5" font-weight="700" fill="var(--color-text, #0f172a)">Thời gian từ khi kích thích viêm / chẩn đoán lâm sàng (giờ)</text>
+    </svg>`,
     details: {
-      firstLine: "Adrenaline 1mg/1ml (1:1000) Tiêm bắp ngay lập tức (Mặt trước ngoài giữa đùi):",
+      firstLine: 'So sánh động học & ngưỡng cắt cốt lõi (EBM 2026 • 16 RCTs):',
       dosing: [
-        "Người lớn: 1/2 – 1 ống (0.5 – 1 ml) IM. Nhắc lại mỗi 3 – 5 phút nếu chưa đáp ứng.",
-        "Trẻ em: 0.01 mg/kg (tối đa 0.3 – 0.5 ml/lần). Quy đổi: < 10kg: 1/5 – 1/4 ống; 10–20kg: 1/3 ống; 20–30kg: 1/2 ống; > 30kg: 1/2 – 1 ống.",
-        "Tư thế người bệnh: Nằm đầu bằng, kê cao chân. Nếu khó thở/suy hô hấp: ngồi dậy; Nếu nôn/nôn ói: nằm nghiêng an toàn. Tuyệt đối không ngồi dậy đột ngột!"
+        'Procalcitonin (PCT — Mô ngoài giáp, bị ức chế bởi IFN-γ trong nhiễm virus): Khởi tăng 2–4h, đỉnh 6–12h, T½ 18–24h. Cut-off > 0.5 ng/mL (phân biệt LRTI vi khuẩn vs virus: Sn 85%, Sp 90%, AUC 0.88).',
+        'C-Reactive Protein (CRP — Tổng hợp tại gan qua IL-6): Khởi tăng 6–8h (hoặc 12–24h), đỉnh 24–48h, T½ ~19h. Độ nhạy cao nhưng đặc hiệu thấp (~62–65%); Cut-off > 48–50 mg/L (~90% liên quan nhiễm khuẩn).',
+        'Phối hợp CRP + PCT (Combined Strategy): Đẩy hiệu suất chẩn đoán LRTI lên Sn 92% • Sp 93% • PPV 97% • NPV 91% • AUC 0.91.',
+        'Marker công thức máu sớm: IG% tăng sớm −24h trước Sepsis-3 (AUC 0.818, cut-off > 0.45–1.0%); NLR ≥ 6 cảnh báo tử vong sớm 72h (NPV 97%).'
       ],
       secondary: [
-        "Thở Oxy mask 6 – 10 L/phút; Thiết lập ngay 2 đường truyền tĩnh mạch kim lớn (16–18G).",
-        "Xả dịch NaCl 0.9% tĩnh mạch nhanh: Người lớn 1 – 2 lít; Trẻ em 10 – 20 ml/kg truyền trong 10 – 20 phút.",
-        "Thuốc phối hợp sau hồi sức: Diphenhydramine 10–25mg IV/IM + Methylprednisolone 1–2mg/kg (hoặc Hydrocortisone 100–200mg) IV."
+        'Quản lý kháng sinh (SSC 2021): KHÔNG dùng đơn độc PCT để trì hoãn khởi trị kháng sinh (mỗi giờ chậm tăng +7–10% tử vong); ỦNG HỘ dùng động học PCT để NGỪNG kháng sinh khi giảm ≥ 80–90% so với nền hoặc < 0.5 ng/mL (giảm 1.79–2.58 ngày KS, không tăng tử vong).',
+        'Phân tầng CRP (Cảnh giác đơn vị 10x: 5.0 mg/dL = 50 mg/L): Bình thường < 3 mg/L; Nhẹ 3–10; Trung bình 10–100 (SLE, NMCT, viêm tụy); Rõ rệt > 100 mg/L (nhiễm khuẩn cấp, chấn thương lớn).',
+        'Cạm bẫy bất tương hợp (WBC bình thường + PCT tăng nhẹ + CRP rất cao): Cờ đỏ của ổ áp xe khu trú kín hoặc ảnh hưởng kháng sinh trước đó → chỉ định chẩn đoán hình ảnh sớm để dẫn lưu (source control).'
       ]
     },
-    tags: ["Phản vệ", "Sốc", "Adrenaline", "BYT", "Thông tư 51", "Cấp cứu", "Dị ứng"],
-    actionUrl: "#/calculators/ql-bu-dich-studio",
-    actionText: "Phác đồ bù dịch"
-  },
-  {
-    id: "nstemi-protocol",
-    title: "NSTEMI & Đau Thắt Ngực Không Ổn Định (ESC/AHA)",
-    category: "Phác đồ nhanh",
-    badge: "ACUTE CARDIAC",
-    badgeClass: "badge-warning",
-    icon: "fa-heart-pulse",
-    summary: "Hội chứng vành cấp không ST chênh lên. Khởi động sớm chống đông, kháng kết tập tiểu cầu kép (DAPT) và phân tầng nguy cơ TIMI / GRACE.",
-    details: {
-      firstLine: "Liều nạp kháng kết tập tiểu cầu kép (DAPT) & Chống đông ngay tại phòng cấp cứu:",
-      dosing: [
-        "Aspirin: 162 – 325 mg nhai nuốt ngay (loại không bao tan trong ruột), duy trì 81 – 100 mg/ngày.",
-        "Kháng P2Y12: Ticagrelor 180 mg nạp (90mg x 2 lần/ngày) HOẶC Clopidogrel 300 – 600 mg nạp (75mg/ngày nếu không có Ticagrelor).",
-        "Chống đông nền: Enoxaparin (LMWH) 1 mg/kg tiêm dưới da mỗi 12h HOẶC Heparin không phân đoạn (UFH) bolus 60 UI/kg (max 4000 UI) rồi truyền 12 UI/kg/h (đích aPTT 50–70s)."
-      ],
-      secondary: [
-        "Giảm đau/Giãn mạch: Nitroglycerin 0.4mg ngậm dưới lưỡi mỗi 5 phút (tối đa 3 lần) nếu HA tâm thu > 90 mmHg và không dùng thuốc ức chế PDE-5 trong 24–48h.",
-        "Chẹn Beta giao cảm (Metoprolol/Bisoprolol) đường uống trong 24h đầu nếu không có suy tim cấp, nhịp chậm < 60, HA tụt hoặc co thắt phế quản.",
-        "Statin cường độ cao: Atorvastatin 80 mg hoặc Rosuvastatin 40 mg uống sớm."
-      ]
-    },
-    tags: ["NSTEMI", "Vành cấp", "DAPT", "Aspirin", "Ticagrelor", "Enoxaparin", "Heparin", "Tim mạch"],
-    actionUrl: "#/calculators/timi-risk",
-    actionText: "Tính điểm TIMI"
-  },
-  {
-    id: "stemi-reperfusion-protocol",
-    title: "STEMI — Tái Tư Vấn Mạch Vành Cấp Cứu (Time is Muscle)",
-    category: "Phác đồ nhanh",
-    badge: "TIME IS MUSCLE",
-    badgeClass: "badge-danger",
-    icon: "fa-bolt",
-    summary: "Nhồi máu cơ tim có ST chênh lên. Cửa sổ tái tưới máu tối khẩn: Can thiệp vành qua da (PCI) thì đầu Door-to-Balloon < 90 phút hoặc Tiêu sợi huyết < 30 phút.",
-    details: {
-      firstLine: "Phác đồ nạp thuốc cấp cứu trước can thiệp (Door-to-ECG < 10 phút):",
-      dosing: [
-        "Aspirin: 162 – 325 mg nhai ngay lập tức.",
-        "Kháng P2Y12 cường lực: Ticagrelor 180 mg nạp HOẶC Prasugrel 60 mg nạp (nếu rõ giải phẫu vành làm PCI) HOẶC Clopidogrel 600 mg nạp.",
-        "Chống đông trước PCI: Heparin UFH 70 – 100 UI/kg IV bolus (duy trì ACT 250–300s)."
-      ],
-      secondary: [
-        "Chiến lược Tiêu sợi huyết (khi dự kiến chuyển PCI > 120 phút): Dùng Tenecteplase (TNK-tPA) liều theo cân nặng (30–50mg) bolus trong 5–10s kèm Enoxaparin 30mg IV bolus + 1mg/kg SC và Clopidogrel 300mg (nếu ≤ 75 tuổi).",
-        "Luôn mắc monitor theo dõi nhịp liên tục và dán sẵn bản cực sốc điện (phòng ngừa rung thất/nhanh thất vô mạch).",
-        "Tránh tuyệt đối dùng Nitrat và Morphin nếu nghi ngờ nhồi máu thất phải (ST chênh lên ở DII, DIII, aVF, V4R) hoặc tụt huyết áp."
-      ]
-    },
-    tags: ["STEMI", "Tái tưới máu", "PCI", "Tiêu sợi huyết", "Door-to-Balloon", "Aspirin", "Ticagrelor", "Cấp cứu"],
-    actionUrl: "#/calculators/timi-risk",
-    actionText: "Thang điểm TIMI STEMI"
+    tags: ['CRP', 'PCT', 'Procalcitonin', 'IG%', 'NLR', 'Marker viêm', 'Sepsis', 'SSC 2021'],
+    synonyms: ['dong hoc crp', 'dong hoc pct', 'marker viem', 'nhiem khuan', 'viem nhiem', 'presepsin', 'mdw', 'ly thuyet'],
+    actionUrl: '#/clinical-handbook/truyen-nhiem/sot-crnn/fuo-04-gia-tri-dong-hoc-marker-viem-nhiem',
+    actionText: 'Đọc bài đầy đủ',
+    calcType: 'crp-pct'
   },
 
   // ══════════════════════════════════════════════════════════
-  // NHÓM 2: CÔNG CỤ LÂM SÀNG (3 CÔNG CỤ)
+  // NHÓM 1: PHÁC ĐỒ NHANH (10 PHÁC ĐỒ CẤP CỨU CỐT LÕI)
   // ══════════════════════════════════════════════════════════
   {
-    id: "tool-bmi-calculator",
-    title: "BMI — Chỉ Số Khối Cơ Thể & Thể Trạng (WPRO / WHO)",
-    category: "Công cụ",
-    badge: "TOOL • DINH DƯỠNG",
-    badgeClass: "badge-primary",
-    icon: "fa-calculator",
-    summary: "Đánh giá tình trạng dinh dưỡng, thiếu năng lượng trường diễn và phân độ béo phì theo chuẩn người Châu Á - Thái Bình Dương (IDI & WPRO).",
+    id: 'anaphylaxis-protocol-byt',
+    title: 'Phác đồ Cấp cứu Phản vệ (Thông tư 51/2017/TT-BYT)',
+    category: 'Phác đồ nhanh',
+    badge: 'EMERGENCY • BYT',
+    badgeClass: 'badge-danger',
+    icon: 'fa-triangle-exclamation',
+    summary:
+      'Xử trí khẩn cấp phản vệ từ độ II trở lên. Adrenaline 1mg/1ml (1:1000) tiêm bắp ngay lập tức là thuốc thiết yếu sống còn hàng đầu.',
     details: {
-      firstLine: "Công thức: BMI = Cân nặng (kg) / [Chiều cao (m)]²",
+      firstLine: 'Adrenaline 1mg/1ml (1:1000) Tiêm bắp ngay lập tức (Mặt trước ngoài giữa đùi):',
       dosing: [
-        "BMI < 18.5 kg/m²: Gầy / Thiếu năng lượng trường diễn (CED).",
-        "BMI 18.5 – 22.9 kg/m²: Bình thường (Thể trạng chuẩn khuyến nghị cho người Việt Nam).",
-        "BMI 23.0 – 24.9 kg/m²: Tiền béo phì (Thừa cân). Nguy cơ rối loạn chuyển hóa & tim mạch bắt đầu tăng.",
-        "BMI 25.0 – 29.9 kg/m²: Béo phì độ I (Khuyến cáo can thiệp điều chỉnh lối sống, tiết chế calo).",
-        "BMI ≥ 30.0 kg/m²: Béo phì độ II (Béo phì nặng, xem xét can thiệp dược lý hoặc phẫu thuật)."
+        'Người lớn: 1/2 – 1 ống (0.5 – 1 ml) IM. Nhắc lại mỗi 3 – 5 phút nếu chưa đáp ứng.',
+        'Trẻ em: 0.01 mg/kg (tối đa 0.3 – 0.5 ml/lần). Quy đổi: < 10kg: 1/5 – 1/4 ống; 10–20kg: 1/3 ống; 20–30kg: 1/2 ống; > 30kg: 1/2 – 1 ống.',
+        'Tư thế: Nằm đầu bằng, kê cao chân. Nếu khó thở: ngồi dậy; Nếu nôn: nằm nghiêng an toàn. Tuyệt đối không ngồi dậy đột ngột!'
       ],
       secondary: [
-        "Cân nặng lý tưởng (IBW): Nam = 50 + 0.91 × [Chiều cao (cm) - 152.4]; Nữ = 45.5 + 0.91 × [Chiều cao (cm) - 152.4].",
-        "Cân nặng hiệu chỉnh khi béo phì (ABW): ABW = IBW + 0.4 × [Cân nặng thực tế - IBW] (dùng trong tính liều Aminoglycoside, Vancomycin)."
+        'Thở Oxy mask 6 – 10 L/phút; Thiết lập ngay 2 đường truyền tĩnh mạch kim lớn (16–18G).',
+        'Xả dịch NaCl 0.9% nhanh: Người lớn 1 – 2 lít; Trẻ em 10 – 20 ml/kg truyền trong 10 – 20 phút.',
+        'Thuốc phối hợp sau hồi sức: Diphenhydramine 10–25mg IV/IM + Methylprednisolone 1–2mg/kg (hoặc Hydrocortisone 100–200mg) IV.'
       ]
     },
-    tags: ["BMI", "Béo phì", "WPRO", "Dinh dưỡng", "IBW", "ABW", "Công cụ"],
-    actionUrl: "#/calculators/bmi-calculator",
-    actionText: "Mở máy tính BMI"
+    tags: ['Phản vệ', 'Sốc', 'Adrenaline', 'BYT', 'Thông tư 51', 'Cấp cứu', 'Dị ứng'],
+    synonyms: ['soc phan ve', 'anaphylaxis', 'tt51', 'epinephrine', 'di ung thuoc'],
+    actionUrl: '#/calculators/ql-bu-dich-studio',
+    actionText: 'Phác đồ bù dịch',
+    calcType: 'weight-bolus',
+    calcConfig: {
+      mode: 'anaphylaxis',
+      title: 'Tính nhanh liều Adrenaline IM & Dịch truyền phản vệ'
+    },
+    timerPresets: [
+      { label: '3 phút (Adrenaline)', seconds: 180, eventLabel: 'Nhắc lại Adrenaline IM (3 phút)' },
+      { label: '5 phút (Adrenaline)', seconds: 300, eventLabel: 'Nhắc lại Adrenaline IM (5 phút)' }
+    ]
   },
   {
-    id: "tool-crcl-cockcroft-gault",
-    title: "CrCl — Độ Thanh Thải Creatinine (Cockcroft - Gault)",
-    category: "Công cụ",
-    badge: "TOOL • DƯỢC LÝ",
-    badgeClass: "badge-info",
-    icon: "fa-flask",
-    summary: "Ước tính độ thanh thải Creatinine chuẩn FDA và Dược thư Quốc gia dùng để hiệu chỉnh liều thuốc kháng sinh, DOAC, hóa trị và bảo vệ thận.",
+    id: 'stemi-reperfusion-protocol',
+    title: 'STEMI — Tái Tưới Máu Mạch Vành Cấp Cứu (Time is Muscle)',
+    category: 'Phác đồ nhanh',
+    badge: 'TIME IS MUSCLE',
+    badgeClass: 'badge-danger',
+    icon: 'fa-bolt',
+    summary:
+      'Nhồi máu cơ tim có ST chênh lên. Cửa sổ tái tưới máu tối khẩn: PCI thì đầu Door-to-Balloon < 90 phút hoặc Tiêu sợi huyết < 30 phút.',
     details: {
-      firstLine: "Phương trình Cockcroft - Gault (Creatinine huyết thanh tính theo mg/dL):",
+      firstLine: 'Phác đồ nạp thuốc cấp cứu trước can thiệp (Door-to-ECG < 10 phút):',
       dosing: [
-        "Nam giới: CrCl (ml/phút) = [(140 - Tuổi) × Cân nặng (kg)] / [72 × Creatinine HT (mg/dL)].",
-        "Nữ giới: CrCl (ml/phút) = CrCl (Nam) × 0.85.",
-        "Quy đổi nồng độ Creatinine: Nếu xét nghiệm trả về µmol/L, chia cho 88.4 để ra mg/dL (hoặc Mẫu số = 0.814 × Creatinine µmol/L)."
+        'Aspirin: 162 – 325 mg nhai ngay lập tức (loại không bao tan trong ruột).',
+        'Kháng P2Y12 cường lực: Ticagrelor 180 mg nạp HOẶC Prasugrel 60 mg nạp (khi rõ giải phẫu PCI) HOẶC Clopidogrel 600 mg nạp.',
+        'Chống đông trước PCI: Heparin UFH 70 – 100 UI/kg IV bolus (duy trì ACT 250–300s).'
       ],
       secondary: [
-        "Lựa chọn cân nặng chuẩn xác: Dùng Cân nặng thực tế nếu nhẹ cân (TBW < IBW); Dùng IBW nếu cân nặng bình thường; Dùng Cân nặng hiệu chỉnh (ABW) nếu béo phì (BMI ≥ 30 hoặc TBW > 120% IBW).",
-        "Phân tầng suy thận chỉnh liều: Bình thường (> 80 ml/p); Giảm nhẹ (50–80 ml/p); Giảm trung bình (30–50 ml/p); Giảm nặng (10–30 ml/p); Suy thận giai đoạn cuối (< 10 ml/p hoặc lọc máu)."
+        'Chiến lược Tiêu sợi huyết (nếu dự kiến chuyển PCI > 120 phút): Tenecteplase (TNK-tPA) liều theo cân nặng (30–50mg) bolus 5–10s kèm Enoxaparin 30mg IV + 1mg/kg SC và Clopidogrel 300mg (nếu ≤ 75 tuổi).',
+        'Mắc monitor theo dõi nhịp liên tục và dán sẵn bản cực sốc điện phòng rung thất/nhanh thất vô mạch.',
+        'Tránh tuyệt đối Nitrat và Morphin nếu nghi ngờ nhồi máu thất phải (ST chênh lên DII, DIII, aVF, V4R) hoặc tụt huyết áp.'
       ]
     },
-    tags: ["CrCl", "Cockcroft Gault", "Độ thanh thải", "Chỉnh liều thuốc", "Kháng sinh", "Thận", "Dược lâm sàng"],
-    actionUrl: "#/calculators/egfr-calculator",
-    actionText: "Mở máy tính CrCl / eGFR"
+    tags: ['STEMI', 'Tái tưới máu', 'PCI', 'Tiêu sợi huyết', 'Door-to-Balloon', 'Aspirin', 'Ticagrelor'],
+    synonyms: ['nmct', 'nhoi mau co tim', 'st chenh len', 'acs', 'vanh cap'],
+    actionUrl: '#/calculators/timi-risk',
+    actionText: 'Thang điểm TIMI'
   },
   {
-    id: "tool-egfr-ckd-epi",
-    title: "eGFR — Mức Lọc Cầu Thận & Phân Độ CKD (CKD-EPI 2021)",
-    category: "Công cụ",
-    badge: "TOOL • THẬN HỌC",
-    badgeClass: "badge-success",
-    icon: "fa-vial-virus",
-    summary: "Đánh giá mức lọc cầu thận ước tính theo phương trình CKD-EPI 2021 (không phụ thuộc chủng tộc) và phân tầng giai đoạn Bệnh thận mạn theo KDIGO.",
+    id: 'nstemi-protocol',
+    title: 'NSTEMI & Đau Thắt Ngực Không Ổn Định (ESC/AHA)',
+    category: 'Phác đồ nhanh',
+    badge: 'ACUTE CARDIAC',
+    badgeClass: 'badge-warning',
+    icon: 'fa-heart-pulse',
+    summary:
+      'Hội chứng vành cấp không ST chênh lên. Khởi động sớm chống đông, kháng kết tập tiểu cầu kép (DAPT) và phân tầng nguy cơ TIMI / GRACE.',
     details: {
-      firstLine: "Phân tầng giai đoạn Bệnh thận mạn KDIGO theo eGFR (ml/phút/1.73 m²):",
+      firstLine: 'Liều nạp kháng kết tập tiểu cầu kép (DAPT) & Chống đông ngay tại phòng cấp cứu:',
       dosing: [
-        "G1 (eGFR ≥ 90): Bình thường hoặc tăng (kèm bằng chứng tổn thương thận kéo dài > 3 tháng).",
-        "G2 (eGFR 60 – 89): Giảm nhẹ mức lọc cầu thận.",
-        "G3a (eGFR 45 – 59): Giảm nhẹ đến trung bình.",
-        "G3b (eGFR 30 – 44): Giảm trung bình đến nặng (Thận trọng Metformin, thuốc cản quang i-ốt, NSAIDs).",
-        "G4 (eGFR 15 – 29): Giảm nặng (Lập kế hoạch tạo FAV, tư vấn chuẩn bị điều trị thay thế thận).",
-        "G5 (eGFR < 15): Suy thận giai đoạn cuối (Chỉ định chạy thận nhân tạo, lọc màng bụng hoặc ghép thận)."
+        'Aspirin: 162 – 325 mg nhai nuốt ngay, duy trì 81 – 100 mg/ngày.',
+        'Kháng P2Y12: Ticagrelor 180 mg nạp (90mg x 2/ngày) HOẶC Clopidogrel 300 – 600 mg nạp (75mg/ngày).',
+        'Chống đông nền: Enoxaparin 1 mg/kg SC mỗi 12h HOẶC Heparin UFH bolus 60 UI/kg (max 4000 UI) rồi truyền 12 UI/kg/h (đích aPTT 50–70s).'
       ],
       secondary: [
-        "Công thức CKD-EPI 2021: eGFR = 142 × min(SCr/κ, 1)^α × max(SCr/κ, 1)^-1.200 × 0.9938^Tuổi [× 1.012 nếu là Nữ]. (Nữ: κ = 0.7, α = -0.241; Nam: κ = 0.9, α = -0.302).",
-        "Lưu ý lâm sàng: eGFR theo CKD-EPI dùng để chẩn đoán và theo dõi bệnh thận mạn, trong khi CrCl theo Cockcroft-Gault vẫn là chuẩn được hầu hết nhà sản xuất khuyến nghị để chỉnh liều thuốc."
+        'Giảm đau/Giãn mạch: Nitroglycerin 0.4mg ngậm dưới lưỡi mỗi 5 phút (tối đa 3 lần) nếu HATT > 90 mmHg và không dùng ức chế PDE-5 trong 24–48h.',
+        'Chẹn Beta đường uống trong 24h đầu nếu không suy tim cấp, nhịp chậm < 60, tụt HA hoặc co thắt phế quản.',
+        'Statin cường độ cao: Atorvastatin 80 mg hoặc Rosuvastatin 40 mg uống sớm.'
       ]
     },
-    tags: ["eGFR", "CKD-EPI", "KDIGO", "Bệnh thận mạn", "Suy thận", "Creatinine", "Công cụ"],
-    actionUrl: "#/calculators/egfr-calculator",
-    actionText: "Mở máy tính eGFR"
+    tags: ['NSTEMI', 'Vành cấp', 'DAPT', 'Aspirin', 'Ticagrelor', 'Enoxaparin', 'Tim mạch'],
+    synonyms: ['dau that nguc', 'khong st chenh', 'acs', 'nmct', 'hc vanh cap'],
+    actionUrl: '#/calculators/timi-risk',
+    actionText: 'Tính điểm TIMI'
+  },
+  {
+    id: 'sepsis-hour1-bundle',
+    title: 'Sốc Nhiễm Khuẩn — Gói 1 Giờ (Surviving Sepsis 2021)',
+    category: 'Phác đồ nhanh',
+    badge: 'HOUR-1 BUNDLE',
+    badgeClass: 'badge-danger',
+    icon: 'fa-bacteria',
+    summary:
+      '5 hành động bắt buộc trong giờ đầu tiên khi nghi ngờ Sepsis / Sốc nhiễm khuẩn để giảm tối đa tỷ lệ tử vong.',
+    details: {
+      firstLine: 'Hoàn tất 5 trụ cột Hour-1 Bundle ngay khi nhận diện (Time Zero):',
+      dosing: [
+        '1. Định lượng Lactate máu: Làm lại sau 2–4 giờ nếu Lactate ban đầu > 2 mmol/L.',
+        '2. Cấy máu (ít nhất 2 chai ái khí + kỵ khí) TRƯỚC khi dùng kháng sinh (không trì hoãn KS > 45 phút).',
+        '3. Kháng sinh phổ rộng đường tĩnh mạch ngay trong vòng 1 giờ (nếu có sốc) hoặc 3 giờ (nếu nghi ngờ không sốc).',
+        '4. Bù dịch tinh thể cân bằng (Ringer Lactate / NaCl 0.9%) nhanh 30 mL/kg nếu tụt HA hoặc Lactate ≥ 4 mmol/L.',
+        '5. Vận mạch (Noradrenaline đầu tay) nếu HA trung bình MAP < 65 mmHg trong hoặc sau khi bù dịch.'
+      ],
+      secondary: [
+        'Đích hồi sức: MAP ≥ 65 mmHg, nước tiểu ≥ 0.5 mL/kg/giờ, thời gian đổ đầy mao mạch (CRT) < 3 giây, Lactate giảm dần.',
+        'Sốc trơ với Noradrenaline (≥ 0.25–0.5 mcg/kg/p): Phối hợp thêm Vasopressin (0.03 UI/phút) và Hydrocortisone 200 mg/ngày.'
+      ]
+    },
+    tags: ['Sepsis', 'Sốc nhiễm khuẩn', 'Hour-1 Bundle', 'Lactate', 'Noradrenaline', 'Kháng sinh'],
+    synonyms: ['nhiem khuan huyet', 'nhiem trung huyet', 'ssc 2021', 'map 65'],
+    calcType: 'weight-bolus',
+    calcConfig: {
+      mode: 'sepsis',
+      mlPerKg: 30,
+      title: 'Tính nhanh lượng dịch hồi sức 30 mL/kg (SSC 2021)'
+    }
+  },
+  {
+    id: 'acute-ischemic-stroke',
+    title: 'Đột Quỵ Thiếu Máu Não Cấp (rTPA & Ngưỡng HA — AHA/ASA)',
+    category: 'Phác đồ nhanh',
+    badge: 'STROKE • BRAIN',
+    badgeClass: 'badge-danger',
+    icon: 'fa-brain',
+    summary:
+      'Cửa sổ vàng Tiêu sợi huyết (rTPA ≤ 4.5 giờ) và Lấy huyết khối cơ học (≤ 6–24 giờ). Kiểm soát chặt ngưỡng huyết áp và đường huyết.',
+    details: {
+      firstLine: 'Quy trình tối khẩn (Door-to-CT < 20 phút, Door-to-Needle < 60 phút):',
+      dosing: [
+        'Loại trừ xuất huyết não trên CT không cản quang & kiểm tra đường huyết mao mạch ngay (loại trừ hạ đường huyết giả đột quỵ).',
+        'Alteplase (rTPA) 0.9 mg/kg (tối đa 90 mg): Tiêm IV bolus 10% tổng liều trong 1 phút, truyền IV 90% còn lại trong 60 phút.',
+        'Ngưỡng HA BẮT BUỘC nếu dùng rTPA: Hạ HA xuống < 185/110 mmHg trước tiêu sợi huyết và duy trì < 180/105 mmHg trong 24 giờ sau.'
+      ],
+      secondary: [
+        'Nếu KHÔNG tiêu sợi huyết: Chỉ hạ HA khi ≥ 220/120 mmHg (giảm không quá 15% trong 24h đầu) để bảo vệ vùng tranh tối tranh sáng.',
+        'Thuốc hạ HA ưu tiên: Nicardipine IV (5 mg/h chỉnh mỗi 5–15p, max 15 mg/h) hoặc Labetalol IV 10–20 mg.',
+        'Không dùng Aspirin/Chống đông trong vòng 24 giờ sau tiêu sợi huyết cho đến khi chụp CT kiểm tra lại không có chuyển dạng xuất huyết.'
+      ]
+    },
+    tags: ['Đột quỵ', 'Stroke', 'rTPA', 'Alteplase', 'Tiêu sợi huyết', 'Thần kinh', 'NIHSS'],
+    synonyms: ['tai bien', 'nhoi mau nao', 'dot quy', 'tbmmn', 'thrombolysis'],
+    calcType: 'rtpa'
+  },
+  {
+    id: 'hyperkalemia-emergency',
+    title: 'Cấp Cứu Tăng Kali Máu Nguy Kịch (K⁺ ≥ 6.0 / Biến đổi ECG)',
+    category: 'Phác đồ nhanh',
+    badge: 'ELECTROLYTE • STAT',
+    badgeClass: 'badge-danger',
+    icon: 'fa-wave-square',
+    summary:
+      'Phác đồ 3 bước C-I-K bảo vệ màng tế bào cơ tim ngay lập tức, đẩy K⁺ vào nội bào và thải K⁺ ra khỏi cơ thể.',
+    details: {
+      firstLine: 'Thứ tự hành động khẩn cấp khi K⁺ ≥ 6.5 mmol/L hoặc có sóng T cao nhọn / QRS giãn rộng:',
+      dosing: [
+        'Bước 1 — Ổn định màng tế bào tim (tác dụng 1–3 phút): Calci Gluconate 10% 10 mL (1g) tiêm IV chậm 2–5 phút (nhắc lại sau 5–10p nếu ECG chưa cải thiện).',
+        'Bước 2 — Đẩy K⁺ vào nội bào (tác dụng 15–30 phút): Insulin thường 10 UI IV + Glucose 50% 50 mL (25g) IV (hoặc Glucose 20% 125 mL); kết hợp Salbutamol khí dung 10–20 mg.',
+        'Bước 3 — Thải K⁺ khỏi cơ thể: Furosemide 40–80 mg IV (nếu còn nước tiểu), Natri Polystyrene Sulfonate / Patiromer, hoặc Lọc máu cấp cứu (chỉ định tuyệt đối nếu suy thận vô niệu / K⁺ trơ).'
+      ],
+      secondary: [
+        'Luôn kiểm tra đường huyết mao mạch mỗi giờ trong 4–6 giờ sau tiêm Insulin để tránh hạ đường huyết muộn (đặc biệt ở bệnh nhân suy thận).',
+        'Natri Bicarbonate 8.4% (50 mEq IV) chỉ có hiệu quả hỗ trợ khi bệnh nhân có toan chuyển hóa đi kèm.'
+      ]
+    },
+    tags: ['Tăng Kali', 'Hyperkalemia', 'Calci Gluconate', 'Insulin', 'ECG', 'Cấp cứu', 'Điện giải'],
+    synonyms: ['tang kali', 'kali mau cao', 'k+', 't cao nhon', 'qrs gian rong']
+  },
+  {
+    id: 'hypertensive-emergency',
+    title: 'Tăng Huyết Áp Cấp Cứu (Hypertensive Emergency — ESC/AHA)',
+    category: 'Phác đồ nhanh',
+    badge: 'CARDIO • IV',
+    badgeClass: 'badge-warning',
+    icon: 'fa-gauge-high',
+    summary:
+      'HA ≥ 180/120 mmHg KÈM tổn thương cơ quan đích cấp (não, tim, phổi, thận, bóc tách ĐMC). Hạ HA có kiểm soát bằng thuốc đường tĩnh mạch.',
+    details: {
+      firstLine: 'Nguyên tắc hạ HA an toàn (Tránh tụt HA đột ngột gây thiếu máu não/thận):',
+      dosing: [
+        'Đa số trường hợp chung: Giảm KHÔNG QUÁ 25% MAP trong giờ đầu → đưa về ~160/100 mmHg trong 2–6 giờ tiếp theo.',
+        'Bóc tách động mạch chủ cấp: Hạ HATT nhanh xuống < 120 mmHg và nhịp tim < 60 lần/phút trong 20 phút (Chẹn beta IV trước, sau đó Nicardipine).',
+        'Phù phổi cấp do THA / Hội chứng vành cấp: Hạ HATT ngay xuống < 140 mmHg (Nitroglycerin IV + Furosemide IV).'
+      ],
+      secondary: [
+        'Tiền sản giật nặng / Sản giật: Hạ HATT < 160 mmHg và HATTr < 105 mmHg (Labetalol IV hoặc Nicardipine IV + Magnesium Sulfate ngừa co giật).',
+        'Tuyệt đối KHÔNG dùng Nifedipine nhỏ giọt dưới lưỡi vì gây tụt HA không kiểm soát dẫn đến nhồi máu não/cơ tim.'
+      ]
+    },
+    tags: ['Tăng huyết áp', 'Cấp cứu', 'Nicardipine', 'Labetalol', 'Bóc tách ĐMC', 'Phù phổi cấp'],
+    synonyms: ['tha cap cuu', 'huyet ap cao', 'con tang huyet ap', 'htn emergency']
+  },
+  {
+    id: 'dka-hhs-protocol',
+    title: 'Nhiễm Toan Ceton Đái Tháo Đường (DKA — ADA 2024)',
+    category: 'Phác đồ nhanh',
+    badge: 'ENDOCRINE • ICU',
+    badgeClass: 'badge-warning',
+    icon: 'fa-droplet',
+    summary:
+      'Tam chứng: Tăng đường huyết (> 11.1 mmol/L), Nhiễm toan chuyển hóa (pH < 7.3, HCO₃⁻ < 18), Ceton máu/niệu dương tính. Hồi sức dịch và Kali trước Insulin.',
+    details: {
+      firstLine: 'Trình tự 3 trụ cột sống còn (Dịch → Kali → Insulin):',
+      dosing: [
+        '1. Bù dịch đầu tiên: NaCl 0.9% 15–20 mL/kg/giờ (1–1.5 L) trong giờ đầu. Sau đó chuyển NaCl 0.45% hoặc 0.9% (250–500 mL/h) tùy Na⁺ hiệu chỉnh.',
+        '2. Kiểm tra Kali TRƯỚC khi truyền Insulin: Nếu K⁺ < 3.3 mmol/L → TRÌ HOÃN Insulin, bù KCl 20–40 mEq/h trước! Nếu K⁺ 3.3–5.2 → bù 20–30 mEq KCl trong mỗi lít dịch.',
+        '3. Insulin thường IV (chỉ khởi động khi K⁺ ≥ 3.3): Truyền liên tục 0.1 UI/kg/giờ (hoặc bolus 0.1 UI/kg rồi 0.1 UI/kg/h). Khi Glucose ≤ 11.1 mmol/L: thêm Glucose 5% và giảm Insulin còn 0.02–0.05 UI/kg/h.'
+      ],
+      secondary: [
+        'Tiêu chuẩn thoát DKA: Đường huyết < 11.1 mmol/L VÀ ít nhất 2 tiêu chí: HCO₃⁻ ≥ 15 mEq/L, pH tĩnh mạch > 7.3, Anion Gap ≤ 12 mEq/L.',
+        'Chuyển Insulin tiêm dưới da (SC) phải gối đầu 1–2 giờ TRƯỚC khi ngừng bơm tiêm điện Insulin IV để tránh tái phát toan ceton.'
+      ]
+    },
+    tags: ['DKA', 'Toan ceton', 'Đái tháo đường', 'Insulin', 'Kali', 'Nội tiết', 'Cấp cứu'],
+    synonyms: ['nhiem toan ceton', 'hon me dtđ', 'dai thao duong', 'hhs', 'ceton'],
+    calcType: 'insulin'
+  },
+  {
+    id: 'acute-severe-asthma',
+    title: 'Cơn Hen Phế Quản Nặng & Nguy Kịch (GINA 2024)',
+    category: 'Phác đồ nhanh',
+    badge: 'RESPIRATORY • ER',
+    badgeClass: 'badge-warning',
+    icon: 'fa-lungs',
+    summary:
+      'Xử trí cắt cơn co thắt phế quản cấp: Oxy đích 93–95%, SABA + SAMA khí dung liên tục, Corticoid toàn thân sớm và Magnesium Sulfate IV.',
+    details: {
+      firstLine: 'Hồi sức hô hấp giờ đầu tiên tại phòng cấp cứu:',
+      dosing: [
+        'Oxy liệu pháp: Giữ SpO2 đích 93–95% (Trẻ em 94–98%).',
+        'Khí dung giãn phế quản: Salbutamol 5 mg + Ipratropium bromide 0.5 mg khí dung mỗi 20 phút × 3 lần trong giờ đầu.',
+        'Corticoid toàn thân trong vòng 1 giờ: Prednisolone 40–50 mg uống HOẶC Methylprednisolone 40–80 mg IV / Hydrocortisone 100–200 mg IV.'
+      ],
+      secondary: [
+        'Cơn nặng không đáp ứng sau 1 giờ: Magnesium Sulfate 2g pha 50–100 mL NaCl 0.9% truyền IV trong 20 phút.',
+        'Dấu hiệu nguy kịch cần chuẩn bị đặt nội khí quản: Phổi câm (silent chest), lơ mơ/kiệt sức, PaCO₂ bình thường hoặc tăng (≥ 45 mmHg), toan hô hấp.'
+      ]
+    },
+    tags: ['Hen phế quản', 'Asthma', 'Salbutamol', 'Ipratropium', 'Magnesium', 'Hô hấp', 'Cấp cứu'],
+    synonyms: ['con hen cap', 'co that phe quan', 'kho tho', 'gina', 'saba']
+  },
+  {
+    id: 'acls-cardiac-arrest',
+    title: 'Ngừng Tuần Hoàn (ACLS — CPR Chất Lượng Cao & Sốc Điện)',
+    category: 'Phác đồ nhanh',
+    badge: 'CODE BLUE • ACLS',
+    badgeClass: 'badge-danger',
+    icon: 'fa-heart-circle-bolt',
+    summary:
+      'Ép tim ngoài lồng ngực ngay lập tức (100–120 lần/phút, sâu 5–6 cm), phân tách nhịp có thể sốc điện (VF/pVT) và không sốc điện (Asystole/PEA).',
+    details: {
+      firstLine: 'Chu kỳ hồi sinh tim phổi chuẩn mỗi 2 phút (Đổi người ép tim mỗi 2 phút):',
+      dosing: [
+        'CPR chất lượng cao: Tần số 100–120 lần/p, độ sâu 5–6 cm, để ngực nở hoàn toàn, tỷ lệ 30:2 (hoặc ép liên tục + bóp bóng 10 lần/p nếu đã đặt NKQ).',
+        'Nhịp SỐC ĐIỆN ĐƯỢC (Rung thất VF / Nhanh thất vô mạch pVT): Sốc điện ngay 200J (hai pha) → ép tim 2 phút → Adrenaline 1 mg IV mỗi 3–5 phút → Amiodarone 300 mg IV (sau sốc lần 3, liều 2: 150 mg).',
+        'Nhịp KHÔNG SỐC ĐIỆN (Vô tâm thu / PEA): Tiêm Adrenaline 1 mg IV càng sớm càng tốt (nhắc lại mỗi 3–5 phút) + truy tìm nguyên nhân 5H-5T.'
+      ],
+      secondary: [
+        '5H: Hypovolemia (giảm thể tích), Hypoxia (thiếu oxy), Hydrogen ion (toan hóa), Hypo/Hyperkalemia (rối loạn K⁺), Hypothermia (hạ thân nhiệt).',
+        '5T: Tension pneumothorax (tràn khí MP áp lực), Tamponade (ép tim cấp), Toxins (ngộ độc), Thrombosis phổi (PE), Thrombosis vành (NMCT).'
+      ]
+    },
+    tags: ['ACLS', 'CPR', 'Ngừng tim', 'Sốc điện', 'Adrenaline', 'Amiodarone', '5H 5T'],
+    synonyms: ['ngung tuan hoan', 'ep tim', 'code blue', 'rung that', 'vo tam thu', 'pea'],
+    timerPresets: [
+      { label: '2 phút (Chu kỳ CPR)', seconds: 120, eventLabel: 'Hết chu kỳ 2 phút — Kiểm tra nhịp & Đổi người ép tim' },
+      { label: '3 phút (Adrenaline)', seconds: 180, eventLabel: 'Tiêm Adrenaline 1mg IV nhắc lại' }
+    ]
   },
 
   // ══════════════════════════════════════════════════════════
-  // NHÓM 3: THANG ĐIỂM LÂM SÀNG (6 THANG ĐIỂM)
+  // NHÓM 2: THUỐC & PHA BƠM TIÊM ĐIỆN (7 THẺ THỰC CHIẾN)
   // ══════════════════════════════════════════════════════════
   {
-    id: "score-news2",
-    title: "NEWS2 — Cảnh Báo Sớm Nguy Kịch (Royal College of Physicians)",
-    category: "Thang điểm",
-    badge: "SCORE • NGUY CƠ",
-    badgeClass: "badge-purple",
-    icon: "fa-bed-pulse",
-    summary: "Thang điểm cảnh báo sớm chuẩn Hoàng gia Anh (RCP). Đánh giá nhanh nguy cơ tử vong, suy hô hấp và nhu cầu chuyển khoa Hồi sức tích cực (ICU).",
+    id: 'vasopressor-noradrenaline',
+    title: 'Noradrenaline (Norepinephrine) — Pha Bơm Tiêm Điện',
+    category: 'Thuốc & Pha BTĐ',
+    badge: 'VASOPRESSOR • ICU',
+    badgeClass: 'badge-danger',
+    icon: 'fa-syringe',
+    summary:
+      'Vận mạch đầu tay trong sốc nhiễm khuẩn và sốc phân bố (tác dụng α1 mạnh, β1 nhẹ). Ưu tiên truyền đường tĩnh mạch trung tâm (CVC).',
     details: {
-      firstLine: "Lượng giá 6 thông số sinh hiệu (Hô hấp, SpO2, Oxy hỗ trợ, Huyết áp tâm thu, Mạch, Tri giác ACVPU, Thân nhiệt):",
+      firstLine: 'Cách pha chuẩn ống 4mg/4mL trong bơm tiêm điện 50 mL (Glucose 5% hoặc NaCl 0.9%):',
       dosing: [
-        "Tổng điểm 0 – 4: NGUY CƠ THẤP -> Điều dưỡng tiếp tục theo dõi thường quy tối thiểu 4 – 6 giờ/lần.",
-        "Điểm đơn lẻ = 3 (ở bất kỳ chỉ số sinh hiệu nào): NGUY CƠ TRUNG BÌNH ĐƠN LẺ -> Bác sĩ trực phải thăm khám tại giường ngay trong vòng 30 phút.",
-        "Tổng điểm 5 – 6: NGUY CƠ TRUNG BÌNH -> Tăng tần suất theo dõi mỗi 1 giờ, hội chẩn bác sĩ hồi sức tích cực/cấp cứu.",
-        "Tổng điểm ≥ 7: NGUY CƠ CAO (NGUY KỊCH) -> Kích hoạt ngay Đội phản ứng nhanh (RRT/MET), chuyển khoa ICU cấp cứu."
+        'Pha đơn (1 ống 4 mg / 50 mL): Nồng độ = 80 mcg/mL (0.08 mg/mL).',
+        'Pha đôi (2 ống 8 mg / 50 mL): Nồng độ = 160 mcg/mL (dùng khi cần liều cao, hạn chế quá tải dịch).',
+        'Khoảng liều lâm sàng: 0.05 – 1.0 mcg/kg/phút (có thể lên 2–3 mcg/kg/p trong sốc nặng). Chỉnh liều mỗi 2–5 phút đạt MAP ≥ 65 mmHg.'
       ],
       secondary: [
-        "Thang SpO2 2 dành cho bệnh nhân suy hô hấp tăng CO2 máu (COPD đích 88–92%): 88–92% = 0đ; 93–94% có oxy = 1đ; 95–96% có oxy = 2đ; ≥ 97% có oxy = 3đ.",
-        "Thang đánh giá tri giác ACVPU: Alert (Tỉnh táo) = 0 điểm; New Confusion (Lẫn lộn mới xuất hiện) / Voice (Đáp ứng lời nói) / Pain (Đáp ứng đau) / Unresponsive (Không đáp ứng) = 3 điểm."
+        'Tránh thoát mạch ngoại biên gây hoại tử mô; nếu truyền tạm đường ngoại biên cần kim lớn ≥ 18G ở tĩnh mạch to gần gốc chi và kiểm tra mỗi giờ.',
+        'Luôn đảm bảo đã bù đủ thể tích tuần hoàn trước hoặc song song khi tăng liều vận mạch.'
       ]
     },
-    tags: ["NEWS2", "Cảnh báo sớm", "ICU", "Suy hô hấp", "Sinh hiệu", "Triage", "Thang điểm"],
-    actionUrl: "#/calculators/news2-score",
-    actionText: "Tính điểm NEWS2"
+    tags: ['Noradrenaline', 'Norepinephrine', 'Bơm tiêm điện', 'Vận mạch', 'Sốc', 'ICU'],
+    synonyms: ['norad', 'pha btd', 'bom tiem dien', 'van mach', 'levophed'],
+    calcType: 'vasopressor',
+    calcConfig: {
+      drugName: 'Noradrenaline',
+      unit: 'mcg/kg/phút',
+      defaultMg: 4,
+      defaultVol: 50,
+      defaultDose: 0.1,
+      presets: [
+        { label: '1 ống (4mg/50mL)', mg: 4, vol: 50 },
+        { label: '2 ống (8mg/50mL)', mg: 8, vol: 50 },
+        { label: '4 ống (16mg/50mL)', mg: 16, vol: 50 }
+      ]
+    }
   },
   {
-    id: "score-sofa",
-    title: "SOFA — Đánh Giá Suy Đa Cơ Quan & Sepsis-3",
-    category: "Thang điểm",
-    badge: "SCORE • SUY ĐA TẠNG",
-    badgeClass: "badge-danger",
-    icon: "fa-shield-halved",
-    summary: "Thang điểm xác định suy đa cơ quan trong Nhiễm khuẩn huyết và Hồi sức cấp cứu theo Định nghĩa Đồng thuận Quốc tế Sepsis-3 (JAMA 2016).",
+    id: 'vasopressor-adrenaline',
+    title: 'Adrenaline (Epinephrine) — Pha BTĐ Truyền Liên Tục',
+    category: 'Thuốc & Pha BTĐ',
+    badge: 'VASOPRESSOR • STAT',
+    badgeClass: 'badge-danger',
+    icon: 'fa-syringe',
+    summary:
+      'Vận mạch & trợ tim mạnh (α1, β1, β2). Dùng trong sốc phản vệ kháng trị tiêm bắp, sốc tim, nhịp chậm có triệu chứng kháng Atropine.',
     details: {
-      firstLine: "Đánh giá 6 hệ cơ quan trọng yếu (0 – 4 điểm mỗi hệ, tổng thang điểm từ 0 – 24 điểm):",
+      firstLine: 'Cách pha chuẩn ống 1mg/1mL trong bơm tiêm điện 50 mL:',
       dosing: [
-        "1. Hô hấp (PaO2/FiO2): >400 (0đ) | ≤400 (1đ) | ≤300 (2đ) | ≤200 có thở máy (3đ) | ≤100 có thở máy (4đ).",
-        "2. Đông máu (Tiểu cầu): >150 (0đ) | ≤150 (1đ) | ≤100 (2đ) | ≤50 (3đ) | ≤20 x10^9/L (4đ).",
-        "3. Gan (Bilirubin): <20 (0đ) | 20–32 (1đ) | 33–101 (2đ) | 102–204 (3đ) | >204 µmol/L (4đ).",
-        "4. Tim mạch: MAP ≥ 70 (0đ) | MAP < 70 (1đ) | Dopamine ≤5 hoặc Dobutamine (2đ) | Noradrenaline ≤0.1 (3đ) | Noradrenaline >0.1 µg/kg/p (4đ).",
-        "5. Thần kinh (Glasgow): 15 (0đ) | 13–14 (1đ) | 10–12 (2đ) | 6–9 (3đ) | <6 (4đ).",
-        "6. Thận (Creatinine/Nước tiểu): <110 (0đ) | 110–170 (1đ) | 171–299 (2đ) | 300–440 hoặc <500ml/ngày (3đ) | >440 µmol/L hoặc <200ml/ngày (4đ)."
+        'Pha chuẩn người lớn: 5 ống (5 mg) + NaCl 0.9% đủ 50 mL → Nồng độ = 100 mcg/mL.',
+        'Pha loãng (phản vệ / nhịp chậm): 1 ống (1 mg) + NaCl 0.9% đủ 50 mL → Nồng độ = 20 mcg/mL.',
+        'Liều khởi đầu: 0.05 – 0.5 mcg/kg/phút (hoặc 2 – 10 mcg/phút trong nhịp chậm có triệu chứng).'
       ],
       secondary: [
-        "Chẩn đoán Sepsis theo Sepsis-3: Nghi ngờ/xác định nhiễm khuẩn + Điểm SOFA tăng cấp tính ≥ 2 điểm so với điểm nền (tương ứng tỷ lệ tử vong nội viện > 10%).",
-        "Sốc nhiễm khuẩn (Septic Shock): Sepsis + Cần thuốc vận mạch để duy trì MAP ≥ 65 mmHg VÀ Lactate máu > 2 mmol/L dù đã hồi sức đủ dịch (tử vong nội viện > 40%)."
+        'Tác dụng phụ thường gặp: Nhịp nhanh xoang/loạn nhịp thất, tăng Lactate máu (do kích thích β2, không hẳn do thiếu tưới máu), tăng đường huyết.',
+        'Trong sốc phản vệ không đáp ứng sau 2–3 mũi IM: Truyền IV liên tục khởi đầu 0.1 mcg/kg/phút và chỉnh theo huyết áp.'
       ]
     },
-    tags: ["SOFA", "Sepsis-3", "Suy đa tạng", "ICU", "Hồi sức", "Lactate", "Thang điểm"],
-    actionUrl: "#/calculators/sofa-score",
-    actionText: "Mở bảng tính SOFA"
+    tags: ['Adrenaline', 'Epinephrine', 'Bơm tiêm điện', 'Vận mạch', 'Phản vệ', 'Nhịp chậm'],
+    synonyms: ['adre', 'pha btd', 'bom tiem dien', 'van mach'],
+    calcType: 'vasopressor',
+    calcConfig: {
+      drugName: 'Adrenaline',
+      unit: 'mcg/kg/phút',
+      defaultMg: 5,
+      defaultVol: 50,
+      defaultDose: 0.1,
+      presets: [
+        { label: '1 ống (1mg/50mL)', mg: 1, vol: 50 },
+        { label: '5 ống (5mg/50mL)', mg: 5, vol: 50 },
+        { label: '10 ống (10mg/50mL)', mg: 10, vol: 50 }
+      ]
+    }
   },
   {
-    id: "score-qsofa",
-    title: "qSOFA — Sàng Lọc Nhanh Sepsis Ngoài ICU (Quick SOFA)",
-    category: "Thang điểm",
-    badge: "SCORE • SÀNG LỌC",
-    badgeClass: "badge-rose",
-    icon: "fa-bolt-lightning",
-    summary: "Thang điểm sàng lọc nhanh nhiễm khuẩn huyết tại giường bệnh, phòng khám và khoa cấp cứu không cần xét nghiệm cận lâm sàng.",
+    id: 'inotrope-dobutamine',
+    title: 'Dobutamine — Trợ Tim Sốc Tim & Suy Tim Cấp Cung Lượng Thấp',
+    category: 'Thuốc & Pha BTĐ',
+    badge: 'INOTROPE • CARDIAC',
+    badgeClass: 'badge-warning',
+    icon: 'fa-heart-pulse',
+    summary:
+      'Chủ vận β1 ưu thế giúp tăng sức co bóp cơ tim và cung lượng tim. Có thể gây giãn mạch nhẹ (β2), thường phối hợp Noradrenaline nếu tụt HA.',
     details: {
-      firstLine: "Bộ 3 tiêu chí lâm sàng tại giường (Mỗi tiêu chí bất thường = 1 điểm):",
+      firstLine: 'Cách pha chuẩn lọ 250 mg trong bơm tiêm điện 50 mL (NaCl 0.9% hoặc Glucose 5%):',
       dosing: [
-        "1. Nhịp thở nhanh: Tần số thở ≥ 22 lần/phút (+1 điểm).",
-        "2. Rối loạn tri giác: Điểm Glasgow GCS < 15 điểm hoặc có lẫn lộn mới (+1 điểm).",
-        "3. Tụt huyết áp: Huyết áp tâm thu ≤ 100 mmHg (+1 điểm)."
+        'Pha chuẩn: 1 lọ 250 mg pha đủ 50 mL → Nồng độ = 5000 mcg/mL (5 mg/mL).',
+        'Khoảng liều lâm sàng: Khởi đầu 2.5 – 5 mcg/kg/phút, chỉnh dần đến 10 – 20 mcg/kg/phút tùy đáp ứng cung lượng tim.',
+        'Ngưng hoặc giảm liều nếu nhịp tim tăng quá nhanh (> 120–130 lần/phút) hoặc xuất hiện ngoại tâm thu thất dày.'
       ],
       secondary: [
-        "qSOFA ≥ 2 điểm: DƯƠNG TÍNH -> Bệnh nhân có nguy cơ cao diễn tiến suy đa tạng, cần nằm ICU và tử vong nội viện tăng cao.",
-        "Hành động khẩn: Tầm soát ngay ổ nhiễm khuẩn, đo nồng độ Lactate máu, cấy vi sinh trước khi dùng kháng sinh, tính toán đầy đủ bộ điểm SOFA và kích hoạt Gói can thiệp 1 giờ (Hour-1 Bundle)."
+        'Không truyền chung đường truyền với các dung dịch kiềm (Natri Bicarbonate, Furosemide) vì gây kết tủa/mất hoạt tính.',
+        'Ở bệnh nhân đang dùng chẹn beta mạn tính: Có thể cần liều Dobutamine cao hơn hoặc cân nhắc Milrinone.'
       ]
     },
-    tags: ["qSOFA", "Quick SOFA", "Sepsis", "Nhiễm khuẩn huyết", "Bedside", "Sàng lọc", "Thang điểm"],
-    actionUrl: "#/calculators/qsofa-score",
-    actionText: "Tính nhanh qSOFA"
+    tags: ['Dobutamine', 'Trợ tim', 'Inotrope', 'Sốc tim', 'Suy tim cấp', 'Bơm tiêm điện'],
+    synonyms: ['dobu', 'pha btd', 'bom tiem dien', 'soc tim'],
+    calcType: 'vasopressor',
+    calcConfig: {
+      drugName: 'Dobutamine',
+      unit: 'mcg/kg/phút',
+      defaultMg: 250,
+      defaultVol: 50,
+      defaultDose: 5,
+      presets: [
+        { label: '1 lọ (250mg/50mL)', mg: 250, vol: 50 },
+        { label: '1/2 lọ (125mg/50mL)', mg: 125, vol: 50 }
+      ]
+    }
   },
   {
-    id: "score-sirs",
-    title: "SIRS — Hội Chứng Đáp Ứng Viêm Toàn Thân (ACC/SCCM)",
-    category: "Thang điểm",
-    badge: "SCORE • HỘI CHỨNG",
-    badgeClass: "badge-warning",
-    icon: "fa-temperature-arrow-up",
-    summary: "Tiêu chuẩn Hội chứng đáp ứng viêm toàn thân (SIRS). Có độ nhạy rất cao trong nhận diện sớm phản ứng viêm cấp tính do nhiễm trùng hoặc vô trùng.",
+    id: 'iv-nicardipine',
+    title: 'Nicardipine IV — Hạ Huyết Áp Cấp Cứu Chính Xác',
+    category: 'Thuốc & Pha BTĐ',
+    badge: 'ANTI-HTN • IV',
+    badgeClass: 'badge-info',
+    icon: 'fa-prescription-bottle-medical',
+    summary:
+      'Chẹn kênh Calci nhóm Dihydropyridine đường tĩnh mạch tác dụng nhanh (5–10 phút), dễ chỉnh liều, an toàn cho đột quỵ và tăng HA cấp cứu.',
     details: {
-      firstLine: "4 Tiêu chuẩn lâm sàng & cận lâm sàng (Đạt ≥ 2 trong 4 tiêu chuẩn là xác định có SIRS):",
+      firstLine: 'Cách pha chuẩn ống 10 mg/10 mL trong bơm tiêm điện 50 mL:',
       dosing: [
-        "1. Thân nhiệt: Sốt cao > 38.0°C (100.4°F) HOẶC Hạ thân nhiệt < 36.0°C (96.8°F).",
-        "2. Nhịp tim: Nhịp tim nhanh > 90 lần/phút.",
-        "3. Hô hấp: Thở nhanh > 20 lần/phút HOẶC PaCO2 < 32 mmHg (kiềm hô hấp do tăng thông khí).",
-        "4. Bạch cầu máu (WBC): Tăng > 12.000/µL HOẶC Giảm < 4.000/µL HOẶC Tỷ lệ bạch cầu non (dạng đũa/bands) > 10%."
+        'Pha chuẩn: 5 ống (50 mg) pha đủ 50 mL → Nồng độ = 1 mg/mL (1 mL/giờ = 1 mg/giờ). Hoặc 2 ống (20 mg) đủ 50 mL (0.4 mg/mL).',
+        'Liều khởi đầu: 5 mg/giờ (5 mL/giờ với cách pha 1 mg/mL).',
+        'Chỉnh liều: Tăng thêm 2.5 mg/giờ mỗi 5 – 15 phút cho đến khi đạt HA mục tiêu (liều tối đa 15 mg/giờ). Khi ổn định giảm xuống duy trì 3 mg/giờ.'
       ],
       secondary: [
-        "SIRS + Nghi ngờ có ổ nhiễm khuẩn = Nhiễm khuẩn huyết (Sepsis theo định nghĩa kinh điển Sepsis-2).",
-        "SIRS không do nhiễm khuẩn thường gặp trong: Viêm tụy cấp nặng, bỏng diện rộng, đa chấn thương mô dập nát, nhồi máu cơ tim diện rộng, hội chứng sau ngừng tim."
+        'Thay vị trí kim truyền ngoại biên mỗi 12 giờ nếu truyền nồng độ cao để tránh viêm tĩnh mạch.',
+        'Thận trọng trong hẹp van động mạch chủ khít hoặc suy tim mất bù cấp kèm tụt huyết áp.'
       ]
     },
-    tags: ["SIRS", "Viêm toàn thân", "Sốt", "Bạch cầu", "Nhiễm khuẩn", "Viêm tụy", "Thang điểm"],
-    actionUrl: "#/calculators/sirs-criteria",
-    actionText: "Xem tiêu chuẩn SIRS"
+    tags: ['Nicardipine', 'Loxen', 'Tăng huyết áp', 'Bơm tiêm điện', 'Đột quỵ'],
+    synonyms: ['loxen', 'ha huyet ap iv', 'pha btd', 'bom tiem dien']
   },
   {
-    id: "score-psi-port",
-    title: "PSI / PORT Score — Phân Tầng Độ Nặng Viêm Phổi (CAP)",
-    category: "Thang điểm",
-    badge: "SCORE • VIÊM PHỔI",
-    badgeClass: "badge-info",
-    icon: "fa-lungs",
-    summary: "Chỉ số độ nặng viêm phổi mắc phải cộng đồng (Pneumonia Severity Index). Dự đoán tỷ lệ tử vong 30 ngày và định hướng an toàn nơi điều trị (Ngoại trú, Nội trú, ICU).",
+    id: 'iv-nitroglycerin',
+    title: 'Nitroglycerin (Trinitrin) IV — Phù Phổi Cấp & Đau Ngực Vành',
+    category: 'Thuốc & Pha BTĐ',
+    badge: 'VASODILATOR • IV',
+    badgeClass: 'badge-info',
+    icon: 'fa-heart',
+    summary:
+      'Giãn tĩnh mạch mạnh (giảm tiền gánh) ở liều thấp và giãn động mạch vành/hệ thống ở liều cao. Thuốc hàng đầu trong phù phổi cấp huyết động.',
     details: {
-      firstLine: "Phân tầng nguy cơ 5 nhóm (Class I – V) dựa trên điểm số 20 biến số lâm sàng & xét nghiệm:",
+      firstLine: 'Cách pha chuẩn ống 10 mg/10 mL trong bơm tiêm điện 50 mL:',
       dosing: [
-        "Nhóm I – II (Điểm ≤ 70): Nguy cơ rất thấp đến thấp (Tử vong 0.1 – 0.6%) -> ĐIỀU TRỊ NGOẠI TRÚ AN TOÀN.",
-        "Nhóm III (Điểm 71 – 90): Nguy cơ trung bình (Tử vong 0.9 – 2.8%) -> NẰM PHÒNG LƯU / ĐIỀU TRỊ NỘI TRÚ NGẮN HẠN.",
-        "Nhóm IV (Điểm 91 – 130): Nguy cơ cao (Tử vong 8.2 – 9.3%) -> BẮT BUỘC NHẬP VIỆN NỘI TRÚ KHOA HÔ HẤP.",
-        "Nhóm V (Điểm > 130): Nguy cơ rất cao (Tử vong 27 – 31%) -> NHẬP KHOA HỒI SỨC TÍCH CỰC (ICU) KHẨN CẤP."
+        'Pha chuẩn: 1 ống (10 mg) + NaCl 0.9% đủ 50 mL → Nồng độ = 200 mcg/mL (3 mL/giờ = 10 mcg/phút).',
+        'Liều khởi đầu: 5 – 10 mcg/phút (1.5 – 3 mL/giờ), tăng thêm 5 – 10 mcg/p mỗi 3–5 phút đến khi hết đau ngực/khó thở hoặc đạt đích HA (max 200 mcg/phút).',
+        'Phù phổi cấp tăng HA (SCAPE): Có thể dùng liều cao hơn (50–100 mcg/phút) dưới theo dõi sát HA mỗi 2–3 phút.'
       ],
       secondary: [
-        "Các biến số có điểm số nặng nhất: pH máu < 7.35 (+30 điểm); Sa sút tri giác (+20đ); BUN ≥ 11 mmol/L (+20đ); Natri < 130 mmol/L (+20đ); Glucose ≥ 14 mmol/L (+10đ); Hct < 30% (+10đ); Tràn dịch màng phổi (+10đ).",
-        "Tuổi: Nam = Tuổi; Nữ = Tuổi - 10; Nhà dưỡng lão = +10đ; Ung thư = +30đ; Bệnh gan = +20đ; Suy tim = +10đ."
+        'CHỐNG CHỈ ĐỊNH TUYỆT ĐỐI: HATT < 90 mmHg, nhồi máu thất phải, dùng Sildenafil/Vardenafil trong 24h hoặc Tadalafil trong 48h.',
+        'Dễ xuất hiện dung nạp thuốc (tachyphylaxis) nếu truyền liên tục > 24–48 giờ.'
       ]
     },
-    tags: ["PSI", "PORT", "Viêm phổi", "CAP", "Hô hấp", "Ngoại trú", "ICU", "Thang điểm"],
-    actionUrl: "#/calculators/curb65-score",
-    actionText: "Máy tính Viêm phổi"
+    tags: ['Nitroglycerin', 'Trinitrin', 'Phù phổi cấp', 'Vành cấp', 'Bơm tiêm điện'],
+    synonyms: ['lenitral', 'nitrat iv', 'scape', 'pha btd']
   },
   {
-    id: "score-curb65",
-    title: "CURB-65 — Phân Tuyến Điều Trị Viêm Phổi Cộng Đồng (BTS)",
-    category: "Thang điểm",
-    badge: "SCORE • TRIAGE CAP",
-    badgeClass: "badge-warning",
-    icon: "fa-lungs-virus",
-    summary: "Thang điểm 5 biến số nhanh của Hội Lồng ngực Anh (BTS) giúp bác sĩ cấp cứu phân luồng điều trị viêm phổi cộng đồng ngay tại phòng khám.",
+    id: 'iv-regular-insulin',
+    title: 'Insulin Thường (Actrapid) IV — Pha BTĐ Cho DKA & ICU',
+    category: 'Thuốc & Pha BTĐ',
+    badge: 'INSULIN • ICU',
+    badgeClass: 'badge-primary',
+    icon: 'fa-vial',
+    summary:
+      'Quy chuẩn pha 1 UI/mL giúp chỉnh tốc độ bơm tiêm điện trực quan không nhầm lẫn trong điều trị DKA, HHS và kiểm soát đường huyết ICU.',
     details: {
-      firstLine: "Mỗi tiêu chuẩn thỏa mãn tính 1 điểm (Thang điểm tổng từ 0 – 5 điểm):",
+      firstLine: 'Cách pha chuẩn 1 UI/mL (Tỷ lệ 1:1 tránh sai sót y lệnh):',
       dosing: [
-        "C (Confusion): Lẫn lộn, mất định hướng bản thân/không gian/thời gian (+1 điểm).",
-        "U (Urea): Urea huyết thanh > 7 mmol/L (tương đương BUN > 19 mg/dL) (+1 điểm).",
-        "R (Respiratory rate): Nhịp thở nhanh ≥ 30 lần/phút (+1 điểm).",
-        "B (Blood pressure): HA tụt: HA tâm thu < 90 mmHg HOẶC HA tâm trương ≤ 60 mmHg (+1 điểm).",
-        "65 (Age ≥ 65): Bệnh nhân từ 65 tuổi trở lên (+1 điểm)."
+        'Pha chuẩn: 50 UI Insulin thường (Regular/Actrapid) + NaCl 0.9% đủ 50 mL → Nồng độ = 1 UI/mL (1 mL/giờ = 1 UI/giờ).',
+        'Xả bỏ 10–20 mL đầu tiên qua dây truyền để bão hòa vị trí bám dính Insulin trên nhựa ống dây.',
+        'Liều DKA chuẩn: 0.1 UI/kg/giờ (mục tiêu hạ đường huyết 3–4 mmol/L mỗi giờ). Kiểm tra đường huyết mao mạch mỗi 1 giờ.'
       ],
       secondary: [
-        "0 – 1 điểm: Nguy cơ tử vong thấp (< 3%) -> Xem xét an toàn ĐIỀU TRỊ NGOẠI TRÚ.",
-        "2 điểm: Nguy cơ tử vong trung bình (khoảng 9%) -> Khuyến nghị NHẬP VIỆN ĐIỀU TRỊ NỘI TRÚ tại khoa hô hấp/nội khoa.",
-        "3 – 5 điểm: Nguy cơ tử vong cao đến rất cao (15 – 40%) -> VIÊM PHỔI NẶNG: Nhập viện khẩn cấp, đánh giá ngay chỉ định vào khoa ICU."
+        'TUYỆT ĐỐI KHÔNG khởi động Insulin IV khi Kali máu < 3.3 mmol/L.',
+        'Mục tiêu đường huyết chung tại ICU (không DKA): 7.8 – 10.0 mmol/L (140 – 180 mg/dL).'
       ]
     },
-    tags: ["CURB65", "Viêm phổi", "CAP", "Urea", "Hô hấp", "BTS", "Triage", "Thang điểm"],
-    actionUrl: "#/calculators/curb65-score",
-    actionText: "Tính điểm CURB-65"
+    tags: ['Insulin', 'Actrapid', 'DKA', 'Đường huyết', 'Bơm tiêm điện', 'ICU'],
+    synonyms: ['pha insulin', 'bom tiem dien insulin', 'duong huyet icu'],
+    calcType: 'insulin'
+  },
+  {
+    id: 'pediatric-emergency-dosing',
+    title: 'Liều Thuốc Cấp Cứu Nhi Khoa Theo Cân Nặng (PALS)',
+    category: 'Thuốc & Pha BTĐ',
+    badge: 'PEDIATRIC • PALS',
+    badgeClass: 'badge-purple',
+    icon: 'fa-child-reaching',
+    summary:
+      'Bảng tính nhanh liều cấp cứu chuẩn PALS/BYT theo cân nặng (kg) của trẻ: Adrenaline, cắt cơn giật, hạ sốt, bù dịch chống sốc và sốc điện.',
+    details: {
+      firstLine: 'Các công thức liều tối khẩn cần nhớ theo cân nặng (kg):',
+      dosing: [
+        'Adrenaline phản vệ (IM 1:1000): 0.01 mg/kg (= 0.01 mL/kg, tối đa 0.5 mL). Ngừng tim (IV 1:10.000): 0.01 mg/kg (= 0.1 mL/kg dung dịch pha loãng 1/10).',
+        'Cắt cơn co giật: Diazepam IV 0.2–0.3 mg/kg (max 10 mg) hoặc bơm hậu môn 0.5 mg/kg; HOẶC Midazolam IV/IM 0.1–0.2 mg/kg.',
+        'Bù dịch chống sốc (NaCl 0.9% / RL): 10 – 20 mL/kg truyền nhanh trong 10 – 20 phút, đánh giá lại dấu hiệu quá tải dịch.'
+      ],
+      secondary: [
+        'Hạ sốt Paracetamol: 10 – 15 mg/kg/lần uống hoặc đặt hậu môn mỗi 4–6 giờ (tối đa 60–75 mg/kg/ngày).',
+        'Sốc điện phá rung (VF/pVT): Lần 1 = 2 J/kg → Lần 2 = 4 J/kg → Các lần sau ≥ 4 J/kg (tối đa 10 J/kg hoặc liều người lớn).'
+      ]
+    },
+    tags: ['Nhi khoa', 'PALS', 'Cân nặng', 'Cấp cứu nhi', 'Co giật', 'Adrenaline', 'Sốc điện'],
+    synonyms: ['lieu nhi', 'tre em', 'co giat tre em', 'ha sot nhi', 'peds'],
+    calcType: 'peds'
+  },
+
+  // ══════════════════════════════════════════════════════════
+  // NHÓM 3: XÉT NGHIỆM & NGƯỠNG BÁO ĐỘNG ĐỎ (5 THẺ)
+  // ══════════════════════════════════════════════════════════
+  {
+    id: 'lab-panic-electrolytes',
+    title: 'Điện Giải Đồ & Ngưỡng Báo Động Đỏ (Panic Values)',
+    category: 'Xét nghiệm & Báo động',
+    badge: 'LAB • PANIC',
+    badgeClass: 'badge-danger',
+    icon: 'fa-bolt-lightning',
+    summary:
+      'Khoảng bình thường và ngưỡng báo động đỏ đe dọa tính mạng của Kali, Natri, Calci, Magie cần xử trí khẩn cấp.',
+    details: {
+      firstLine: 'Ngưỡng báo động đỏ (Cần báo bác sĩ trực & xử trí trong 15 phút):',
+      dosing: [
+        'Kali (K⁺) bình thường 3.5 – 5.0 mmol/L | BÁO ĐỘNG: < 2.5 mmol/L (nguy cơ xoắn đỉnh/liệt cơ) hoặc ≥ 6.0 – 6.5 mmol/L (nguy cơ rung thất/vô tâm thu).',
+        'Natri (Na⁺) bình thường 135 – 145 mmol/L | BÁO ĐỘNG: < 120 mmol/L (co giật, phù não) hoặc > 160 mmol/L (mất nước tế bào nặng).',
+        'Calci toàn phần 2.1 – 2.6 mmol/L (Ca²⁺ ion hóa 1.15 – 1.32) | BÁO ĐỘNG: Ca toàn phần < 1.5 hoặc > 3.25 mmol/L (Ca²⁺ < 0.8 hoặc > 1.6).'
+      ],
+      secondary: [
+        'Tốc độ bù Natri an toàn trong hạ Na⁺ mạn tính: KHÔNG tăng quá 8 – 10 mmol/L trong 24 giờ để phòng hội chứng hủy myelin cầu não (ODS).',
+        'Magie (Mg²⁺) bình thường 0.7 – 1.0 mmol/L: Nếu hạ K⁺ kéo dài kháng trị bù K⁺, luôn kiểm tra và bù kèm Mg²⁺!'
+      ]
+    },
+    tags: ['Điện giải', 'Kali', 'Natri', 'Calci', 'Báo động đỏ', 'Panic Values', 'Xét nghiệm'],
+    synonyms: ['ion do', 'k+', 'na+', 'ca++', 'mg++', 'ha natri', 'ha kali']
+  },
+  {
+    id: 'lab-panic-abg-lactate',
+    title: 'Khí Máu Động Mạch (ABG) & Lactate Máu',
+    category: 'Xét nghiệm & Báo động',
+    badge: 'LAB • ICU/ER',
+    badgeClass: 'badge-danger',
+    icon: 'fa-lungs-virus',
+    summary:
+      'Giá trị tham chiếu chuẩn và ngưỡng nguy kịch của pH, PaCO₂, PaO₂, HCO₃⁻, Lactate và tỷ số PaO₂/FiO₂ (P/F).',
+    details: {
+      firstLine: 'Ngưỡng báo động đỏ Khí máu & Lactate:',
+      dosing: [
+        'pH máu: Bình thường 7.35 – 7.45 | BÁO ĐỘNG: < 7.20 (toan máu nặng) hoặc > 7.60 (kiềm máu nặng).',
+        'PaCO₂: Bình thường 35 – 45 mmHg | BÁO ĐỘNG: < 20 mmHg hoặc > 65 mmHg (suy hô hấp tăng CO₂). PaO₂ < 50–60 mmHg (thiếu oxy nặng).',
+        'HCO₃⁻: Bình thường 22 – 26 mEq/L | BÁO ĐỘNG: < 10 mEq/L hoặc > 40 mEq/L. Lactate: Bình thường < 2.0 mmol/L | BÁO ĐỘNG: ≥ 4.0 mmol/L (giảm tưới máu mô nặng).'
+      ],
+      secondary: [
+        'Phân độ ARDS theo PaO₂/FiO₂ (P/F): Nhẹ 200–300; Trung bình 100–200; Nặng < 100 mmHg (với PEEP ≥ 5 cmH₂O).',
+        'Công thức Winter kiểm tra bù trừ toan chuyển hóa: PaCO₂ dự kiến = 1.5 × [HCO₃⁻] + 8 (± 2).'
+      ]
+    },
+    tags: ['Khí máu', 'ABG', 'Lactate', 'pH', 'PaCO2', 'ARDS', 'Báo động đỏ'],
+    synonyms: ['khi mau dong mach', 'toan chuyen hoa', 'toan ho hap', 'p/f', 'hco3']
+  },
+  {
+    id: 'lab-panic-hematology',
+    title: 'Huyết Học & Đông Máu Cầm Máu — Ngưỡng Báo Động',
+    category: 'Xét nghiệm & Báo động',
+    badge: 'LAB • HEME',
+    badgeClass: 'badge-warning',
+    icon: 'fa-droplet',
+    summary:
+      'Ngưỡng chỉ định truyền máu, truyền tiểu cầu và cảnh báo nguy cơ xuất huyết / nhiễm khuẩn nặng trên công thức máu và đông máu.',
+    details: {
+      firstLine: 'Ngưỡng báo động đỏ Huyết học & Đông máu:',
+      dosing: [
+        'Hemoglobin (Hb): Bình thường 12–16 g/dL | BÁO ĐỘNG: < 7.0 g/dL (chỉ định truyền khối hồng cầu ở đa số bệnh nhân; < 8.0 g/dL nếu bệnh mạch vành cấp).',
+        'Tiểu cầu (PLT): Bình thường 150–400 G/L | BÁO ĐỘNG: < 20 G/L (nguy cơ xuất huyết tự phát; < 10 G/L chỉ định truyền dự phòng; < 50 G/L trước thủ thuật xâm lấn).',
+        'Đông máu: INR > 4.5–5.0 (nguy cơ xuất huyết cao khi dùng kháng Vitamin K); Fibrinogen < 1.0 g/L (nghi DIC, cân nhắc tủa lạnh).'
+      ],
+      secondary: [
+        'Bạch cầu (WBC): < 1.0 G/L hoặc Bạch cầu hạt trung tính (ANC) < 0.5 G/L → Cảnh báo giảm bạch cầu hạt nặng (Sốt giảm bạch cầu hạt là cấp cứu nội khoa!).',
+        'D-Dimer tăng cao có giá trị loại trừ (âm tính giả rất thấp) khi xác suất lâm sàng Wells thấp, không dùng đơn độc để chẩn đoán xác định PE/DVT.'
+      ]
+    },
+    tags: ['Huyết học', 'Hemoglobin', 'Tiểu cầu', 'INR', 'Fibrinogen', 'DIC', 'Truyền máu'],
+    synonyms: ['cong thuc mau', 'ctm', 'dong mau', 'plt', 'hb', 'wbc', 'anc']
+  },
+  {
+    id: 'lab-panic-biochemistry',
+    title: 'Sinh Hóa Tim — Thận — Gan — Đường Huyết Nguy Kịch',
+    category: 'Xét nghiệm & Báo động',
+    badge: 'LAB • STAT',
+    badgeClass: 'badge-warning',
+    icon: 'fa-flask-vial',
+    summary:
+      'Các chỉ số sinh hóa báo động đỏ tại phòng cấp cứu: Đường huyết, Troponin, Creatinine, Men gan, Bilirubin, Amylase/Lipase.',
+    details: {
+      firstLine: 'Ngưỡng báo động đỏ Sinh hóa cốt lõi:',
+      dosing: [
+        'Đường huyết (Glucose): Bình thường 3.9–5.6 mmol/L | BÁO ĐỘNG: < 2.8 mmol/L (< 50 mg/dL — Hạ đường huyết nặng, bơm Glucose 30% ngay) hoặc > 25 mmol/L (> 450 mg/dL — Tầm soát DKA/HHS).',
+        'Men tim hs-Troponin I/T: Tăng động học (> bách phân vị 99 + biến thiên ≥ 20% sau 1–3h) → Hội chứng vành cấp.',
+        'Chức năng thận & gan: Creatinine tăng cấp ≥ 26.5 µmol/L trong 48h (AKI KDIGO); AST/ALT > 1000 U/L (viêm gan cấp/ngộ độc Paracetamol/sốc gan).'
+      ],
+      secondary: [
+        'Viêm tụy cấp: Amylase hoặc Lipase tăng ≥ 3 lần giới hạn trên bình thường (Lipase đặc hiệu và tồn tại lâu hơn Amylase).',
+        'Suy tim cấp: NT-proBNP < 300 pg/mL (hoặc BNP < 100 pg/mL) giúp loại trừ suy tim cấp với độ nhạy rất cao.'
+      ]
+    },
+    tags: ['Sinh hóa', 'Glucose', 'Troponin', 'Creatinine', 'Men gan', 'NT-proBNP', 'Lipase'],
+    synonyms: ['ha duong huyet', 'men tim', 'aki', 'suy gan', 'viem tuy cap']
+  },
+  {
+    id: 'lab-unit-converter',
+    title: 'Quy Đổi Đơn Vị Xét Nghiệm & Hiệu Chỉnh Điện Giải',
+    category: 'Xét nghiệm & Báo động',
+    badge: 'TOOL • CONVERTER',
+    badgeClass: 'badge-primary',
+    icon: 'fa-right-left',
+    summary:
+      'Công cụ quy đổi tức thì SI ↔ thông thường (Creatinine, Glucose, Bilirubin) và tính nhanh Calci hiệu chỉnh theo Albumin, Natri hiệu chỉnh theo Glucose.',
+    details: {
+      firstLine: 'Hệ số quy đổi chuẩn quốc tế (SI ↔ Conventional):',
+      dosing: [
+        'Creatinine: mg/dL = µmol/L ÷ 88.4  |  µmol/L = mg/dL × 88.4.',
+        'Glucose: mg/dL = mmol/L × 18.02  |  mmol/L = mg/dL ÷ 18.02.',
+        'Bilirubin: mg/dL = µmol/L ÷ 17.1  |  Cholesterol: mg/dL = mmol/L × 38.67.'
+      ],
+      secondary: [
+        'Calci hiệu chỉnh (theo Albumin): Ca_hc (mmol/L) = Ca_đo + 0.02 × (40 − Albumin [g/L]).',
+        'Natri hiệu chỉnh (khi tăng đường huyết): Na_hc = Na_đo + 0.288 × (Glucose [mmol/L] − 5.5)  [hoặc + 1.6 mEq/L cho mỗi 100 mg/dL Glucose tăng trên 100].'
+      ]
+    },
+    tags: ['Quy đổi đơn vị', 'Creatinine', 'Glucose', 'Calci hiệu chỉnh', 'Natri hiệu chỉnh', 'SI'],
+    synonyms: ['doi don vi', 'umol', 'mmol', 'mg/dl', 'ca hieu chinh', 'na hieu chinh'],
+    calcType: 'unit'
+  },
+
+  // ══════════════════════════════════════════════════════════
+  // NHÓM 4: CÔNG CỤ LÂM SÀNG (4 CÔNG CỤ TƯƠNG TÁC)
+  // ══════════════════════════════════════════════════════════
+  {
+    id: 'tool-bmi-calculator',
+    title: 'BMI — Chỉ Số Khối Cơ Thể, IBW & ABW (WPRO / WHO)',
+    category: 'Công cụ',
+    badge: 'TOOL • DINH DƯỠNG',
+    badgeClass: 'badge-primary',
+    icon: 'fa-calculator',
+    summary:
+      'Tính nhanh BMI chuẩn Châu Á - Thái Bình Dương (IDI & WPRO) cùng Cân nặng lý tưởng (IBW) và Cân nặng hiệu chỉnh (ABW) để tính liều thuốc.',
+    details: {
+      firstLine: 'Công thức: BMI = Cân nặng (kg) / [Chiều cao (m)]²',
+      dosing: [
+        'BMI < 18.5 kg/m²: Gầy / Thiếu năng lượng trường diễn (CED).',
+        'BMI 18.5 – 22.9 kg/m²: Bình thường (Thể trạng chuẩn người Việt Nam).',
+        'BMI 23.0 – 24.9 kg/m²: Tiền béo phì (Thừa cân).',
+        'BMI 25.0 – 29.9 kg/m²: Béo phì độ I | BMI ≥ 30.0 kg/m²: Béo phì độ II.'
+      ],
+      secondary: [
+        'Cân nặng lý tưởng (IBW): Nam = 50 + 0.91 × [Cao (cm) − 152.4]; Nữ = 45.5 + 0.91 × [Cao (cm) − 152.4].',
+        'Cân nặng hiệu chỉnh (ABW): ABW = IBW + 0.4 × [Cân nặng thực tế − IBW] (dùng tính liều Aminoglycoside, Vancomycin ở người béo phì).'
+      ]
+    },
+    tags: ['BMI', 'Béo phì', 'WPRO', 'Dinh dưỡng', 'IBW', 'ABW', 'Công cụ'],
+    synonyms: ['can nang ly tuong', 'can nang hieu chinh', 'beo phi', 'the trang'],
+    actionUrl: '#/calculators/bmi-calculator',
+    actionText: 'Mở máy tính BMI',
+    calcType: 'bmi'
+  },
+  {
+    id: 'tool-crcl-cockcroft-gault',
+    title: 'CrCl — Độ Thanh Thải Creatinine (Cockcroft - Gault)',
+    category: 'Công cụ',
+    badge: 'TOOL • DƯỢC LÝ',
+    badgeClass: 'badge-info',
+    icon: 'fa-flask',
+    summary:
+      'Ước tính độ thanh thải Creatinine chuẩn FDA và Dược thư Quốc gia dùng để hiệu chỉnh liều kháng sinh, DOAC, hóa trị và bảo vệ thận.',
+    details: {
+      firstLine: 'Phương trình Cockcroft - Gault (Creatinine tính theo mg/dL):',
+      dosing: [
+        'Nam giới: CrCl (mL/phút) = [(140 − Tuổi) × Cân nặng (kg)] / [72 × Creatinine HT (mg/dL)].',
+        'Nữ giới: CrCl (mL/phút) = CrCl (Nam) × 0.85.',
+        'Quy đổi Creatinine: µmol/L ÷ 88.4 = mg/dL (hoặc Mẫu số = 0.814 × Creatinine µmol/L).'
+      ],
+      secondary: [
+        'Chọn cân nặng: Dùng TBW nếu nhẹ cân (TBW < IBW); dùng IBW nếu cân nặng bình thường; dùng ABW nếu béo phì (BMI ≥ 30 hoặc TBW > 120% IBW).',
+        'Phân tầng chỉnh liều: > 80 (Bình thường); 50–80 (Nhẹ); 30–50 (Trung bình); 10–30 (Nặng); < 10 mL/p (Suy thận giai đoạn cuối).'
+      ]
+    },
+    tags: ['CrCl', 'Cockcroft Gault', 'Độ thanh thải', 'Chỉnh liều thuốc', 'Kháng sinh', 'Thận'],
+    synonyms: ['chinh lieu khang sinh', 'thanh thai creatinin', 'suy than', 'doac'],
+    actionUrl: '#/calculators/egfr-calculator',
+    actionText: 'Mở máy tính CrCl',
+    calcType: 'crcl'
+  },
+  {
+    id: 'tool-egfr-ckd-epi',
+    title: 'eGFR — Mức Lọc Cầu Thận & Phân Độ CKD (CKD-EPI 2021)',
+    category: 'Công cụ',
+    badge: 'TOOL • THẬN HỌC',
+    badgeClass: 'badge-success',
+    icon: 'fa-vial-virus',
+    summary:
+      'Đánh giá mức lọc cầu thận ước tính theo phương trình CKD-EPI 2021 (không phụ thuộc chủng tộc) và phân tầng giai đoạn Bệnh thận mạn theo KDIGO.',
+    details: {
+      firstLine: 'Phân tầng Bệnh thận mạn KDIGO theo eGFR (mL/phút/1.73 m²):',
+      dosing: [
+        'G1 (≥ 90): Bình thường/tăng (kèm tổn thương thận > 3 tháng) | G2 (60–89): Giảm nhẹ.',
+        'G3a (45–59): Giảm nhẹ–TB | G3b (30–44): Giảm TB–nặng (Thận trọng Metformin, cản quang, NSAIDs).',
+        'G4 (15–29): Giảm nặng (Chuẩn bị điều trị thay thế thận) | G5 (< 15): Suy thận giai đoạn cuối.'
+      ],
+      secondary: [
+        'CKD-EPI 2021: eGFR = 142 × min(SCr/κ, 1)^α × max(SCr/κ, 1)^-1.200 × 0.9938^Tuổi [× 1.012 nếu Nữ]. (Nữ: κ=0.7, α=-0.241; Nam: κ=0.9, α=-0.302).',
+        'Lưu ý: eGFR dùng chẩn đoán/theo dõi CKD; CrCl (Cockcroft-Gault) vẫn là chuẩn chỉnh liều phần lớn thuốc.'
+      ]
+    },
+    tags: ['eGFR', 'CKD-EPI', 'KDIGO', 'Bệnh thận mạn', 'Suy thận', 'Creatinine'],
+    synonyms: ['muc loc cau than', 'benh than man', 'ckd', 'gfr'],
+    actionUrl: '#/calculators/egfr-calculator',
+    actionText: 'Mở máy tính eGFR',
+    calcType: 'egfr'
+  },
+  {
+    id: 'tool-fluid-maintenance',
+    title: 'Dịch Truyền Duy Trì (4-2-1) & Bù Dịch Bỏng (Parkland)',
+    category: 'Công cụ',
+    badge: 'TOOL • DỊCH TRUYỀN',
+    badgeClass: 'badge-info',
+    icon: 'fa-faucet-drip',
+    summary:
+      'Tính tốc độ dịch truyền duy trì theo quy tắc Holliday-Segar (4-2-1) cho cả Nhi & Người lớn, và công thức Parkland cho bệnh nhân bỏng nặng.',
+    details: {
+      firstLine: 'Quy tắc Holliday-Segar (4-2-1) tính tốc độ truyền duy trì (mL/giờ):',
+      dosing: [
+        '10 kg đầu tiên: 4 mL/kg/giờ (100 mL/kg/24h).',
+        '10 kg tiếp theo (11–20 kg): + 2 mL/kg/giờ (+ 50 mL/kg/24h).',
+        'Mỗi kg trên 20 kg: + 1 mL/kg/giờ (+ 20 mL/kg/24h).'
+      ],
+      secondary: [
+        'Công thức Parkland (Bỏng ≥ 20% diện tích cơ thể): Tổng dịch 24h đầu = 4 mL × Cân nặng (kg) × %TBSA (Ringer Lactate).',
+        'Phân bổ Parkland: Truyền 1/2 tổng lượng dịch trong 8 giờ đầu (tính từ lúc BỊ BỎNG) và 1/2 còn lại trong 16 giờ tiếp theo.'
+      ]
+    },
+    tags: ['Dịch truyền', '4-2-1', 'Holliday-Segar', 'Parkland', 'Bỏng', 'Bù dịch'],
+    synonyms: ['bu dich', 'truyen dich', 'dich duy tri', 'bong', 'tbsa'],
+    actionUrl: '#/calculators/ql-bu-dich-studio',
+    actionText: 'Studio Bù dịch',
+    calcType: 'fluid'
+  },
+
+  // ══════════════════════════════════════════════════════════
+  // NHÓM 5: THANG ĐIỂM LÂM SÀNG (8 THANG ĐIỂM)
+  // ══════════════════════════════════════════════════════════
+  {
+    id: 'score-news2',
+    title: 'NEWS2 — Cảnh Báo Sớm Nguy Kịch (RCP)',
+    category: 'Thang điểm',
+    badge: 'SCORE • NGUY CƠ',
+    badgeClass: 'badge-purple',
+    icon: 'fa-bed-pulse',
+    summary:
+      'Thang điểm cảnh báo sớm chuẩn Hoàng gia Anh (RCP). Đánh giá nhanh nguy cơ tử vong, suy hô hấp và nhu cầu chuyển ICU.',
+    details: {
+      firstLine: 'Lượng giá 6 thông số sinh hiệu (Nhịp thở, SpO2, Oxy, HATT, Mạch, Tri giác ACVPU, Nhiệt độ):',
+      dosing: [
+        '0 – 4 điểm: NGUY CƠ THẤP → Theo dõi mỗi 4 – 6 giờ.',
+        'Điểm đơn lẻ = 3 (ở 1 thông số bất kỳ): NGUY CƠ TRUNG BÌNH ĐƠN LẺ → Bác sĩ khám ngay trong 30 phút.',
+        '5 – 6 điểm: NGUY CƠ TRUNG BÌNH → Theo dõi mỗi 1 giờ, hội chẩn hồi sức.',
+        '≥ 7 điểm: NGUY CƠ CAO (NGUY KỊCH) → Kích hoạt Đội phản ứng nhanh (RRT), chuyển ICU.'
+      ],
+      secondary: [
+        'Thang SpO2 2 cho COPD tăng CO2 (đích 88–92%): 88–92% = 0đ; 93–94% có oxy = 1đ; 95–96% có oxy = 2đ; ≥ 97% có oxy = 3đ.',
+        'ACVPU: Alert = 0đ; New Confusion / Voice / Pain / Unresponsive = 3đ.'
+      ]
+    },
+    tags: ['NEWS2', 'Cảnh báo sớm', 'ICU', 'Sinh hiệu', 'Triage', 'Thang điểm'],
+    synonyms: ['canh bao som', 'nguy kich', 'sinh hieu', 'acvpu'],
+    actionUrl: '#/calculators/news2-score',
+    actionText: 'Tính NEWS2 đầy đủ',
+    calcType: 'news2'
+  },
+  {
+    id: 'score-qsofa',
+    title: 'qSOFA — Sàng Lọc Nhanh Nhiễm Khuẩn Huyết (Sepsis-3)',
+    category: 'Thang điểm',
+    badge: 'SCORE • SÀNG LỌC',
+    badgeClass: 'badge-warning',
+    icon: 'fa-stopwatch',
+    summary:
+      'Công cụ sàng lọc tại giường bệnh (3 tiêu chí lâm sàng, không cần xét nghiệm) giúp nhận diện nhanh bệnh nhân nhiễm trùng nguy cơ diễn tiến xấu.',
+    details: {
+      firstLine: '3 tiêu chí lâm sàng tức thì (mỗi tiêu chí = 1 điểm):',
+      dosing: [
+        '1. Nhịp thở nhanh ≥ 22 lần/phút (1 điểm).',
+        '2. Thay đổi tri giác cấp tính — GCS < 15 điểm (1 điểm).',
+        '3. Huyết áp tâm thu ≤ 100 mmHg (1 điểm).'
+      ],
+      secondary: [
+        'qSOFA ≥ 2 điểm: Tiên lượng xấu (tăng nguy cơ tử vong 3–14 lần) → Đánh giá ngay SOFA đầy đủ, đo Lactate, cấy máu và khởi động Hour-1 Bundle.',
+        'qSOFA âm tính (< 2) KHÔNG loại trừ Sepsis nếu lâm sàng còn nghi ngờ cao.'
+      ]
+    },
+    tags: ['qSOFA', 'Sepsis', 'Sàng lọc', 'Cấp cứu', 'Tri giác', 'Thang điểm'],
+    synonyms: ['nhiem khuan huyet', 'nhiem trung huyet', 'sang loc sepsis'],
+    actionUrl: '#/calculators/qsofa-score',
+    actionText: 'Mở trang qSOFA',
+    calcType: 'qsofa'
+  },
+  {
+    id: 'score-curb65',
+    title: 'CURB-65 — Phân Tầng Mức Độ Viêm Phổi Cộng Đồng (CAP)',
+    category: 'Thang điểm',
+    badge: 'SCORE • CAP',
+    badgeClass: 'badge-info',
+    icon: 'fa-lungs-virus',
+    summary:
+      'Thang điểm BTS gọn nhẹ giúp quyết định nhanh nơi điều trị (Ngoại trú / Nội trú / ICU) cho bệnh nhân Viêm phổi mắc phải cộng đồng.',
+    details: {
+      firstLine: '5 tiêu chí CURB-65 (mỗi tiêu chí = 1 điểm):',
+      dosing: [
+        'C — Confusion (Lú lẫn mới xuất hiện) | U — Urea > 7 mmol/L (BUN > 19 mg/dL).',
+        'R — Respiratory rate ≥ 30 lần/phút | B — Blood pressure (HATT < 90 hoặc HATTr ≤ 60 mmHg).',
+        '65 — Tuổi ≥ 65.'
+      ],
+      secondary: [
+        '0 – 1 điểm (Tử vong ~1.5%): Điều trị ngoại trú.',
+        '2 điểm (Tử vong ~9.2%): Nhập viện điều trị nội trú.',
+        '3 – 5 điểm (Tử vong 22–57%): Viêm phổi nặng → Nhập viện khẩn, cân nhắc ICU nếu 4–5 điểm.'
+      ]
+    },
+    tags: ['CURB-65', 'Viêm phổi', 'CAP', 'Hô hấp', 'Kháng sinh', 'Thang điểm'],
+    synonyms: ['curb65', 'viem phoi cong dong', 'cap'],
+    actionUrl: '#/calculators/curb65-score',
+    actionText: 'Mở trang CURB-65',
+    calcType: 'curb65'
+  },
+  {
+    id: 'score-sirs',
+    title: 'SIRS — Hội Chứng Đáp Ứng Viêm Hệ Thống',
+    category: 'Thang điểm',
+    badge: 'SCORE • VIÊM',
+    badgeClass: 'badge-warning',
+    icon: 'fa-temperature-arrow-up',
+    summary:
+      'Đánh giá phản ứng viêm toàn thân (do nhiễm trùng, viêm tụy cấp, chấn thương, bỏng...). Dương tính khi đạt ≥ 2/4 tiêu chí.',
+    details: {
+      firstLine: '4 tiêu chí chẩn đoán SIRS (Đạt ≥ 2 tiêu chí = SIRS dương tính):',
+      dosing: [
+        'Thân nhiệt > 38.0°C hoặc < 36.0°C.',
+        'Nhịp tim > 90 lần/phút.',
+        'Nhịp thở > 20 lần/phút HOẶC PaCO₂ < 32 mmHg.',
+        'Bạch cầu > 12 G/L hoặc < 4 G/L HOẶC > 10% bạch cầu non (bands).'
+      ],
+      secondary: [
+        'Độ nhạy cao giúp sàng lọc sớm phản ứng viêm hệ thống và tiên lượng nặng trong Viêm tụy cấp (SIRS kéo dài > 48h).'
+      ]
+    },
+    tags: ['SIRS', 'Viêm hệ thống', 'Sốt', 'Bạch cầu', 'Viêm tụy cấp', 'Thang điểm'],
+    synonyms: ['dap ung viem', 'viem he thong', 'sot', 'bach cau'],
+    calcType: 'sirs'
+  },
+  {
+    id: 'score-cha2ds2-vasc',
+    title: 'CHA₂DS₂-VASc — Nguy Cơ Đột Quỵ Trong Rung Nhĩ (ESC)',
+    category: 'Thang điểm',
+    badge: 'SCORE • TIM MẠCH',
+    badgeClass: 'badge-primary',
+    icon: 'fa-heart-circle-exclamation',
+    summary:
+      'Phân tầng nguy cơ đột quỵ thiếu máu não ở bệnh nhân rung nhĩ không do bệnh van tim để quyết định chỉ định thuốc kháng đông đường uống (OAC).',
+    details: {
+      firstLine: 'Các yếu tố nguy cơ (Tổng tối đa 9 điểm):',
+      dosing: [
+        'C: Suy tim sung huyết (+1) | H: Tăng huyết áp (+1) | A₂: Tuổi ≥ 75 (+2) | D: Đái tháo đường (+1).',
+        'S₂: Tiền sử Đột quỵ / TIA / Thuyên tắc huyết khối (+2).',
+        'V: Bệnh mạch máu — NMCT cũ, PAD, mảng xơ vữa ĐMC (+1) | A: Tuổi 65–74 (+1) | Sc: Giới Nữ (+1).'
+      ],
+      secondary: [
+        'Nam ≥ 2 điểm / Nữ ≥ 3 điểm: CHỈ ĐỊNH MẠNH (Class I) dùng thuốc kháng đông (ưu tiên NOAC/DOAC).',
+        'Nam = 1 điểm / Nữ = 2 điểm: Cân nhắc dùng kháng đông (Class IIa) dựa trên cân bằng nguy cơ xuất huyết (HAS-BLED).'
+      ]
+    },
+    tags: ['CHA2DS2-VASc', 'Rung nhĩ', 'Kháng đông', 'NOAC', 'Đột quỵ', 'Tim mạch'],
+    synonyms: ['chadsvasc', 'chads2', 'rung nhi', 'khang dong', 'afib'],
+    calcType: 'cha2ds2'
+  },
+  {
+    id: 'score-gcs',
+    title: 'GCS — Thang Điểm Hôn Mê Glasgow (E + V + M)',
+    category: 'Thang điểm',
+    badge: 'SCORE • THẦN KINH',
+    badgeClass: 'badge-purple',
+    icon: 'fa-eye',
+    summary:
+      'Đánh giá nhanh và chuẩn hóa mức độ ý thức / hôn mê (3 – 15 điểm). Chỉ định đặt nội khí quản bảo vệ đường thở khi GCS ≤ 8.',
+    details: {
+      firstLine: 'Tổng điểm = Mắt (E: 1–4) + Lời nói (V: 1–5) + Vận động (M: 1–6):',
+      dosing: [
+        '13 – 15 điểm: Chấn thương sọ não / Rối loạn ý thức NHẸ.',
+        '9 – 12 điểm: Mức độ TRUNG BÌNH — Cần theo dõi sát thần kinh và chụp CT sọ não.',
+        '≤ 8 điểm: HÔN MÊ NẶNG ("GCS ≤ 8, Intubate!") — Chỉ định đặt nội khí quản bảo vệ đường thở.'
+      ],
+      secondary: [
+        'Luôn ghi tách rõ từng thành phần (VD: GCS 11đ = E3V3M5) thay vì chỉ ghi tổng điểm.',
+        'Nếu bệnh nhân đã đặt NKQ, ghi thành phần lời nói là VT (VD: E2VTM4).'
+      ]
+    },
+    tags: ['GCS', 'Glasgow', 'Hôn mê', 'Ý thức', 'Thần kinh', 'Nội khí quản'],
+    synonyms: ['glasgow', 'hon me', 'tri giac', 'y thuc', 'chan thuong so nao'],
+    calcType: 'gcs'
+  },
+  {
+    id: 'score-sofa',
+    title: 'SOFA — Đánh Giá Suy Đa Tạng (Sepsis-3)',
+    category: 'Thang điểm',
+    badge: 'SCORE • ICU',
+    badgeClass: 'badge-danger',
+    icon: 'fa-heart-circle-exclamation',
+    summary:
+      'Tiêu chuẩn vàng chẩn đoán Sepsis (tăng cấp tính ≥ 2 điểm SOFA so với nền) và tiên lượng tử vong tại khoa Hồi sức tích cực.',
+    details: {
+      firstLine: 'Chấm điểm 6 hệ cơ quan (0 – 4 điểm/hệ, tổng tối đa 24 điểm):',
+      dosing: [
+        'Hô hấp (PaO₂/FiO₂): < 400 (1đ), < 300 (2đ), < 200 thở máy (3đ), < 100 thở máy (4đ).',
+        'Đông máu (Tiểu cầu G/L): < 150 (1đ), < 100 (2đ), < 50 (3đ), < 20 (4đ).',
+        'Gan (Bilirubin µmol/L): 20–32 (1đ), 33–101 (2đ), 102–204 (3đ), > 204 (4đ).',
+        'Tim mạch: MAP < 70 (1đ), Dopamine ≤ 5/Dobutamine (2đ), Norad ≤ 0.1 (3đ), Norad > 0.1 mcg/kg/p (4đ).',
+        'Thần kinh (GCS): 13–14 (1đ), 10–12 (2đ), 6–9 (3đ), < 6 (4đ) | Thận (Creatinine µmol/L): 110–170 (1đ), 171–299 (2đ), 300–440 (3đ), > 440 hoặc vô niệu (4đ).'
+      ],
+      secondary: [
+        'Tăng ≥ 2 điểm SOFA trên nền nghi ngờ nhiễm trùng = Chẩn đoán xác định Sepsis (tử vong nội viện > 10%).'
+      ]
+    },
+    tags: ['SOFA', 'Sepsis-3', 'Suy đa tạng', 'ICU', 'Hồi sức', 'Thang điểm'],
+    synonyms: ['suy da tang', 'sepsis 3', 'hoi suc'],
+    actionUrl: '#/calculators/sofa-score',
+    actionText: 'Tính điểm SOFA'
+  },
+  {
+    id: 'score-psi',
+    title: 'PSI / PORT — Tiên Lượng Mức Độ Viêm Phổi Nặng',
+    category: 'Thang điểm',
+    badge: 'SCORE • HÔ HẤP',
+    badgeClass: 'badge-info',
+    icon: 'fa-lungs',
+    summary:
+      'Thang điểm chi tiết 20 biến số phân tầng 5 lớp nguy cơ (Class I – V) cho Viêm phổi cộng đồng, nhạy hơn CURB-65 trong nhận diện nhóm nguy cơ thấp.',
+    details: {
+      firstLine: 'Phân tầng 5 nhóm nguy cơ (Fine Score):',
+      dosing: [
+        'Class I (< 50 tuổi, không bệnh nền) & Class II (≤ 70đ): Nguy cơ rất thấp (tử vong 0.1–0.6%) → Ngoại trú.',
+        'Class III (71–90đ): Nguy cơ thấp (tử vong ~2.8%) → Ngoại trú theo dõi sát hoặc nhập viện ngắn hạn.',
+        'Class IV (91–130đ): Nguy cơ trung bình (tử vong ~8.2%) → Nhập viện điều trị nội trú.',
+        'Class V (> 130đ): Nguy cơ cao (tử vong ~29.2%) → Nhập viện khẩn, đánh giá chỉ định ICU.'
+      ],
+      secondary: [
+        'Cộng điểm lớn: Ung thư (+30), Bệnh gan (+20), Suy tim/Bệnh mạch não/Bệnh thận (+10), Lú lẫn (+20), pH < 7.35 (+30), HATT < 90 (+20).'
+      ]
+    },
+    tags: ['PSI', 'PORT', 'Viêm phổi', 'CAP', 'Hô hấp', 'Thang điểm'],
+    synonyms: ['fine score', 'viem phoi cong dong', 'port score'],
+    actionUrl: '#/calculators/psi-score',
+    actionText: 'Tính điểm PSI'
   }
 ];
-
-if (typeof window !== 'undefined') {
-  (window as any).CLINICAL_CHEATSHEETS_DATA = CLINICAL_CHEATSHEETS_DATA;
-}
-

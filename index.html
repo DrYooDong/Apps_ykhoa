@@ -996,28 +996,40 @@
   <div class="cheatsheets-modal-overlay" id="cheatsheetsModalOverlay" role="dialog" aria-modal="true" aria-labelledby="cheatsheets-modal-title" style="display: none;">
     <div class="cheatsheets-modal-container">
       <div class="cheatsheets-modal-header">
-        <h2 class="cheatsheets-modal-title" id="cheatsheets-modal-title">
-          <i class="fa-solid fa-bolt" style="color: #f59e0b;"></i> Tra Cứu Nhanh Lâm Sàng (Clinical Cheatsheets)
-        </h2>
-        <button class="cheatsheets-modal-close" id="closeCheatsheetModalBtn" aria-label="Đóng bảng tra cứu">&times;</button>
+        <div class="cs-header-left">
+          <h2 class="cheatsheets-modal-title" id="cheatsheets-modal-title">
+            <i class="fa-solid fa-bolt" style="color: #f59e0b;"></i> Tra Cứu Nhanh Lâm Sàng
+          </h2>
+          <span class="cs-header-kbd-pill" title="Phím tắt mở nhanh ở bất kỳ đâu">Alt + Q</span>
+        </div>
+        <div class="cs-header-right">
+          <button type="button" class="cs-compact-toggle" id="cheatsheetCompactToggle" title="Chuyển chế độ xem Gọn / Đầy đủ">
+            <i class="fa-solid fa-compress-arrows-alt"></i> <span>Gọn</span>
+          </button>
+          <button class="cheatsheets-modal-close" id="closeCheatsheetModalBtn" aria-label="Đóng bảng tra cứu">&times;</button>
+        </div>
       </div>
 
       <div class="cheatsheets-modal-toolbar">
         <div class="cheatsheets-controls" id="cheatsheetsFilterControls">
-          <button class="cheatsheet-filter-btn active" data-filter="all">Tất cả (12)</button>
-          <button class="cheatsheet-filter-btn" data-filter="protocol">⚡ Phác đồ nhanh (3)</button>
-          <button class="cheatsheet-filter-btn" data-filter="tool">⚙️ Công cụ (3)</button>
-          <button class="cheatsheet-filter-btn" data-filter="score">📊 Thang điểm (6)</button>
+          <button class="cheatsheet-filter-btn active" data-filter="all">Tất cả <span class="cs-tab-count">35</span></button>
+          <button class="cheatsheet-filter-btn" data-filter="theory">📖 Lý thuyết nhanh <span class="cs-tab-count">1</span></button>
+          <button class="cheatsheet-filter-btn" data-filter="protocol">⚡ Phác đồ <span class="cs-tab-count">10</span></button>
+          <button class="cheatsheet-filter-btn" data-filter="drugs">💉 Thuốc &amp; BTĐ <span class="cs-tab-count">7</span></button>
+          <button class="cheatsheet-filter-btn" data-filter="labs">🧪 XN Báo động <span class="cs-tab-count">5</span></button>
+          <button class="cheatsheet-filter-btn" data-filter="tool">⚙️ Công cụ <span class="cs-tab-count">4</span></button>
+          <button class="cheatsheet-filter-btn" data-filter="score">📊 Thang điểm <span class="cs-tab-count">8</span></button>
+          <button class="cheatsheet-filter-btn" data-filter="pinned">★ Đã ghim <span class="cs-tab-count">0</span></button>
         </div>
         <div class="cheatsheet-search-wrapper">
           <i class="fa-solid fa-magnifying-glass cheatsheet-search-icon"></i>
-          <input type="text" id="cheatsheetSearchInput" class="cheatsheet-search-input" placeholder="Lọc nhanh phác đồ (Phản vệ, STEMI...), công cụ (BMI, CrCl, eGFR), thang điểm (SOFA, NEWS2, CURB65)..." autocomplete="off">
+          <input type="text" id="cheatsheetSearchInput" class="cheatsheet-search-input" placeholder="Gõ không dấu: phan ve, norad, tang kali, crcl, curb65, pals..." autocomplete="off">
         </div>
       </div>
 
       <div class="cheatsheets-modal-body">
         <div class="cheatsheets-grid" id="cheatsheetsGridContainer">
-          <!-- Render động từ clinical-cheatsheets-data.js -->
+          <!-- Render động từ clinical-cheatsheets-engine -->
         </div>
       </div>
     </div>
