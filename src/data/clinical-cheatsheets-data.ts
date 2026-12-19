@@ -403,6 +403,131 @@ export const CLINICAL_CHEATSHEETS_DATA: ClinicalCheatsheetItem[] = [
     actionUrl: '#/clinical-handbook/truyen-nhiem/viem-gan-b/hbv-01-tieu-chuan-chan-doan-va-cam-bay',
     actionText: 'Đọc bài đầy đủ'
   },
+  {
+    id: 'theory-hcv-paraclinical',
+    title: 'Cận Lâm Sàng Cho HCV (Sàng Lọc → DAA → SVR12)',
+    category: 'Lý thuyết nhanh',
+    badge: 'THEORY • HCV',
+    badgeClass: 'badge-warning',
+    icon: 'fa-microscope',
+    summary:
+      'Lưu đồ 4 bước cận lâm sàng HCV: Sàng lọc Anti-HCV → Khẳng định HCV RNA/HCVcAg → Đánh giá trước DAA → Theo dõi & SVR12.',
+    diagramCaption: 'Lưu đồ tổng quát tiếp cận cận lâm sàng HCV (Sàng lọc → Khẳng định → Trước DAA → SVR12)',
+    diagramSvg: `<svg class="cs-diagram-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 520" font-family="'Plus Jakarta Sans', -apple-system, sans-serif">
+      <defs>
+        <marker id="hcvArr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+          <path d="M 0 1 L 10 5 L 0 9 z" fill="var(--color-text-muted, #64748b)" />
+        </marker>
+      </defs>
+      <rect x="6" y="6" width="948" height="508" rx="12" fill="var(--color-surface, #ffffff)" stroke="var(--color-border, #cbd5e1)" stroke-width="1.2" />
+
+      <!-- Step 1 -->
+      <rect x="240" y="20" width="480" height="44" rx="8" fill="rgba(245, 158, 11, 0.12)" stroke="#f59e0b" stroke-width="1.5" />
+      <text x="480" y="39" text-anchor="middle" font-size="12.5" font-weight="800" fill="#d97706">BƯỚC 1: SÀNG LỌC HUYẾT THANH HỌC</text>
+      <text x="480" y="55" text-anchor="middle" font-size="11" font-weight="600" fill="var(--color-text, #0f172a)">Anti-HCV (Test nhanh RDT hoặc ELISA / CLIA)</text>
+
+      <!-- Step 1 branches -->
+      <path d="M 480 64 L 480 82 M 210 82 L 700 82 M 210 82 L 210 98 M 700 82 L 700 98" stroke="var(--color-text-muted, #64748b)" stroke-width="1.5" fill="none" marker-end="url(#hcvArr)" />
+
+      <!-- Left: Anti-HCV (-) -->
+      <rect x="115" y="100" width="190" height="30" rx="7" fill="rgba(16, 185, 129, 0.12)" stroke="#10b981" stroke-width="1.4" />
+      <text x="210" y="120" text-anchor="middle" font-size="12" font-weight="800" fill="#059669">Anti-HCV (−)</text>
+
+      <path d="M 210 130 L 210 146 M 106 146 L 314 146 M 106 146 L 106 162 M 314 146 L 314 162" stroke="var(--color-text-muted, #64748b)" stroke-width="1.3" fill="none" marker-end="url(#hcvArr)" />
+
+      <rect x="22" y="164" width="168" height="74" rx="8" fill="rgba(16, 185, 129, 0.07)" stroke="#10b981" stroke-width="1.2" />
+      <text x="106" y="186" text-anchor="middle" font-size="11.2" font-weight="800" fill="#059669">Miễn dịch bình thường</text>
+      <text x="106" y="206" text-anchor="middle" font-size="10.5" font-weight="700" fill="var(--color-text, #0f172a)">Không nhiễm HCV</text>
+      <text x="106" y="224" text-anchor="middle" font-size="9.8" fill="var(--color-text-muted, #64748b)">Kết thúc sàng lọc</text>
+
+      <rect x="206" y="164" width="216" height="74" rx="8" fill="rgba(239, 68, 68, 0.07)" stroke="#ef4444" stroke-width="1.2" />
+      <text x="314" y="182" text-anchor="middle" font-size="11" font-weight="800" fill="#dc2626">Ngoại lệ âm tính giả</text>
+      <text x="314" y="198" text-anchor="middle" font-size="9.8" fill="var(--color-text-muted, #64748b)">Lọc máu • Suy giảm MD nặng</text>
+      <text x="314" y="212" text-anchor="middle" font-size="9.8" fill="var(--color-text-muted, #64748b)">Phơi nhiễm cửa sổ &lt; 8–12 tuần</text>
+      <text x="314" y="228" text-anchor="middle" font-size="10.2" font-weight="800" fill="#0284c7">→ Làm thẳng HCV RNA / HCVcAg</text>
+
+      <!-- Right: Anti-HCV (+) -> Step 2 -->
+      <rect x="462" y="100" width="474" height="52" rx="8" fill="rgba(2, 132, 199, 0.1)" stroke="#0284c7" stroke-width="1.5" />
+      <text x="699" y="120" text-anchor="middle" font-size="12" font-weight="800" fill="#0284c7">Anti-HCV (+) → BƯỚC 2: KHẲNG ĐỊNH HIỆN NHIỄM</text>
+      <text x="699" y="139" text-anchor="middle" font-size="10.8" font-weight="600" fill="var(--color-text, #0f172a)">HCV RNA (RT-PCR định lượng/định tính) HOẶC HCVcAg</text>
+
+      <path d="M 699 152 L 699 168 M 565 168 L 810 168 M 565 168 L 565 184 M 810 168 L 810 184" stroke="var(--color-text-muted, #64748b)" stroke-width="1.3" fill="none" marker-end="url(#hcvArr)" />
+
+      <rect x="462" y="186" width="206" height="52" rx="8" fill="rgba(16, 185, 129, 0.08)" stroke="#10b981" stroke-width="1.2" />
+      <text x="565" y="206" text-anchor="middle" font-size="11" font-weight="800" fill="#059669">HCV RNA (−) / HCVcAg (−)</text>
+      <text x="565" y="224" text-anchor="middle" font-size="10" fill="var(--color-text-muted, #64748b)">Không nhiễm hiện tại (đã khỏi)</text>
+
+      <rect x="684" y="186" width="252" height="52" rx="8" fill="rgba(239, 68, 68, 0.1)" stroke="#ef4444" stroke-width="1.4" />
+      <text x="810" y="206" text-anchor="middle" font-size="11.2" font-weight="800" fill="#dc2626">HCV RNA (+) / HCVcAg (+)</text>
+      <text x="810" y="224" text-anchor="middle" font-size="10.2" font-weight="700" fill="var(--color-text, #0f172a)">Xác định nhiễm HCV (&gt;6th = Mạn)</text>
+
+      <!-- Step 2 -> Step 3 & Step 4 -->
+      <path d="M 810 238 L 810 256 M 248 256 L 810 256 M 248 256 L 248 272 M 712 256 L 712 272" stroke="var(--color-text-muted, #64748b)" stroke-width="1.5" fill="none" marker-end="url(#hcvArr)" />
+
+      <!-- Step 3: Pre-treatment DAA -->
+      <rect x="24" y="274" width="448" height="224" rx="10" fill="rgba(2, 132, 199, 0.06)" stroke="#0284c7" stroke-width="1.5" />
+      <rect x="34" y="284" width="428" height="26" rx="6" fill="#0284c7" />
+      <text x="248" y="301" text-anchor="middle" font-size="12" font-weight="800" fill="#ffffff">BƯỚC 3: ĐÁNH GIÁ TRƯỚC ĐIỀU TRỊ DAA</text>
+      <text x="40" y="330" font-size="10.8" font-weight="800" fill="#0284c7">1. Phân giai đoạn xơ hóa gan (F0–F4):</text>
+      <text x="40" y="347" font-size="10.3" fill="var(--color-text, #0f172a)">• APRI: &lt;0,5 (F0–1) • 0,5–1,0 (F2–3) • &gt;1,0 (F4)</text>
+      <text x="40" y="363" font-size="10.3" fill="var(--color-text, #0f172a)">• FIB-4: &lt;1,45 (F0–1) • 1,45–3,25 (F2–3) • &gt;3,25 (F4)</text>
+      <text x="40" y="379" font-size="10.3" fill="var(--color-text, #0f172a)">• FibroScan: &lt;7,1 • 7,1–9,4 (F2) • 9,5–12,4 (F3) • ≥12,5 kPa (F4)</text>
+      <text x="40" y="396" font-size="10.3" font-weight="700" fill="#dc2626">• Nếu F4 → tính Child-Pugh (B/C cấm ức chế protease NS3/4A)</text>
+      <line x1="38" y1="408" x2="458" y2="408" stroke="var(--color-border, #cbd5e1)" stroke-width="1" />
+      <text x="40" y="426" font-size="10.8" font-weight="800" fill="#0284c7">2. Xét nghiệm nền &amp; Đồng nhiễm:</text>
+      <text x="40" y="443" font-size="10.3" fill="var(--color-text-muted, #64748b)">• CBC (PLT, Hb), AST/ALT/GGT/Bili/Alb/INR, Creatinin/eGFR, Lipid</text>
+      <text x="40" y="460" font-size="10.3" fill="var(--color-text-muted, #64748b)">• Đồng nhiễm: HBsAg, anti-HBc, anti-HBs (bắt buộc!), anti-HIV</text>
+      <text x="40" y="477" font-size="10.3" fill="var(--color-text-muted, #64748b)">• Siêu âm bụng + AFP • Test thai (hCG) • Genotype (nếu non-pan)</text>
+
+      <!-- Step 4: Monitoring & SVR12 -->
+      <rect x="488" y="274" width="448" height="224" rx="10" fill="rgba(16, 185, 129, 0.06)" stroke="#10b981" stroke-width="1.5" />
+      <rect x="498" y="284" width="428" height="26" rx="6" fill="#059669" />
+      <text x="712" y="301" text-anchor="middle" font-size="12" font-weight="800" fill="#ffffff">BƯỚC 4: THEO DÕI TRONG &amp; SAU DAA (SVR12)</text>
+      <text x="504" y="330" font-size="10.8" font-weight="800" fill="#059669">• Tuần 4 trong liệu trình DAA:</text>
+      <text x="514" y="348" font-size="10.3" fill="var(--color-text, #0f172a)">CBC (bắt buộc nếu dùng RBV / xơ gan mất bù)</text>
+      <text x="514" y="364" font-size="10.3" fill="var(--color-text, #0f172a)">AST/ALT (nếu tăng trước đó) • Creatinin (nếu nghi thận/RBV)</text>
+      <line x1="502" y1="376" x2="922" y2="376" stroke="var(--color-border, #cbd5e1)" stroke-width="1" />
+      <text x="504" y="395" font-size="10.8" font-weight="800" fill="#0284c7">• Tuần 12 sau ngừng DAA (Đánh giá khỏi bệnh):</text>
+      <text x="514" y="413" font-size="10.5" font-weight="700" fill="var(--color-text, #0f172a)">HCV RNA (−) hoặc HCVcAg (−) = Đạt SVR12 (Chữa khỏi)</text>
+      <line x1="502" y1="426" x2="922" y2="426" stroke="var(--color-border, #cbd5e1)" stroke-width="1" />
+      <text x="504" y="445" font-size="10.8" font-weight="800" fill="#dc2626">• Theo dõi dài hạn sau SVR12:</text>
+      <text x="514" y="463" font-size="10.3" fill="var(--color-text-muted, #64748b)">F0–F2: Không cần theo dõi vi rút hay tầm soát HCC</text>
+      <text x="514" y="480" font-size="10.3" font-weight="700" fill="var(--color-text, #0f172a)">F3–F4: Siêu âm + AFP / PIVKA-II mỗi 6 tháng SUỐT ĐỜI</text>
+    </svg>`,
+    details: {
+      firstLine: 'Trình tự 4 bước cận lâm sàng HCV (Sàng lọc → Khẳng định → Trước DAA → SVR12):',
+      dosing: [
+        '**Bước 1 — Sàng lọc (Anti-HCV):** Test nhanh/ELISA. **Anti-HCV (−)** = không nhiễm ở người bình thường. **Ngoại lệ âm tính giả** (lọc máu chu kỳ, suy giảm MD nặng/HIV, phơi nhiễm cửa sổ **< 8–12 tuần**) → làm thẳng **HCV RNA** hoặc **HCVcAg**.',
+        '**Bước 2 — Khẳng định hiện nhiễm (khi Anti-HCV +):** Làm **HCV RNA** (RT-PCR định lượng/định tính) hoặc **HCVcAg**. **Âm tính** = đã khỏi tự nhiên/điều trị; **Dương tính** = đang nhiễm HCV (**> 6 tháng** = mạn tính).',
+        '**Bước 3A — Phân giai đoạn xơ hóa trước DAA:** **APRI** (<0,5: F0–F1; 0,5–1,0: F2–F3; **>1,0: F4**); **FIB-4** (<1,45: F0–F1; 1,45–3,25: F2–F3; **>3,25: F4**, thận trọng <35/>65 tuổi); **FibroScan** (<7,1: F0–F1; 7,1–9,4: F2; 9,5–12,4: F3; **≥12,5 kPa: F4**). Nếu F4 → tính **Child-Pugh**.',
+        '**Bước 3B — Bộ xét nghiệm nền trước DAA:** **CBC** (PLT, Hb), **sinh hóa gan** (AST/ALT/GGT/Bili/Alb/INR), **Creatinin/eGFR**, đường/lipid; **đồng nhiễm** (**HBsAg, anti-HBc, anti-HBs, anti-HIV**); **Siêu âm + AFP**; **test thử thai (hCG)**. **Genotype** không bắt buộc nếu dùng **pangenotypic** (SOF/VEL, G/P) chưa từng điều trị.',
+        '**Bước 4 — Theo dõi trong & sau DAA:** **Tuần 4:** CBC (bắt buộc nếu dùng RBV/xơ gan mất bù), AST/ALT, Creatinin. **Tuần 12 sau ngừng thuốc:** **HCV RNA** (hoặc HCVcAg) âm tính = **SVR12 (khỏi hoàn toàn)**. **Sau SVR12:** F0–F2 ngừng theo dõi; **F3–F4** bắt buộc **Siêu âm + AFP/PIVKA-II mỗi 6 tháng suốt đời**.'
+      ],
+      secondary: [
+        '**Bẫy tái hoạt HBV khi uống DAA:** Bắt buộc làm đủ **HBsAg + anti-HBc + anti-HBs** trước điều trị DAA để dự phòng bùng phát viêm gan B.',
+        '**Xơ gan mất bù (Child-Pugh B/C):** **CHỐNG CHỈ ĐỊNH** nhóm ức chế protease **NS3/4A** (đuôi -previr như Glecaprevir).',
+        '**Đạt SVR12 ≠ hết nguy cơ HCC ở F3–F4:** Bệnh nhân xơ hóa tiến triển (**F3**) hoặc xơ gan (**F4**) vẫn phải tầm soát HCC (**Siêu âm + AFP mỗi 6 tháng**) suốt đời.'
+      ]
+    },
+    tags: ['HCV', 'Viêm gan C', 'Anti-HCV', 'HCV RNA', 'HCVcAg', 'DAA', 'SVR12', 'APRI', 'FIB-4', 'FibroScan'],
+    synonyms: [
+      'viem gan c',
+      'hcv',
+      'can lam sang hcv',
+      'anti hcv',
+      'hcv rna',
+      'hcvcag',
+      'svr12',
+      'daa',
+      'apri',
+      'fib4',
+      'fibroscan',
+      'sofosbuvir',
+      'velpatasvir'
+    ],
+    actionUrl: '#/clinical-handbook/truyen-nhiem/viem-gan-c/hcv-01-tieu-chuan-chan-doan-va-cam-bay',
+    actionText: 'Đọc bài đầy đủ'
+  },
 
   // ══════════════════════════════════════════════════════════
   // NHÓM 1: PHÁC ĐỒ NHANH (10 PHÁC ĐỒ CẤP CỨU CỐT LÕI)

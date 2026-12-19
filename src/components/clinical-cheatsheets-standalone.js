@@ -330,6 +330,130 @@
       actionUrl: "#/clinical-handbook/truyen-nhiem/viem-gan-b/hbv-01-tieu-chuan-chan-doan-va-cam-bay",
       actionText: "\u0110\u1ECDc b\xE0i \u0111\u1EA7y \u0111\u1EE7"
     },
+    {
+      id: "theory-hcv-paraclinical",
+      title: "C\u1EADn L\xE2m S\xE0ng Cho HCV (S\xE0ng L\u1ECDc \u2192 DAA \u2192 SVR12)",
+      category: "L\xFD thuy\u1EBFt nhanh",
+      badge: "THEORY \u2022 HCV",
+      badgeClass: "badge-warning",
+      icon: "fa-microscope",
+      summary: "L\u01B0u \u0111\u1ED3 4 b\u01B0\u1EDBc c\u1EADn l\xE2m s\xE0ng HCV: S\xE0ng l\u1ECDc Anti-HCV \u2192 Kh\u1EB3ng \u0111\u1ECBnh HCV RNA/HCVcAg \u2192 \u0110\xE1nh gi\xE1 tr\u01B0\u1EDBc DAA \u2192 Theo d\xF5i & SVR12.",
+      diagramCaption: "L\u01B0u \u0111\u1ED3 t\u1ED5ng qu\xE1t ti\u1EBFp c\u1EADn c\u1EADn l\xE2m s\xE0ng HCV (S\xE0ng l\u1ECDc \u2192 Kh\u1EB3ng \u0111\u1ECBnh \u2192 Tr\u01B0\u1EDBc DAA \u2192 SVR12)",
+      diagramSvg: `<svg class="cs-diagram-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 520" font-family="'Plus Jakarta Sans', -apple-system, sans-serif">
+      <defs>
+        <marker id="hcvArr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+          <path d="M 0 1 L 10 5 L 0 9 z" fill="var(--color-text-muted, #64748b)" />
+        </marker>
+      </defs>
+      <rect x="6" y="6" width="948" height="508" rx="12" fill="var(--color-surface, #ffffff)" stroke="var(--color-border, #cbd5e1)" stroke-width="1.2" />
+
+      <!-- Step 1 -->
+      <rect x="240" y="20" width="480" height="44" rx="8" fill="rgba(245, 158, 11, 0.12)" stroke="#f59e0b" stroke-width="1.5" />
+      <text x="480" y="39" text-anchor="middle" font-size="12.5" font-weight="800" fill="#d97706">B\u01AF\u1EDAC 1: S\xC0NG L\u1ECCC HUY\u1EBET THANH H\u1ECCC</text>
+      <text x="480" y="55" text-anchor="middle" font-size="11" font-weight="600" fill="var(--color-text, #0f172a)">Anti-HCV (Test nhanh RDT ho\u1EB7c ELISA / CLIA)</text>
+
+      <!-- Step 1 branches -->
+      <path d="M 480 64 L 480 82 M 210 82 L 700 82 M 210 82 L 210 98 M 700 82 L 700 98" stroke="var(--color-text-muted, #64748b)" stroke-width="1.5" fill="none" marker-end="url(#hcvArr)" />
+
+      <!-- Left: Anti-HCV (-) -->
+      <rect x="115" y="100" width="190" height="30" rx="7" fill="rgba(16, 185, 129, 0.12)" stroke="#10b981" stroke-width="1.4" />
+      <text x="210" y="120" text-anchor="middle" font-size="12" font-weight="800" fill="#059669">Anti-HCV (\u2212)</text>
+
+      <path d="M 210 130 L 210 146 M 106 146 L 314 146 M 106 146 L 106 162 M 314 146 L 314 162" stroke="var(--color-text-muted, #64748b)" stroke-width="1.3" fill="none" marker-end="url(#hcvArr)" />
+
+      <rect x="22" y="164" width="168" height="74" rx="8" fill="rgba(16, 185, 129, 0.07)" stroke="#10b981" stroke-width="1.2" />
+      <text x="106" y="186" text-anchor="middle" font-size="11.2" font-weight="800" fill="#059669">Mi\u1EC5n d\u1ECBch b\xECnh th\u01B0\u1EDDng</text>
+      <text x="106" y="206" text-anchor="middle" font-size="10.5" font-weight="700" fill="var(--color-text, #0f172a)">Kh\xF4ng nhi\u1EC5m HCV</text>
+      <text x="106" y="224" text-anchor="middle" font-size="9.8" fill="var(--color-text-muted, #64748b)">K\u1EBFt th\xFAc s\xE0ng l\u1ECDc</text>
+
+      <rect x="206" y="164" width="216" height="74" rx="8" fill="rgba(239, 68, 68, 0.07)" stroke="#ef4444" stroke-width="1.2" />
+      <text x="314" y="182" text-anchor="middle" font-size="11" font-weight="800" fill="#dc2626">Ngo\u1EA1i l\u1EC7 \xE2m t\xEDnh gi\u1EA3</text>
+      <text x="314" y="198" text-anchor="middle" font-size="9.8" fill="var(--color-text-muted, #64748b)">L\u1ECDc m\xE1u \u2022 Suy gi\u1EA3m MD n\u1EB7ng</text>
+      <text x="314" y="212" text-anchor="middle" font-size="9.8" fill="var(--color-text-muted, #64748b)">Ph\u01A1i nhi\u1EC5m c\u1EEDa s\u1ED5 &lt; 8\u201312 tu\u1EA7n</text>
+      <text x="314" y="228" text-anchor="middle" font-size="10.2" font-weight="800" fill="#0284c7">\u2192 L\xE0m th\u1EB3ng HCV RNA / HCVcAg</text>
+
+      <!-- Right: Anti-HCV (+) -> Step 2 -->
+      <rect x="462" y="100" width="474" height="52" rx="8" fill="rgba(2, 132, 199, 0.1)" stroke="#0284c7" stroke-width="1.5" />
+      <text x="699" y="120" text-anchor="middle" font-size="12" font-weight="800" fill="#0284c7">Anti-HCV (+) \u2192 B\u01AF\u1EDAC 2: KH\u1EB2NG \u0110\u1ECANH HI\u1EC6N NHI\u1EC4M</text>
+      <text x="699" y="139" text-anchor="middle" font-size="10.8" font-weight="600" fill="var(--color-text, #0f172a)">HCV RNA (RT-PCR \u0111\u1ECBnh l\u01B0\u1EE3ng/\u0111\u1ECBnh t\xEDnh) HO\u1EB6C HCVcAg</text>
+
+      <path d="M 699 152 L 699 168 M 565 168 L 810 168 M 565 168 L 565 184 M 810 168 L 810 184" stroke="var(--color-text-muted, #64748b)" stroke-width="1.3" fill="none" marker-end="url(#hcvArr)" />
+
+      <rect x="462" y="186" width="206" height="52" rx="8" fill="rgba(16, 185, 129, 0.08)" stroke="#10b981" stroke-width="1.2" />
+      <text x="565" y="206" text-anchor="middle" font-size="11" font-weight="800" fill="#059669">HCV RNA (\u2212) / HCVcAg (\u2212)</text>
+      <text x="565" y="224" text-anchor="middle" font-size="10" fill="var(--color-text-muted, #64748b)">Kh\xF4ng nhi\u1EC5m hi\u1EC7n t\u1EA1i (\u0111\xE3 kh\u1ECFi)</text>
+
+      <rect x="684" y="186" width="252" height="52" rx="8" fill="rgba(239, 68, 68, 0.1)" stroke="#ef4444" stroke-width="1.4" />
+      <text x="810" y="206" text-anchor="middle" font-size="11.2" font-weight="800" fill="#dc2626">HCV RNA (+) / HCVcAg (+)</text>
+      <text x="810" y="224" text-anchor="middle" font-size="10.2" font-weight="700" fill="var(--color-text, #0f172a)">X\xE1c \u0111\u1ECBnh nhi\u1EC5m HCV (&gt;6th = M\u1EA1n)</text>
+
+      <!-- Step 2 -> Step 3 & Step 4 -->
+      <path d="M 810 238 L 810 256 M 248 256 L 810 256 M 248 256 L 248 272 M 712 256 L 712 272" stroke="var(--color-text-muted, #64748b)" stroke-width="1.5" fill="none" marker-end="url(#hcvArr)" />
+
+      <!-- Step 3: Pre-treatment DAA -->
+      <rect x="24" y="274" width="448" height="224" rx="10" fill="rgba(2, 132, 199, 0.06)" stroke="#0284c7" stroke-width="1.5" />
+      <rect x="34" y="284" width="428" height="26" rx="6" fill="#0284c7" />
+      <text x="248" y="301" text-anchor="middle" font-size="12" font-weight="800" fill="#ffffff">B\u01AF\u1EDAC 3: \u0110\xC1NH GI\xC1 TR\u01AF\u1EDAC \u0110I\u1EC0U TR\u1ECA DAA</text>
+      <text x="40" y="330" font-size="10.8" font-weight="800" fill="#0284c7">1. Ph\xE2n giai \u0111o\u1EA1n x\u01A1 h\xF3a gan (F0\u2013F4):</text>
+      <text x="40" y="347" font-size="10.3" fill="var(--color-text, #0f172a)">\u2022 APRI: &lt;0,5 (F0\u20131) \u2022 0,5\u20131,0 (F2\u20133) \u2022 &gt;1,0 (F4)</text>
+      <text x="40" y="363" font-size="10.3" fill="var(--color-text, #0f172a)">\u2022 FIB-4: &lt;1,45 (F0\u20131) \u2022 1,45\u20133,25 (F2\u20133) \u2022 &gt;3,25 (F4)</text>
+      <text x="40" y="379" font-size="10.3" fill="var(--color-text, #0f172a)">\u2022 FibroScan: &lt;7,1 \u2022 7,1\u20139,4 (F2) \u2022 9,5\u201312,4 (F3) \u2022 \u226512,5 kPa (F4)</text>
+      <text x="40" y="396" font-size="10.3" font-weight="700" fill="#dc2626">\u2022 N\u1EBFu F4 \u2192 t\xEDnh Child-Pugh (B/C c\u1EA5m \u1EE9c ch\u1EBF protease NS3/4A)</text>
+      <line x1="38" y1="408" x2="458" y2="408" stroke="var(--color-border, #cbd5e1)" stroke-width="1" />
+      <text x="40" y="426" font-size="10.8" font-weight="800" fill="#0284c7">2. X\xE9t nghi\u1EC7m n\u1EC1n &amp; \u0110\u1ED3ng nhi\u1EC5m:</text>
+      <text x="40" y="443" font-size="10.3" fill="var(--color-text-muted, #64748b)">\u2022 CBC (PLT, Hb), AST/ALT/GGT/Bili/Alb/INR, Creatinin/eGFR, Lipid</text>
+      <text x="40" y="460" font-size="10.3" fill="var(--color-text-muted, #64748b)">\u2022 \u0110\u1ED3ng nhi\u1EC5m: HBsAg, anti-HBc, anti-HBs (b\u1EAFt bu\u1ED9c!), anti-HIV</text>
+      <text x="40" y="477" font-size="10.3" fill="var(--color-text-muted, #64748b)">\u2022 Si\xEAu \xE2m b\u1EE5ng + AFP \u2022 Test thai (hCG) \u2022 Genotype (n\u1EBFu non-pan)</text>
+
+      <!-- Step 4: Monitoring & SVR12 -->
+      <rect x="488" y="274" width="448" height="224" rx="10" fill="rgba(16, 185, 129, 0.06)" stroke="#10b981" stroke-width="1.5" />
+      <rect x="498" y="284" width="428" height="26" rx="6" fill="#059669" />
+      <text x="712" y="301" text-anchor="middle" font-size="12" font-weight="800" fill="#ffffff">B\u01AF\u1EDAC 4: THEO D\xD5I TRONG &amp; SAU DAA (SVR12)</text>
+      <text x="504" y="330" font-size="10.8" font-weight="800" fill="#059669">\u2022 Tu\u1EA7n 4 trong li\u1EC7u tr\xECnh DAA:</text>
+      <text x="514" y="348" font-size="10.3" fill="var(--color-text, #0f172a)">CBC (b\u1EAFt bu\u1ED9c n\u1EBFu d\xF9ng RBV / x\u01A1 gan m\u1EA5t b\xF9)</text>
+      <text x="514" y="364" font-size="10.3" fill="var(--color-text, #0f172a)">AST/ALT (n\u1EBFu t\u0103ng tr\u01B0\u1EDBc \u0111\xF3) \u2022 Creatinin (n\u1EBFu nghi th\u1EADn/RBV)</text>
+      <line x1="502" y1="376" x2="922" y2="376" stroke="var(--color-border, #cbd5e1)" stroke-width="1" />
+      <text x="504" y="395" font-size="10.8" font-weight="800" fill="#0284c7">\u2022 Tu\u1EA7n 12 sau ng\u1EEBng DAA (\u0110\xE1nh gi\xE1 kh\u1ECFi b\u1EC7nh):</text>
+      <text x="514" y="413" font-size="10.5" font-weight="700" fill="var(--color-text, #0f172a)">HCV RNA (\u2212) ho\u1EB7c HCVcAg (\u2212) = \u0110\u1EA1t SVR12 (Ch\u1EEFa kh\u1ECFi)</text>
+      <line x1="502" y1="426" x2="922" y2="426" stroke="var(--color-border, #cbd5e1)" stroke-width="1" />
+      <text x="504" y="445" font-size="10.8" font-weight="800" fill="#dc2626">\u2022 Theo d\xF5i d\xE0i h\u1EA1n sau SVR12:</text>
+      <text x="514" y="463" font-size="10.3" fill="var(--color-text-muted, #64748b)">F0\u2013F2: Kh\xF4ng c\u1EA7n theo d\xF5i vi r\xFAt hay t\u1EA7m so\xE1t HCC</text>
+      <text x="514" y="480" font-size="10.3" font-weight="700" fill="var(--color-text, #0f172a)">F3\u2013F4: Si\xEAu \xE2m + AFP / PIVKA-II m\u1ED7i 6 th\xE1ng SU\u1ED0T \u0110\u1EDCI</text>
+    </svg>`,
+      details: {
+        firstLine: "Tr\xECnh t\u1EF1 4 b\u01B0\u1EDBc c\u1EADn l\xE2m s\xE0ng HCV (S\xE0ng l\u1ECDc \u2192 Kh\u1EB3ng \u0111\u1ECBnh \u2192 Tr\u01B0\u1EDBc DAA \u2192 SVR12):",
+        dosing: [
+          "**B\u01B0\u1EDBc 1 \u2014 S\xE0ng l\u1ECDc (Anti-HCV):** Test nhanh/ELISA. **Anti-HCV (\u2212)** = kh\xF4ng nhi\u1EC5m \u1EDF ng\u01B0\u1EDDi b\xECnh th\u01B0\u1EDDng. **Ngo\u1EA1i l\u1EC7 \xE2m t\xEDnh gi\u1EA3** (l\u1ECDc m\xE1u chu k\u1EF3, suy gi\u1EA3m MD n\u1EB7ng/HIV, ph\u01A1i nhi\u1EC5m c\u1EEDa s\u1ED5 **< 8\u201312 tu\u1EA7n**) \u2192 l\xE0m th\u1EB3ng **HCV RNA** ho\u1EB7c **HCVcAg**.",
+          "**B\u01B0\u1EDBc 2 \u2014 Kh\u1EB3ng \u0111\u1ECBnh hi\u1EC7n nhi\u1EC5m (khi Anti-HCV +):** L\xE0m **HCV RNA** (RT-PCR \u0111\u1ECBnh l\u01B0\u1EE3ng/\u0111\u1ECBnh t\xEDnh) ho\u1EB7c **HCVcAg**. **\xC2m t\xEDnh** = \u0111\xE3 kh\u1ECFi t\u1EF1 nhi\xEAn/\u0111i\u1EC1u tr\u1ECB; **D\u01B0\u01A1ng t\xEDnh** = \u0111ang nhi\u1EC5m HCV (**> 6 th\xE1ng** = m\u1EA1n t\xEDnh).",
+          "**B\u01B0\u1EDBc 3A \u2014 Ph\xE2n giai \u0111o\u1EA1n x\u01A1 h\xF3a tr\u01B0\u1EDBc DAA:** **APRI** (<0,5: F0\u2013F1; 0,5\u20131,0: F2\u2013F3; **>1,0: F4**); **FIB-4** (<1,45: F0\u2013F1; 1,45\u20133,25: F2\u2013F3; **>3,25: F4**, th\u1EADn tr\u1ECDng <35/>65 tu\u1ED5i); **FibroScan** (<7,1: F0\u2013F1; 7,1\u20139,4: F2; 9,5\u201312,4: F3; **\u226512,5 kPa: F4**). N\u1EBFu F4 \u2192 t\xEDnh **Child-Pugh**.",
+          "**B\u01B0\u1EDBc 3B \u2014 B\u1ED9 x\xE9t nghi\u1EC7m n\u1EC1n tr\u01B0\u1EDBc DAA:** **CBC** (PLT, Hb), **sinh h\xF3a gan** (AST/ALT/GGT/Bili/Alb/INR), **Creatinin/eGFR**, \u0111\u01B0\u1EDDng/lipid; **\u0111\u1ED3ng nhi\u1EC5m** (**HBsAg, anti-HBc, anti-HBs, anti-HIV**); **Si\xEAu \xE2m + AFP**; **test th\u1EED thai (hCG)**. **Genotype** kh\xF4ng b\u1EAFt bu\u1ED9c n\u1EBFu d\xF9ng **pangenotypic** (SOF/VEL, G/P) ch\u01B0a t\u1EEBng \u0111i\u1EC1u tr\u1ECB.",
+          "**B\u01B0\u1EDBc 4 \u2014 Theo d\xF5i trong & sau DAA:** **Tu\u1EA7n 4:** CBC (b\u1EAFt bu\u1ED9c n\u1EBFu d\xF9ng RBV/x\u01A1 gan m\u1EA5t b\xF9), AST/ALT, Creatinin. **Tu\u1EA7n 12 sau ng\u1EEBng thu\u1ED1c:** **HCV RNA** (ho\u1EB7c HCVcAg) \xE2m t\xEDnh = **SVR12 (kh\u1ECFi ho\xE0n to\xE0n)**. **Sau SVR12:** F0\u2013F2 ng\u1EEBng theo d\xF5i; **F3\u2013F4** b\u1EAFt bu\u1ED9c **Si\xEAu \xE2m + AFP/PIVKA-II m\u1ED7i 6 th\xE1ng su\u1ED1t \u0111\u1EDDi**."
+        ],
+        secondary: [
+          "**B\u1EABy t\xE1i ho\u1EA1t HBV khi u\u1ED1ng DAA:** B\u1EAFt bu\u1ED9c l\xE0m \u0111\u1EE7 **HBsAg + anti-HBc + anti-HBs** tr\u01B0\u1EDBc \u0111i\u1EC1u tr\u1ECB DAA \u0111\u1EC3 d\u1EF1 ph\xF2ng b\xF9ng ph\xE1t vi\xEAm gan B.",
+          "**X\u01A1 gan m\u1EA5t b\xF9 (Child-Pugh B/C):** **CH\u1ED0NG CH\u1EC8 \u0110\u1ECANH** nh\xF3m \u1EE9c ch\u1EBF protease **NS3/4A** (\u0111u\xF4i -previr nh\u01B0 Glecaprevir).",
+          "**\u0110\u1EA1t SVR12 \u2260 h\u1EBFt nguy c\u01A1 HCC \u1EDF F3\u2013F4:** B\u1EC7nh nh\xE2n x\u01A1 h\xF3a ti\u1EBFn tri\u1EC3n (**F3**) ho\u1EB7c x\u01A1 gan (**F4**) v\u1EABn ph\u1EA3i t\u1EA7m so\xE1t HCC (**Si\xEAu \xE2m + AFP m\u1ED7i 6 th\xE1ng**) su\u1ED1t \u0111\u1EDDi."
+        ]
+      },
+      tags: ["HCV", "Vi\xEAm gan C", "Anti-HCV", "HCV RNA", "HCVcAg", "DAA", "SVR12", "APRI", "FIB-4", "FibroScan"],
+      synonyms: [
+        "viem gan c",
+        "hcv",
+        "can lam sang hcv",
+        "anti hcv",
+        "hcv rna",
+        "hcvcag",
+        "svr12",
+        "daa",
+        "apri",
+        "fib4",
+        "fibroscan",
+        "sofosbuvir",
+        "velpatasvir"
+      ],
+      actionUrl: "#/clinical-handbook/truyen-nhiem/viem-gan-c/hcv-01-tieu-chuan-chan-doan-va-cam-bay",
+      actionText: "\u0110\u1ECDc b\xE0i \u0111\u1EA7y \u0111\u1EE7"
+    },
     // ══════════════════════════════════════════════════════════
     // NHÓM 1: PHÁC ĐỒ NHANH (10 PHÁC ĐỒ CẤP CỨU CỐT LÕI)
     // ══════════════════════════════════════════════════════════

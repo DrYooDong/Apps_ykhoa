@@ -16,7 +16,7 @@ export const HANDBOOK_SPECIALTIES: HandbookSpecialty[] = [
     icon: 'fa-virus-covid',
     color: '#0284c7',
     bgColor: 'rgba(2, 132, 199, 0.1)',
-    badge: '15 Bệnh lý Trọng tâm',
+    badge: '16 Bệnh lý Trọng tâm',
     description: 'Đúc kết lâm sàng thực chiến từ chẩn đoán huyết thanh học, bẫy xét nghiệm, phác đồ điều trị và nghệ thuật kiểm soát biến chứng truyền nhiễm tại Việt Nam.',
     order: 1,
     diseases: [] // Populated below
@@ -1427,6 +1427,65 @@ export const INFECTIOUS_DISEASES: HandbookDisease[] = [
           { id: 'sec-pitfalls', number: 5, title: 'Lưới Cạm Bẫy Lâm Sàng & Xét Nghiệm Sống Còn Ở AHD', icon: 'fa-triangle-exclamation' },
           { id: 'sec-case-study', number: 6, title: 'Ca Lâm Sàng Minh Họa: Đồng Nhiễm Lao Phổi & Nấm T. marneffei (CD4 = 12)', icon: 'fa-user-doctor' },
           { id: 'sec-references', number: 7, title: 'Tài Liệu Tham Khảo (Chuẩn AMA Format)', icon: 'fa-book-bookmark' }
+        ]
+      }
+    ]
+  },
+  {
+    id: 'thuy-dau',
+    slug: 'thuy-dau',
+    specialtyId: 'truyen-nhiem',
+    name: 'Thủy Đậu (Varicella / VZV)',
+    nameEn: 'Varicella (Chickenpox)',
+    icd10: 'B01',
+    icon: 'fa-virus',
+    color: '#db2777',
+    badge: 'EBM 2026 • Lây nhiễm rất cao',
+    summary: 'Đúc kết lâm sàng về diễn tiến tự nhiên 4 giai đoạn của Thủy đậu (VZV), cơ chế 2 pha nhiễm virus máu, chu trình tiến hóa 4 bước của sang thương "giọt sương trên cánh hoa hồng", dấu hiệu đa lứa tuổi, cửa sổ lây nhiễm −48 giờ và tiêu chuẩn cách ly.',
+    keyPearlsPreview: [
+      'Khả năng lây truyền lên tới 90% ở người chưa miễn dịch; bắt đầu lây từ 1–2 ngày (48 giờ) TRƯỚC khi phát ban cho đến khi 100% sang thương đóng vảy khô hoàn toàn',
+      'Thời gian ủ bệnh 10–21 ngày (phổ biến 14–16 ngày theo WHO / 14–17 ngày theo QĐ 5643/QĐ-BYT), hoàn toàn im lặng lâm sàng',
+      'Dấu hiệu đặc hiệu (Pathognomonic): Ban phân bố hướng tâm (dày ở thân mình, gốc chi) và "đa lứa tuổi sang thương" trên cùng một vùng da — phân biệt với Đậu mùa',
+      'Thủy đậu điển hình hiếm để lại sẹo vĩnh viễn trừ khi có bội nhiễm vi khuẩn thứ phát (S. aureus hoặc S. pyogenes)'
+    ],
+    guidelines: ['Quyết định 5643/QĐ-BYT (2015)', 'WHO SAGE Varicella Position Paper', 'RCH Melbourne Chickenpox CPG 2024'],
+    order: 14,
+    articles: [
+      {
+        id: 'thuydau-01-dien-tien-dien-hinh-thuy-dau',
+        slug: 'thuydau-01-dien-tien-dien-hinh-thuy-dau',
+        diseaseId: 'thuy-dau',
+        specialtyId: 'truyen-nhiem',
+        title: 'Diễn Tiến Điển Hình Của Một Ca Lâm Sàng Thủy Đậu (Varicella)',
+        subtitle: 'Cơ chế bệnh sinh & dịch tễ VZV, 4 giai đoạn lâm sàng, 4 bước tiến hóa sang thương, lưu đồ SVG trực quan, đối chiếu Đậu mùa và cạm bẫy cách ly',
+        description: 'Phân tích hệ thống diễn tiến điển hình của bệnh Thủy đậu (Varicella-Zoster Virus): đường lây và cửa sổ lây nhiễm từ −48h trước phát ban đến khi đóng vảy khô hoàn toàn, 4 giai đoạn lâm sàng (ủ bệnh 10–21 ngày, tiền triệu 24–48h, toàn phát hướng tâm đa lứa tuổi, hồi phục 1–2 tuần), lưu đồ tiến hóa sang thương, bảng phân biệt Đậu mùa và ca lâm sàng thực chiến.',
+        estimatedMinutes: 15,
+        tags: [
+          'Thủy đậu (Varicella)',
+          'Varicella-Zoster Virus (VZV)',
+          'Herpesviridae',
+          'Diễn tiến lâm sàng',
+          'Đa lứa tuổi sang thương',
+          'Giọt sương trên cánh hoa hồng',
+          'Thời kỳ lây nhiễm',
+          'QĐ 5643/QĐ-BYT',
+          'WHO SAGE',
+          'RCH Melbourne 2024'
+        ],
+        keyTakeaway: 'VZV lây tới 90% ngay từ 48 giờ trước phát ban cho đến khi 100% nốt phỏng đóng vảy khô hoàn toàn; nhận diện đặc hiệu nhờ hình ảnh "giọt sương trên cánh hoa hồng" phân bố hướng tâm và "đa lứa tuổi sang thương" trên cùng một vùng da.',
+        order: 1,
+        filePath: 'truyen-nhiem/thuy-dau/thuydau-01-dien-tien-dien-hinh-thuy-dau.mdx',
+        isFeatured: true,
+        lastUpdated: '2026-12-19',
+        evidenceLevel: 'EBM 2026 • QĐ 5643/QĐ-BYT • WHO SAGE • RCH Melbourne 2024',
+        sections: [
+          { id: 'sec-takeaway', number: 1, title: 'Đúc Kết 30 Giây, Cơ Chế Bệnh Sinh & Đặc Điểm Dịch Tễ Nền Tảng', icon: 'fa-bolt' },
+          { id: 'sec-clinical-stages', number: 2, title: 'Phân Tích Chi Tiết 4 Giai Đoạn Lâm Sàng Của Bệnh Thủy Đậu', icon: 'fa-timeline' },
+          { id: 'sec-lesion-flowchart', number: 3, title: 'Lưu Đồ Diễn Tiến Sang Thương Điển Hình Của Thủy Đậu', icon: 'fa-diagram-project' },
+          { id: 'sec-differential-matrix', number: 4, title: 'Bảng Tổng Hợp Mốc Thời Gian & Phân Biệt Thủy Đậu vs Đậu Mùa', icon: 'fa-table-list' },
+          { id: 'sec-pitfalls', number: 5, title: 'Lưới Cạm Bẫy Lâm Sàng & Kiểm Soát Nhiễm Khuẩn Cần Tránh', icon: 'fa-triangle-exclamation' },
+          { id: 'sec-case-study', number: 6, title: 'Ca Lâm Sàng Thực Chiến Minh Họa Diễn Tiến Điển Hình', icon: 'fa-user-doctor' },
+          { id: 'sec-references', number: 7, title: 'Tài Liệu Tham Khảo (Theo Chuẩn AMA)', icon: 'fa-book-bookmark' }
         ]
       }
     ]

@@ -1,105 +1,98 @@
-Dưới góc độ chuyên môn lâm sàng và sinh học phân tử, việc xây dựng **Lưu đồ xét nghiệm cận lâm sàng (Paraclinical Diagnostic Algorithm)** cho bệnh nhân nhiễm vi rút viêm gan B (Hepatitis B Virus - HBV) đóng vai trò định hướng then chốt. Quy trình này tuân thủ chuẩn mực Hướng dẫn Chẩn đoán và Điều trị Viêm gan vi rút B của Bộ Y tế (Quyết định 1740/QĐ-BYT năm 2026), đồng thời cập nhật các khuyến cáo lâm sàng quốc tế từ Hiệp hội Nghiên cứu Gan mật Châu Âu (EASL 2025), Hiệp hội Nghiên cứu Gan mật Châu Á - Thái Bình Dương (APASL 2026) và Tổ chức Y tế Thế giới (WHO).
 
 ---
 
-### LƯU ĐỒ TỔNG QUÁT TIẾP CẬN CẬN LÂM SÀNG HBV
+### LƯU ĐỒ TỔNG QUÁT TIẾP CẬN CẬN LÂM SÀNG HCV
 
 ```text
-                  [NGƯỜI BỆNH CẦN SÀNG LỌC / NGHI NGỜ NHIỄM HBV]
-                                        │
-                                        ▼
-             Xét nghiệm đầu tay: HBsAg (định tính) & anti-HBc Total
-                                        │
-                 ┌──────────────────────┴──────────────────────┐
-                 ▼                                             ▼
-            HBsAg (-)                                      HBsAg (+)
-                 │                                             │
-   ┌─────────────┴─────────────┐                               ▼
-   ▼                           ▼                ĐÁNH GIÁ TOÀN DIỆN BAN ĐẦU
-anti-HBs < 10 IU/L      anti-HBs ≥ 10 IU/L      (4 Trụ cột Cận lâm sàng)
-   │                           │                               │
-Chưa có miễn dịch:       Đã có miễn dịch                       │
-Chỉ định tiêm vắc-xin   (sau tiêm hoặc nhiễm cũ)               │
-                                                               ▼
-                                                PHÂN TẦNG VÀ CHỈ ĐỊNH ĐIỀU TRỊ
-                                                               │
-                 ┌─────────────────────────────────────────────┴─────────────────────────────────────────────┐
-                 ▼                                                                                           ▼
-    CÓ CHỈ ĐỊNH ĐIỀU TRỊ NAs                                                                   CHƯA CÓ CHỈ ĐỊNH ĐIỀU TRỊ NAs
- (Xơ gan / APRI > 0,5 / FibroScan > 7 kPa;                                                  (HBV DNA < 2.000 IU/mL, ALT bình thường,
-  hoặc HBV DNA > 2.000 IU/mL + ALT > ULN;                                                      không xơ hóa đáng kể, không có nguy cơ)
-  hoặc HBV DNA (+) + Yếu tố nguy cơ cao)                                                                     │
-                 │                                                                                           │
-                 ▼                                                                                           ▼
-   THEO DÕI ĐỊNH KỲ ĐANG ĐIỀU TRỊ                                                               THEO DÕI ĐỊNH KỲ CHƯA ĐIỀU TRỊ
- • Công thức máu, ALT, AST, Creatinin (mỗi 12-24 tuần)                                     • Công thức máu, ALT, AST (mỗi 3-6 tháng năm đầu,
- • Định lượng HBV DNA (tuần 12, 24, 48, sau đó mỗi 24-48 tuần)                                sau đó mỗi 6-12 tháng)
- • Tầm soát HCC: Siêu âm gan + AFP/PIVKA-II (mỗi 24 tuần)                                  • HBV DNA, HBeAg (mỗi 24-48 tuần)
- • Đánh giá xơ hóa gan (mỗi 24-48 tuần)                                                    • Tầm soát HCC: Siêu âm gan + AFP (mỗi 24-48 tuần)
+               [NGƯỜI BỆNH CẦN SÀNG LỌC / NGHI NGỜ NHIỄM HCV]
+                                     │
+                                     ▼
+        BƯỚC 1: XÉT NGHIỆM SÀNG LỌC HUYẾT THANH HỌC
+               Anti-HCV (Test nhanh hoặc ELISA/CLIA)
+                                     │
+              ┌──────────────────────┴──────────────────────┐
+              ▼                                             ▼
+        Anti-HCV (-)                                  Anti-HCV (+)
+              │                                             │
+   ┌──────────┴──────────┐                                  ▼
+   ▼                     ▼                   BƯỚC 2: KHẲNG ĐỊNH HIỆN NHIỄM
+Người bình thường:    Đối tượng đặc biệt:      HCV RNA (Định lượng/Định tính)
+Không nhiễm HCV       • Lọc máu chu kỳ              hoặc HCVcAg
+                      • Suy giảm miễn dịch nặng             │
+                      • Phơi nhiễm < 12 tuần                │
+                      (Làm trực tiếp HCV RNA) ┌─────────────┴─────────────┐
+                                              ▼                           ▼
+                                      HCV RNA (-) / HCVcAg (-)    HCV RNA (+) / HCVcAg (+)
+                                              │                           │
+                                     Không nhiễm HCV hiện tại     CHẨN ĐOÁN XÁC ĐỊNH
+                                    (Đã khỏi tự nhiên/điều trị)   NHIỄM HCV MẠN/CẤP
+                                                                          │
+                                                                          ▼
+                                                       BƯỚC 3: ĐÁNH GIÁ TRƯỚC ĐIỀU TRỊ DAA
+                                                       • Đánh giá xơ hóa: APRI, FIB-4, FibroScan
+                                                       • Sinh hóa gan, chức năng thận (eGFR)
+                                                       • Tầm soát đồng nhiễm: HBsAg, anti-HBc, HIV
+                                                       • Siêu âm bụng, AFP, Test thử thai
+                                                                          │
+                                                                          ▼
+                                                       BƯỚC 4: THEO DÕI TRONG & SAU ĐIỀU TRỊ
+                                                       • Tuần 4: CBC (nếu dùng RBV), AST/ALT, Creatinine
+                                                       • Tuần 12 sau điều trị: HCV RNA (Đánh giá SVR12)
+                                                       • Theo dõi dài hạn: Siêu âm + AFP mỗi 6 tháng (nếu F ≥ 3)
 ```
 
 ---
 
-### CHI TIẾT CÁC BƯỚC THỰC HIỆN CẬN LÂM SÀNG THEO TRÌNH TỰ
+### PHÂN TÍCH CHI TIẾT QUY TRÌNH THỰC HIỆN CẬN LÂM SÀNG THEO TRÌNH TỰ
 
-#### Bước 1: Sàng lọc và Xác định Tình trạng Nhiễm trùng (Screening & Infection Status Identification)
+#### Bước 1: Xét nghiệm Sàng lọc Huyết thanh học (Serological Screening)
+*   **Chỉ định tiên quyết:** Xét nghiệm tìm kháng thể kháng vi rút viêm gan C (**Anti-HCV**) bằng kỹ thuật xét nghiệm nhanh (Rapid Diagnostic Test - RDT) hoặc trên hệ thống máy xét nghiệm tự động (ELISA/CLIA).
+*   **Diễn giải lâm sàng:**
+    *   **Anti-HCV (-):** Kết luận không nhiễm HCV ở người có hệ miễn dịch bình thường.
+    *   *Ngoại lệ lâm sàng:* Ở những đối tượng suy giảm miễn dịch nặng (như nhiễm HIV tiến triển), bệnh nhân đang lọc máu chu kỳ (chạy thận nhân tạo), hoặc người nghi ngờ nhiễm HCV cấp tính trong giai đoạn cửa sổ huyết thanh (serological window period, thường từ 8 đến 12 tuần đầu sau phơi nhiễm), đáp ứng sinh kháng thể có thể bị ức chế hoặc chưa xuất hiện. Trường hợp này anti-HCV có thể âm tính giả, do đó bắt buộc phải chỉ định trực tiếp xét nghiệm sinh học phân tử **HCV RNA** hoặc kháng nguyên lõi **HCVcAg** để xác định bệnh.
+    *   **Anti-HCV (+):** Phản ánh người bệnh đã từng hoặc hiện đang nhiễm HCV. Kết quả này chưa đủ để khẳng định vi rút đang sao chép, bắt buộc phải chuyển sang **Bước 2**.
 
-*   **Xét nghiệm chỉ định:** **HBsAg** (Hepatitis B surface Antigen) định tính và **anti-HBc Total** (Hepatitis B core antibody).
-*   **Phân tích kết quả :**
-    *   **HBsAg (+):** Xác định cơ thể đang hiện nhiễm HBV. Nếu **HBsAg (+)** tồn tại kéo dài **\\(> 6\text{ tháng}\\)**, bệnh nhân được chẩn đoán xác định Viêm gan vi rút B mạn tính (Chronic Hepatitis B - CHB).
-    *   **HBsAg (-)** và **anti-HBc (+)** kèm **anti-HBs \\(\ge 10\text{ IU/L}\\):** Người bệnh đã hồi phục sau nhiễm HBV tự nhiên và có miễn dịch bảo vệ .
-    *   **HBsAg (-)** và **anti-HBc (-)** kèm **anti-HBs \\(\ge 10\text{ IU/L}\\):** Cơ thể đã đạt miễn dịch bảo vệ nhờ tiêm phòng vắc-xin .
-    *   **HBsAg (-)** và **anti-HBc (-)** kèm **anti-HBs \\(< 10\text{ IU/L}\\):** Chưa từng nhiễm HBV và chưa có miễn dịch, cần tư vấn tiêm chủng vắc-xin .
+#### Bước 2: Khẳng định Tình trạng Nhiễm vi rút Đang hoạt động (Confirmation of Active Infection)
+*   **Phương pháp thực hiện:** Xét nghiệm khẳng định hiện nhiễm bằng một trong ba phương án:
+    1.  **Tải lượng HCV RNA (Quantitative HCV RNA):** Đo nồng độ vi rút bằng kỹ thuật Real-time RT-PCR.
+    2.  **Định tính HCV RNA (Qualitative HCV RNA):** Phát hiện sự có mặt của ARN vi rút.
+    3.  **Kháng nguyên lõi HCV (HCV core Antigen - HCVcAg):** Sử dụng làm xét nghiệm thay thế đáng tin cậy khi cơ sở y tế không sẵn có hệ thống xét nghiệm HCV RNA.
+*   **Tiêu chuẩn chẩn đoán xác định:**
+    *   **HCV RNA (-)** hoặc **HCVcAg (-):** Không nhiễm HCV hiện tại (người bệnh đã đào thải vi rút tự nhiên hoặc đã được điều trị khỏi hoàn toàn trước đó).
+    *   **HCV RNA trên giới hạn phát hiện** hoặc **HCVcAg (+):** Chẩn đoán xác định **Nhiễm HCV đang hoạt động** (Đang nhiễm HCV).
+    *   *Viêm gan C mạn tính:* Được xác định khi anti-HCV (+) kèm HCV RNA (+) hoặc HCVcAg (+) và thời gian nhiễm vi rút kéo dài trên 6 tháng.
 
-#### Bước 2: Đánh giá Toàn diện Ban đầu khi HBsAg (+) (Comprehensive Baseline Evaluation)
+#### Bước 3: Đánh giá Cận lâm sàng Toàn diện Trước Điều trị DAA (Pre-treatment Evaluation)
+Khi đã xác định nhiễm HCV đang hoạt động, người bệnh cần được hoàn thiện bộ xét nghiệm cận lâm sàng nền trước khi kê đơn phác đồ DAA:
 
-Khi **HBsAg (+)** được xác nhận, thầy thuốc cần chỉ định đồng thời 4 bộ xét nghiệm cận lâm sàng trụ cột nhằm thiết lập hồ sơ bệnh lý ban đầu:
+1.  **Đánh giá Mức độ Xơ hóa Gan (Liver Fibrosis Staging):**
+    *   Phương pháp không xâm lấn được ưu tiên hàng đầu để phân loại giai đoạn xơ hóa (Metavir F0 đến F4):
+        *   **Chỉ số APRI (AST-to-Platelet Ratio Index):** \\(APRI < 0,5\\) (F0-F1: không/xơ hóa nhẹ); \\(0,5 \le APRI \le 1,0\\) (F2-F3: xơ hóa đáng kể); \\(APRI > 1,0\\) (F4: xơ gan).
+        *   **Chỉ số FIB-4 (Fibrosis-4 Index):** \\(FIB-4 < 1,45\\) (F0-F1); \\(1,45 \le FIB-4 \le 3,25\\) (F2-F3); \\(FIB-4 > 3,25\\) (F4). Thận trọng khi áp dụng cho bệnh nhân \\(< 35\\) hoặc \\(> 65\\) tuổi.
+        *   **Đo độ đàn hồi mô gan (FibroScan):** \\(< 7,1\text{ kPa}\\) (F0-F1); \\(7,1 - < 9,5\text{ kPa}\\) (F2); \\(9,5 - < 12,5\text{ kPa}\\) (F3); \\(\ge 12,5\text{ kPa}\\) (F4: Xơ gan).
+    *   *Phân loại chức năng xơ gan:* Nếu xác định có xơ gan (F4), đánh giá thang điểm **Child-Pugh** (Child-Pugh A: xơ gan còn bù; Child-Pugh B/C: xơ gan mất bù) để lựa chọn phác đồ DAA phù hợp (chống chỉ định thuốc ức chế protease NS3/4A ở xơ gan mất bù).
+2.  **Đánh giá Sinh hóa Gan & Chức năng Cơ quan:**
+    *   **Công thức máu toàn bộ (CBC):** Đánh giá số lượng tiểu cầu (giảm tiểu cầu gợi ý xơ gan/tăng áp cửa) và Hemoglobin (đặc biệt khi dự kiến phối hợp Ribavirin).
+    *   **Sinh hoá gan:** AST, ALT, GGT, Bilirubin toàn phần/trực tiếp, Albumin huyết thanh, và tỷ lệ Prothrombin/INR.
+    *   **Chức năng thận:** Creatinine máu và tính mức lọc cầu thận ước tính (eGFR) để điều chỉnh liều DAA hoặc Ribavirin ở bệnh nhân suy thận.
+    *   **Chuyển hóa:** Đường máu lúc đói và Bilan Lipid máu.
+3.  **Tầm soát Bệnh lý Đồng nhiễm & Trạng thái Sinh sản:**
+    *   **Tầm soát đồng nhiễm:** **HBsAg**, **anti-HBc**, **anti-HBs** (nhằm đánh giá nguy cơ bùng phát tái hoạt vi rút B trong quá trình điều trị DAA), và **anti-HIV**.
+    *   **Chẩn đoán hình ảnh:** Siêu âm bụng tổng quát và định lượng chỉ dấu ung thư **AFP** trước điều trị.
+    *   **Test thử thai (hCG):** Bắt buộc đối với phụ nữ trong độ tuổi sinh đẻ.
+4.  **Xét nghiệm Định kiểu Gen HCV (HCV Genotype):**
+    *   Chỉ định bắt buộc khi lựa chọn điều trị bằng phác đồ DAA không có tác dụng trên tất cả kiểu gen (non-pangenotypic), hoặc ở bệnh nhân có tiền sử thất bại điều trị DAA trước đó. Hiện nay, với sự phổ biến của các phác đồ pangenotypic (như Sofosbuvir/Velpatasvir hoặc Glecaprevir/Pibrentasvir), xét nghiệm kiểu gen không còn là bắt buộc đối với ca bệnh chưa từng điều trị.
 
-1.  **Dấu ấn Sinh học Phân tử & Huyết thanh Vi rút (Virological Markers):**
-    *   **Định lượng tải lượng HBV DNA** bằng kỹ thuật Real-time RT-PCR.
-    *   **HBeAg** (Hepatitis B e Antigen) và **anti-HBe**.
-    *   **Định lượng qHBsAg** (Quantitative HBsAg) và/hoặc **HBcrAg** (Hepatitis B core-related antigen) nếu cơ sở y tế có điều kiện (giúp phân loại chính xác các giai đoạn nhiễm trùng mạn tính).
-2.  **Xét nghiệm Đánh giá Hoại tử và Chức năng Gan (Liver Biochemistry & Function):**
-    *   **Men gan (ALT, AST):** Đánh giá mức độ tổn thương hoại tử tế bào gan. Ngưỡng ALT chuẩn hóa (Upper Limit of Normal - ULN) là **\\(30\text{ U/L}\\) ở nam** và **\\(19\text{ U/L}\\) ở nữ**.
-    *   **Chức năng tổng hợp & Dòng tế bào máu:** Định lượng **Bilirubin toàn phần/trực tiếp**, **Albumin**, thời gian Prothrombin (**PT/INR**), và **Công thức máu toàn bộ** (đặc biệt là số lượng tiểu cầu - Platelet count).
-3.  **Đánh giá Mức độ Xơ hóa Gan (Liver Fibrosis Assessment):**
-    *   **Chỉ số huyết thanh không xâm lấn:** Tính toán ngay chỉ số **APRI** (AST-to-Platelet Ratio Index) hoặc **FIB-4**.
-    *   **Chẩn đoán hình ảnh học đàn hồi mô:** Đo độ đàn hồi thoáng qua mô gan (Transient Elastography - **FibroScan**) hoặc **ARFI/SWE**. Ngưỡng xơ hóa đáng kể (\\(\ge F2\\)) tương ứng **\\(LSM > 7\text{ kPa}\\)** và xơ gan (\\(F4\\)) tương ứng **\\(LSM > 11,0 - 14,0\text{ kPa}\\)**.
-4.  **Tầm soát Bệnh lý Đồng nhiễm, Đồng mắc & Yếu tố Thận - Chuyển hóa:**
-    *   **Đồng nhiễm vi rút:** **Anti-HCV**, **anti-HDV** và **anti-HIV** (sự đồng nhiễm làm tăng tốc tiến trình xơ gan và ung thư gan).
-    *   **Chức năng thận trước điều trị:** **Creatinin huyết thanh**, mức lọc cầu thận ước tính (**eGFR**), **Phosphat máu** và **Tổng phân tích nước tiểu** (để lựa chọn thuốc NAs tối ưu như TDF, TAF hay ETV).
-    *   **Rối loạn chuyển hóa đi kèm:** Đường huyết lúc đói, HbA1c và Bilan Lipid máu.
+#### Bước 4: Theo dõi Cận lâm sàng Trong và Sau Điều trị DAA (Monitoring Protocol)
+Quy trình theo dõi cận lâm sàng được chuẩn hóa theo từng cột mốc:
 
-#### Bước 3: Phân tầng Nguy cơ và Quyết định Khởi động Thuốc Kháng Vi rút (NAs)
-
-Dựa trên kết quả ở Bước 2, người bệnh được đưa vào thuật toán quyết định điều trị:
-
-*   **Chỉ định điều trị bằng thuốc NAs (TDF, TAF, ETV) ngay khi thỏa mãn MỘT trong các tiêu chí:**
-    1.  Chẩn đoán lâm sàng **Xơ gan (F4)** hoặc xét nghiệm xơ hóa đáng kể **(\\(\ge F2\\))** với **\\(APRI > 0,5\\)** hoặc **\\(FibroScan > 7\text{ kPa}\\)** (bất kể nồng độ ALT hay tải lượng HBV DNA).
-    2.  Tải lượng **\\(HBV\text{ DNA} > 2.000\text{ IU/mL}\\)** (hoặc \\(> 10^4\text{ copies/mL}\\)) VÀ **\\(ALT > ULN\\)**.
-    3.  Tải lượng **HBV DNA trên ngưỡng phát hiện** kèm theo ít nhất **MỘT yếu tố nguy cơ cao**:
-        *   Tiền sử gia đình có người mắc Ung thư biểu mô tế bào gan (HCC) hoặc Xơ gan.
-        *   Đồng nhiễm HCV, HDV hoặc HIV.
-        *   Suy giảm miễn dịch hoặc đang/sắp điều trị thuốc ức chế miễn dịch, hóa trị liệu ung thư.
-        *   Có bệnh lý chuyển hóa đồng mắc (Đái tháo đường týp 2, bệnh gan nhiễm mỡ MASLD/MAFLD).
-        *   Có biểu hiện ngoài gan liên quan HBV (Viêm cầu thận, viêm mạch).
-        *   Tái phát vi rút sau khi từng ngừng điều trị NAs.
-*   **Chưa có chỉ định điều trị NAs:** Người bệnh có **\\(HBV\text{ DNA} < 2.000\text{ IU/mL}\\)**, **ALT luôn ở mức bình thường**, không có bằng chứng xơ hóa gan đáng kể và không có các yếu tố nguy cơ kể trên. Bệnh nhân chuyển sang **Bước 4 (Quy trình Theo dõi Định kỳ)**.
-
-#### Bước 4: Quy trình Theo dõi Cận lâm sàng Định kỳ (Long-term Monitoring Protocol)
-
-##### 1. Đối với Bệnh nhân ĐANG ĐIỀU TRỊ Thuốc Kháng Vi rút (On-treatment Monitoring)
-*   **Tái khám lâm sàng & Đánh giá tuân thủ:** Mỗi **12 tuần** (trong năm đầu hoặc ở bệnh nhân xơ gan/tuân thủ kém) hoặc mỗi **12 - 24 tuần** (ở bệnh nhân điều trị ổn định \\(> 1\text{ năm}\\)).
-*   **Công thức máu, AST, ALT, Creatinin/eGFR:** Thực hiện mỗi **12 - 24 tuần/lần** đối với phác đồ NAs.
-*   **Bilirubin, Albumin, PT/INR:** Thực hiện mỗi **12 - 24 tuần/lần** đối với bệnh nhân xơ gan.
-*   **Định lượng HBV DNA:** Kiểm tra ở các mốc **tuần thứ 12, 24 và 48** sau khởi bệnh; sau đó duy trì **24 - 48 tuần/lần**.
-*   **HBeAg và anti-HBe:** Thực hiện **48 tuần/lần** (đối với ca HBeAg dương tính ban đầu).
-*   **Tầm soát ung thư gan (HCC Surveillance):** Siêu âm doppler ổ bụng kết hợp xét nghiệm các chỉ dấu **AFP**, **AFP-L3** và/hoặc **PIVKA-II** tối thiểu **24 tuần/lần (6 tháng/lần)**.
-*   **Đánh giá lại xơ hóa gan (APRI / FibroScan):** Thực hiện mỗi **24 - 48 tuần/lần**.
-
-##### 2. Đối với Bệnh nhân CHƯA CÓ CHỈ ĐỊNH ĐIỀU TRỊ (Untreated Patient Monitoring)
-*   **Lâm sàng, AST, ALT, Công thức máu/Tiểu cầu:** Kiểm tra mỗi **3 - 6 tháng/lần** trong năm đầu tiên; sau đó duy trì **6 - 12 tháng/lần** nếu tình trạng lâm sàng ổn định.
-*   **Định lượng HBV DNA & HBeAg:** Thực hiện mỗi **24 - 48 tuần/lần** (rút ngắn còn **3 - 6 tháng/lần** nếu tải lượng HBV DNA dao động trong khoảng \\(2.000 - 20.000\text{ IU/mL}\\)).
-*   **Tầm soát HCC định kỳ:** Siêu âm ổ bụng kết hợp **AFP** mỗi **24 - 48 tuần/lần** (tối thiểu **24 tuần/lần** ở nhóm có nguy cơ tiến triển).
-
----
+*   **Tuần thứ 4 của liệu trình điều trị DAA:**
+    *   Kiểm tra **Công thức máu** (bắt buộc đối với bệnh nhân dùng phác đồ có Ribavirin hoặc xơ gan mất bù).
+    *   Kiểm tra **AST, ALT** (nếu có tăng men gan trước điều trị).
+    *   Kiểm tra **Creatinine máu** (nếu nghi ngờ tổn thương thận hoặc dùng Ribavirin).
+*   **Tuần thứ 12 Sau khi Hoàn thành Điều trị DAA (Thời điểm đánh giá Khỏi bệnh - SVR12):**
+    *   Thực hiện xét nghiệm **định lượng tải lượng HCV RNA** (hoặc HCVcAg nếu không làm được PCR) tại thời điểm tuần 12 (hoặc từ tuần 12 đến tuần 24) sau khi ngừng thuốc DAA.
+    *   *Tiêu chuẩn đạt Đáp ứng vi rút bền vững (SVR12):* Tải lượng HCV RNA dưới ngưỡng phát hiện (hoặc HCVcAg âm tính), khẳng định bệnh nhân đã **chữa khỏi hoàn toàn (cured)**.
+*   **Quy trình Theo dõi Dài hạn sau khi đạt SVR12:**
+    *   Đối với bệnh nhân có xơ hóa gan nhẹ (F0 - F2): Không cần theo dõi định kỳ vi rút học hay tầm soát ung thư gan.
+    *   Đối với bệnh nhân có **xơ hóa gan tiến triển (F3)** hoặc **xơ gan (F4)** trước điều trị: Nguy cơ ung thư biểu mô tế bào gan (HCC) vẫn tồn tại ngay cả khi vi rút đã bị loại bỏ hoàn toàn. Bắt buộc duy trì **Siêu âm bụng** kết hợp xét nghiệm các chỉ dấu ung thư gan (**AFP** và/hoặc **AFP-L3**, **PIVKA-II**) định kỳ **6 tháng/lần (24 tuần/lần)** suốt đời.
