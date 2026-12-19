@@ -38,21 +38,29 @@ function escapeHtml(str: string): string {
     .replace(/"/g, '&quot;');
 }
 
+function applyInlineBold(html: string): string {
+  return html.replace(/\*\*([^*]+)\*\*/g, '<strong>$1</strong>');
+}
+
+function stripInlineBold(text: string): string {
+  return (text || '').replace(/\*\*/g, '');
+}
+
 function highlightMatch(text: string, rawQuery: string): string {
   const safe = escapeHtml(text);
   const q = rawQuery.trim();
-  if (!q || q.length < 2) return safe;
+  if (!q || q.length < 2) return applyInlineBold(safe);
 
   const normText = normalizeVi(text);
   const normQ = normalizeVi(q);
-  if (!normQ) return safe;
+  if (!normQ) return applyInlineBold(safe);
 
   // Try direct case-insensitive regex highlight first
   try {
     const escapedQ = q.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
     const re = new RegExp(`(${escapedQ})`, 'gi');
     if (re.test(safe)) {
-      return safe.replace(re, '<mark class="cs-hl">$1</mark>');
+      return applyInlineBold(safe.replace(re, '<mark class="cs-hl">$1</mark>'));
     }
   } catch {
     // fallback below
@@ -70,9 +78,9 @@ function highlightMatch(text: string, rawQuery: string): string {
         // ignore
       }
     });
-    return out;
+    return applyInlineBold(out);
   }
-  return safe;
+  return applyInlineBold(safe);
 }
 
 function copyToClipboard(text: string, btn?: HTMLElement | null, doneLabel = 'Đã chép'): void {
@@ -1462,18 +1470,20 @@ export function initClinicalCheatsheetsEngine(): void {
         const item = CLINICAL_CHEATSHEETS_DATA.find(d => d.id === cardId);
         if (!item) return;
 
-        const copyText = [
-          `[${item.title}]`,
-          item.summary,
-          '---',
-          item.details.firstLine,
-          ...item.details.dosing.map(d => `• ${d}`),
-          ...(item.details.secondary
-            ? ['Lưu ý:', ...item.details.secondary.map(s => `- ${s}`)]
-            : []),
-          '---',
-          'Nguồn: CliniPortal MedLens — Tra Cứu Nhanh Lâm Sàng'
-        ].join('\n');
+        const copyText = stripInlineBold(
+          [
+            `[${item.title}]`,
+            item.summary,
+            '---',
+            item.details.firstLine,
+            ...item.details.dosing.map(d => `• ${d}`),
+            ...(item.details.secondary
+              ? ['Lưu ý:', ...item.details.secondary.map(s => `- ${s}`)]
+              : []),
+            '---',
+            'Nguồn: CliniPortal MedLens — Tra Cứu Nhanh Lâm Sàng'
+          ].join('\n')
+        );
 
         copyToClipboard(copyText, btn as HTMLElement);
       });

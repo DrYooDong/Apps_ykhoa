@@ -150,15 +150,15 @@ export const CLINICAL_CHEATSHEETS_DATA: ClinicalCheatsheetItem[] = [
     details: {
       firstLine: 'Mốc động học & ngưỡng cắt dễ quên:',
       dosing: [
-        'IG% (CTM sớm): Tăng sớm −24h trước Sepsis-3 (cut-off > 0.45–1.0%); NLR ≥ 6 cảnh báo tử vong 72h.',
-        'PCT (bị ức chế bởi IFN-γ trong virus): Tăng 2–4h • Đỉnh 6–12h • T½ 18–24h. Cut-off > 0.5 ng/mL gợi ý vi khuẩn (Sp ~90%).',
-        'CRP (gan tổng hợp qua IL-6): Tăng 6–8h • Đỉnh 24–48h • T½ ~19h. Nhạy cao, đặc hiệu thấp (~65%); > 50 mg/L (~90% nhiễm khuẩn).',
-        'Phối hợp CRP + PCT: Đẩy hiệu suất chẩn đoán lên AUC 0.91 (Sn 92%, Sp 93%).'
+        '**IG% (CTM sớm):** Tăng sớm **−24h** trước Sepsis-3 (cut-off **> 0.45–1.0%**); **NLR ≥ 6** cảnh báo tử vong 72h.',
+        '**PCT** (bị ức chế bởi IFN-γ trong virus): Tăng **2–4h** • Đỉnh **6–12h** • T½ **18–24h**. Cut-off **> 0.5 ng/mL** gợi ý vi khuẩn (Sp ~90%).',
+        '**CRP** (gan tổng hợp qua IL-6): Tăng **6–8h** • Đỉnh **24–48h** • T½ **~19h**. Nhạy cao, đặc hiệu thấp (~65%); **> 50 mg/L** (~90% nhiễm khuẩn).',
+        '**Phối hợp CRP + PCT:** Đẩy hiệu suất chẩn đoán lên **AUC 0.91** (Sn 92%, Sp 93%).'
       ],
       secondary: [
-        'SSC 2021: KHÔNG dùng đơn độc PCT để trì hoãn khởi trị KS; DÙNG PCT để NGỪNG KS khi giảm ≥ 80–90% so với đỉnh hoặc < 0.5 ng/mL.',
-        'Cạm bẫy đơn vị 10x: 5.0 mg/dL = 50 mg/L (Bình thường < 3 mg/L; Nhẹ 3–10; Vừa 10–100; Rõ rệt > 100 mg/L).',
-        'Bất tương hợp (CRP rất cao + PCT thấp): Nghĩ 2 nhóm — viêm không nhiễm trùng (SLE, viêm tụy, NMCT) HOẶC ổ áp xe khu trú kín.'
+        '**SSC 2021:** **KHÔNG** dùng đơn độc PCT để trì hoãn khởi trị KS; **DÙNG** PCT để **NGỪNG KS** khi giảm **≥ 80–90%** so với đỉnh hoặc **< 0.5 ng/mL**.',
+        '**Cạm bẫy đơn vị 10x:** **5.0 mg/dL = 50 mg/L** (Bình thường < 3 mg/L; Nhẹ 3–10; Vừa 10–100; Rõ rệt **> 100 mg/L**).',
+        '**Bất tương hợp (CRP rất cao + PCT thấp):** Nghĩ 2 nhóm — **viêm không nhiễm trùng** (SLE, viêm tụy, NMCT) HOẶC **ổ áp xe khu trú kín**.'
       ]
     },
     tags: ['CRP', 'PCT', 'Procalcitonin', 'IG%', 'NLR', 'Marker viêm', 'Sepsis', 'SSC 2021'],
@@ -249,16 +249,16 @@ export const CLINICAL_CHEATSHEETS_DATA: ClinicalCheatsheetItem[] = [
     details: {
       firstLine: '5 đích tác động cốt lõi (Cơ chế → Nhóm thuốc → Diệt/Kìm khuẩn):',
       dosing: [
-        '1. Vách tế bào (PBP / D-Ala-D-Ala) [DIỆT KHUẨN]: Beta-lactam (Penicillin, Cepha, Carbapenem, Aztreonam), Glycopeptide (Vancomycin, Teicoplanin).',
-        '2. Ribosome 30S: Aminoglycoside (Gentamicin, Amikacin — DIỆT KHUẨN); Tetracycline/Glycylcycline (Doxycycline, Tigecycline — KÌM KHUẨN).',
-        '3. Ribosome 50S [KÌM KHUẨN]: Macrolide (Azithro, Clarithro), Lincosamide (Clindamycin), Oxazolidinone (Linezolid), Cloramphenicol.',
-        '4. Acid Nucleic [DIỆT KHUẨN]: Fluoroquinolone (Cipro, Levo, Moxi — DNA Gyrase/Topo IV), Rifampin (RNA Pol), Metronidazole (phá xoắn DNA kỵ khí).',
-        '5. Chuyển hóa Folic & Màng tế bào [DIỆT KHUẨN]: TMP-SMX (chặn 2 bước PABA & DHFR); Colistin/Polymyxin B (màng LPS Gram −); Daptomycin (khử cực màng Gram +).'
+        '**1. Vách tế bào** (PBP / D-Ala-D-Ala) — **DIỆT KHUẨN:** **Beta-lactam** (Penicillin, Cepha, Carbapenem, Aztreonam), **Glycopeptide** (Vancomycin, Teicoplanin).',
+        '**2. Ribosome 30S:** **Aminoglycoside** (Gentamicin, Amikacin — **DIỆT KHUẨN**); **Tetracycline/Glycylcycline** (Doxycycline, Tigecycline — **KÌM KHUẨN**).',
+        '**3. Ribosome 50S** — **KÌM KHUẨN:** **Macrolide** (Azithro, Clarithro), **Lincosamide** (Clindamycin), **Oxazolidinone** (Linezolid), **Cloramphenicol**.',
+        '**4. Acid Nucleic** — **DIỆT KHUẨN:** **Fluoroquinolone** (Cipro, Levo, Moxi — DNA Gyrase/Topo IV), **Rifampin** (RNA Pol), **Metronidazole** (phá xoắn DNA kỵ khí).',
+        '**5. Acid Folic & Màng tế bào** — **DIỆT KHUẨN:** **TMP-SMX** (chặn 2 bước PABA & DHFR); **Colistin/Polymyxin B** (màng LPS Gram −); **Daptomycin** (khử cực màng Gram +).'
       ],
       secondary: [
-        'Mẹo nhớ Ribosome 30S vs 50S: "Mua AT ở 30, CELL ở 50" — A (Aminoglycoside), T (Tetracycline) = 30S; C (Cloramphenicol), E (Erythro/Macrolide), L (Linezolid), L (cLindamycin) = 50S.',
-        '3 ngoại lệ Diệt/Kìm khuẩn dễ nhầm: (1) Aminoglycoside ức chế 30S nhưng DIỆT KHUẨN; (2) TMP và SMX đơn độc kìm khuẩn nhưng phối hợp 1:5 DIỆT KHUẨN hiệp đồng; (3) Vancomycin chỉ KÌM KHUẨN trên Enterococcus.',
-        'Cạm bẫy kinh điển: KHÔNG dùng Daptomycin điều trị viêm phổi vì bị surfactant phế nang bất hoạt hoàn toàn.'
+        '**Mẹo nhớ 30S vs 50S:** "Mua **AT** ở 30, **CELL** ở 50" — **A**minoglycoside, **T**etracycline (**30S**); **C**loramphenicol, **E**rythro/Macrolide, **L**inezolid, c**L**indamycin (**50S**).',
+        '**3 ngoại lệ dễ nhầm:** (1) **Aminoglycoside** ức chế 30S nhưng **DIỆT KHUẨN**; (2) **TMP + SMX** đơn độc kìm khuẩn nhưng phối hợp 1:5 **DIỆT KHUẨN hiệp đồng**; (3) **Vancomycin** chỉ **KÌM KHUẨN** trên Enterococcus.',
+        '**Cạm bẫy kinh điển:** **KHÔNG dùng Daptomycin** điều trị **viêm phổi** vì bị surfactant phế nang bất hoạt hoàn toàn.'
       ]
     },
     tags: ['Kháng sinh', 'Cơ chế tác động', 'Beta-lactam', 'Ribosome 30S/50S', 'Diệt khuẩn', 'Kìm khuẩn', 'AWaRe'],
@@ -280,6 +280,127 @@ export const CLINICAL_CHEATSHEETS_DATA: ClinicalCheatsheetItem[] = [
       'moa'
     ],
     actionUrl: '#/basic-medical/antibiotics/module2-phan-loai-aware/ks-2-1-co-che-tac-dung-cau-truc-hoa-hoc',
+    actionText: 'Đọc bài đầy đủ'
+  },
+  {
+    id: 'theory-hbv-paraclinical',
+    title: 'Cận Lâm Sàng Cho HBV (BYT 2026 / EASL / APASL)',
+    category: 'Lý thuyết nhanh',
+    badge: 'THEORY • HBV',
+    badgeClass: 'badge-success',
+    icon: 'fa-virus',
+    summary:
+      'Lưu đồ 4 bước cận lâm sàng HBV: Sàng lọc đầu tay → 4 trụ cột khi HBsAg (+) → Ngưỡng khởi trị NAs → Lịch theo dõi định kỳ.',
+    diagramCaption: 'Lưu đồ tổng quát tiếp cận cận lâm sàng HBV (QĐ 1740/QĐ-BYT 2026 • EASL 2025 • APASL 2026)',
+    diagramSvg: `<svg class="cs-diagram-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 520" font-family="'Plus Jakarta Sans', -apple-system, sans-serif">
+      <defs>
+        <marker id="hbvArr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+          <path d="M 0 1 L 10 5 L 0 9 z" fill="var(--color-text-muted, #64748b)" />
+        </marker>
+      </defs>
+      <rect x="6" y="6" width="948" height="508" rx="12" fill="var(--color-surface, #ffffff)" stroke="var(--color-border, #cbd5e1)" stroke-width="1.2" />
+
+      <!-- Step 1 -->
+      <rect x="240" y="20" width="480" height="44" rx="8" fill="rgba(2, 132, 199, 0.12)" stroke="#0284c7" stroke-width="1.5" />
+      <text x="480" y="39" text-anchor="middle" font-size="12.5" font-weight="800" fill="#0284c7">BƯỚC 1: SÀNG LỌC ĐẦU TAY</text>
+      <text x="480" y="55" text-anchor="middle" font-size="11" font-weight="600" fill="var(--color-text, #0f172a)">HBsAg (định tính) &amp; anti-HBc Total</text>
+
+      <!-- Branch lines Step 1 -> HBsAg(-) / HBsAg(+) -->
+      <path d="M 480 64 L 480 82 M 210 82 L 700 82 M 210 82 L 210 98 M 700 82 L 700 98" stroke="var(--color-text-muted, #64748b)" stroke-width="1.5" fill="none" marker-end="url(#hbvArr)" />
+
+      <!-- Left: HBsAg (-) -->
+      <rect x="115" y="100" width="190" height="32" rx="7" fill="rgba(16, 185, 129, 0.12)" stroke="#10b981" stroke-width="1.4" />
+      <text x="210" y="121" text-anchor="middle" font-size="12" font-weight="800" fill="#059669">HBsAg (−) → XN anti-HBs</text>
+
+      <path d="M 210 132 L 210 148 M 110 148 L 310 148 M 110 148 L 110 164 M 310 148 L 310 164" stroke="var(--color-text-muted, #64748b)" stroke-width="1.3" fill="none" marker-end="url(#hbvArr)" />
+
+      <rect x="24" y="166" width="172" height="58" rx="8" fill="rgba(245, 158, 11, 0.08)" stroke="#f59e0b" stroke-width="1.2" />
+      <text x="110" y="186" text-anchor="middle" font-size="11.5" font-weight="800" fill="#d97706">anti-HBs &lt; 10 IU/L</text>
+      <text x="110" y="203" text-anchor="middle" font-size="10.2" fill="var(--color-text-muted, #64748b)">Chưa có miễn dịch</text>
+      <text x="110" y="217" text-anchor="middle" font-size="10.2" font-weight="700" fill="var(--color-text, #0f172a)">→ Tiêm vắc-xin HBV</text>
+
+      <rect x="214" y="166" width="192" height="58" rx="8" fill="rgba(16, 185, 129, 0.08)" stroke="#10b981" stroke-width="1.2" />
+      <text x="310" y="186" text-anchor="middle" font-size="11.5" font-weight="800" fill="#059669">anti-HBs ≥ 10 IU/L</text>
+      <text x="310" y="203" text-anchor="middle" font-size="10.2" fill="var(--color-text-muted, #64748b)">Đã có miễn dịch bảo vệ</text>
+      <text x="310" y="217" text-anchor="middle" font-size="10.2" font-weight="700" fill="var(--color-text, #0f172a)">(anti-HBc + nhiễm cũ / − tiêm)</text>
+
+      <!-- Right: HBsAg (+) -->
+      <rect x="460" y="100" width="476" height="124" rx="9" fill="rgba(239, 68, 68, 0.07)" stroke="#ef4444" stroke-width="1.5" />
+      <rect x="470" y="109" width="456" height="26" rx="5" fill="#dc2626" />
+      <text x="698" y="126" text-anchor="middle" font-size="12" font-weight="800" fill="#ffffff">HBsAg (+) → BƯỚC 2: ĐÁNH GIÁ TOÀN DIỆN (4 TRỤ CỘT)</text>
+      <text x="476" y="154" font-size="10.8" font-weight="700" fill="var(--color-text, #0f172a)">1. Vi rút: <tspan font-weight="500" fill="var(--color-text-muted, #64748b)">HBV DNA (RT-PCR), HBeAg/anti-HBe, qHBsAg / HBcrAg</tspan></text>
+      <text x="476" y="173" font-size="10.8" font-weight="700" fill="var(--color-text, #0f172a)">2. Gan &amp; máu: <tspan font-weight="500" fill="var(--color-text-muted, #64748b)">ALT/AST (ULN 30 nam / 19 nữ), Bili, Alb, PT/INR, CTM (PLT)</tspan></text>
+      <text x="476" y="192" font-size="10.8" font-weight="700" fill="var(--color-text, #0f172a)">3. Xơ hóa gan: <tspan font-weight="500" fill="var(--color-text-muted, #64748b)">APRI, FIB-4, FibroScan (≥F2: &gt;7 kPa; F4: &gt;11–14 kPa)</tspan></text>
+      <text x="476" y="211" font-size="10.8" font-weight="700" fill="var(--color-text, #0f172a)">4. Đồng nhiễm &amp; Thận: <tspan font-weight="500" fill="var(--color-text-muted, #64748b)">anti-HCV/HDV/HIV, Cre/eGFR, Phosphat, nước tiểu, lipid</tspan></text>
+
+      <!-- Step 2 -> Step 3 -->
+      <path d="M 698 224 L 698 244 M 248 244 L 712 244 M 248 244 L 248 260 M 712 244 L 712 260" stroke="var(--color-text-muted, #64748b)" stroke-width="1.5" fill="none" marker-end="url(#hbvArr)" />
+
+      <!-- Step 3 Left: Treat NAs -->
+      <rect x="24" y="262" width="448" height="236" rx="10" fill="rgba(2, 132, 199, 0.06)" stroke="#0284c7" stroke-width="1.5" />
+      <rect x="34" y="272" width="428" height="26" rx="6" fill="#0284c7" />
+      <text x="248" y="289" text-anchor="middle" font-size="12" font-weight="800" fill="#ffffff">CÓ CHỈ ĐỊNH NAs (TDF / TAF / ETV) → THEO DÕI ĐANG ĐIỀU TRỊ</text>
+      <text x="40" y="317" font-size="10.8" font-weight="800" fill="#0284c7">Chỉ định khi có ≥ 1 tiêu chí:</text>
+      <text x="40" y="334" font-size="10.5" fill="var(--color-text, #0f172a)">• Xơ gan (F4) hoặc ≥F2 (APRI &gt; 0,5 / FibroScan &gt; 7 kPa)</text>
+      <text x="40" y="350" font-size="10.5" fill="var(--color-text, #0f172a)">• HBV DNA &gt; 2.000 IU/mL + ALT &gt; ULN</text>
+      <text x="40" y="366" font-size="10.5" fill="var(--color-text, #0f172a)">• HBV DNA (+) + Yếu tố nguy cơ cao (HCC, đồng nhiễm, UCMD, ĐTĐ...)</text>
+      <line x1="38" y1="378" x2="458" y2="378" stroke="var(--color-border, #cbd5e1)" stroke-width="1" />
+      <text x="40" y="396" font-size="10.8" font-weight="800" fill="#059669">Lịch theo dõi đang điều trị:</text>
+      <text x="40" y="414" font-size="10.5" fill="var(--color-text-muted, #64748b)">• CTM, ALT, AST, Creatinin/eGFR: mỗi 12–24 tuần (+ Bili/Alb/INR nếu xơ gan)</text>
+      <text x="40" y="432" font-size="10.5" fill="var(--color-text-muted, #64748b)">• Định lượng HBV DNA: tuần 12, 24, 48 → sau đó mỗi 24–48 tuần</text>
+      <text x="40" y="450" font-size="10.5" fill="var(--color-text-muted, #64748b)">• Tầm soát HCC: Siêu âm + AFP / AFP-L3 / PIVKA-II mỗi 24 tuần</text>
+      <text x="40" y="468" font-size="10.5" fill="var(--color-text-muted, #64748b)">• Đánh giá xơ hóa gan: mỗi 24–48 tuần • HBeAg/anti-HBe: mỗi 48 tuần</text>
+      <text x="40" y="486" font-size="10.2" font-weight="700" fill="#dc2626">★ Tái khám tuân thủ: mỗi 12 tuần năm đầu / xơ gan</text>
+
+      <!-- Step 3 Right: Untreated -->
+      <rect x="488" y="262" width="448" height="236" rx="10" fill="rgba(139, 92, 246, 0.06)" stroke="#8b5cf6" stroke-width="1.5" />
+      <rect x="498" y="272" width="428" height="26" rx="6" fill="#7c3aed" />
+      <text x="712" y="289" text-anchor="middle" font-size="12" font-weight="800" fill="#ffffff">CHƯA CHỈ ĐỊNH NAs → THEO DÕI ĐỊNH KỲ</text>
+      <text x="504" y="317" font-size="10.8" font-weight="800" fill="#7c3aed">Điều kiện chưa khởi trị:</text>
+      <text x="504" y="334" font-size="10.5" fill="var(--color-text, #0f172a)">• HBV DNA &lt; 2.000 IU/mL</text>
+      <text x="504" y="350" font-size="10.5" fill="var(--color-text, #0f172a)">• ALT bình thường liên tục &amp; không xơ hóa đáng kể</text>
+      <text x="504" y="366" font-size="10.5" fill="var(--color-text, #0f172a)">• Không có yếu tố nguy cơ cao kèm theo</text>
+      <line x1="502" y1="378" x2="922" y2="378" stroke="var(--color-border, #cbd5e1)" stroke-width="1" />
+      <text x="504" y="396" font-size="10.8" font-weight="800" fill="#059669">Lịch theo dõi chưa điều trị:</text>
+      <text x="504" y="414" font-size="10.5" fill="var(--color-text-muted, #64748b)">• Lâm sàng, CTM/Tiểu cầu, ALT, AST: mỗi 3–6 tháng năm đầu → 6–12 tháng</text>
+      <text x="504" y="432" font-size="10.5" fill="var(--color-text-muted, #64748b)">• Định lượng HBV DNA &amp; HBeAg: mỗi 24–48 tuần</text>
+      <text x="504" y="450" font-size="10.5" fill="var(--color-text-muted, #64748b)">• Rút ngắn 3–6 tháng nếu HBV DNA dao động 2.000–20.000 IU/mL</text>
+      <text x="504" y="468" font-size="10.5" fill="var(--color-text-muted, #64748b)">• Tầm soát HCC: Siêu âm + AFP mỗi 24–48 tuần (mỗi 24 tuần nếu nguy cơ)</text>
+    </svg>`,
+    details: {
+      firstLine: 'Trình tự 4 bước cận lâm sàng & ngưỡng quyết định (QĐ 1740/QĐ-BYT 2026):',
+      dosing: [
+        '**Bước 1 — Sàng lọc (HBsAg & anti-HBc Total):** **HBsAg (+) > 6 tháng** = Viêm gan B mạn. **HBsAg (−)** kiểm tra **anti-HBs**: **< 10 IU/L** → tiêm vắc-xin; **≥ 10 IU/L** → đã miễn dịch (**anti-HBc +** nhiễm cũ; **anti-HBc −** sau tiêm).',
+        '**Bước 2 — 4 trụ cột khi HBsAg (+):** (1) **Vi rút:** HBV DNA (RT-PCR), HBeAg/anti-HBe, qHBsAg/HBcrAg; (2) **Gan & máu:** ALT/AST (ULN **30 U/L nam**, **19 U/L nữ**), Bilirubin, Albumin, PT/INR, CTM/Tiểu cầu; (3) **Xơ hóa:** **APRI**, FIB-4, **FibroScan** (≥F2 **> 7 kPa**; F4 **> 11–14 kPa**); (4) **Đồng nhiễm & Thận:** anti-HCV/HDV/HIV, Creatinin/eGFR, Phosphat, nước tiểu, đường/lipid.',
+        '**Bước 3 — Chỉ định NAs ngay (TDF/TAF/ETV) khi có ≥ 1 tiêu chí:** (1) **Xơ gan (F4)** hoặc **≥F2** (**APRI > 0,5** / **FibroScan > 7 kPa**) bất kể ALT/DNA; (2) **HBV DNA > 2.000 IU/mL** + **ALT > ULN**; (3) **HBV DNA (+)** + **yếu tố nguy cơ cao** (gia đình HCC/xơ gan, đồng nhiễm HCV/HDV/HIV, ức chế miễn dịch/hóa trị, ĐTĐ/MASLD, biểu hiện ngoài gan, tái phát sau ngừng NAs).',
+        '**Bước 4A — Theo dõi ĐANG điều trị NAs:** CTM, ALT, AST, Creatinin/eGFR mỗi **12–24 tuần** (+ Bili/Alb/INR nếu xơ gan); **HBV DNA** tuần **12, 24, 48** rồi mỗi **24–48 tuần**; **HBeAg/anti-HBe** mỗi **48 tuần**; **HCC** (Siêu âm + AFP/AFP-L3/PIVKA-II) mỗi **24 tuần**; **Xơ hóa** mỗi **24–48 tuần**.',
+        '**Bước 4B — Theo dõi CHƯA điều trị NAs:** CTM/Tiểu cầu, ALT, AST mỗi **3–6 tháng** năm đầu rồi **6–12 tháng**; **HBV DNA & HBeAg** mỗi **24–48 tuần** (rút còn **3–6 tháng** nếu DNA **2.000–20.000 IU/mL**); **HCC** (Siêu âm + AFP) mỗi **24–48 tuần** (mỗi **24 tuần** nếu có nguy cơ).'
+      ],
+      secondary: [
+        '**Ngưỡng ALT chuẩn hóa dễ quên:** ULN là **30 U/L (nam)** và **19 U/L (nữ)** — thấp hơn ngưỡng máy xét nghiệm (~40 U/L), tránh bỏ sót chỉ định NAs.',
+        '**Không chờ ALT tăng ở ca xơ hóa:** Có **APRI > 0,5** hoặc **FibroScan > 7 kPa** (≥F2) là khởi trị **NAs ngay** bất kể ALT hay tải lượng HBV DNA.',
+        '**Bẫy tiền điều trị thận:** Luôn đo **Creatinin/eGFR + Phosphat máu + Tổng phân tích nước tiểu** trước khi chọn **TDF** vs **TAF/ETV**.'
+      ]
+    },
+    tags: ['HBV', 'Viêm gan B', 'HBsAg', 'HBV DNA', 'APRI', 'FibroScan', 'NAs', 'HCC', 'BYT 2026'],
+    synonyms: [
+      'viem gan b',
+      'hbv',
+      'can lam sang hbv',
+      'hbsag',
+      'anti hbc',
+      'anti hbs',
+      'hbv dna',
+      'apri',
+      'fibroscan',
+      'pivka',
+      'afp',
+      'tdf',
+      'taf',
+      'etv',
+      'xo gan'
+    ],
+    actionUrl: '#/clinical-handbook/truyen-nhiem/viem-gan-b/hbv-01-tieu-chuan-chan-doan-va-cam-bay',
     actionText: 'Đọc bài đầy đủ'
   },
 

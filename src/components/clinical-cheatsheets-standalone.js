@@ -79,15 +79,15 @@
       details: {
         firstLine: "M\u1ED1c \u0111\u1ED9ng h\u1ECDc & ng\u01B0\u1EE1ng c\u1EAFt d\u1EC5 qu\xEAn:",
         dosing: [
-          "IG% (CTM s\u1EDBm): T\u0103ng s\u1EDBm \u221224h tr\u01B0\u1EDBc Sepsis-3 (cut-off > 0.45\u20131.0%); NLR \u2265 6 c\u1EA3nh b\xE1o t\u1EED vong 72h.",
-          "PCT (b\u1ECB \u1EE9c ch\u1EBF b\u1EDFi IFN-\u03B3 trong virus): T\u0103ng 2\u20134h \u2022 \u0110\u1EC9nh 6\u201312h \u2022 T\xBD 18\u201324h. Cut-off > 0.5 ng/mL g\u1EE3i \xFD vi khu\u1EA9n (Sp ~90%).",
-          "CRP (gan t\u1ED5ng h\u1EE3p qua IL-6): T\u0103ng 6\u20138h \u2022 \u0110\u1EC9nh 24\u201348h \u2022 T\xBD ~19h. Nh\u1EA1y cao, \u0111\u1EB7c hi\u1EC7u th\u1EA5p (~65%); > 50 mg/L (~90% nhi\u1EC5m khu\u1EA9n).",
-          "Ph\u1ED1i h\u1EE3p CRP + PCT: \u0110\u1EA9y hi\u1EC7u su\u1EA5t ch\u1EA9n \u0111o\xE1n l\xEAn AUC 0.91 (Sn 92%, Sp 93%)."
+          "**IG% (CTM s\u1EDBm):** T\u0103ng s\u1EDBm **\u221224h** tr\u01B0\u1EDBc Sepsis-3 (cut-off **> 0.45\u20131.0%**); **NLR \u2265 6** c\u1EA3nh b\xE1o t\u1EED vong 72h.",
+          "**PCT** (b\u1ECB \u1EE9c ch\u1EBF b\u1EDFi IFN-\u03B3 trong virus): T\u0103ng **2\u20134h** \u2022 \u0110\u1EC9nh **6\u201312h** \u2022 T\xBD **18\u201324h**. Cut-off **> 0.5 ng/mL** g\u1EE3i \xFD vi khu\u1EA9n (Sp ~90%).",
+          "**CRP** (gan t\u1ED5ng h\u1EE3p qua IL-6): T\u0103ng **6\u20138h** \u2022 \u0110\u1EC9nh **24\u201348h** \u2022 T\xBD **~19h**. Nh\u1EA1y cao, \u0111\u1EB7c hi\u1EC7u th\u1EA5p (~65%); **> 50 mg/L** (~90% nhi\u1EC5m khu\u1EA9n).",
+          "**Ph\u1ED1i h\u1EE3p CRP + PCT:** \u0110\u1EA9y hi\u1EC7u su\u1EA5t ch\u1EA9n \u0111o\xE1n l\xEAn **AUC 0.91** (Sn 92%, Sp 93%)."
         ],
         secondary: [
-          "SSC 2021: KH\xD4NG d\xF9ng \u0111\u01A1n \u0111\u1ED9c PCT \u0111\u1EC3 tr\xEC ho\xE3n kh\u1EDFi tr\u1ECB KS; D\xD9NG PCT \u0111\u1EC3 NG\u1EEANG KS khi gi\u1EA3m \u2265 80\u201390% so v\u1EDBi \u0111\u1EC9nh ho\u1EB7c < 0.5 ng/mL.",
-          "C\u1EA1m b\u1EABy \u0111\u01A1n v\u1ECB 10x: 5.0 mg/dL = 50 mg/L (B\xECnh th\u01B0\u1EDDng < 3 mg/L; Nh\u1EB9 3\u201310; V\u1EEBa 10\u2013100; R\xF5 r\u1EC7t > 100 mg/L).",
-          "B\u1EA5t t\u01B0\u01A1ng h\u1EE3p (CRP r\u1EA5t cao + PCT th\u1EA5p): Ngh\u0129 2 nh\xF3m \u2014 vi\xEAm kh\xF4ng nhi\u1EC5m tr\xF9ng (SLE, vi\xEAm t\u1EE5y, NMCT) HO\u1EB6C \u1ED5 \xE1p xe khu tr\xFA k\xEDn."
+          "**SSC 2021:** **KH\xD4NG** d\xF9ng \u0111\u01A1n \u0111\u1ED9c PCT \u0111\u1EC3 tr\xEC ho\xE3n kh\u1EDFi tr\u1ECB KS; **D\xD9NG** PCT \u0111\u1EC3 **NG\u1EEANG KS** khi gi\u1EA3m **\u2265 80\u201390%** so v\u1EDBi \u0111\u1EC9nh ho\u1EB7c **< 0.5 ng/mL**.",
+          "**C\u1EA1m b\u1EABy \u0111\u01A1n v\u1ECB 10x:** **5.0 mg/dL = 50 mg/L** (B\xECnh th\u01B0\u1EDDng < 3 mg/L; Nh\u1EB9 3\u201310; V\u1EEBa 10\u2013100; R\xF5 r\u1EC7t **> 100 mg/L**).",
+          "**B\u1EA5t t\u01B0\u01A1ng h\u1EE3p (CRP r\u1EA5t cao + PCT th\u1EA5p):** Ngh\u0129 2 nh\xF3m \u2014 **vi\xEAm kh\xF4ng nhi\u1EC5m tr\xF9ng** (SLE, vi\xEAm t\u1EE5y, NMCT) HO\u1EB6C **\u1ED5 \xE1p xe khu tr\xFA k\xEDn**."
         ]
       },
       tags: ["CRP", "PCT", "Procalcitonin", "IG%", "NLR", "Marker vi\xEAm", "Sepsis", "SSC 2021"],
@@ -177,16 +177,16 @@
       details: {
         firstLine: "5 \u0111\xEDch t\xE1c \u0111\u1ED9ng c\u1ED1t l\xF5i (C\u01A1 ch\u1EBF \u2192 Nh\xF3m thu\u1ED1c \u2192 Di\u1EC7t/K\xECm khu\u1EA9n):",
         dosing: [
-          "1. V\xE1ch t\u1EBF b\xE0o (PBP / D-Ala-D-Ala) [DI\u1EC6T KHU\u1EA8N]: Beta-lactam (Penicillin, Cepha, Carbapenem, Aztreonam), Glycopeptide (Vancomycin, Teicoplanin).",
-          "2. Ribosome 30S: Aminoglycoside (Gentamicin, Amikacin \u2014 DI\u1EC6T KHU\u1EA8N); Tetracycline/Glycylcycline (Doxycycline, Tigecycline \u2014 K\xCCM KHU\u1EA8N).",
-          "3. Ribosome 50S [K\xCCM KHU\u1EA8N]: Macrolide (Azithro, Clarithro), Lincosamide (Clindamycin), Oxazolidinone (Linezolid), Cloramphenicol.",
-          "4. Acid Nucleic [DI\u1EC6T KHU\u1EA8N]: Fluoroquinolone (Cipro, Levo, Moxi \u2014 DNA Gyrase/Topo IV), Rifampin (RNA Pol), Metronidazole (ph\xE1 xo\u1EAFn DNA k\u1EF5 kh\xED).",
-          "5. Chuy\u1EC3n h\xF3a Folic & M\xE0ng t\u1EBF b\xE0o [DI\u1EC6T KHU\u1EA8N]: TMP-SMX (ch\u1EB7n 2 b\u01B0\u1EDBc PABA & DHFR); Colistin/Polymyxin B (m\xE0ng LPS Gram \u2212); Daptomycin (kh\u1EED c\u1EF1c m\xE0ng Gram +)."
+          "**1. V\xE1ch t\u1EBF b\xE0o** (PBP / D-Ala-D-Ala) \u2014 **DI\u1EC6T KHU\u1EA8N:** **Beta-lactam** (Penicillin, Cepha, Carbapenem, Aztreonam), **Glycopeptide** (Vancomycin, Teicoplanin).",
+          "**2. Ribosome 30S:** **Aminoglycoside** (Gentamicin, Amikacin \u2014 **DI\u1EC6T KHU\u1EA8N**); **Tetracycline/Glycylcycline** (Doxycycline, Tigecycline \u2014 **K\xCCM KHU\u1EA8N**).",
+          "**3. Ribosome 50S** \u2014 **K\xCCM KHU\u1EA8N:** **Macrolide** (Azithro, Clarithro), **Lincosamide** (Clindamycin), **Oxazolidinone** (Linezolid), **Cloramphenicol**.",
+          "**4. Acid Nucleic** \u2014 **DI\u1EC6T KHU\u1EA8N:** **Fluoroquinolone** (Cipro, Levo, Moxi \u2014 DNA Gyrase/Topo IV), **Rifampin** (RNA Pol), **Metronidazole** (ph\xE1 xo\u1EAFn DNA k\u1EF5 kh\xED).",
+          "**5. Acid Folic & M\xE0ng t\u1EBF b\xE0o** \u2014 **DI\u1EC6T KHU\u1EA8N:** **TMP-SMX** (ch\u1EB7n 2 b\u01B0\u1EDBc PABA & DHFR); **Colistin/Polymyxin B** (m\xE0ng LPS Gram \u2212); **Daptomycin** (kh\u1EED c\u1EF1c m\xE0ng Gram +)."
         ],
         secondary: [
-          'M\u1EB9o nh\u1EDB Ribosome 30S vs 50S: "Mua AT \u1EDF 30, CELL \u1EDF 50" \u2014 A (Aminoglycoside), T (Tetracycline) = 30S; C (Cloramphenicol), E (Erythro/Macrolide), L (Linezolid), L (cLindamycin) = 50S.',
-          "3 ngo\u1EA1i l\u1EC7 Di\u1EC7t/K\xECm khu\u1EA9n d\u1EC5 nh\u1EA7m: (1) Aminoglycoside \u1EE9c ch\u1EBF 30S nh\u01B0ng DI\u1EC6T KHU\u1EA8N; (2) TMP v\xE0 SMX \u0111\u01A1n \u0111\u1ED9c k\xECm khu\u1EA9n nh\u01B0ng ph\u1ED1i h\u1EE3p 1:5 DI\u1EC6T KHU\u1EA8N hi\u1EC7p \u0111\u1ED3ng; (3) Vancomycin ch\u1EC9 K\xCCM KHU\u1EA8N tr\xEAn Enterococcus.",
-          "C\u1EA1m b\u1EABy kinh \u0111i\u1EC3n: KH\xD4NG d\xF9ng Daptomycin \u0111i\u1EC1u tr\u1ECB vi\xEAm ph\u1ED5i v\xEC b\u1ECB surfactant ph\u1EBF nang b\u1EA5t ho\u1EA1t ho\xE0n to\xE0n."
+          '**M\u1EB9o nh\u1EDB 30S vs 50S:** "Mua **AT** \u1EDF 30, **CELL** \u1EDF 50" \u2014 **A**minoglycoside, **T**etracycline (**30S**); **C**loramphenicol, **E**rythro/Macrolide, **L**inezolid, c**L**indamycin (**50S**).',
+          "**3 ngo\u1EA1i l\u1EC7 d\u1EC5 nh\u1EA7m:** (1) **Aminoglycoside** \u1EE9c ch\u1EBF 30S nh\u01B0ng **DI\u1EC6T KHU\u1EA8N**; (2) **TMP + SMX** \u0111\u01A1n \u0111\u1ED9c k\xECm khu\u1EA9n nh\u01B0ng ph\u1ED1i h\u1EE3p 1:5 **DI\u1EC6T KHU\u1EA8N hi\u1EC7p \u0111\u1ED3ng**; (3) **Vancomycin** ch\u1EC9 **K\xCCM KHU\u1EA8N** tr\xEAn Enterococcus.",
+          "**C\u1EA1m b\u1EABy kinh \u0111i\u1EC3n:** **KH\xD4NG d\xF9ng Daptomycin** \u0111i\u1EC1u tr\u1ECB **vi\xEAm ph\u1ED5i** v\xEC b\u1ECB surfactant ph\u1EBF nang b\u1EA5t ho\u1EA1t ho\xE0n to\xE0n."
         ]
       },
       tags: ["Kh\xE1ng sinh", "C\u01A1 ch\u1EBF t\xE1c \u0111\u1ED9ng", "Beta-lactam", "Ribosome 30S/50S", "Di\u1EC7t khu\u1EA9n", "K\xECm khu\u1EA9n", "AWaRe"],
@@ -208,6 +208,126 @@
         "moa"
       ],
       actionUrl: "#/basic-medical/antibiotics/module2-phan-loai-aware/ks-2-1-co-che-tac-dung-cau-truc-hoa-hoc",
+      actionText: "\u0110\u1ECDc b\xE0i \u0111\u1EA7y \u0111\u1EE7"
+    },
+    {
+      id: "theory-hbv-paraclinical",
+      title: "C\u1EADn L\xE2m S\xE0ng Cho HBV (BYT 2026 / EASL / APASL)",
+      category: "L\xFD thuy\u1EBFt nhanh",
+      badge: "THEORY \u2022 HBV",
+      badgeClass: "badge-success",
+      icon: "fa-virus",
+      summary: "L\u01B0u \u0111\u1ED3 4 b\u01B0\u1EDBc c\u1EADn l\xE2m s\xE0ng HBV: S\xE0ng l\u1ECDc \u0111\u1EA7u tay \u2192 4 tr\u1EE5 c\u1ED9t khi HBsAg (+) \u2192 Ng\u01B0\u1EE1ng kh\u1EDFi tr\u1ECB NAs \u2192 L\u1ECBch theo d\xF5i \u0111\u1ECBnh k\u1EF3.",
+      diagramCaption: "L\u01B0u \u0111\u1ED3 t\u1ED5ng qu\xE1t ti\u1EBFp c\u1EADn c\u1EADn l\xE2m s\xE0ng HBV (Q\u0110 1740/Q\u0110-BYT 2026 \u2022 EASL 2025 \u2022 APASL 2026)",
+      diagramSvg: `<svg class="cs-diagram-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 520" font-family="'Plus Jakarta Sans', -apple-system, sans-serif">
+      <defs>
+        <marker id="hbvArr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+          <path d="M 0 1 L 10 5 L 0 9 z" fill="var(--color-text-muted, #64748b)" />
+        </marker>
+      </defs>
+      <rect x="6" y="6" width="948" height="508" rx="12" fill="var(--color-surface, #ffffff)" stroke="var(--color-border, #cbd5e1)" stroke-width="1.2" />
+
+      <!-- Step 1 -->
+      <rect x="240" y="20" width="480" height="44" rx="8" fill="rgba(2, 132, 199, 0.12)" stroke="#0284c7" stroke-width="1.5" />
+      <text x="480" y="39" text-anchor="middle" font-size="12.5" font-weight="800" fill="#0284c7">B\u01AF\u1EDAC 1: S\xC0NG L\u1ECCC \u0110\u1EA6U TAY</text>
+      <text x="480" y="55" text-anchor="middle" font-size="11" font-weight="600" fill="var(--color-text, #0f172a)">HBsAg (\u0111\u1ECBnh t\xEDnh) &amp; anti-HBc Total</text>
+
+      <!-- Branch lines Step 1 -> HBsAg(-) / HBsAg(+) -->
+      <path d="M 480 64 L 480 82 M 210 82 L 700 82 M 210 82 L 210 98 M 700 82 L 700 98" stroke="var(--color-text-muted, #64748b)" stroke-width="1.5" fill="none" marker-end="url(#hbvArr)" />
+
+      <!-- Left: HBsAg (-) -->
+      <rect x="115" y="100" width="190" height="32" rx="7" fill="rgba(16, 185, 129, 0.12)" stroke="#10b981" stroke-width="1.4" />
+      <text x="210" y="121" text-anchor="middle" font-size="12" font-weight="800" fill="#059669">HBsAg (\u2212) \u2192 XN anti-HBs</text>
+
+      <path d="M 210 132 L 210 148 M 110 148 L 310 148 M 110 148 L 110 164 M 310 148 L 310 164" stroke="var(--color-text-muted, #64748b)" stroke-width="1.3" fill="none" marker-end="url(#hbvArr)" />
+
+      <rect x="24" y="166" width="172" height="58" rx="8" fill="rgba(245, 158, 11, 0.08)" stroke="#f59e0b" stroke-width="1.2" />
+      <text x="110" y="186" text-anchor="middle" font-size="11.5" font-weight="800" fill="#d97706">anti-HBs &lt; 10 IU/L</text>
+      <text x="110" y="203" text-anchor="middle" font-size="10.2" fill="var(--color-text-muted, #64748b)">Ch\u01B0a c\xF3 mi\u1EC5n d\u1ECBch</text>
+      <text x="110" y="217" text-anchor="middle" font-size="10.2" font-weight="700" fill="var(--color-text, #0f172a)">\u2192 Ti\xEAm v\u1EAFc-xin HBV</text>
+
+      <rect x="214" y="166" width="192" height="58" rx="8" fill="rgba(16, 185, 129, 0.08)" stroke="#10b981" stroke-width="1.2" />
+      <text x="310" y="186" text-anchor="middle" font-size="11.5" font-weight="800" fill="#059669">anti-HBs \u2265 10 IU/L</text>
+      <text x="310" y="203" text-anchor="middle" font-size="10.2" fill="var(--color-text-muted, #64748b)">\u0110\xE3 c\xF3 mi\u1EC5n d\u1ECBch b\u1EA3o v\u1EC7</text>
+      <text x="310" y="217" text-anchor="middle" font-size="10.2" font-weight="700" fill="var(--color-text, #0f172a)">(anti-HBc + nhi\u1EC5m c\u0169 / \u2212 ti\xEAm)</text>
+
+      <!-- Right: HBsAg (+) -->
+      <rect x="460" y="100" width="476" height="124" rx="9" fill="rgba(239, 68, 68, 0.07)" stroke="#ef4444" stroke-width="1.5" />
+      <rect x="470" y="109" width="456" height="26" rx="5" fill="#dc2626" />
+      <text x="698" y="126" text-anchor="middle" font-size="12" font-weight="800" fill="#ffffff">HBsAg (+) \u2192 B\u01AF\u1EDAC 2: \u0110\xC1NH GI\xC1 TO\xC0N DI\u1EC6N (4 TR\u1EE4 C\u1ED8T)</text>
+      <text x="476" y="154" font-size="10.8" font-weight="700" fill="var(--color-text, #0f172a)">1. Vi r\xFAt: <tspan font-weight="500" fill="var(--color-text-muted, #64748b)">HBV DNA (RT-PCR), HBeAg/anti-HBe, qHBsAg / HBcrAg</tspan></text>
+      <text x="476" y="173" font-size="10.8" font-weight="700" fill="var(--color-text, #0f172a)">2. Gan &amp; m\xE1u: <tspan font-weight="500" fill="var(--color-text-muted, #64748b)">ALT/AST (ULN 30 nam / 19 n\u1EEF), Bili, Alb, PT/INR, CTM (PLT)</tspan></text>
+      <text x="476" y="192" font-size="10.8" font-weight="700" fill="var(--color-text, #0f172a)">3. X\u01A1 h\xF3a gan: <tspan font-weight="500" fill="var(--color-text-muted, #64748b)">APRI, FIB-4, FibroScan (\u2265F2: &gt;7 kPa; F4: &gt;11\u201314 kPa)</tspan></text>
+      <text x="476" y="211" font-size="10.8" font-weight="700" fill="var(--color-text, #0f172a)">4. \u0110\u1ED3ng nhi\u1EC5m &amp; Th\u1EADn: <tspan font-weight="500" fill="var(--color-text-muted, #64748b)">anti-HCV/HDV/HIV, Cre/eGFR, Phosphat, n\u01B0\u1EDBc ti\u1EC3u, lipid</tspan></text>
+
+      <!-- Step 2 -> Step 3 -->
+      <path d="M 698 224 L 698 244 M 248 244 L 712 244 M 248 244 L 248 260 M 712 244 L 712 260" stroke="var(--color-text-muted, #64748b)" stroke-width="1.5" fill="none" marker-end="url(#hbvArr)" />
+
+      <!-- Step 3 Left: Treat NAs -->
+      <rect x="24" y="262" width="448" height="236" rx="10" fill="rgba(2, 132, 199, 0.06)" stroke="#0284c7" stroke-width="1.5" />
+      <rect x="34" y="272" width="428" height="26" rx="6" fill="#0284c7" />
+      <text x="248" y="289" text-anchor="middle" font-size="12" font-weight="800" fill="#ffffff">C\xD3 CH\u1EC8 \u0110\u1ECANH NAs (TDF / TAF / ETV) \u2192 THEO D\xD5I \u0110ANG \u0110I\u1EC0U TR\u1ECA</text>
+      <text x="40" y="317" font-size="10.8" font-weight="800" fill="#0284c7">Ch\u1EC9 \u0111\u1ECBnh khi c\xF3 \u2265 1 ti\xEAu ch\xED:</text>
+      <text x="40" y="334" font-size="10.5" fill="var(--color-text, #0f172a)">\u2022 X\u01A1 gan (F4) ho\u1EB7c \u2265F2 (APRI &gt; 0,5 / FibroScan &gt; 7 kPa)</text>
+      <text x="40" y="350" font-size="10.5" fill="var(--color-text, #0f172a)">\u2022 HBV DNA &gt; 2.000 IU/mL + ALT &gt; ULN</text>
+      <text x="40" y="366" font-size="10.5" fill="var(--color-text, #0f172a)">\u2022 HBV DNA (+) + Y\u1EBFu t\u1ED1 nguy c\u01A1 cao (HCC, \u0111\u1ED3ng nhi\u1EC5m, UCMD, \u0110T\u0110...)</text>
+      <line x1="38" y1="378" x2="458" y2="378" stroke="var(--color-border, #cbd5e1)" stroke-width="1" />
+      <text x="40" y="396" font-size="10.8" font-weight="800" fill="#059669">L\u1ECBch theo d\xF5i \u0111ang \u0111i\u1EC1u tr\u1ECB:</text>
+      <text x="40" y="414" font-size="10.5" fill="var(--color-text-muted, #64748b)">\u2022 CTM, ALT, AST, Creatinin/eGFR: m\u1ED7i 12\u201324 tu\u1EA7n (+ Bili/Alb/INR n\u1EBFu x\u01A1 gan)</text>
+      <text x="40" y="432" font-size="10.5" fill="var(--color-text-muted, #64748b)">\u2022 \u0110\u1ECBnh l\u01B0\u1EE3ng HBV DNA: tu\u1EA7n 12, 24, 48 \u2192 sau \u0111\xF3 m\u1ED7i 24\u201348 tu\u1EA7n</text>
+      <text x="40" y="450" font-size="10.5" fill="var(--color-text-muted, #64748b)">\u2022 T\u1EA7m so\xE1t HCC: Si\xEAu \xE2m + AFP / AFP-L3 / PIVKA-II m\u1ED7i 24 tu\u1EA7n</text>
+      <text x="40" y="468" font-size="10.5" fill="var(--color-text-muted, #64748b)">\u2022 \u0110\xE1nh gi\xE1 x\u01A1 h\xF3a gan: m\u1ED7i 24\u201348 tu\u1EA7n \u2022 HBeAg/anti-HBe: m\u1ED7i 48 tu\u1EA7n</text>
+      <text x="40" y="486" font-size="10.2" font-weight="700" fill="#dc2626">\u2605 T\xE1i kh\xE1m tu\xE2n th\u1EE7: m\u1ED7i 12 tu\u1EA7n n\u0103m \u0111\u1EA7u / x\u01A1 gan</text>
+
+      <!-- Step 3 Right: Untreated -->
+      <rect x="488" y="262" width="448" height="236" rx="10" fill="rgba(139, 92, 246, 0.06)" stroke="#8b5cf6" stroke-width="1.5" />
+      <rect x="498" y="272" width="428" height="26" rx="6" fill="#7c3aed" />
+      <text x="712" y="289" text-anchor="middle" font-size="12" font-weight="800" fill="#ffffff">CH\u01AFA CH\u1EC8 \u0110\u1ECANH NAs \u2192 THEO D\xD5I \u0110\u1ECANH K\u1EF2</text>
+      <text x="504" y="317" font-size="10.8" font-weight="800" fill="#7c3aed">\u0110i\u1EC1u ki\u1EC7n ch\u01B0a kh\u1EDFi tr\u1ECB:</text>
+      <text x="504" y="334" font-size="10.5" fill="var(--color-text, #0f172a)">\u2022 HBV DNA &lt; 2.000 IU/mL</text>
+      <text x="504" y="350" font-size="10.5" fill="var(--color-text, #0f172a)">\u2022 ALT b\xECnh th\u01B0\u1EDDng li\xEAn t\u1EE5c &amp; kh\xF4ng x\u01A1 h\xF3a \u0111\xE1ng k\u1EC3</text>
+      <text x="504" y="366" font-size="10.5" fill="var(--color-text, #0f172a)">\u2022 Kh\xF4ng c\xF3 y\u1EBFu t\u1ED1 nguy c\u01A1 cao k\xE8m theo</text>
+      <line x1="502" y1="378" x2="922" y2="378" stroke="var(--color-border, #cbd5e1)" stroke-width="1" />
+      <text x="504" y="396" font-size="10.8" font-weight="800" fill="#059669">L\u1ECBch theo d\xF5i ch\u01B0a \u0111i\u1EC1u tr\u1ECB:</text>
+      <text x="504" y="414" font-size="10.5" fill="var(--color-text-muted, #64748b)">\u2022 L\xE2m s\xE0ng, CTM/Ti\u1EC3u c\u1EA7u, ALT, AST: m\u1ED7i 3\u20136 th\xE1ng n\u0103m \u0111\u1EA7u \u2192 6\u201312 th\xE1ng</text>
+      <text x="504" y="432" font-size="10.5" fill="var(--color-text-muted, #64748b)">\u2022 \u0110\u1ECBnh l\u01B0\u1EE3ng HBV DNA &amp; HBeAg: m\u1ED7i 24\u201348 tu\u1EA7n</text>
+      <text x="504" y="450" font-size="10.5" fill="var(--color-text-muted, #64748b)">\u2022 R\xFAt ng\u1EAFn 3\u20136 th\xE1ng n\u1EBFu HBV DNA dao \u0111\u1ED9ng 2.000\u201320.000 IU/mL</text>
+      <text x="504" y="468" font-size="10.5" fill="var(--color-text-muted, #64748b)">\u2022 T\u1EA7m so\xE1t HCC: Si\xEAu \xE2m + AFP m\u1ED7i 24\u201348 tu\u1EA7n (m\u1ED7i 24 tu\u1EA7n n\u1EBFu nguy c\u01A1)</text>
+    </svg>`,
+      details: {
+        firstLine: "Tr\xECnh t\u1EF1 4 b\u01B0\u1EDBc c\u1EADn l\xE2m s\xE0ng & ng\u01B0\u1EE1ng quy\u1EBFt \u0111\u1ECBnh (Q\u0110 1740/Q\u0110-BYT 2026):",
+        dosing: [
+          "**B\u01B0\u1EDBc 1 \u2014 S\xE0ng l\u1ECDc (HBsAg & anti-HBc Total):** **HBsAg (+) > 6 th\xE1ng** = Vi\xEAm gan B m\u1EA1n. **HBsAg (\u2212)** ki\u1EC3m tra **anti-HBs**: **< 10 IU/L** \u2192 ti\xEAm v\u1EAFc-xin; **\u2265 10 IU/L** \u2192 \u0111\xE3 mi\u1EC5n d\u1ECBch (**anti-HBc +** nhi\u1EC5m c\u0169; **anti-HBc \u2212** sau ti\xEAm).",
+          "**B\u01B0\u1EDBc 2 \u2014 4 tr\u1EE5 c\u1ED9t khi HBsAg (+):** (1) **Vi r\xFAt:** HBV DNA (RT-PCR), HBeAg/anti-HBe, qHBsAg/HBcrAg; (2) **Gan & m\xE1u:** ALT/AST (ULN **30 U/L nam**, **19 U/L n\u1EEF**), Bilirubin, Albumin, PT/INR, CTM/Ti\u1EC3u c\u1EA7u; (3) **X\u01A1 h\xF3a:** **APRI**, FIB-4, **FibroScan** (\u2265F2 **> 7 kPa**; F4 **> 11\u201314 kPa**); (4) **\u0110\u1ED3ng nhi\u1EC5m & Th\u1EADn:** anti-HCV/HDV/HIV, Creatinin/eGFR, Phosphat, n\u01B0\u1EDBc ti\u1EC3u, \u0111\u01B0\u1EDDng/lipid.",
+          "**B\u01B0\u1EDBc 3 \u2014 Ch\u1EC9 \u0111\u1ECBnh NAs ngay (TDF/TAF/ETV) khi c\xF3 \u2265 1 ti\xEAu ch\xED:** (1) **X\u01A1 gan (F4)** ho\u1EB7c **\u2265F2** (**APRI > 0,5** / **FibroScan > 7 kPa**) b\u1EA5t k\u1EC3 ALT/DNA; (2) **HBV DNA > 2.000 IU/mL** + **ALT > ULN**; (3) **HBV DNA (+)** + **y\u1EBFu t\u1ED1 nguy c\u01A1 cao** (gia \u0111\xECnh HCC/x\u01A1 gan, \u0111\u1ED3ng nhi\u1EC5m HCV/HDV/HIV, \u1EE9c ch\u1EBF mi\u1EC5n d\u1ECBch/h\xF3a tr\u1ECB, \u0110T\u0110/MASLD, bi\u1EC3u hi\u1EC7n ngo\xE0i gan, t\xE1i ph\xE1t sau ng\u1EEBng NAs).",
+          "**B\u01B0\u1EDBc 4A \u2014 Theo d\xF5i \u0110ANG \u0111i\u1EC1u tr\u1ECB NAs:** CTM, ALT, AST, Creatinin/eGFR m\u1ED7i **12\u201324 tu\u1EA7n** (+ Bili/Alb/INR n\u1EBFu x\u01A1 gan); **HBV DNA** tu\u1EA7n **12, 24, 48** r\u1ED3i m\u1ED7i **24\u201348 tu\u1EA7n**; **HBeAg/anti-HBe** m\u1ED7i **48 tu\u1EA7n**; **HCC** (Si\xEAu \xE2m + AFP/AFP-L3/PIVKA-II) m\u1ED7i **24 tu\u1EA7n**; **X\u01A1 h\xF3a** m\u1ED7i **24\u201348 tu\u1EA7n**.",
+          "**B\u01B0\u1EDBc 4B \u2014 Theo d\xF5i CH\u01AFA \u0111i\u1EC1u tr\u1ECB NAs:** CTM/Ti\u1EC3u c\u1EA7u, ALT, AST m\u1ED7i **3\u20136 th\xE1ng** n\u0103m \u0111\u1EA7u r\u1ED3i **6\u201312 th\xE1ng**; **HBV DNA & HBeAg** m\u1ED7i **24\u201348 tu\u1EA7n** (r\xFAt c\xF2n **3\u20136 th\xE1ng** n\u1EBFu DNA **2.000\u201320.000 IU/mL**); **HCC** (Si\xEAu \xE2m + AFP) m\u1ED7i **24\u201348 tu\u1EA7n** (m\u1ED7i **24 tu\u1EA7n** n\u1EBFu c\xF3 nguy c\u01A1)."
+        ],
+        secondary: [
+          "**Ng\u01B0\u1EE1ng ALT chu\u1EA9n h\xF3a d\u1EC5 qu\xEAn:** ULN l\xE0 **30 U/L (nam)** v\xE0 **19 U/L (n\u1EEF)** \u2014 th\u1EA5p h\u01A1n ng\u01B0\u1EE1ng m\xE1y x\xE9t nghi\u1EC7m (~40 U/L), tr\xE1nh b\u1ECF s\xF3t ch\u1EC9 \u0111\u1ECBnh NAs.",
+          "**Kh\xF4ng ch\u1EDD ALT t\u0103ng \u1EDF ca x\u01A1 h\xF3a:** C\xF3 **APRI > 0,5** ho\u1EB7c **FibroScan > 7 kPa** (\u2265F2) l\xE0 kh\u1EDFi tr\u1ECB **NAs ngay** b\u1EA5t k\u1EC3 ALT hay t\u1EA3i l\u01B0\u1EE3ng HBV DNA.",
+          "**B\u1EABy ti\u1EC1n \u0111i\u1EC1u tr\u1ECB th\u1EADn:** Lu\xF4n \u0111o **Creatinin/eGFR + Phosphat m\xE1u + T\u1ED5ng ph\xE2n t\xEDch n\u01B0\u1EDBc ti\u1EC3u** tr\u01B0\u1EDBc khi ch\u1ECDn **TDF** vs **TAF/ETV**."
+        ]
+      },
+      tags: ["HBV", "Vi\xEAm gan B", "HBsAg", "HBV DNA", "APRI", "FibroScan", "NAs", "HCC", "BYT 2026"],
+      synonyms: [
+        "viem gan b",
+        "hbv",
+        "can lam sang hbv",
+        "hbsag",
+        "anti hbc",
+        "anti hbs",
+        "hbv dna",
+        "apri",
+        "fibroscan",
+        "pivka",
+        "afp",
+        "tdf",
+        "taf",
+        "etv",
+        "xo gan"
+      ],
+      actionUrl: "#/clinical-handbook/truyen-nhiem/viem-gan-b/hbv-01-tieu-chuan-chan-doan-va-cam-bay",
       actionText: "\u0110\u1ECDc b\xE0i \u0111\u1EA7y \u0111\u1EE7"
     },
     // ══════════════════════════════════════════════════════════
@@ -1122,18 +1242,24 @@
   function escapeHtml(str) {
     return (str || "").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
   }
+  function applyInlineBold(html) {
+    return html.replace(/\*\*([^*]+)\*\*/g, "<strong>$1</strong>");
+  }
+  function stripInlineBold(text) {
+    return (text || "").replace(/\*\*/g, "");
+  }
   function highlightMatch(text, rawQuery) {
     const safe = escapeHtml(text);
     const q = rawQuery.trim();
-    if (!q || q.length < 2) return safe;
+    if (!q || q.length < 2) return applyInlineBold(safe);
     const normText = normalizeVi(text);
     const normQ = normalizeVi(q);
-    if (!normQ) return safe;
+    if (!normQ) return applyInlineBold(safe);
     try {
       const escapedQ = q.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
       const re = new RegExp(`(${escapedQ})`, "gi");
       if (re.test(safe)) {
-        return safe.replace(re, '<mark class="cs-hl">$1</mark>');
+        return applyInlineBold(safe.replace(re, '<mark class="cs-hl">$1</mark>'));
       }
     } catch (e) {
     }
@@ -1147,9 +1273,9 @@
         } catch (e) {
         }
       });
-      return out;
+      return applyInlineBold(out);
     }
-    return safe;
+    return applyInlineBold(safe);
   }
   function copyToClipboard(text, btn, doneLabel = "\u0110\xE3 ch\xE9p") {
     const finish = () => {
@@ -2340,16 +2466,18 @@
           const cardId = btn.getAttribute("data-copy-id");
           const item = CLINICAL_CHEATSHEETS_DATA.find((d) => d.id === cardId);
           if (!item) return;
-          const copyText = [
-            `[${item.title}]`,
-            item.summary,
-            "---",
-            item.details.firstLine,
-            ...item.details.dosing.map((d) => `\u2022 ${d}`),
-            ...item.details.secondary ? ["L\u01B0u \xFD:", ...item.details.secondary.map((s) => `- ${s}`)] : [],
-            "---",
-            "Ngu\u1ED3n: CliniPortal MedLens \u2014 Tra C\u1EE9u Nhanh L\xE2m S\xE0ng"
-          ].join("\n");
+          const copyText = stripInlineBold(
+            [
+              `[${item.title}]`,
+              item.summary,
+              "---",
+              item.details.firstLine,
+              ...item.details.dosing.map((d) => `\u2022 ${d}`),
+              ...item.details.secondary ? ["L\u01B0u \xFD:", ...item.details.secondary.map((s) => `- ${s}`)] : [],
+              "---",
+              "Ngu\u1ED3n: CliniPortal MedLens \u2014 Tra C\u1EE9u Nhanh L\xE2m S\xE0ng"
+            ].join("\n")
+          );
           copyToClipboard(copyText, btn);
         });
       });

@@ -1569,6 +1569,20 @@
   max-height: 460px;
 }
 
+/* Crisp inline bold emphasis inside cheatsheet bullets */
+.cheatsheet-dosing-list strong,
+.cheatsheet-secondary-list strong,
+.cheatsheet-summary strong {
+  font-weight: 700;
+  color: var(--color-text, #0f172a);
+}
+
+[data-theme="dark"] .cheatsheet-dosing-list strong,
+[data-theme="dark"] .cheatsheet-secondary-list strong,
+[data-theme="dark"] .cheatsheet-summary strong {
+  color: #f8fafc;
+}
+
 /* Inline action row inside details box (Expand + Optional Diagram toggle) */
 .cs-card-inline-actions {
   display: flex;
