@@ -15,6 +15,7 @@
  */
 
 export type CheatsheetCategory =
+  | 'Red flags'
   | 'Phác đồ nhanh'
   | 'Lý thuyết nhanh'
   | 'Thuốc & Pha BTĐ'
@@ -1469,5 +1470,426 @@ export const CLINICAL_CHEATSHEETS_DATA: ClinicalCheatsheetItem[] = [
     synonyms: ['fine score', 'viem phoi cong dong', 'port score'],
     actionUrl: '#/calculators/psi-score',
     actionText: 'Tính điểm PSI'
+  },
+
+  // ══════════════════════════════════════════════════════════
+  // NHÓM 6: RED FLAGS (DẤU HIỆU CỜ ĐỎ LÂM SÀNG)
+  // ══════════════════════════════════════════════════════════
+  {
+    id: 'redflag-low-back-pain',
+    title: 'Red Flags — Đau Lưng / Đau Cột Sống (Low Back Pain)',
+    category: 'Red flags',
+    badge: 'RED FLAGS • CỘT SỐNG',
+    badgeClass: 'badge-danger',
+    icon: 'fa-bone',
+    summary:
+      'Sàng lọc cờ đỏ cột sống để không bỏ sót Hội chứng chùm đuôi ngựa, di căn/chèn ép tủy, nhiễm trùng cột sống, gãy đốt sống và phình ĐMC bụng.',
+    details: {
+      firstLine: '🚩 Dấu hiệu Cờ đỏ (Alarm Features):',
+      dosing: [
+        '**Tuổi khởi phát:** **< 16 tuổi** hoặc **> 50 tuổi**.',
+        '**Chèn ép chùm đuôi ngựa:** **Tê vùng yên ngựa** (Saddle anesthesia), **giảm trương lực cơ vòng hậu môn**, yếu hai chân, rối loạn tiểu tiện (bí tiểu/khó tiểu).',
+        '**Nguy cơ ác tính:** **Tiền sử ung thư**, sụt cân không rõ nguyên nhân.',
+        '**Nguy cơ nhiễm trùng:** **Sốt, rét run**, tiền sử nghiện ma túy tĩnh mạch (IVDU), suy giảm miễn dịch, thủ thuật cột sống gần đây.',
+        '**Đau không do cơ học:** Đau tăng khi nghỉ hoặc đau **về đêm** (Non-mechanical / Night pain).',
+        '**Nguy cơ gãy xương:** Đau dữ dội đột ngột sau **chấn thương**, dùng **corticoid kéo dài** hoặc loãng xương.'
+      ],
+      secondary: [
+        '**Bệnh lý cần loại trừ:** **Hội chứng chùm đuôi ngựa (CES)**, **Ung thư di căn cột sống / Chèn ép tủy (MSCC)**, **Nhiễm trùng cột sống / Áp xe ngoài màng cứng**, **Gãy đốt sống**, **Phình bóc tách ĐMC bụng (AAA)**.',
+        '**Định hướng CLS mũi nhọn:** Chỉ định **MRI thắt lưng khẩn** khi nghi Hội chứng chùm đuôi ngựa hoặc chèn ép tủy.'
+      ]
+    },
+    tags: ['Red flags', 'Đau lưng', 'Cột sống', 'Chùm đuôi ngựa', 'Chèn ép tủy', 'Gãy đốt sống'],
+    synonyms: [
+      'red flag',
+      'co do',
+      'dau lung',
+      'dau cot song',
+      'low back pain',
+      'cauda equina',
+      'chum duoi ngua',
+      'te yen ngua',
+      'bi tieu',
+      'mscc',
+      'ap xe ngoai mang cung',
+      'gay dot song'
+    ]
+  },
+  {
+    id: 'redflag-headache',
+    title: 'Red Flags — Đau Đầu (Headache)',
+    category: 'Red flags',
+    badge: 'RED FLAGS • THẦN KINH',
+    badgeClass: 'badge-danger',
+    icon: 'fa-brain',
+    summary:
+      'Nhận diện sớm đau đầu thứ phát nguy kịch: Xuất huyết dưới nhện (SAH), Viêm màng não/Viêm não, U não, Viêm ĐM tế bào khổng lồ (GCA) và Tăng ALNS.',
+    details: {
+      firstLine: '🚩 Dấu hiệu Cờ đỏ (Alarm Features):',
+      dosing: [
+        '**Đau đầu "như sét đánh" (Thunderclap):** Khởi phát đột ngột, dữ dội nhất trong đời.',
+        '**Tuổi khởi phát:** Đau đầu mới xuất hiện ở người **> 50 tuổi**.',
+        '**Hội chứng nhiễm trùng / màng não:** Đau đầu kèm **sốt**, **cổ cứng** (Nuchal rigidity).',
+        '**Thần kinh khu trú / Tri giác:** **Rối loạn tri giác** (Altered mental status), dấu thần kinh khu trú.',
+        '**Thị giác / Tăng ALNS:** **Phù gai thị** (Papilledema), giảm/mất thị lực; đau làm **thức giấc** hoặc tăng khi **ho/rặn/gắng sức**.',
+        '**Cơ địa nguy cơ cao:** Ung thư, suy giảm miễn dịch, **có thai** hoặc đang dùng **thuốc chống đông**.'
+      ],
+      secondary: [
+        '**Bệnh lý cần loại trừ:** **Xuất huyết dưới nhện (SAH)**, **Viêm màng não / Viêm não**, **U não / Tổn thương choán chỗ**, **Viêm động mạch tế bào khổng lồ (GCA)**, **Tăng áp lực nội sọ (ICP)**.'
+      ]
+    },
+    tags: ['Red flags', 'Đau đầu', 'Thần kinh', 'SAH', 'Viêm màng não', 'GCA'],
+    synonyms: [
+      'red flag',
+      'co do',
+      'dau dau',
+      'headache',
+      'thunderclap',
+      'set danh',
+      'xuat huyet duoi nhen',
+      'sah',
+      'co cung',
+      'viem mang nao',
+      'phu gai thi',
+      'u nao',
+      'gca'
+    ]
+  },
+  {
+    id: 'redflag-abdominal-pain',
+    title: 'Red Flags — Đau Bụng Mạn & Cấp (Abdominal Pain)',
+    category: 'Red flags',
+    badge: 'RED FLAGS • TIÊU HÓA',
+    badgeClass: 'badge-danger',
+    icon: 'fa-triangle-exclamation',
+    summary:
+      'Phân định đau bụng chức năng lành tính với Ung thư tiêu hóa, IBD, Vỡ phình ĐMC bụng, Thai ngoài tử cung vỡ và Vỡ tạng rỗng/Viêm phúc mạc.',
+    details: {
+      firstLine: '🚩 Dấu hiệu Cờ đỏ (Alarm Features):',
+      dosing: [
+        '**Xuất huyết tiêu hóa:** Tiêu phân đen (Melena), tiêu máu tươi (Hematochezia), máu ẩn trong phân (+).',
+        '**Sụt cân không ý muốn:** Sụt **> 10 lbs** (~4.5 kg) không rõ nguyên nhân.',
+        '**Tuổi khởi phát:** Triệu chứng mới xuất hiện ở tuổi **≥ 50–60 tuổi**.',
+        '**Toàn thân & ban đêm:** **Thiếu máu**, **sốt**, triệu chứng **về đêm** (Nocturnal symptoms).',
+        '**Tiền sử gia đình:** Có người thân mắc **ung thư đại trực tràng** hoặc **bệnh viêm ruột (IBD)**.',
+        '**Cấp cứu ngoại khoa / huyết động:** Cảm giác **buồn đại tiện cấp** kèm đau bụng cấp ở người lớn tuổi/phụ nữ trẻ; đau bụng kèm **tụt huyết áp / ngất**.'
+      ],
+      secondary: [
+        '**Bệnh lý cần loại trừ:** **Ung thư đường tiêu hóa** (đại trực tràng, dạ dày), **Bệnh viêm ruột thực thể (IBD)**, **Vỡ phình ĐMC bụng (Ruptured AAA)**, **Thai ngoài tử cung vỡ**, **Vỡ tạng rỗng / Viêm phúc mạc**.'
+      ]
+    },
+    tags: ['Red flags', 'Đau bụng', 'Tiêu hóa', 'XHTH', 'Vỡ AAA', 'Thai ngoài tử cung'],
+    synonyms: [
+      'red flag',
+      'co do',
+      'dau bung',
+      'abdominal pain',
+      'xuat huyet tieu hoa',
+      'phan den',
+      'melena',
+      'sut can',
+      'ibd',
+      'vo phinh dmc bung',
+      'thai ngoai tu cung',
+      'viem phuc mac'
+    ]
+  },
+  {
+    id: 'redflag-chest-pain',
+    title: 'Red Flags — Đau Ngực (Chest Pain)',
+    category: 'Red flags',
+    badge: 'RED FLAGS • TIM MẠCH',
+    badgeClass: 'badge-danger',
+    icon: 'fa-heart-pulse',
+    summary:
+      '5 sát thủ đau ngực cấp cần loại trừ tức thì: Hội chứng vành cấp (ACS), Bóc tách ĐMC, Thuyên tắc phổi (PE), TKMP áp lực và Chèn ép tim cấp.',
+    details: {
+      firstLine: '🚩 Dấu hiệu Cờ đỏ (Alarm Features):',
+      dosing: [
+        '**Kiểu mạch vành:** Đau **đè ép / siết chặt** lan ra tay trái, hai tay, vai, cổ hoặc hàm; kèm **vã mồ hôi**, khó thở, nôn/buồn nôn.',
+        '**Kiểu bóc tách ĐMC:** Đau đột ngột dữ dội kiểu **xé rách (Ripping/Tearing)** lan ra sau lưng.',
+        '**Chênh lệch mạch / HA:** Chênh lệch huyết áp **> 20 mmHg** hoặc bất đối xứng mạch giữa hai tay.',
+        '**Suy tim / Sốc tim:** **Tụt huyết áp**, tiếng **T3**, ran ẩm ở phổi (Pulmonary crackles).',
+        '**TKMP áp lực:** Đau ngực kèm **tụt huyết áp**, **lệch khí quản**, **mất rì rào phế nang một bên**.'
+      ],
+      secondary: [
+        '**Bệnh lý cần loại trừ:** **Hội chứng vành cấp (ACS)**, **Bóc tách động mạch chủ cấp**, **Thuyên tắc phổi (PE)**, **Tràn khí màng phổi áp lực**, **Chèn ép tim cấp**.',
+        '**Định hướng CLS mũi nhọn:** ECG 12 chuyển đạo + Troponin cho ACS; **CT mạch máu có cản quang (CTA)** khi nghi bóc tách ĐMC hoặc PE.'
+      ]
+    },
+    tags: ['Red flags', 'Đau ngực', 'Tim mạch', 'ACS', 'Bóc tách ĐMC', 'PE'],
+    synonyms: [
+      'red flag',
+      'co do',
+      'dau nguc',
+      'chest pain',
+      'acs',
+      'nhoi mau co tim',
+      'boc tach dong mach chu',
+      'xe rach',
+      'thuyen tac phoi',
+      'tran khi mang phoi ap luc',
+      'chen ep tim'
+    ]
+  },
+  {
+    id: 'redflag-upper-limb-pain',
+    title: 'Red Flags — Đau Chi Trên / Đau Vai (Upper Limb Pain)',
+    category: 'Red flags',
+    badge: 'RED FLAGS • CƠ XƯƠNG KHỚP',
+    badgeClass: 'badge-danger',
+    icon: 'fa-hand',
+    summary:
+      'Cờ đỏ đau vai/tay đe dọa tính mạng hoặc mất chi: ACS, Thiếu máu chi cấp, DVT chi trên, Viêm khớp nhiễm khuẩn, Viêm cân mạc hoại tử, U Pancoast.',
+    details: {
+      firstLine: '🚩 Dấu hiệu Cờ đỏ (Alarm Features):',
+      dosing: [
+        '**Quy chiếu mạch vành:** Đau vai/tay kèm **đau ngực, khó thở, vã mồ hôi**, đau tăng khi gắng sức.',
+        '**Thiếu máu chi cấp:** Tay đau đột ngột, **lạnh, tái nhợt, mất mạch**, tê bì/yếu chi.',
+        '**Tắc tĩnh mạch sâu:** **Phù cả tay, tím**, nổi tuần hoàn bàng hệ ở vai/ngực.',
+        '**Nhiễm trùng tối khẩn:** **Sưng nóng đỏ một khớp cấp kèm sốt**; hoặc **đau dữ dội không tương xứng tổn thương da**, hoại tử lan nhanh.',
+        '**Chèn ép tủy cổ:** **Yếu cơ tiến triển**, đi lại không vững, rối loạn cơ vòng.',
+        '**Hội chứng Pancoast:** Người **hút thuốc lá** đau vai/tay, **teo cơ bàn tay**, **hội chứng Horner**.'
+      ],
+      secondary: [
+        '**Bệnh lý cần loại trừ:** **Hội chứng vành cấp (ACS)**, **Thiếu máu chi cấp**, **Huyết khối tĩnh mạch sâu chi trên (DVT)**, **Viêm khớp nhiễm khuẩn**, **Viêm cân mạc hoại tử**, **Bệnh lý tủy cổ**, **U đỉnh phổi (Pancoast)**.',
+        '**Định hướng CLS mũi nhọn:** Siêu âm Doppler mạch máu chi trên khi nghi DVT hoặc thiếu máu chi cấp.'
+      ]
+    },
+    tags: ['Red flags', 'Đau vai', 'Đau chi trên', 'Thiếu máu chi cấp', 'Pancoast', 'Viêm khớp nhiễm khuẩn'],
+    synonyms: [
+      'red flag',
+      'co do',
+      'dau vai',
+      'dau chi tren',
+      'dau tay',
+      'upper limb pain',
+      'thieu mau chi cap',
+      'dvt chi tren',
+      'viem khop nhiem khuan',
+      'viem can mac hoai tu',
+      'tuy co',
+      'pancoast',
+      'horner'
+    ]
+  },
+  {
+    id: 'redflag-dyspnea',
+    title: 'Red Flags — Khó Thở (Dyspnea)',
+    category: 'Red flags',
+    badge: 'RED FLAGS • HÔ HẤP',
+    badgeClass: 'badge-danger',
+    icon: 'fa-lungs',
+    summary:
+      'Dấu hiệu suy hô hấp đe dọa ngừng thở, tắc nghẽn đường thở trên, thuyên tắc phổi (PE), hen/COPD nguy kịch và phù phổi cấp.',
+    details: {
+      firstLine: '🚩 Dấu hiệu Cờ đỏ (Alarm Features):',
+      dosing: [
+        '**Suy hô hấp nặng:** Khó thở **lúc nghỉ mới xuất hiện**, **không thể nói trọn câu**.',
+        '**Gắng sức hô hấp:** **Nhịp thở > 30 lần/phút**, co kéo cơ hô hấp phụ.',
+        '**Thiếu oxy / Tăng CO₂:** **Giảm SpO₂ so với nền**, **tím tái** (Cyanosis), **lơ mơ / lú lẫn** (Altered mental status).',
+        '**Hen/COPD nguy kịch:** **Phổi im lặng** (Silent chest), **mạch nghịch thường** (Pulsus paradoxus).',
+        '**Tắc đường thở trên:** **Thở rít (Stridor)**, khàn tiếng tiến triển.',
+        '**Nghi Thuyên tắc phổi:** Khó thở nặng đột ngột kèm **đau ngực kiểu màng phổi**, **ho ra máu**, **sưng đau một chân**.'
+      ],
+      secondary: [
+        '**Bệnh lý cần loại trừ:** **Suy hô hấp cấp**, **Thuyên tắc phổi (PE)**, **Tắc nghẽn đường thở trên**, **Cơn hen / COPD đợt cấp nặng**, **Suy tim cấp / Phù phổi cấp**.'
+      ]
+    },
+    tags: ['Red flags', 'Khó thở', 'Hô hấp', 'Suy hô hấp', 'PE', 'Stridor', 'Silent chest'],
+    synonyms: [
+      'red flag',
+      'co do',
+      'kho tho',
+      'dyspnea',
+      'suy ho hap',
+      'phoi im lang',
+      'silent chest',
+      'stridor',
+      'tho rit',
+      'mach nghich thuong',
+      'phu phoi cap',
+      'thuyen tac phoi'
+    ]
+  },
+  {
+    id: 'redflag-hemoptysis',
+    title: 'Red Flags — Ho Ra Máu (Hemoptysis)',
+    category: 'Red flags',
+    badge: 'RED FLAGS • HÔ HẤP',
+    badgeClass: 'badge-danger',
+    icon: 'fa-lungs-virus',
+    summary:
+      'Nhận diện ho ra máu đe dọa tính mạng, nguy cơ tắc đường thở do cục máu đông, ung thư phổi, tổn thương ĐM phổi và hội chứng phổi – thận.',
+    details: {
+      firstLine: '🚩 Dấu hiệu Cờ đỏ (Alarm Features):',
+      dosing: [
+        '**Nguy cơ đường thở / hô hấp:** **Cần thở máy** ngay khi nhập viện; **máu/cục máu đông gây tắc nghẽn đường thở**.',
+        '**Rối loạn huyết động:** Ho ra máu kèm **tụt huyết áp, nhịp nhanh, giảm tưới máu**.',
+        '**Tổn thương phổi lan rộng:** X-quang tổn thương **> 1 vùng phần tư phổi**; **xuất huyết phế nang lan tỏa (DAH)**.',
+        '**Cơ địa tiên lượng xấu:** Tiền sử **ung thư phổi**, nhiễm nấm **Aspergillosis phổi**, rối loạn sử dụng **rượu mạn tính**.',
+        '**Tổn thương đa cơ quan:** Ho ra máu phối hợp **suy thận, tiểu máu**.'
+      ],
+      secondary: [
+        '**Bệnh lý cần loại trừ:** **Ho ra máu đe dọa tính mạng**, **Ung thư phổi**, **Tổn thương động mạch phổi (Pulmonary artery erosion)**, **Hội chứng phổi – thận** (GPA, Anti-GBM).'
+      ]
+    },
+    tags: ['Red flags', 'Ho ra máu', 'Hô hấp', 'DAH', 'Ung thư phổi', 'Phổi - thận'],
+    synonyms: [
+      'red flag',
+      'co do',
+      'ho ra mau',
+      'hemoptysis',
+      'xuat huyet phe nang',
+      'dah',
+      'aspergillosis',
+      'ung thu phoi',
+      'hoi chung phoi than',
+      'anti gbm',
+      'gpa'
+    ]
+  },
+  {
+    id: 'redflag-syncope',
+    title: 'Red Flags — Ngất (Syncope)',
+    category: 'Red flags',
+    badge: 'RED FLAGS • TIM MẠCH',
+    badgeClass: 'badge-danger',
+    icon: 'fa-heart-circle-bolt',
+    summary:
+      'Phân biệt ngất phản xạ lành tính với ngất do tim mạch nguy cơ đột tử, thuyên tắc phổi và bóc tách động mạch chủ.',
+    details: {
+      firstLine: '🚩 Dấu hiệu Cờ đỏ (Alarm Features):',
+      dosing: [
+        '**Hoàn cảnh báo động:** Ngất xảy ra **trong lúc đang gắng sức** hoặc **ở tư thế nằm** (Supine syncope).',
+        '**Triệu chứng tim phổi đi kèm:** Ngất kèm **đau ngực, khó thở** hoặc **hồi hộp đánh trống ngực**.',
+        '**Tiền sử nguy cơ cao:** Tiền sử **bệnh tim thực thể** hoặc **gia đình có người đột tử** (SCD).',
+        '**Cận lâm sàng báo động:** **Bất thường trên điện tâm đồ (Abnormal ECG)**.'
+      ],
+      secondary: [
+        '**Bệnh lý cần loại trừ:** **Ngất do nguyên nhân tim mạch** (loạn nhịp tim nguy hiểm, hẹp van ĐMC, bệnh cơ tim phì đại), **Thuyên tắc phổi (PE)**, **Bóc tách động mạch chủ**.'
+      ]
+    },
+    tags: ['Red flags', 'Ngất', 'Tim mạch', 'Loạn nhịp', 'Đột tử', 'ECG'],
+    synonyms: [
+      'red flag',
+      'co do',
+      'ngat',
+      'syncope',
+      'ngat gang suc',
+      'tu the nam',
+      'dot tu',
+      'loan nhip',
+      'hep van dmc',
+      'benh co tim phi dai'
+    ]
+  },
+  {
+    id: 'redflag-weight-changes',
+    title: 'Red Flags — Thay Đổi Cân Nặng / Thừa Cân (Weight Changes)',
+    category: 'Red flags',
+    badge: 'RED FLAGS • NỘI TIẾT & CHUYỂN HÓA',
+    badgeClass: 'badge-danger',
+    icon: 'fa-weight-scale',
+    summary:
+      'Cờ đỏ tăng cân nhanh do ứ dịch/Cushing/tuyến yên và sụt cân nhanh do bệnh ác tính tiềm ẩn hoặc lao/nhiễm trùng hệ thống.',
+    details: {
+      firstLine: '🚩 Dấu hiệu Cờ đỏ (Alarm Features):',
+      dosing: [
+        '**Ứ dịch cấp:** **Tăng cân nhanh** kèm **phù, khó thở, báng bụng, tiểu ít**.',
+        '**Nghi Cushing:** **Rạn da tím rộng (> 1 cm)**, dễ bầm tím, yếu cơ gốc chi, THA & tăng đường huyết mới xuất hiện.',
+        '**Tổn thương hạ đồi – tuyến yên:** Nhức đầu, **giảm thị trường**, **tiết sữa**, ăn không kiểm soát mới xuất hiện.',
+        '**Sụt cân báo động:** Sụt **> 10% trong 6 tháng** hoặc **> 5% trong 1 tháng**, hoặc **BMI < 16 kg/m²**.',
+        '**Hội chứng B / Ác tính / Lao:** **Sốt kéo dài**, đổ mồ hôi đêm, ho kéo dài, ho ra máu.',
+        '**Báo động tiêu hóa:** **Nuốt khó tiến triển**, nôn kéo dài, xuất huyết tiêu hóa, thiếu máu thiếu sắt.'
+      ],
+      secondary: [
+        '**Bệnh lý cần loại trừ:** **Ứ dịch cấp** (suy tim/suy thận/xơ gan), **Hội chứng Cushing**, **Tổn thương vùng dưới đồi – tuyến yên**, **Bệnh lý ác tính tiềm ẩn**, **Lao / Nhiễm trùng hệ thống**.'
+      ]
+    },
+    tags: ['Red flags', 'Cân nặng', 'Sụt cân', 'Cushing', 'Ứ dịch', 'Ác tính'],
+    synonyms: [
+      'red flag',
+      'co do',
+      'thay doi can nang',
+      'sut can',
+      'tang can',
+      'thua can',
+      'cushing',
+      'ran da tim',
+      'u dich',
+      'tuyen yen',
+      'ac tinh',
+      'lao'
+    ]
+  },
+  {
+    id: 'redflag-kidney-proteinuria',
+    title: 'Red Flags — Bệnh Lý Thận / Đạm Niệu (Proteinuria / Kidney)',
+    category: 'Red flags',
+    badge: 'RED FLAGS • THẬN – TIẾT NIỆU',
+    badgeClass: 'badge-danger',
+    icon: 'fa-vial-virus',
+    summary:
+      'Cờ đỏ đạm niệu cần sinh thiết/xử trí chuyên khoa khẩn: Viêm cầu thận tiến triển nhanh (RPGN), Đa u tủy xương và Tiền sản giật.',
+    details: {
+      firstLine: '🚩 Dấu hiệu Cờ đỏ (Alarm Features):',
+      dosing: [
+        '**Tổn thương thận tiến triển:** **Protein niệu nhiều** kèm **tổn thương thận cấp (AKI)** hoặc **eGFR giảm nhanh**.',
+        '**Cặn lắng hoạt động:** Protein niệu kèm **trụ hồng cầu (RBC casts)**, cặn lắng nước tiểu hoạt động.',
+        '**Thận hư người lớn:** **Hội chứng thận hư mới xuất hiện** ở người lớn.',
+        '**Biến chứng nặng:** Protein niệu kèm **tăng huyết áp nặng**, **phù phổi** hoặc **huyết khối**.',
+        '**Bất tương xứng đạm/albumin (CRAB):** **Protein niệu toàn phần cao không tương xứng albumin niệu**, kèm thiếu máu, tăng calci máu, đau xương hoặc suy thận.'
+      ],
+      secondary: [
+        '**Bệnh lý cần loại trừ:** **Viêm cầu thận tiến triển nhanh (RPGN)**, **Đa u tủy xương / Bệnh lý tương bào**, **Tiền sản giật ở thai phụ**.'
+      ]
+    },
+    tags: ['Red flags', 'Thận', 'Đạm niệu', 'Protein niệu', 'RPGN', 'Đa u tủy xương'],
+    synonyms: [
+      'red flag',
+      'co do',
+      'benh ly than',
+      'dam nieu',
+      'protein nieu',
+      'proteinuria',
+      'rpgn',
+      'tru hong cau',
+      'than hu',
+      'da u tuy xuong',
+      'tien san giat',
+      'aki'
+    ]
+  },
+  {
+    id: 'redflag-clinical-reasoning',
+    title: '3 Nguyên Tắc Biện Luận Lâm Sàng Với Cờ Đỏ (Red Flags)',
+    category: 'Red flags',
+    badge: 'RED FLAGS • TƯ DUY LÂM SÀNG',
+    badgeClass: 'badge-warning',
+    icon: 'fa-lightbulb',
+    summary:
+      'Khung tư duy ứng dụng Cờ đỏ tại giường bệnh: Điểm rẽ quyết định, tích hợp tổ hợp triệu chứng và tránh bẫy chụp chiếu tràn lan.',
+    details: {
+      firstLine: '3 nguyên tắc cốt lõi khi phát hiện Cờ đỏ:',
+      dosing: [
+        '**1. Điểm rẽ quyết định (Decision Point):** Chỉ cần **1 cờ đỏ** đã làm thay đổi xác suất tiền nghiệm (pre-test probability) → chuyển ngay từ điều trị triệu chứng sang tầm soát tổn thương thực thể khẩn cấp.',
+        '**2. Giá trị tích hợp tổ hợp triệu chứng:** Một số dấu đơn độc (như tiền sử ung thư) có giá trị dự báo rất cao; nhưng với gãy đốt sống/nhiễm trùng cột sống cần phối hợp **tuổi + corticoid/cơ địa + triệu chứng toàn thân** để tối ưu độ nhạy và độ đặc hiệu.',
+        '**3. Tránh bẫy "Chụp chiếu tràn lan":** Phát hiện cờ đỏ phải định hướng chính xác **bệnh lý mục tiêu** để chọn CLS mũi nhọn — tránh lạm dụng hình ảnh học không định hướng làm mất "thời gian vàng".'
+      ],
+      secondary: [
+        '**Ví dụ chọn CLS mũi nhọn:** **MRI thắt lưng khẩn** cho Hội chứng chùm đuôi ngựa • **CT mạch máu cản quang (CTA)** cho Bóc tách ĐMC • **Siêu âm Doppler** cho Huyết khối tĩnh mạch.'
+      ]
+    },
+    tags: ['Red flags', 'Biện luận lâm sàng', 'Decision point', 'Tư duy lâm sàng', 'CLS mũi nhọn'],
+    synonyms: [
+      'red flag',
+      'co do',
+      'nguyen tac',
+      'bien luan lam sang',
+      'decision point',
+      'diem re quyet dinh',
+      'chup chieu tran lan'
+    ]
   }
 ];

@@ -1632,6 +1632,59 @@
   background: rgba(56, 189, 248, 0.14);
 }
 
+/* Red Flags Filter Tab & Clinical Alarm Card Accent */
+.cheatsheet-filter-btn.cs-filter-redflags:not(.active) {
+  border-color: rgba(220, 38, 38, 0.32);
+  color: var(--color-danger, #b91c1c);
+}
+
+.cheatsheet-filter-btn.cs-filter-redflags:not(.active):hover {
+  border-color: var(--color-danger, #dc2626);
+  background: rgba(220, 38, 38, 0.08);
+  color: var(--color-danger, #b91c1c);
+}
+
+.cheatsheet-filter-btn.cs-filter-redflags.active {
+  background: var(--color-danger, #dc2626);
+  border-color: var(--color-danger, #dc2626);
+  color: #ffffff;
+}
+
+[data-theme="dark"] .cheatsheet-filter-btn.cs-filter-redflags:not(.active) {
+  border-color: rgba(248, 113, 113, 0.35);
+  color: #fca5a5;
+}
+
+[data-theme="dark"] .cheatsheet-filter-btn.cs-filter-redflags:not(.active):hover {
+  border-color: #f87171;
+  background: rgba(239, 68, 68, 0.16);
+  color: #fecaca;
+}
+
+[data-theme="dark"] .cheatsheet-filter-btn.cs-filter-redflags.active {
+  background: #dc2626;
+  border-color: #ef4444;
+  color: #ffffff;
+}
+
+.cheatsheet-card.cs-card-redflag {
+  border-top: 3px solid var(--color-danger, #dc2626);
+}
+
+.cheatsheet-card.cs-card-redflag .cheatsheet-icon-box {
+  background: rgba(220, 38, 38, 0.1);
+  color: var(--color-danger, #dc2626);
+}
+
+[data-theme="dark"] .cheatsheet-card.cs-card-redflag {
+  border-top-color: #ef4444;
+}
+
+[data-theme="dark"] .cheatsheet-card.cs-card-redflag .cheatsheet-icon-box {
+  background: rgba(239, 68, 68, 0.18);
+  color: #f87171;
+}
+
 @media (max-width: 480px) {
   .cs-header-kbd-pill {
     display: none;

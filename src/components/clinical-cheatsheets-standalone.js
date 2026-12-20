@@ -1356,6 +1356,415 @@
       synonyms: ["fine score", "viem phoi cong dong", "port score"],
       actionUrl: "#/calculators/psi-score",
       actionText: "T\xEDnh \u0111i\u1EC3m PSI"
+    },
+    // ══════════════════════════════════════════════════════════
+    // NHÓM 6: RED FLAGS (DẤU HIỆU CỜ ĐỎ LÂM SÀNG)
+    // ══════════════════════════════════════════════════════════
+    {
+      id: "redflag-low-back-pain",
+      title: "Red Flags \u2014 \u0110au L\u01B0ng / \u0110au C\u1ED9t S\u1ED1ng (Low Back Pain)",
+      category: "Red flags",
+      badge: "RED FLAGS \u2022 C\u1ED8T S\u1ED0NG",
+      badgeClass: "badge-danger",
+      icon: "fa-bone",
+      summary: "S\xE0ng l\u1ECDc c\u1EDD \u0111\u1ECF c\u1ED9t s\u1ED1ng \u0111\u1EC3 kh\xF4ng b\u1ECF s\xF3t H\u1ED9i ch\u1EE9ng ch\xF9m \u0111u\xF4i ng\u1EF1a, di c\u0103n/ch\xE8n \xE9p t\u1EE7y, nhi\u1EC5m tr\xF9ng c\u1ED9t s\u1ED1ng, g\xE3y \u0111\u1ED1t s\u1ED1ng v\xE0 ph\xECnh \u0110MC b\u1EE5ng.",
+      details: {
+        firstLine: "\u{1F6A9} D\u1EA5u hi\u1EC7u C\u1EDD \u0111\u1ECF (Alarm Features):",
+        dosing: [
+          "**Tu\u1ED5i kh\u1EDFi ph\xE1t:** **< 16 tu\u1ED5i** ho\u1EB7c **> 50 tu\u1ED5i**.",
+          "**Ch\xE8n \xE9p ch\xF9m \u0111u\xF4i ng\u1EF1a:** **T\xEA v\xF9ng y\xEAn ng\u1EF1a** (Saddle anesthesia), **gi\u1EA3m tr\u01B0\u01A1ng l\u1EF1c c\u01A1 v\xF2ng h\u1EADu m\xF4n**, y\u1EBFu hai ch\xE2n, r\u1ED1i lo\u1EA1n ti\u1EC3u ti\u1EC7n (b\xED ti\u1EC3u/kh\xF3 ti\u1EC3u).",
+          "**Nguy c\u01A1 \xE1c t\xEDnh:** **Ti\u1EC1n s\u1EED ung th\u01B0**, s\u1EE5t c\xE2n kh\xF4ng r\xF5 nguy\xEAn nh\xE2n.",
+          "**Nguy c\u01A1 nhi\u1EC5m tr\xF9ng:** **S\u1ED1t, r\xE9t run**, ti\u1EC1n s\u1EED nghi\u1EC7n ma t\xFAy t\u0129nh m\u1EA1ch (IVDU), suy gi\u1EA3m mi\u1EC5n d\u1ECBch, th\u1EE7 thu\u1EADt c\u1ED9t s\u1ED1ng g\u1EA7n \u0111\xE2y.",
+          "**\u0110au kh\xF4ng do c\u01A1 h\u1ECDc:** \u0110au t\u0103ng khi ngh\u1EC9 ho\u1EB7c \u0111au **v\u1EC1 \u0111\xEAm** (Non-mechanical / Night pain).",
+          "**Nguy c\u01A1 g\xE3y x\u01B0\u01A1ng:** \u0110au d\u1EEF d\u1ED9i \u0111\u1ED9t ng\u1ED9t sau **ch\u1EA5n th\u01B0\u01A1ng**, d\xF9ng **corticoid k\xE9o d\xE0i** ho\u1EB7c lo\xE3ng x\u01B0\u01A1ng."
+        ],
+        secondary: [
+          "**B\u1EC7nh l\xFD c\u1EA7n lo\u1EA1i tr\u1EEB:** **H\u1ED9i ch\u1EE9ng ch\xF9m \u0111u\xF4i ng\u1EF1a (CES)**, **Ung th\u01B0 di c\u0103n c\u1ED9t s\u1ED1ng / Ch\xE8n \xE9p t\u1EE7y (MSCC)**, **Nhi\u1EC5m tr\xF9ng c\u1ED9t s\u1ED1ng / \xC1p xe ngo\xE0i m\xE0ng c\u1EE9ng**, **G\xE3y \u0111\u1ED1t s\u1ED1ng**, **Ph\xECnh b\xF3c t\xE1ch \u0110MC b\u1EE5ng (AAA)**.",
+          "**\u0110\u1ECBnh h\u01B0\u1EDBng CLS m\u0169i nh\u1ECDn:** Ch\u1EC9 \u0111\u1ECBnh **MRI th\u1EAFt l\u01B0ng kh\u1EA9n** khi nghi H\u1ED9i ch\u1EE9ng ch\xF9m \u0111u\xF4i ng\u1EF1a ho\u1EB7c ch\xE8n \xE9p t\u1EE7y."
+        ]
+      },
+      tags: ["Red flags", "\u0110au l\u01B0ng", "C\u1ED9t s\u1ED1ng", "Ch\xF9m \u0111u\xF4i ng\u1EF1a", "Ch\xE8n \xE9p t\u1EE7y", "G\xE3y \u0111\u1ED1t s\u1ED1ng"],
+      synonyms: [
+        "red flag",
+        "co do",
+        "dau lung",
+        "dau cot song",
+        "low back pain",
+        "cauda equina",
+        "chum duoi ngua",
+        "te yen ngua",
+        "bi tieu",
+        "mscc",
+        "ap xe ngoai mang cung",
+        "gay dot song"
+      ]
+    },
+    {
+      id: "redflag-headache",
+      title: "Red Flags \u2014 \u0110au \u0110\u1EA7u (Headache)",
+      category: "Red flags",
+      badge: "RED FLAGS \u2022 TH\u1EA6N KINH",
+      badgeClass: "badge-danger",
+      icon: "fa-brain",
+      summary: "Nh\u1EADn di\u1EC7n s\u1EDBm \u0111au \u0111\u1EA7u th\u1EE9 ph\xE1t nguy k\u1ECBch: Xu\u1EA5t huy\u1EBFt d\u01B0\u1EDBi nh\u1EC7n (SAH), Vi\xEAm m\xE0ng n\xE3o/Vi\xEAm n\xE3o, U n\xE3o, Vi\xEAm \u0110M t\u1EBF b\xE0o kh\u1ED5ng l\u1ED3 (GCA) v\xE0 T\u0103ng ALNS.",
+      details: {
+        firstLine: "\u{1F6A9} D\u1EA5u hi\u1EC7u C\u1EDD \u0111\u1ECF (Alarm Features):",
+        dosing: [
+          '**\u0110au \u0111\u1EA7u "nh\u01B0 s\xE9t \u0111\xE1nh" (Thunderclap):** Kh\u1EDFi ph\xE1t \u0111\u1ED9t ng\u1ED9t, d\u1EEF d\u1ED9i nh\u1EA5t trong \u0111\u1EDDi.',
+          "**Tu\u1ED5i kh\u1EDFi ph\xE1t:** \u0110au \u0111\u1EA7u m\u1EDBi xu\u1EA5t hi\u1EC7n \u1EDF ng\u01B0\u1EDDi **> 50 tu\u1ED5i**.",
+          "**H\u1ED9i ch\u1EE9ng nhi\u1EC5m tr\xF9ng / m\xE0ng n\xE3o:** \u0110au \u0111\u1EA7u k\xE8m **s\u1ED1t**, **c\u1ED5 c\u1EE9ng** (Nuchal rigidity).",
+          "**Th\u1EA7n kinh khu tr\xFA / Tri gi\xE1c:** **R\u1ED1i lo\u1EA1n tri gi\xE1c** (Altered mental status), d\u1EA5u th\u1EA7n kinh khu tr\xFA.",
+          "**Th\u1ECB gi\xE1c / T\u0103ng ALNS:** **Ph\xF9 gai th\u1ECB** (Papilledema), gi\u1EA3m/m\u1EA5t th\u1ECB l\u1EF1c; \u0111au l\xE0m **th\u1EE9c gi\u1EA5c** ho\u1EB7c t\u0103ng khi **ho/r\u1EB7n/g\u1EAFng s\u1EE9c**.",
+          "**C\u01A1 \u0111\u1ECBa nguy c\u01A1 cao:** Ung th\u01B0, suy gi\u1EA3m mi\u1EC5n d\u1ECBch, **c\xF3 thai** ho\u1EB7c \u0111ang d\xF9ng **thu\u1ED1c ch\u1ED1ng \u0111\xF4ng**."
+        ],
+        secondary: [
+          "**B\u1EC7nh l\xFD c\u1EA7n lo\u1EA1i tr\u1EEB:** **Xu\u1EA5t huy\u1EBFt d\u01B0\u1EDBi nh\u1EC7n (SAH)**, **Vi\xEAm m\xE0ng n\xE3o / Vi\xEAm n\xE3o**, **U n\xE3o / T\u1ED5n th\u01B0\u01A1ng cho\xE1n ch\u1ED7**, **Vi\xEAm \u0111\u1ED9ng m\u1EA1ch t\u1EBF b\xE0o kh\u1ED5ng l\u1ED3 (GCA)**, **T\u0103ng \xE1p l\u1EF1c n\u1ED9i s\u1ECD (ICP)**."
+        ]
+      },
+      tags: ["Red flags", "\u0110au \u0111\u1EA7u", "Th\u1EA7n kinh", "SAH", "Vi\xEAm m\xE0ng n\xE3o", "GCA"],
+      synonyms: [
+        "red flag",
+        "co do",
+        "dau dau",
+        "headache",
+        "thunderclap",
+        "set danh",
+        "xuat huyet duoi nhen",
+        "sah",
+        "co cung",
+        "viem mang nao",
+        "phu gai thi",
+        "u nao",
+        "gca"
+      ]
+    },
+    {
+      id: "redflag-abdominal-pain",
+      title: "Red Flags \u2014 \u0110au B\u1EE5ng M\u1EA1n & C\u1EA5p (Abdominal Pain)",
+      category: "Red flags",
+      badge: "RED FLAGS \u2022 TI\xCAU H\xD3A",
+      badgeClass: "badge-danger",
+      icon: "fa-triangle-exclamation",
+      summary: "Ph\xE2n \u0111\u1ECBnh \u0111au b\u1EE5ng ch\u1EE9c n\u0103ng l\xE0nh t\xEDnh v\u1EDBi Ung th\u01B0 ti\xEAu h\xF3a, IBD, V\u1EE1 ph\xECnh \u0110MC b\u1EE5ng, Thai ngo\xE0i t\u1EED cung v\u1EE1 v\xE0 V\u1EE1 t\u1EA1ng r\u1ED7ng/Vi\xEAm ph\xFAc m\u1EA1c.",
+      details: {
+        firstLine: "\u{1F6A9} D\u1EA5u hi\u1EC7u C\u1EDD \u0111\u1ECF (Alarm Features):",
+        dosing: [
+          "**Xu\u1EA5t huy\u1EBFt ti\xEAu h\xF3a:** Ti\xEAu ph\xE2n \u0111en (Melena), ti\xEAu m\xE1u t\u01B0\u01A1i (Hematochezia), m\xE1u \u1EA9n trong ph\xE2n (+).",
+          "**S\u1EE5t c\xE2n kh\xF4ng \xFD mu\u1ED1n:** S\u1EE5t **> 10 lbs** (~4.5 kg) kh\xF4ng r\xF5 nguy\xEAn nh\xE2n.",
+          "**Tu\u1ED5i kh\u1EDFi ph\xE1t:** Tri\u1EC7u ch\u1EE9ng m\u1EDBi xu\u1EA5t hi\u1EC7n \u1EDF tu\u1ED5i **\u2265 50\u201360 tu\u1ED5i**.",
+          "**To\xE0n th\xE2n & ban \u0111\xEAm:** **Thi\u1EBFu m\xE1u**, **s\u1ED1t**, tri\u1EC7u ch\u1EE9ng **v\u1EC1 \u0111\xEAm** (Nocturnal symptoms).",
+          "**Ti\u1EC1n s\u1EED gia \u0111\xECnh:** C\xF3 ng\u01B0\u1EDDi th\xE2n m\u1EAFc **ung th\u01B0 \u0111\u1EA1i tr\u1EF1c tr\xE0ng** ho\u1EB7c **b\u1EC7nh vi\xEAm ru\u1ED9t (IBD)**.",
+          "**C\u1EA5p c\u1EE9u ngo\u1EA1i khoa / huy\u1EBFt \u0111\u1ED9ng:** C\u1EA3m gi\xE1c **bu\u1ED3n \u0111\u1EA1i ti\u1EC7n c\u1EA5p** k\xE8m \u0111au b\u1EE5ng c\u1EA5p \u1EDF ng\u01B0\u1EDDi l\u1EDBn tu\u1ED5i/ph\u1EE5 n\u1EEF tr\u1EBB; \u0111au b\u1EE5ng k\xE8m **t\u1EE5t huy\u1EBFt \xE1p / ng\u1EA5t**."
+        ],
+        secondary: [
+          "**B\u1EC7nh l\xFD c\u1EA7n lo\u1EA1i tr\u1EEB:** **Ung th\u01B0 \u0111\u01B0\u1EDDng ti\xEAu h\xF3a** (\u0111\u1EA1i tr\u1EF1c tr\xE0ng, d\u1EA1 d\xE0y), **B\u1EC7nh vi\xEAm ru\u1ED9t th\u1EF1c th\u1EC3 (IBD)**, **V\u1EE1 ph\xECnh \u0110MC b\u1EE5ng (Ruptured AAA)**, **Thai ngo\xE0i t\u1EED cung v\u1EE1**, **V\u1EE1 t\u1EA1ng r\u1ED7ng / Vi\xEAm ph\xFAc m\u1EA1c**."
+        ]
+      },
+      tags: ["Red flags", "\u0110au b\u1EE5ng", "Ti\xEAu h\xF3a", "XHTH", "V\u1EE1 AAA", "Thai ngo\xE0i t\u1EED cung"],
+      synonyms: [
+        "red flag",
+        "co do",
+        "dau bung",
+        "abdominal pain",
+        "xuat huyet tieu hoa",
+        "phan den",
+        "melena",
+        "sut can",
+        "ibd",
+        "vo phinh dmc bung",
+        "thai ngoai tu cung",
+        "viem phuc mac"
+      ]
+    },
+    {
+      id: "redflag-chest-pain",
+      title: "Red Flags \u2014 \u0110au Ng\u1EF1c (Chest Pain)",
+      category: "Red flags",
+      badge: "RED FLAGS \u2022 TIM M\u1EA0CH",
+      badgeClass: "badge-danger",
+      icon: "fa-heart-pulse",
+      summary: "5 s\xE1t th\u1EE7 \u0111au ng\u1EF1c c\u1EA5p c\u1EA7n lo\u1EA1i tr\u1EEB t\u1EE9c th\xEC: H\u1ED9i ch\u1EE9ng v\xE0nh c\u1EA5p (ACS), B\xF3c t\xE1ch \u0110MC, Thuy\xEAn t\u1EAFc ph\u1ED5i (PE), TKMP \xE1p l\u1EF1c v\xE0 Ch\xE8n \xE9p tim c\u1EA5p.",
+      details: {
+        firstLine: "\u{1F6A9} D\u1EA5u hi\u1EC7u C\u1EDD \u0111\u1ECF (Alarm Features):",
+        dosing: [
+          "**Ki\u1EC3u m\u1EA1ch v\xE0nh:** \u0110au **\u0111\xE8 \xE9p / si\u1EBFt ch\u1EB7t** lan ra tay tr\xE1i, hai tay, vai, c\u1ED5 ho\u1EB7c h\xE0m; k\xE8m **v\xE3 m\u1ED3 h\xF4i**, kh\xF3 th\u1EDF, n\xF4n/bu\u1ED3n n\xF4n.",
+          "**Ki\u1EC3u b\xF3c t\xE1ch \u0110MC:** \u0110au \u0111\u1ED9t ng\u1ED9t d\u1EEF d\u1ED9i ki\u1EC3u **x\xE9 r\xE1ch (Ripping/Tearing)** lan ra sau l\u01B0ng.",
+          "**Ch\xEAnh l\u1EC7ch m\u1EA1ch / HA:** Ch\xEAnh l\u1EC7ch huy\u1EBFt \xE1p **> 20 mmHg** ho\u1EB7c b\u1EA5t \u0111\u1ED1i x\u1EE9ng m\u1EA1ch gi\u1EEFa hai tay.",
+          "**Suy tim / S\u1ED1c tim:** **T\u1EE5t huy\u1EBFt \xE1p**, ti\u1EBFng **T3**, ran \u1EA9m \u1EDF ph\u1ED5i (Pulmonary crackles).",
+          "**TKMP \xE1p l\u1EF1c:** \u0110au ng\u1EF1c k\xE8m **t\u1EE5t huy\u1EBFt \xE1p**, **l\u1EC7ch kh\xED qu\u1EA3n**, **m\u1EA5t r\xEC r\xE0o ph\u1EBF nang m\u1ED9t b\xEAn**."
+        ],
+        secondary: [
+          "**B\u1EC7nh l\xFD c\u1EA7n lo\u1EA1i tr\u1EEB:** **H\u1ED9i ch\u1EE9ng v\xE0nh c\u1EA5p (ACS)**, **B\xF3c t\xE1ch \u0111\u1ED9ng m\u1EA1ch ch\u1EE7 c\u1EA5p**, **Thuy\xEAn t\u1EAFc ph\u1ED5i (PE)**, **Tr\xE0n kh\xED m\xE0ng ph\u1ED5i \xE1p l\u1EF1c**, **Ch\xE8n \xE9p tim c\u1EA5p**.",
+          "**\u0110\u1ECBnh h\u01B0\u1EDBng CLS m\u0169i nh\u1ECDn:** ECG 12 chuy\u1EC3n \u0111\u1EA1o + Troponin cho ACS; **CT m\u1EA1ch m\xE1u c\xF3 c\u1EA3n quang (CTA)** khi nghi b\xF3c t\xE1ch \u0110MC ho\u1EB7c PE."
+        ]
+      },
+      tags: ["Red flags", "\u0110au ng\u1EF1c", "Tim m\u1EA1ch", "ACS", "B\xF3c t\xE1ch \u0110MC", "PE"],
+      synonyms: [
+        "red flag",
+        "co do",
+        "dau nguc",
+        "chest pain",
+        "acs",
+        "nhoi mau co tim",
+        "boc tach dong mach chu",
+        "xe rach",
+        "thuyen tac phoi",
+        "tran khi mang phoi ap luc",
+        "chen ep tim"
+      ]
+    },
+    {
+      id: "redflag-upper-limb-pain",
+      title: "Red Flags \u2014 \u0110au Chi Tr\xEAn / \u0110au Vai (Upper Limb Pain)",
+      category: "Red flags",
+      badge: "RED FLAGS \u2022 C\u01A0 X\u01AF\u01A0NG KH\u1EDAP",
+      badgeClass: "badge-danger",
+      icon: "fa-hand",
+      summary: "C\u1EDD \u0111\u1ECF \u0111au vai/tay \u0111e d\u1ECDa t\xEDnh m\u1EA1ng ho\u1EB7c m\u1EA5t chi: ACS, Thi\u1EBFu m\xE1u chi c\u1EA5p, DVT chi tr\xEAn, Vi\xEAm kh\u1EDBp nhi\u1EC5m khu\u1EA9n, Vi\xEAm c\xE2n m\u1EA1c ho\u1EA1i t\u1EED, U Pancoast.",
+      details: {
+        firstLine: "\u{1F6A9} D\u1EA5u hi\u1EC7u C\u1EDD \u0111\u1ECF (Alarm Features):",
+        dosing: [
+          "**Quy chi\u1EBFu m\u1EA1ch v\xE0nh:** \u0110au vai/tay k\xE8m **\u0111au ng\u1EF1c, kh\xF3 th\u1EDF, v\xE3 m\u1ED3 h\xF4i**, \u0111au t\u0103ng khi g\u1EAFng s\u1EE9c.",
+          "**Thi\u1EBFu m\xE1u chi c\u1EA5p:** Tay \u0111au \u0111\u1ED9t ng\u1ED9t, **l\u1EA1nh, t\xE1i nh\u1EE3t, m\u1EA5t m\u1EA1ch**, t\xEA b\xEC/y\u1EBFu chi.",
+          "**T\u1EAFc t\u0129nh m\u1EA1ch s\xE2u:** **Ph\xF9 c\u1EA3 tay, t\xEDm**, n\u1ED5i tu\u1EA7n ho\xE0n b\xE0ng h\u1EC7 \u1EDF vai/ng\u1EF1c.",
+          "**Nhi\u1EC5m tr\xF9ng t\u1ED1i kh\u1EA9n:** **S\u01B0ng n\xF3ng \u0111\u1ECF m\u1ED9t kh\u1EDBp c\u1EA5p k\xE8m s\u1ED1t**; ho\u1EB7c **\u0111au d\u1EEF d\u1ED9i kh\xF4ng t\u01B0\u01A1ng x\u1EE9ng t\u1ED5n th\u01B0\u01A1ng da**, ho\u1EA1i t\u1EED lan nhanh.",
+          "**Ch\xE8n \xE9p t\u1EE7y c\u1ED5:** **Y\u1EBFu c\u01A1 ti\u1EBFn tri\u1EC3n**, \u0111i l\u1EA1i kh\xF4ng v\u1EEFng, r\u1ED1i lo\u1EA1n c\u01A1 v\xF2ng.",
+          "**H\u1ED9i ch\u1EE9ng Pancoast:** Ng\u01B0\u1EDDi **h\xFAt thu\u1ED1c l\xE1** \u0111au vai/tay, **teo c\u01A1 b\xE0n tay**, **h\u1ED9i ch\u1EE9ng Horner**."
+        ],
+        secondary: [
+          "**B\u1EC7nh l\xFD c\u1EA7n lo\u1EA1i tr\u1EEB:** **H\u1ED9i ch\u1EE9ng v\xE0nh c\u1EA5p (ACS)**, **Thi\u1EBFu m\xE1u chi c\u1EA5p**, **Huy\u1EBFt kh\u1ED1i t\u0129nh m\u1EA1ch s\xE2u chi tr\xEAn (DVT)**, **Vi\xEAm kh\u1EDBp nhi\u1EC5m khu\u1EA9n**, **Vi\xEAm c\xE2n m\u1EA1c ho\u1EA1i t\u1EED**, **B\u1EC7nh l\xFD t\u1EE7y c\u1ED5**, **U \u0111\u1EC9nh ph\u1ED5i (Pancoast)**.",
+          "**\u0110\u1ECBnh h\u01B0\u1EDBng CLS m\u0169i nh\u1ECDn:** Si\xEAu \xE2m Doppler m\u1EA1ch m\xE1u chi tr\xEAn khi nghi DVT ho\u1EB7c thi\u1EBFu m\xE1u chi c\u1EA5p."
+        ]
+      },
+      tags: ["Red flags", "\u0110au vai", "\u0110au chi tr\xEAn", "Thi\u1EBFu m\xE1u chi c\u1EA5p", "Pancoast", "Vi\xEAm kh\u1EDBp nhi\u1EC5m khu\u1EA9n"],
+      synonyms: [
+        "red flag",
+        "co do",
+        "dau vai",
+        "dau chi tren",
+        "dau tay",
+        "upper limb pain",
+        "thieu mau chi cap",
+        "dvt chi tren",
+        "viem khop nhiem khuan",
+        "viem can mac hoai tu",
+        "tuy co",
+        "pancoast",
+        "horner"
+      ]
+    },
+    {
+      id: "redflag-dyspnea",
+      title: "Red Flags \u2014 Kh\xF3 Th\u1EDF (Dyspnea)",
+      category: "Red flags",
+      badge: "RED FLAGS \u2022 H\xD4 H\u1EA4P",
+      badgeClass: "badge-danger",
+      icon: "fa-lungs",
+      summary: "D\u1EA5u hi\u1EC7u suy h\xF4 h\u1EA5p \u0111e d\u1ECDa ng\u1EEBng th\u1EDF, t\u1EAFc ngh\u1EBDn \u0111\u01B0\u1EDDng th\u1EDF tr\xEAn, thuy\xEAn t\u1EAFc ph\u1ED5i (PE), hen/COPD nguy k\u1ECBch v\xE0 ph\xF9 ph\u1ED5i c\u1EA5p.",
+      details: {
+        firstLine: "\u{1F6A9} D\u1EA5u hi\u1EC7u C\u1EDD \u0111\u1ECF (Alarm Features):",
+        dosing: [
+          "**Suy h\xF4 h\u1EA5p n\u1EB7ng:** Kh\xF3 th\u1EDF **l\xFAc ngh\u1EC9 m\u1EDBi xu\u1EA5t hi\u1EC7n**, **kh\xF4ng th\u1EC3 n\xF3i tr\u1ECDn c\xE2u**.",
+          "**G\u1EAFng s\u1EE9c h\xF4 h\u1EA5p:** **Nh\u1ECBp th\u1EDF > 30 l\u1EA7n/ph\xFAt**, co k\xE9o c\u01A1 h\xF4 h\u1EA5p ph\u1EE5.",
+          "**Thi\u1EBFu oxy / T\u0103ng CO\u2082:** **Gi\u1EA3m SpO\u2082 so v\u1EDBi n\u1EC1n**, **t\xEDm t\xE1i** (Cyanosis), **l\u01A1 m\u01A1 / l\xFA l\u1EABn** (Altered mental status).",
+          "**Hen/COPD nguy k\u1ECBch:** **Ph\u1ED5i im l\u1EB7ng** (Silent chest), **m\u1EA1ch ngh\u1ECBch th\u01B0\u1EDDng** (Pulsus paradoxus).",
+          "**T\u1EAFc \u0111\u01B0\u1EDDng th\u1EDF tr\xEAn:** **Th\u1EDF r\xEDt (Stridor)**, kh\xE0n ti\u1EBFng ti\u1EBFn tri\u1EC3n.",
+          "**Nghi Thuy\xEAn t\u1EAFc ph\u1ED5i:** Kh\xF3 th\u1EDF n\u1EB7ng \u0111\u1ED9t ng\u1ED9t k\xE8m **\u0111au ng\u1EF1c ki\u1EC3u m\xE0ng ph\u1ED5i**, **ho ra m\xE1u**, **s\u01B0ng \u0111au m\u1ED9t ch\xE2n**."
+        ],
+        secondary: [
+          "**B\u1EC7nh l\xFD c\u1EA7n lo\u1EA1i tr\u1EEB:** **Suy h\xF4 h\u1EA5p c\u1EA5p**, **Thuy\xEAn t\u1EAFc ph\u1ED5i (PE)**, **T\u1EAFc ngh\u1EBDn \u0111\u01B0\u1EDDng th\u1EDF tr\xEAn**, **C\u01A1n hen / COPD \u0111\u1EE3t c\u1EA5p n\u1EB7ng**, **Suy tim c\u1EA5p / Ph\xF9 ph\u1ED5i c\u1EA5p**."
+        ]
+      },
+      tags: ["Red flags", "Kh\xF3 th\u1EDF", "H\xF4 h\u1EA5p", "Suy h\xF4 h\u1EA5p", "PE", "Stridor", "Silent chest"],
+      synonyms: [
+        "red flag",
+        "co do",
+        "kho tho",
+        "dyspnea",
+        "suy ho hap",
+        "phoi im lang",
+        "silent chest",
+        "stridor",
+        "tho rit",
+        "mach nghich thuong",
+        "phu phoi cap",
+        "thuyen tac phoi"
+      ]
+    },
+    {
+      id: "redflag-hemoptysis",
+      title: "Red Flags \u2014 Ho Ra M\xE1u (Hemoptysis)",
+      category: "Red flags",
+      badge: "RED FLAGS \u2022 H\xD4 H\u1EA4P",
+      badgeClass: "badge-danger",
+      icon: "fa-lungs-virus",
+      summary: "Nh\u1EADn di\u1EC7n ho ra m\xE1u \u0111e d\u1ECDa t\xEDnh m\u1EA1ng, nguy c\u01A1 t\u1EAFc \u0111\u01B0\u1EDDng th\u1EDF do c\u1EE5c m\xE1u \u0111\xF4ng, ung th\u01B0 ph\u1ED5i, t\u1ED5n th\u01B0\u01A1ng \u0110M ph\u1ED5i v\xE0 h\u1ED9i ch\u1EE9ng ph\u1ED5i \u2013 th\u1EADn.",
+      details: {
+        firstLine: "\u{1F6A9} D\u1EA5u hi\u1EC7u C\u1EDD \u0111\u1ECF (Alarm Features):",
+        dosing: [
+          "**Nguy c\u01A1 \u0111\u01B0\u1EDDng th\u1EDF / h\xF4 h\u1EA5p:** **C\u1EA7n th\u1EDF m\xE1y** ngay khi nh\u1EADp vi\u1EC7n; **m\xE1u/c\u1EE5c m\xE1u \u0111\xF4ng g\xE2y t\u1EAFc ngh\u1EBDn \u0111\u01B0\u1EDDng th\u1EDF**.",
+          "**R\u1ED1i lo\u1EA1n huy\u1EBFt \u0111\u1ED9ng:** Ho ra m\xE1u k\xE8m **t\u1EE5t huy\u1EBFt \xE1p, nh\u1ECBp nhanh, gi\u1EA3m t\u01B0\u1EDBi m\xE1u**.",
+          "**T\u1ED5n th\u01B0\u01A1ng ph\u1ED5i lan r\u1ED9ng:** X-quang t\u1ED5n th\u01B0\u01A1ng **> 1 v\xF9ng ph\u1EA7n t\u01B0 ph\u1ED5i**; **xu\u1EA5t huy\u1EBFt ph\u1EBF nang lan t\u1ECFa (DAH)**.",
+          "**C\u01A1 \u0111\u1ECBa ti\xEAn l\u01B0\u1EE3ng x\u1EA5u:** Ti\u1EC1n s\u1EED **ung th\u01B0 ph\u1ED5i**, nhi\u1EC5m n\u1EA5m **Aspergillosis ph\u1ED5i**, r\u1ED1i lo\u1EA1n s\u1EED d\u1EE5ng **r\u01B0\u1EE3u m\u1EA1n t\xEDnh**.",
+          "**T\u1ED5n th\u01B0\u01A1ng \u0111a c\u01A1 quan:** Ho ra m\xE1u ph\u1ED1i h\u1EE3p **suy th\u1EADn, ti\u1EC3u m\xE1u**."
+        ],
+        secondary: [
+          "**B\u1EC7nh l\xFD c\u1EA7n lo\u1EA1i tr\u1EEB:** **Ho ra m\xE1u \u0111e d\u1ECDa t\xEDnh m\u1EA1ng**, **Ung th\u01B0 ph\u1ED5i**, **T\u1ED5n th\u01B0\u01A1ng \u0111\u1ED9ng m\u1EA1ch ph\u1ED5i (Pulmonary artery erosion)**, **H\u1ED9i ch\u1EE9ng ph\u1ED5i \u2013 th\u1EADn** (GPA, Anti-GBM)."
+        ]
+      },
+      tags: ["Red flags", "Ho ra m\xE1u", "H\xF4 h\u1EA5p", "DAH", "Ung th\u01B0 ph\u1ED5i", "Ph\u1ED5i - th\u1EADn"],
+      synonyms: [
+        "red flag",
+        "co do",
+        "ho ra mau",
+        "hemoptysis",
+        "xuat huyet phe nang",
+        "dah",
+        "aspergillosis",
+        "ung thu phoi",
+        "hoi chung phoi than",
+        "anti gbm",
+        "gpa"
+      ]
+    },
+    {
+      id: "redflag-syncope",
+      title: "Red Flags \u2014 Ng\u1EA5t (Syncope)",
+      category: "Red flags",
+      badge: "RED FLAGS \u2022 TIM M\u1EA0CH",
+      badgeClass: "badge-danger",
+      icon: "fa-heart-circle-bolt",
+      summary: "Ph\xE2n bi\u1EC7t ng\u1EA5t ph\u1EA3n x\u1EA1 l\xE0nh t\xEDnh v\u1EDBi ng\u1EA5t do tim m\u1EA1ch nguy c\u01A1 \u0111\u1ED9t t\u1EED, thuy\xEAn t\u1EAFc ph\u1ED5i v\xE0 b\xF3c t\xE1ch \u0111\u1ED9ng m\u1EA1ch ch\u1EE7.",
+      details: {
+        firstLine: "\u{1F6A9} D\u1EA5u hi\u1EC7u C\u1EDD \u0111\u1ECF (Alarm Features):",
+        dosing: [
+          "**Ho\xE0n c\u1EA3nh b\xE1o \u0111\u1ED9ng:** Ng\u1EA5t x\u1EA3y ra **trong l\xFAc \u0111ang g\u1EAFng s\u1EE9c** ho\u1EB7c **\u1EDF t\u01B0 th\u1EBF n\u1EB1m** (Supine syncope).",
+          "**Tri\u1EC7u ch\u1EE9ng tim ph\u1ED5i \u0111i k\xE8m:** Ng\u1EA5t k\xE8m **\u0111au ng\u1EF1c, kh\xF3 th\u1EDF** ho\u1EB7c **h\u1ED3i h\u1ED9p \u0111\xE1nh tr\u1ED1ng ng\u1EF1c**.",
+          "**Ti\u1EC1n s\u1EED nguy c\u01A1 cao:** Ti\u1EC1n s\u1EED **b\u1EC7nh tim th\u1EF1c th\u1EC3** ho\u1EB7c **gia \u0111\xECnh c\xF3 ng\u01B0\u1EDDi \u0111\u1ED9t t\u1EED** (SCD).",
+          "**C\u1EADn l\xE2m s\xE0ng b\xE1o \u0111\u1ED9ng:** **B\u1EA5t th\u01B0\u1EDDng tr\xEAn \u0111i\u1EC7n t\xE2m \u0111\u1ED3 (Abnormal ECG)**."
+        ],
+        secondary: [
+          "**B\u1EC7nh l\xFD c\u1EA7n lo\u1EA1i tr\u1EEB:** **Ng\u1EA5t do nguy\xEAn nh\xE2n tim m\u1EA1ch** (lo\u1EA1n nh\u1ECBp tim nguy hi\u1EC3m, h\u1EB9p van \u0110MC, b\u1EC7nh c\u01A1 tim ph\xEC \u0111\u1EA1i), **Thuy\xEAn t\u1EAFc ph\u1ED5i (PE)**, **B\xF3c t\xE1ch \u0111\u1ED9ng m\u1EA1ch ch\u1EE7**."
+        ]
+      },
+      tags: ["Red flags", "Ng\u1EA5t", "Tim m\u1EA1ch", "Lo\u1EA1n nh\u1ECBp", "\u0110\u1ED9t t\u1EED", "ECG"],
+      synonyms: [
+        "red flag",
+        "co do",
+        "ngat",
+        "syncope",
+        "ngat gang suc",
+        "tu the nam",
+        "dot tu",
+        "loan nhip",
+        "hep van dmc",
+        "benh co tim phi dai"
+      ]
+    },
+    {
+      id: "redflag-weight-changes",
+      title: "Red Flags \u2014 Thay \u0110\u1ED5i C\xE2n N\u1EB7ng / Th\u1EEBa C\xE2n (Weight Changes)",
+      category: "Red flags",
+      badge: "RED FLAGS \u2022 N\u1ED8I TI\u1EBET & CHUY\u1EC2N H\xD3A",
+      badgeClass: "badge-danger",
+      icon: "fa-weight-scale",
+      summary: "C\u1EDD \u0111\u1ECF t\u0103ng c\xE2n nhanh do \u1EE9 d\u1ECBch/Cushing/tuy\u1EBFn y\xEAn v\xE0 s\u1EE5t c\xE2n nhanh do b\u1EC7nh \xE1c t\xEDnh ti\u1EC1m \u1EA9n ho\u1EB7c lao/nhi\u1EC5m tr\xF9ng h\u1EC7 th\u1ED1ng.",
+      details: {
+        firstLine: "\u{1F6A9} D\u1EA5u hi\u1EC7u C\u1EDD \u0111\u1ECF (Alarm Features):",
+        dosing: [
+          "**\u1EE8 d\u1ECBch c\u1EA5p:** **T\u0103ng c\xE2n nhanh** k\xE8m **ph\xF9, kh\xF3 th\u1EDF, b\xE1ng b\u1EE5ng, ti\u1EC3u \xEDt**.",
+          "**Nghi Cushing:** **R\u1EA1n da t\xEDm r\u1ED9ng (> 1 cm)**, d\u1EC5 b\u1EA7m t\xEDm, y\u1EBFu c\u01A1 g\u1ED1c chi, THA & t\u0103ng \u0111\u01B0\u1EDDng huy\u1EBFt m\u1EDBi xu\u1EA5t hi\u1EC7n.",
+          "**T\u1ED5n th\u01B0\u01A1ng h\u1EA1 \u0111\u1ED3i \u2013 tuy\u1EBFn y\xEAn:** Nh\u1EE9c \u0111\u1EA7u, **gi\u1EA3m th\u1ECB tr\u01B0\u1EDDng**, **ti\u1EBFt s\u1EEFa**, \u0103n kh\xF4ng ki\u1EC3m so\xE1t m\u1EDBi xu\u1EA5t hi\u1EC7n.",
+          "**S\u1EE5t c\xE2n b\xE1o \u0111\u1ED9ng:** S\u1EE5t **> 10% trong 6 th\xE1ng** ho\u1EB7c **> 5% trong 1 th\xE1ng**, ho\u1EB7c **BMI < 16 kg/m\xB2**.",
+          "**H\u1ED9i ch\u1EE9ng B / \xC1c t\xEDnh / Lao:** **S\u1ED1t k\xE9o d\xE0i**, \u0111\u1ED5 m\u1ED3 h\xF4i \u0111\xEAm, ho k\xE9o d\xE0i, ho ra m\xE1u.",
+          "**B\xE1o \u0111\u1ED9ng ti\xEAu h\xF3a:** **Nu\u1ED1t kh\xF3 ti\u1EBFn tri\u1EC3n**, n\xF4n k\xE9o d\xE0i, xu\u1EA5t huy\u1EBFt ti\xEAu h\xF3a, thi\u1EBFu m\xE1u thi\u1EBFu s\u1EAFt."
+        ],
+        secondary: [
+          "**B\u1EC7nh l\xFD c\u1EA7n lo\u1EA1i tr\u1EEB:** **\u1EE8 d\u1ECBch c\u1EA5p** (suy tim/suy th\u1EADn/x\u01A1 gan), **H\u1ED9i ch\u1EE9ng Cushing**, **T\u1ED5n th\u01B0\u01A1ng v\xF9ng d\u01B0\u1EDBi \u0111\u1ED3i \u2013 tuy\u1EBFn y\xEAn**, **B\u1EC7nh l\xFD \xE1c t\xEDnh ti\u1EC1m \u1EA9n**, **Lao / Nhi\u1EC5m tr\xF9ng h\u1EC7 th\u1ED1ng**."
+        ]
+      },
+      tags: ["Red flags", "C\xE2n n\u1EB7ng", "S\u1EE5t c\xE2n", "Cushing", "\u1EE8 d\u1ECBch", "\xC1c t\xEDnh"],
+      synonyms: [
+        "red flag",
+        "co do",
+        "thay doi can nang",
+        "sut can",
+        "tang can",
+        "thua can",
+        "cushing",
+        "ran da tim",
+        "u dich",
+        "tuyen yen",
+        "ac tinh",
+        "lao"
+      ]
+    },
+    {
+      id: "redflag-kidney-proteinuria",
+      title: "Red Flags \u2014 B\u1EC7nh L\xFD Th\u1EADn / \u0110\u1EA1m Ni\u1EC7u (Proteinuria / Kidney)",
+      category: "Red flags",
+      badge: "RED FLAGS \u2022 TH\u1EACN \u2013 TI\u1EBET NI\u1EC6U",
+      badgeClass: "badge-danger",
+      icon: "fa-vial-virus",
+      summary: "C\u1EDD \u0111\u1ECF \u0111\u1EA1m ni\u1EC7u c\u1EA7n sinh thi\u1EBFt/x\u1EED tr\xED chuy\xEAn khoa kh\u1EA9n: Vi\xEAm c\u1EA7u th\u1EADn ti\u1EBFn tri\u1EC3n nhanh (RPGN), \u0110a u t\u1EE7y x\u01B0\u01A1ng v\xE0 Ti\u1EC1n s\u1EA3n gi\u1EADt.",
+      details: {
+        firstLine: "\u{1F6A9} D\u1EA5u hi\u1EC7u C\u1EDD \u0111\u1ECF (Alarm Features):",
+        dosing: [
+          "**T\u1ED5n th\u01B0\u01A1ng th\u1EADn ti\u1EBFn tri\u1EC3n:** **Protein ni\u1EC7u nhi\u1EC1u** k\xE8m **t\u1ED5n th\u01B0\u01A1ng th\u1EADn c\u1EA5p (AKI)** ho\u1EB7c **eGFR gi\u1EA3m nhanh**.",
+          "**C\u1EB7n l\u1EAFng ho\u1EA1t \u0111\u1ED9ng:** Protein ni\u1EC7u k\xE8m **tr\u1EE5 h\u1ED3ng c\u1EA7u (RBC casts)**, c\u1EB7n l\u1EAFng n\u01B0\u1EDBc ti\u1EC3u ho\u1EA1t \u0111\u1ED9ng.",
+          "**Th\u1EADn h\u01B0 ng\u01B0\u1EDDi l\u1EDBn:** **H\u1ED9i ch\u1EE9ng th\u1EADn h\u01B0 m\u1EDBi xu\u1EA5t hi\u1EC7n** \u1EDF ng\u01B0\u1EDDi l\u1EDBn.",
+          "**Bi\u1EBFn ch\u1EE9ng n\u1EB7ng:** Protein ni\u1EC7u k\xE8m **t\u0103ng huy\u1EBFt \xE1p n\u1EB7ng**, **ph\xF9 ph\u1ED5i** ho\u1EB7c **huy\u1EBFt kh\u1ED1i**.",
+          "**B\u1EA5t t\u01B0\u01A1ng x\u1EE9ng \u0111\u1EA1m/albumin (CRAB):** **Protein ni\u1EC7u to\xE0n ph\u1EA7n cao kh\xF4ng t\u01B0\u01A1ng x\u1EE9ng albumin ni\u1EC7u**, k\xE8m thi\u1EBFu m\xE1u, t\u0103ng calci m\xE1u, \u0111au x\u01B0\u01A1ng ho\u1EB7c suy th\u1EADn."
+        ],
+        secondary: [
+          "**B\u1EC7nh l\xFD c\u1EA7n lo\u1EA1i tr\u1EEB:** **Vi\xEAm c\u1EA7u th\u1EADn ti\u1EBFn tri\u1EC3n nhanh (RPGN)**, **\u0110a u t\u1EE7y x\u01B0\u01A1ng / B\u1EC7nh l\xFD t\u01B0\u01A1ng b\xE0o**, **Ti\u1EC1n s\u1EA3n gi\u1EADt \u1EDF thai ph\u1EE5**."
+        ]
+      },
+      tags: ["Red flags", "Th\u1EADn", "\u0110\u1EA1m ni\u1EC7u", "Protein ni\u1EC7u", "RPGN", "\u0110a u t\u1EE7y x\u01B0\u01A1ng"],
+      synonyms: [
+        "red flag",
+        "co do",
+        "benh ly than",
+        "dam nieu",
+        "protein nieu",
+        "proteinuria",
+        "rpgn",
+        "tru hong cau",
+        "than hu",
+        "da u tuy xuong",
+        "tien san giat",
+        "aki"
+      ]
+    },
+    {
+      id: "redflag-clinical-reasoning",
+      title: "3 Nguy\xEAn T\u1EAFc Bi\u1EC7n Lu\u1EADn L\xE2m S\xE0ng V\u1EDBi C\u1EDD \u0110\u1ECF (Red Flags)",
+      category: "Red flags",
+      badge: "RED FLAGS \u2022 T\u01AF DUY L\xC2M S\xC0NG",
+      badgeClass: "badge-warning",
+      icon: "fa-lightbulb",
+      summary: "Khung t\u01B0 duy \u1EE9ng d\u1EE5ng C\u1EDD \u0111\u1ECF t\u1EA1i gi\u01B0\u1EDDng b\u1EC7nh: \u0110i\u1EC3m r\u1EBD quy\u1EBFt \u0111\u1ECBnh, t\xEDch h\u1EE3p t\u1ED5 h\u1EE3p tri\u1EC7u ch\u1EE9ng v\xE0 tr\xE1nh b\u1EABy ch\u1EE5p chi\u1EBFu tr\xE0n lan.",
+      details: {
+        firstLine: "3 nguy\xEAn t\u1EAFc c\u1ED1t l\xF5i khi ph\xE1t hi\u1EC7n C\u1EDD \u0111\u1ECF:",
+        dosing: [
+          "**1. \u0110i\u1EC3m r\u1EBD quy\u1EBFt \u0111\u1ECBnh (Decision Point):** Ch\u1EC9 c\u1EA7n **1 c\u1EDD \u0111\u1ECF** \u0111\xE3 l\xE0m thay \u0111\u1ED5i x\xE1c su\u1EA5t ti\u1EC1n nghi\u1EC7m (pre-test probability) \u2192 chuy\u1EC3n ngay t\u1EEB \u0111i\u1EC1u tr\u1ECB tri\u1EC7u ch\u1EE9ng sang t\u1EA7m so\xE1t t\u1ED5n th\u01B0\u01A1ng th\u1EF1c th\u1EC3 kh\u1EA9n c\u1EA5p.",
+          "**2. Gi\xE1 tr\u1ECB t\xEDch h\u1EE3p t\u1ED5 h\u1EE3p tri\u1EC7u ch\u1EE9ng:** M\u1ED9t s\u1ED1 d\u1EA5u \u0111\u01A1n \u0111\u1ED9c (nh\u01B0 ti\u1EC1n s\u1EED ung th\u01B0) c\xF3 gi\xE1 tr\u1ECB d\u1EF1 b\xE1o r\u1EA5t cao; nh\u01B0ng v\u1EDBi g\xE3y \u0111\u1ED1t s\u1ED1ng/nhi\u1EC5m tr\xF9ng c\u1ED9t s\u1ED1ng c\u1EA7n ph\u1ED1i h\u1EE3p **tu\u1ED5i + corticoid/c\u01A1 \u0111\u1ECBa + tri\u1EC7u ch\u1EE9ng to\xE0n th\xE2n** \u0111\u1EC3 t\u1ED1i \u01B0u \u0111\u1ED9 nh\u1EA1y v\xE0 \u0111\u1ED9 \u0111\u1EB7c hi\u1EC7u.",
+          '**3. Tr\xE1nh b\u1EABy "Ch\u1EE5p chi\u1EBFu tr\xE0n lan":** Ph\xE1t hi\u1EC7n c\u1EDD \u0111\u1ECF ph\u1EA3i \u0111\u1ECBnh h\u01B0\u1EDBng ch\xEDnh x\xE1c **b\u1EC7nh l\xFD m\u1EE5c ti\xEAu** \u0111\u1EC3 ch\u1ECDn CLS m\u0169i nh\u1ECDn \u2014 tr\xE1nh l\u1EA1m d\u1EE5ng h\xECnh \u1EA3nh h\u1ECDc kh\xF4ng \u0111\u1ECBnh h\u01B0\u1EDBng l\xE0m m\u1EA5t "th\u1EDDi gian v\xE0ng".'
+        ],
+        secondary: [
+          "**V\xED d\u1EE5 ch\u1ECDn CLS m\u0169i nh\u1ECDn:** **MRI th\u1EAFt l\u01B0ng kh\u1EA9n** cho H\u1ED9i ch\u1EE9ng ch\xF9m \u0111u\xF4i ng\u1EF1a \u2022 **CT m\u1EA1ch m\xE1u c\u1EA3n quang (CTA)** cho B\xF3c t\xE1ch \u0110MC \u2022 **Si\xEAu \xE2m Doppler** cho Huy\u1EBFt kh\u1ED1i t\u0129nh m\u1EA1ch."
+        ]
+      },
+      tags: ["Red flags", "Bi\u1EC7n lu\u1EADn l\xE2m s\xE0ng", "Decision point", "T\u01B0 duy l\xE2m s\xE0ng", "CLS m\u0169i nh\u1ECDn"],
+      synonyms: [
+        "red flag",
+        "co do",
+        "nguyen tac",
+        "bien luan lam sang",
+        "decision point",
+        "diem re quyet dinh",
+        "chup chieu tran lan"
+      ]
     }
   ];
 
@@ -2208,6 +2617,7 @@
       const data = CLINICAL_CHEATSHEETS_DATA;
       const counts = {
         all: data.length,
+        redflags: data.filter((i) => i.category === "Red flags").length,
         theory: data.filter((i) => i.category === "L\xFD thuy\u1EBFt nhanh").length,
         protocol: data.filter((i) => i.category === "Ph\xE1c \u0111\u1ED3 nhanh").length,
         drugs: data.filter((i) => i.category === "Thu\u1ED1c & Pha BT\u0110").length,
@@ -2278,6 +2688,7 @@
         if (currentFilter !== "all") {
           items = items.filter((item) => {
             if (currentFilter === "pinned") return pinnedIds.includes(item.id);
+            if (currentFilter === "redflags") return item.category === "Red flags";
             if (currentFilter === "theory") return item.category === "L\xFD thuy\u1EBFt nhanh";
             if (currentFilter === "protocol") return item.category === "Ph\xE1c \u0111\u1ED3 nhanh";
             if (currentFilter === "drugs") return item.category === "Thu\u1ED1c & Pha BT\u0110";
@@ -2318,24 +2729,26 @@
         const isPinned = pinnedIds.includes(item.id);
         const isFocus = focusedCardId === item.id;
         const isTheory = item.category === "L\xFD thuy\u1EBFt nhanh";
+        const isRedFlag = item.category === "Red flags";
         const isExpanded = isFocus || !compactMode || expandedCards.has(item.id) || currentQuery.trim().length >= 2;
         const hasCalc = Boolean(item.calcType);
         const isCalcView = hasCalc && calcModeCards.has(item.id);
         const hasDiagram = Boolean(item.diagramSvg);
         const showDiagram = hasDiagram && (isFocus || diagramOpenCards.has(item.id));
-        const visibleDosing = isExpanded ? item.details.dosing : item.details.dosing.slice(0, isTheory ? 5 : 2);
+        const visibleDosing = isExpanded ? item.details.dosing : item.details.dosing.slice(0, isTheory ? 5 : isRedFlag ? 3 : 2);
         const hiddenCount = item.details.dosing.length - visibleDosing.length + (!isExpanded && item.details.secondary ? item.details.secondary.length : 0);
         const dosingHtml = visibleDosing.map((d) => `<li>${highlightMatch(d, currentQuery)}</li>`).join("");
+        const secondaryTitle = isTheory ? "M\u1EB9o nh\u1EDB &amp; C\u1EA1m b\u1EABy d\u1EC5 nh\u1EA7m:" : isRedFlag ? "B\u1EC7nh l\xFD nguy hi\u1EC3m c\u1EA7n lo\u1EA1i tr\u1EEB &amp; \u0110\u1ECBnh h\u01B0\u1EDBng:" : "L\u01B0u \xFD &amp; H\u01B0\u1EDBng d\u1EABn l\xE2m s\xE0ng:";
         const secondaryHtml = isExpanded && item.details.secondary && item.details.secondary.length > 0 ? `
                 <div class="cheatsheet-secondary-box">
-                  <span class="cheatsheet-secondary-title"><i class="fa-solid fa-circle-exclamation"></i> ${isTheory ? "M\u1EB9o nh\u1EDB &amp; C\u1EA1m b\u1EABy d\u1EC5 nh\u1EA7m:" : "L\u01B0u \xFD &amp; H\u01B0\u1EDBng d\u1EABn l\xE2m s\xE0ng:"}</span>
+                  <span class="cheatsheet-secondary-title"><i class="fa-solid fa-circle-exclamation"></i> ${secondaryTitle}</span>
                   <ul class="cheatsheet-secondary-list">
                     ${item.details.secondary.map((s) => `<li>${highlightMatch(s, currentQuery)}</li>`).join("")}
                   </ul>
                 </div>
               ` : "";
         const expandToggleHtml = !isFocus && (hiddenCount > 0 || compactMode && expandedCards.has(item.id)) ? `<button type="button" class="cs-expand-btn" data-expand-id="${item.id}">
-                  ${isExpanded ? '<i class="fa-solid fa-chevron-up"></i> Thu g\u1ECDn' : isTheory ? `<i class="fa-solid fa-lightbulb"></i> M\u1EB9o nh\u1EDB &amp; C\u1EA1m b\u1EABy (+${hiddenCount})` : `<i class="fa-solid fa-chevron-down"></i> Xem \u0111\u1EA7y \u0111\u1EE7 (+${hiddenCount} m\u1EE5c)`}
+                  ${isExpanded ? '<i class="fa-solid fa-chevron-up"></i> Thu g\u1ECDn' : isTheory ? `<i class="fa-solid fa-lightbulb"></i> M\u1EB9o nh\u1EDB &amp; C\u1EA1m b\u1EABy (+${hiddenCount})` : isRedFlag ? `<i class="fa-solid fa-flag"></i> Xem \u0111\u1EE7 c\u1EDD \u0111\u1ECF &amp; b\u1EC7nh l\xFD lo\u1EA1i tr\u1EEB (+${hiddenCount})` : `<i class="fa-solid fa-chevron-down"></i> Xem \u0111\u1EA7y \u0111\u1EE7 (+${hiddenCount} m\u1EE5c)`}
                 </button>` : "";
         const diagramToggleHtml = hasDiagram && !isFocus ? `<button type="button" class="cs-diagram-toggle-btn ${showDiagram ? "active" : ""}" data-diagram-id="${item.id}">
                   <i class="fa-solid fa-diagram-project"></i> ${showDiagram ? "\u1EA8n s\u01A1 \u0111\u1ED3" : "Xem s\u01A1 \u0111\u1ED3"}
@@ -2358,7 +2771,7 @@
               </a>
             ` : "";
         return `
-            <div class="cheatsheet-card ${isFocus ? "cs-card-focused" : ""} ${isCalcView ? "cs-card-calc-active" : ""} ${isTheory ? "cs-card-theory" : ""}" data-id="${item.id}">
+            <div class="cheatsheet-card ${isFocus ? "cs-card-focused" : ""} ${isCalcView ? "cs-card-calc-active" : ""} ${isTheory ? "cs-card-theory" : ""} ${isRedFlag ? "cs-card-redflag" : ""}" data-id="${item.id}">
               <div class="cheatsheet-card-top">
                 <div class="cs-card-meta-row">
                   <div class="cs-card-meta-left">

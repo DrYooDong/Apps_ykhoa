@@ -29,8 +29,8 @@ export const HANDBOOK_SPECIALTIES: HandbookSpecialty[] = [
     icon: 'fa-heart-pulse',
     color: '#ef4444',
     bgColor: 'rgba(239, 68, 68, 0.1)',
-    badge: 'Đang biên soạn',
-    description: 'Kinh nghiệm chỉnh liều tứ trụ suy tim, bẫy nhồi máu cơ tim không ST chênh lên, rối loạn nhịp và kháng đông thực hành.',
+    badge: '1 Bệnh lý Trọng tâm',
+    description: 'Kinh nghiệm điều trị nội khoa tối ưu (GDMT) hội chứng vành mạn, chỉnh liều tứ trụ suy tim, bẫy nhồi máu cơ tim không ST chênh lên, rối loạn nhịp và kháng đông thực hành.',
     order: 2,
     diseases: []
   },
@@ -1492,8 +1492,73 @@ export const INFECTIOUS_DISEASES: HandbookDisease[] = [
   }
 ];
 
-// Gán danh sách bệnh lý vào chuyên khoa Truyền Nhiễm
+// Danh sách các bệnh lý thuộc chuyên khoa Tim Mạch Học
+export const CARDIOLOGY_DISEASES: HandbookDisease[] = [
+  {
+    id: 'hc-vanh-man',
+    slug: 'hc-vanh-man',
+    specialtyId: 'tim-mach',
+    name: 'Hội Chứng Vành Mạn (CCS)',
+    nameEn: 'Chronic Coronary Syndromes',
+    icd10: 'I25',
+    icon: 'fa-heart-pulse',
+    color: '#ef4444',
+    badge: 'EBM 2026 • ESC 2024 & BYT 2023',
+    summary: 'Đúc kết chiến lược điều trị nội khoa tối ưu (GDMT) trong Hội chứng vành mạn: 2 trụ cột giảm triệu chứng (BB/CCB, Nitrat, Ranolazine, Ivabradine) và dự phòng biến cố tim mạch (SAPT/DAPT/HBR, Rung nhĩ + PCI, Statin – Ezetimibe – PCSK9i, RAAS, MRA/ARNI & SGLT2i/GLP-1 RA).',
+    keyPearlsPreview: [
+      'Đánh giá lại đáp ứng lâm sàng sau 2–4 tuần; 100% BN CCS có chỉ định Statin cường độ cao đạt đích LDL-C < 1,4 mmol/L VÀ giảm ≥ 50% so với nền',
+      'Chống chỉ định tuyệt đối phối hợp Nitrat với PDE-5i (Sildenafil); chống chỉ định non-DHP CCB (Verapamil/Diltiazem) ở HFrEF',
+      'ESC 2024: Không khuyến cáo Ivabradine phối hợp ở BN CCS có LVEF > 40% không suy tim (Class III, Level B)',
+      'AF sau PCI: Ngừng Aspirin sớm (≤ 1 tuần), duy trì DOAC + Clopidogrel 6–12 tháng rồi DOAC đơn trị; cấm Triple Therapy kéo dài hoặc Ticagrelor/Prasugrel trong phác đồ 3 thuốc'
+    ],
+    guidelines: ['2024 ESC Guidelines for CCS', 'Quyết định 2248/QĐ-BYT (2023)', '2023 AHA/ACC Chronic Coronary Disease Guideline'],
+    order: 1,
+    articles: [
+      {
+        id: 'hcvm-01-quan-ly-va-dieu-tri-thuoc-hoi-chung-vanh-man',
+        slug: 'hcvm-01-quan-ly-va-dieu-tri-thuoc-hoi-chung-vanh-man',
+        diseaseId: 'hc-vanh-man',
+        specialtyId: 'tim-mach',
+        title: 'Quản Lý & Điều Trị Thuốc Trong Hội Chứng Vành Mạn (CCS)',
+        subtitle: 'Điều trị nội khoa tối ưu (GDMT): Thuốc chống đau thắt ngực, liệu pháp chống huyết khối (SAPT/DAPT/AF + PCI), bậc thang hạ LDL-C, RAAS & SGLT2i/GLP-1 RA',
+        description: 'Phân tích chuyên sâu 2 trụ cột điều trị nội khoa tối ưu (GDMT) trong Hội chứng vành mạn theo ESC 2024, QĐ 2248/QĐ-BYT và AHA/ACC 2023: phân tầng BB/CCB/Nitrat/Ranolazine/Ivabradine, phác đồ SAPT/DAPT/HBR/COMPASS và Rung nhĩ sau PCI, chiến lược hạ lipid máu đạt đích < 1,4 mmol/L, ACE-I/ARB/MRA/ARNI/SGLT2i và lưới cạm bẫy lâm sàng.',
+        estimatedMinutes: 25,
+        tags: [
+          'Hội chứng vành mạn (CCS)',
+          'GDMT',
+          'ESC 2024',
+          'AHA/ACC 2023',
+          'QĐ 2248/QĐ-BYT',
+          'Thuốc chống đau thắt ngực',
+          'Kháng tiểu cầu (SAPT/DAPT)',
+          'Rung nhĩ & PCI',
+          'Statin & LDL-C < 1,4 mmol/L',
+          'RAAS & SGLT2i'
+        ],
+        keyTakeaway: 'Điều trị nội khoa tối ưu (GDMT) trong CCS kết hợp chặt chẽ 2 trụ cột giảm triệu chứng và dự phòng biến cố (SAPT/DAPT/DOAC, Statin cường độ cao đạt LDL-C < 1,4 mmol/L, RAAS, SGLT2i), đánh giá lại sau 2–4 tuần và tránh tuyệt đối các cạm bẫy sống còn (Nitrat + PDE-5i, non-DHP CCB trong HFrEF, Triple Therapy kéo dài).',
+        order: 1,
+        filePath: 'tim-mach/hc-vanh-man/hcvm-01-quan-ly-va-dieu-tri-thuoc-hoi-chung-vanh-man.mdx',
+        isFeatured: true,
+        lastUpdated: '2026-12-20',
+        evidenceLevel: 'EBM 2026 • ESC 2024 • QĐ 2248/QĐ-BYT • AHA/ACC 2023',
+        sections: [
+          { id: 'sec-takeaway', number: 1, title: 'Đúc Kết 30 Giây & Kiến Trúc Điều Trị Nội Khoa Tối Ưu (GDMT)', icon: 'fa-bolt' },
+          { id: 'sec-antianginal', number: 2, title: 'Thuốc Giảm Triệu Chứng & Thiếu Máu Cục Bộ (Anti-Ischaemic Drugs)', icon: 'fa-heart-pulse' },
+          { id: 'sec-antithrombotic', number: 3, title: 'Liệu Pháp Chống Huyết Khối (SAPT, DAPT, Rung Nhĩ & Dự Phòng XHTH)', icon: 'fa-droplet' },
+          { id: 'sec-lipid-raas', number: 4, title: 'Hạ Lipid Máu, Ức Chế Hệ RAAS & Thuốc Chuyển Hóa Bảo Vệ Tim Mạch', icon: 'fa-pills' },
+          { id: 'sec-summary-table', number: 5, title: 'Bảng Tổng Kết Mục Tiêu & Khuyến Cáo Thuốc Trong CCS', icon: 'fa-table-list' },
+          { id: 'sec-pitfalls', number: 6, title: 'Lưới Cạm Bẫy Lâm Sàng & Chống Chỉ Định Sống Còn Cần Tránh', icon: 'fa-triangle-exclamation' },
+          { id: 'sec-case-study', number: 7, title: 'Ca Lâm Sàng Thực Chiến: Cá Thể Hóa GDMT Trên BN CCS Kèm Rung Nhĩ & HFrEF', icon: 'fa-user-doctor' },
+          { id: 'sec-references', number: 8, title: 'Tài Liệu Tham Khảo (Theo Chuẩn AMA)', icon: 'fa-book-bookmark' }
+        ]
+      }
+    ]
+  }
+];
+
+// Gán danh sách bệnh lý vào từng chuyên khoa
 HANDBOOK_SPECIALTIES[0].diseases = INFECTIOUS_DISEASES;
+HANDBOOK_SPECIALTIES[1].diseases = CARDIOLOGY_DISEASES;
 
 /**
  * Helper tra cứu nhanh

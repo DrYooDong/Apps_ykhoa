@@ -995,6 +995,7 @@ export function initClinicalCheatsheetsEngine(): void {
     const data = CLINICAL_CHEATSHEETS_DATA;
     const counts: Record<string, number> = {
       all: data.length,
+      redflags: data.filter(i => i.category === 'Red flags').length,
       theory: data.filter(i => i.category === 'Lý thuyết nhanh').length,
       protocol: data.filter(i => i.category === 'Phác đồ nhanh').length,
       drugs: data.filter(i => i.category === 'Thuốc & Pha BTĐ').length,
@@ -1072,6 +1073,7 @@ export function initClinicalCheatsheetsEngine(): void {
       if (currentFilter !== 'all') {
         items = items.filter(item => {
           if (currentFilter === 'pinned') return pinnedIds.includes(item.id);
+          if (currentFilter === 'redflags') return item.category === 'Red flags';
           if (currentFilter === 'theory') return item.category === 'Lý thuyết nhanh';
           if (currentFilter === 'protocol') return item.category === 'Phác đồ nhanh';
           if (currentFilter === 'drugs') return item.category === 'Thuốc & Pha BTĐ';
@@ -1122,6 +1124,7 @@ export function initClinicalCheatsheetsEngine(): void {
           const isPinned = pinnedIds.includes(item.id);
           const isFocus = focusedCardId === item.id;
           const isTheory = item.category === 'Lý thuyết nhanh';
+          const isRedFlag = item.category === 'Red flags';
           const isExpanded = isFocus || !compactMode || expandedCards.has(item.id) || currentQuery.trim().length >= 2;
           const hasCalc = Boolean(item.calcType);
           const isCalcView = hasCalc && calcModeCards.has(item.id);
@@ -1130,7 +1133,7 @@ export function initClinicalCheatsheetsEngine(): void {
 
           const visibleDosing = isExpanded
             ? item.details.dosing
-            : item.details.dosing.slice(0, isTheory ? 5 : 2);
+            : item.details.dosing.slice(0, isTheory ? 5 : isRedFlag ? 3 : 2);
           const hiddenCount =
             (item.details.dosing.length - visibleDosing.length) +
             (!isExpanded && item.details.secondary ? item.details.secondary.length : 0);
@@ -1139,11 +1142,17 @@ export function initClinicalCheatsheetsEngine(): void {
             .map(d => `<li>${highlightMatch(d, currentQuery)}</li>`)
             .join('');
 
+          const secondaryTitle = isTheory
+            ? 'Mẹo nhớ &amp; Cạm bẫy dễ nhầm:'
+            : isRedFlag
+              ? 'Bệnh lý nguy hiểm cần loại trừ &amp; Định hướng:'
+              : 'Lưu ý &amp; Hướng dẫn lâm sàng:';
+
           const secondaryHtml =
             isExpanded && item.details.secondary && item.details.secondary.length > 0
               ? `
                 <div class="cheatsheet-secondary-box">
-                  <span class="cheatsheet-secondary-title"><i class="fa-solid fa-circle-exclamation"></i> ${isTheory ? 'Mẹo nhớ &amp; Cạm bẫy dễ nhầm:' : 'Lưu ý &amp; Hướng dẫn lâm sàng:'}</span>
+                  <span class="cheatsheet-secondary-title"><i class="fa-solid fa-circle-exclamation"></i> ${secondaryTitle}</span>
                   <ul class="cheatsheet-secondary-list">
                     ${item.details.secondary.map(s => `<li>${highlightMatch(s, currentQuery)}</li>`).join('')}
                   </ul>
@@ -1159,7 +1168,9 @@ export function initClinicalCheatsheetsEngine(): void {
                       ? '<i class="fa-solid fa-chevron-up"></i> Thu gọn'
                       : isTheory
                         ? `<i class="fa-solid fa-lightbulb"></i> Mẹo nhớ &amp; Cạm bẫy (+${hiddenCount})`
-                        : `<i class="fa-solid fa-chevron-down"></i> Xem đầy đủ (+${hiddenCount} mục)`
+                        : isRedFlag
+                          ? `<i class="fa-solid fa-flag"></i> Xem đủ cờ đỏ &amp; bệnh lý loại trừ (+${hiddenCount})`
+                          : `<i class="fa-solid fa-chevron-down"></i> Xem đầy đủ (+${hiddenCount} mục)`
                   }
                 </button>`
               : '';
@@ -1199,7 +1210,7 @@ export function initClinicalCheatsheetsEngine(): void {
             : '';
 
           return `
-            <div class="cheatsheet-card ${isFocus ? 'cs-card-focused' : ''} ${isCalcView ? 'cs-card-calc-active' : ''} ${isTheory ? 'cs-card-theory' : ''}" data-id="${item.id}">
+            <div class="cheatsheet-card ${isFocus ? 'cs-card-focused' : ''} ${isCalcView ? 'cs-card-calc-active' : ''} ${isTheory ? 'cs-card-theory' : ''} ${isRedFlag ? 'cs-card-redflag' : ''}" data-id="${item.id}">
               <div class="cheatsheet-card-top">
                 <div class="cs-card-meta-row">
                   <div class="cs-card-meta-left">
