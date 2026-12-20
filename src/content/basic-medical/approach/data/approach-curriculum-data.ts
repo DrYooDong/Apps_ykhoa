@@ -243,10 +243,24 @@ export const APPROACH_SPECIALTIES: ApproachSpecialty[] = [
     icon: 'fa-stomach',
     color: '#d97706',
     bgColor: 'rgba(217, 119, 6, 0.12)',
-    badge: '0 bài',
+    badge: '1 bài MDX',
     description: 'Tiếp cận đau bụng cấp theo từng vùng giải phẫu và đối tượng đặc biệt, xuất huyết tiêu hóa, vàng da, bất thường men gan và báng bụng.',
     clinicalObjective: 'Phân định kịp thời bụng ngoại khoa cần mổ cấp cứu vs nội khoa, và tránh bỏ sót thai ngoài tử cung vỡ.',
-    lessons: []
+    lessons: buildLessons(6, 'ck06-tieu-hoa-gan-mat', 'Tiêu Hóa – Gan Mật', 'TH', [
+      {
+        n: 1,
+        slug: 'bat-thuong-men-gan-nl',
+        title: 'Tiếp Cận Bất Thường Men Gan & Xét Nghiệm Sinh Hóa Gan Ở Người Lớn',
+        desc: 'Phân biệt 4 nhóm sinh hóa gan, tính Chỉ số R (R-value) & tỷ lệ De Ritis (AST/ALT), nhận diện Red Flags & Định luật Hy (Hy\'s Law), phân tầng nguyên nhân theo mức độ tăng ALT/AST, lưu đồ 5 bước và xử trí cấp cứu DILI suy gan cấp.',
+        keyTakeaway: 'Tách bạch men tổn thương tế bào gan (ALT/AST) với chức năng tổng hợp (PT/INR, Albumin); luôn tính Chỉ số R trước khi chỉ định xét nghiệm chuyên sâu và xử trí cấp cứu ngay khi DILI thỏa Định luật Hy.',
+        urgency: 'urgent',
+        hasVault: true,
+        tags: ['Bất thường men gan', 'Chỉ số R', 'Tỷ lệ De Ritis', 'DILI', 'Định luật Hy', 'Suy gan cấp', 'MASLD'],
+        minutes: 25,
+        status: 'published',
+        redFlags: 'INR ≥ 1.5, bệnh não gan (lú lẫn, Asterixis), DILI thỏa Định luật Hy (ALT > 3× ULN + Bilirubin > 2× ULN không tắc mật), ALT/AST > 1000 U/L kèm tụt HA/sốc, Tam chứng Charcot / Ngũ chứng Reynolds.'
+      }
+    ], 11)
   },
 
   // =========================================================================
