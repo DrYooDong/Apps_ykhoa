@@ -871,9 +871,12 @@ export class CliniMdxEngine {
         continue;
       }
 
-      // Blockquotes
+      // Blockquotes (hỗ trợ cả bullet list dạng > * ... hoặc > - ... bên trong blockquote)
       if (trimmed.startsWith('>')) {
-        const quoteText = line.replace(/^>\s*/, '');
+        let quoteText = line.replace(/^>\s*/, '');
+        if (/^[-*]\s+/.test(quoteText)) {
+          quoteText = '• ' + quoteText.replace(/^[-*]\s+/, '');
+        }
         htmlLines.push(`<blockquote style="border-left: 4px solid var(--color-primary, #0284c7); padding: 0.8rem 1.2rem; background: var(--color-surface-2, rgba(2, 132, 199, 0.05)); margin: 1.25rem 0; border-radius: 0 10px 10px 0; color: var(--color-text, #334155); font-style: italic;">${this.formatInline(quoteText)}</blockquote>`);
         continue;
       }
@@ -1165,8 +1168,9 @@ export class CliniMdxEngine {
         const targetAttr = isExternal ? ' target="_blank" rel="noopener noreferrer"' : '';
         return `<a href="${url}"${targetAttr} style="color: var(--color-primary, #0284c7); font-weight: 600; text-decoration: underline; text-underline-offset: 2px;">${label}</a>`;
       })
-      // 5. Bold & Italic
-      .replace(/\*\*\s*([^*]+?)\s*\*\*/g, '<strong style="font-weight: 700; color: var(--color-text, #0f172a);">$1</strong>')
+      // 5. Bold + Italic (hỗ trợ ***bold italic*** và **bold có chứa *italic* bên trong**)
+      .replace(/\*\*\*((?:(?!\*\*\*).)+?)\*\*\*/g, '<strong style="font-weight: 700; color: var(--color-text, #0f172a);"><em>$1</em></strong>')
+      .replace(/\*\*((?:(?!\*\*).)+?)\*\*/g, '<strong style="font-weight: 700; color: var(--color-text, #0f172a);">$1</strong>')
       .replace(/(?<!\*)\*([^*]+?)\*(?!\*)/g, '<em>$1</em>');
 
     // 6. Restore protected tokens

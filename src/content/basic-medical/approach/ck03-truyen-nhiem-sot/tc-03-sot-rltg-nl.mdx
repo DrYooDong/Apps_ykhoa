@@ -70,21 +70,91 @@ Cần phân biệt rõ hai thành tố của ý thức: **Mức độ tỉnh tá
 
 ## 3. CĂN NGUYÊN CỐT LÕI GÂY SỐT KÈM RỐI LOẠN TRI GIÁC
 
-```
-             SỐT KÈM RỐI LOẠN TRI GIÁC Ở NGƯỜI LỚN
-                                │
-    ┌───────────────────┬───────┴───────────┬───────────────────┐
-    ▼                   ▼                   ▼                   ▼
-1. NHIỄM TRÙNG CNS   2. NHIỄM TRÙNG TOÀN    3. TĂNG THÂN NHIỆT  4. CHUYỂN HÓA /
-TRỰC TIẾP            THÂN / TRUYỀN NHIỄM    ÁC TÍNH & ĐỘC CHẤT  NỘI TIẾT KẾT HỢP
-• Viêm màng não mủ   • Nhiễm khuẩn huyết/   • Say nóng/say nắng • Cơn bão giáp trạng
-  (Phế cầu, Não mô     Sốc nhiễm trùng (SAE)  (Heat stroke)     • DKA / HHS có kèm
-  cầu, Listeria)     • Sốt rét thể não      • Hội chứng Serotonin nhiễm trùng
-• Viêm não virus       (P. falciparum)      • Hội chứng NMS do  • Bệnh não gan, suy
-  (HSV-1, Arbovirus) • Sốt Dengue thể não     thuốc an thần       thận, Wernicke
-• Áp xe não / mủ     • Sốt mò, Thương hàn   • Cai rượu nặng     • Viêm mạch não tự
-  dưới màng cứng       biến chứng não         (Delirium Tremens)  miễn / NMDA-R
-```
+<div class="flowchart-card">
+  <div class="flowchart-header">
+    <div class="flowchart-title"><i class="fa-solid fa-diagram-project" style="color: #e11d48;"></i> 4 NHÓM CĂN NGUYÊN CỐT LÕI GÂY SỐT KÈM RỐI LOẠN TRI GIÁC</div>
+    <span class="badge badge-blue">Pure Editorial SVG</span>
+  </div>
+  <div class="flowchart-svg-container">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 364" width="100%" height="100%" style="background: var(--color-surface, #ffffff); border-radius: 12px; font-family: system-ui, -apple-system, sans-serif;">
+      <defs>
+        <marker id="rltg1Arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+          <path d="M 0 1 L 10 5 L 0 9 z" fill="var(--color-text-muted, #64748b)" />
+        </marker>
+      </defs>
+
+      {/* Root Box */}
+      <rect x="210" y="16" width="540" height="48" rx="10" fill="rgba(225, 29, 72, 0.12)" stroke="#e11d48" stroke-width="2" />
+      <text x="480" y="38" text-anchor="middle" font-size="14" font-weight="800" fill="#e11d48">
+        SỐT KÈM RỐI LOẠN TRI GIÁC Ở NGƯỜI LỚN
+      </text>
+      <text x="480" y="55" text-anchor="middle" font-size="11" font-weight="600" fill="var(--color-text, #0f172a)">
+        Phân tầng 4 nhóm nguyên nhân cốt lõi theo cơ chế bệnh sinh
+      </text>
+
+      {/* Orthogonal 4-Way Connector */}
+      <line x1="480" y1="64" x2="480" y2="88" stroke="var(--color-text-muted, #64748b)" stroke-width="2" />
+      <line x1="132" y1="88" x2="828" y2="88" stroke="var(--color-text-muted, #64748b)" stroke-width="2" />
+      <line x1="132" y1="88" x2="132" y2="112" stroke="var(--color-text-muted, #64748b)" stroke-width="1.8" marker-end="url(#rltg1Arr)" />
+      <line x1="364" y1="88" x2="364" y2="112" stroke="var(--color-text-muted, #64748b)" stroke-width="1.8" marker-end="url(#rltg1Arr)" />
+      <line x1="596" y1="88" x2="596" y2="112" stroke="var(--color-text-muted, #64748b)" stroke-width="1.8" marker-end="url(#rltg1Arr)" />
+      <line x1="828" y1="88" x2="828" y2="112" stroke="var(--color-text-muted, #64748b)" stroke-width="1.8" marker-end="url(#rltg1Arr)" />
+
+      {/* Col 1: CNS Direct Infection */}
+      <rect x="24" y="114" width="216" height="232" rx="10" fill="rgba(225, 29, 72, 0.08)" stroke="#e11d48" stroke-width="1.8" />
+      <rect x="24" y="114" width="216" height="44" rx="10" fill="rgba(225, 29, 72, 0.16)" />
+      <text x="132" y="133" text-anchor="middle" font-size="11.5" font-weight="800" fill="#e11d48">1. NHIỄM TRÙNG CNS</text>
+      <text x="132" y="149" text-anchor="middle" font-size="10" font-weight="600" fill="var(--color-text, #0f172a)">Xâm lấn trực tiếp thần kinh</text>
+      <text x="38" y="180" font-size="10.5" font-weight="700" fill="#e11d48">• Viêm màng não mủ</text>
+      <text x="46" y="196" font-size="10" fill="var(--color-text-muted, #64748b)">(Phế cầu, Não mô cầu, Listeria)</text>
+      <text x="38" y="220" font-size="10.5" font-weight="700" fill="#e11d48">• Viêm não virus</text>
+      <text x="46" y="236" font-size="10" fill="var(--color-text-muted, #64748b)">(HSV-1, JEV, Arbovirus)</text>
+      <text x="38" y="260" font-size="10.5" font-weight="600" fill="var(--color-text, #0f172a)">• Áp xe não / mủ dưới MC</text>
+      <text x="38" y="284" font-size="10.5" font-weight="600" fill="var(--color-text, #0f172a)">• Lao màng não / Nấm</text>
+      <text x="46" y="300" font-size="10" fill="var(--color-text-muted, #64748b)">(Cryptococcus ở SGMD)</text>
+
+      {/* Col 2: Systemic Infection */}
+      <rect x="256" y="114" width="216" height="232" rx="10" fill="rgba(217, 119, 6, 0.08)" stroke="#d97706" stroke-width="1.8" />
+      <rect x="256" y="114" width="216" height="44" rx="10" fill="rgba(217, 119, 6, 0.16)" />
+      <text x="364" y="133" text-anchor="middle" font-size="11.5" font-weight="800" fill="#d97706">2. NHIỄM TRÙNG TOÀN THÂN</text>
+      <text x="364" y="149" text-anchor="middle" font-size="10" font-weight="600" fill="var(--color-text, #0f172a)">Truyền nhiễm nhiệt đới</text>
+      <text x="270" y="180" font-size="10.5" font-weight="700" fill="#d97706">• Nhiễm khuẩn huyết (SAE)</text>
+      <text x="278" y="196" font-size="10" fill="var(--color-text-muted, #64748b)">Bão cytokine / Suy đa tạng</text>
+      <text x="270" y="220" font-size="10.5" font-weight="700" fill="#d97706">• Sốt rét thể não</text>
+      <text x="278" y="236" font-size="10" fill="var(--color-text-muted, #64748b)">(Plasmodium falciparum)</text>
+      <text x="270" y="260" font-size="10.5" font-weight="600" fill="var(--color-text, #0f172a)">• Sốt Dengue thể não</text>
+      <text x="270" y="284" font-size="10.5" font-weight="600" fill="var(--color-text, #0f172a)">• Sốt mò (Scrub Typhus)</text>
+      <text x="270" y="308" font-size="10.5" font-weight="600" fill="var(--color-text, #0f172a)">• Thương hàn biến chứng não</text>
+
+      {/* Col 3: Hyperthermia & Toxins */}
+      <rect x="488" y="114" width="216" height="232" rx="10" fill="rgba(124, 58, 237, 0.08)" stroke="#7c3aed" stroke-width="1.8" />
+      <rect x="488" y="114" width="216" height="44" rx="10" fill="rgba(124, 58, 237, 0.16)" />
+      <text x="596" y="133" text-anchor="middle" font-size="11.5" font-weight="800" fill="#7c3aed">3. TĂNG THÂN NHIỆT</text>
+      <text x="596" y="149" text-anchor="middle" font-size="10" font-weight="600" fill="var(--color-text, #0f172a)">Ác tính &amp; Ngộ độc chất</text>
+      <text x="502" y="180" font-size="10.5" font-weight="700" fill="#7c3aed">• Say nóng / Say nắng</text>
+      <text x="510" y="196" font-size="10" fill="var(--color-text-muted, #64748b)">(Heat stroke: T &gt; 40°C, da khô)</text>
+      <text x="502" y="220" font-size="10.5" font-weight="600" fill="var(--color-text, #0f172a)">• Hội chứng Serotonin</text>
+      <text x="510" y="236" font-size="10" fill="var(--color-text-muted, #64748b)">(Giật cơ, tăng PX gân xương)</text>
+      <text x="502" y="260" font-size="10.5" font-weight="600" fill="var(--color-text, #0f172a)">• Hội chứng NMS</text>
+      <text x="510" y="276" font-size="10" fill="var(--color-text-muted, #64748b)">(Cứng ống chì, tăng vọt CK)</text>
+      <text x="502" y="300" font-size="10.5" font-weight="600" fill="var(--color-text, #0f172a)">• Cai rượu nặng (DTs)</text>
+      <text x="502" y="322" font-size="10.5" font-weight="600" fill="var(--color-text, #0f172a)">• Kháng Cholinergic</text>
+
+      {/* Col 4: Metabolic / Endocrine */}
+      <rect x="720" y="114" width="216" height="232" rx="10" fill="rgba(2, 132, 199, 0.08)" stroke="#0284c7" stroke-width="1.8" />
+      <rect x="720" y="114" width="216" height="44" rx="10" fill="rgba(2, 132, 199, 0.16)" />
+      <text x="828" y="133" text-anchor="middle" font-size="11.5" font-weight="800" fill="#0284c7">4. CHUYỂN HÓA / NỘI TIẾT</text>
+      <text x="828" y="149" text-anchor="middle" font-size="10" font-weight="600" fill="var(--color-text, #0f172a)">Phối hợp nhiễm trùng</text>
+      <text x="734" y="180" font-size="10.5" font-weight="700" fill="#0284c7">• Cơn bão giáp trạng</text>
+      <text x="742" y="196" font-size="10" fill="var(--color-text-muted, #64748b)">(Sốt rất cao, rung nhĩ nhanh)</text>
+      <text x="734" y="220" font-size="10.5" font-weight="600" fill="var(--color-text, #0f172a)">• DKA / HHS có nhiễm trùng</text>
+      <text x="734" y="246" font-size="10.5" font-weight="600" fill="var(--color-text, #0f172a)">• Bệnh não gan / Urê máu</text>
+      <text x="734" y="272" font-size="10.5" font-weight="600" fill="var(--color-text, #0f172a)">• Bệnh não Wernicke</text>
+      <text x="734" y="298" font-size="10.5" font-weight="600" fill="var(--color-text, #0f172a)">• Viêm mạch não tự miễn</text>
+      <text x="742" y="314" font-size="10" fill="var(--color-text-muted, #64748b)">(Viêm não kháng NMDA-R)</text>
+    </svg>
+  </div>
+</div>
 
 ### 3.1. Nhóm 1: Nhiễm trùng thần kinh trung ương trực tiếp (CNS Infections)
 *   **Viêm màng não mủ cấp tính (Acute Bacterial Meningitis):** Căn nguyên hàng đầu đe dọa tử vong nhanh. Ở người lớn, tác nhân thường gặp nhất là *Streptococcus pneumoniae* (phế cầu), *Neisseria meningitidis* (não mô cầu). Người cao tuổi ($\ge 50$ tuổi), phụ nữ có thai hoặc người suy giảm miễn dịch có thêm nguy cơ nhiễm *Listeria monocytogenes*.
@@ -116,38 +186,125 @@ TRỰC TIẾP            THÂN / TRUYỀN NHIỄM    ÁC TÍNH & ĐỘC CHẤT  
 
 Trước một bệnh nhân sốt kèm rối loạn tri giác, thái độ tiếp cận lâm sàng phải tuân thủ nghiêm ngặt nguyên tắc: **Cấp cứu hồi sức đi trước – Thăm khám, làm xét nghiệm song song – Điều trị kháng sinh/kháng virus kinh nghiệm không được trì hoãn**.
 
-```
-           BỆNH NHÂN SỐT KÈM RỐI LOẠN TRI GIÁC (Người lớn)
-                                │
-    ┌───────────────────────────┴───────────────────────────┐
-    ▼                                                       ▼
-BƯỚC 1: HỒI SỨC CẤP CỨU ABCDE & QUY TẮC "DEFG"          BƯỚC 2: KHAI THÁC BỆNH SỬ NHANH
-- A: Bảo vệ đường thở (Đặt NKQ nếu GCS ≤ 8)             - Khởi phát đột ngột hay từ từ?
-- B: Thở oxy duy trì SpO2 ≥ 94%                         - Tiền sử dùng thuốc (chống loạn thần, SSRI)
-- C: Thiết lập 2 đường truyền TM, hồi sức dịch nếu tụt HA - Dịch tễ (du lịch vùng sốt rét, đi rừng)
-- D: Đánh giá nhanh GCS, đồng tử                        - Tiền sử nghiện rượu, suy giảm miễn dịch
-- E: Bộc lộ toàn thân, đo nhiệt độ trung tâm
-- DEFG: BẮT BUỘC TEST ĐƯỜNG HUYẾT MAO MẠCH NGAY
-  (Xử trí glucose TM ngay nếu Glucose < 4 mmol/L)
-                                │
-                                ▼
-BƯỚC 3: THĂM KHÁM LÂM SÀNG TÌM DẤU HIỆU ĐỊNH KHU
-- Tìm dấu màng não: Cứng gáy, Kernig, Brudzinski
-- Tìm dấu thần kinh khu trú: Đồng tử bất đối xứng, liệt mặt, liệt nửa người
-- Khám da: Tử ban hoại tử (não mô cầu), vết loét đen Eschar (sốt mò)
-- Đánh giá trương lực cơ: Cứng đờ ống chì (NMS) vs Run giật cơ/myoclonus (Serotonin)
-                                │
-                                ▼
-BƯỚC 4: QUYẾT ĐỊNH XÉT NGHIỆM KHẨN & CHỌN LỰA CT vs LP
-(Lấy 2 bộ cấy máu + xét nghiệm cấp cứu ban đầu)
-                                │
-        ┌───────────────────────┴───────────────────────┐
-        ▼ CÓ YẾU TỐ NGUY CƠ TĂNG ALNS                   ▼ KHÔNG CÓ YẾU TỐ NGUY CƠ
-(GCS sâu, dấu khu trú, co giật mới, suy giảm MD)       - Thực hiện CHỌC DÒ TỦY SỐNG (LP) NGAY
-- TIÊM NGAY KHÁNG SINH + ACYCLOVIR + DEXAMETHASONE     - Sau đó cho dùng ngay kháng sinh
-- Sau đó mới đưa đi chụp CT SỌ NÃO KHẨN CẤP
-- Nếu CT không có phù não/khối choán chỗ → Tiến hành LP
-```
+<div class="flowchart-card">
+  <div class="flowchart-header">
+    <div class="flowchart-title"><i class="fa-solid fa-diagram-project" style="color: #0d9488;"></i> THUẬT TOÁN TIẾP CẬN LÂM SÀNG SỐT KÈM RỐI LOẠN TRI GIÁC (4 BƯỚC)</div>
+    <span class="badge badge-blue">Pure Editorial SVG</span>
+  </div>
+  <div class="flowchart-svg-container">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 668" width="100%" height="100%" style="background: var(--color-surface, #ffffff); border-radius: 12px; font-family: system-ui, -apple-system, sans-serif;">
+      <defs>
+        <marker id="rltg2Arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+          <path d="M 0 1 L 10 5 L 0 9 z" fill="var(--color-text-muted, #64748b)" />
+        </marker>
+        <marker id="rltg2Red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+          <path d="M 0 1 L 10 5 L 0 9 z" fill="#e11d48" />
+        </marker>
+        <marker id="rltg2Green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+          <path d="M 0 1 L 10 5 L 0 9 z" fill="#059669" />
+        </marker>
+      </defs>
+
+      {/* Entry Box */}
+      <rect x="210" y="14" width="540" height="44" rx="10" fill="rgba(225, 29, 72, 0.12)" stroke="#e11d48" stroke-width="2" />
+      <text x="480" y="34" text-anchor="middle" font-size="13.5" font-weight="800" fill="#e11d48">
+        BỆNH NHÂN SỐT KÈM RỐI LOẠN TRI GIÁC (NGƯỜI LỚN)
+      </text>
+      <text x="480" y="50" text-anchor="middle" font-size="10.5" font-weight="600" fill="var(--color-text, #0f172a)">
+        Hồi sức đi trước • Thăm khám song song • Không trì hoãn kháng sinh/kháng virus
+      </text>
+
+      {/* Split to Step 1 & Step 2 */}
+      <line x1="480" y1="58" x2="480" y2="74" stroke="var(--color-text-muted, #64748b)" stroke-width="2" />
+      <line x1="246" y1="74" x2="714" y2="74" stroke="var(--color-text-muted, #64748b)" stroke-width="2" />
+      <line x1="246" y1="74" x2="246" y2="90" stroke="#e11d48" stroke-width="2" marker-end="url(#rltg2Red)" />
+      <line x1="714" y1="74" x2="714" y2="90" stroke="var(--color-text-muted, #64748b)" stroke-width="2" marker-end="url(#rltg2Arr)" />
+
+      {/* Step 1: ABCDE & DEFG */}
+      <rect x="24" y="92" width="444" height="174" rx="10" fill="rgba(225, 29, 72, 0.08)" stroke="#e11d48" stroke-width="1.8" />
+      <rect x="24" y="92" width="444" height="32" rx="10" fill="rgba(225, 29, 72, 0.16)" />
+      <text x="246" y="113" text-anchor="middle" font-size="12" font-weight="800" fill="#e11d48">
+        BƯỚC 1: HỒI SỨC CẤP CỨU ABCDE &amp; QUY TẮC "DEFG"
+      </text>
+      <text x="40" y="142" font-size="10.8" fill="var(--color-text, #0f172a)">• <tspan font-weight="700">A:</tspan> Bảo vệ đường thở (Đặt NKQ nếu GCS &le; 8)</text>
+      <text x="40" y="160" font-size="10.8" fill="var(--color-text, #0f172a)">• <tspan font-weight="700">B:</tspan> Thở oxy duy trì SpO2 &ge; 94%</text>
+      <text x="40" y="178" font-size="10.8" fill="var(--color-text, #0f172a)">• <tspan font-weight="700">C:</tspan> 02 đường truyền TM lớn, hồi sức dịch nếu tụt HA</text>
+      <text x="40" y="196" font-size="10.8" fill="var(--color-text, #0f172a)">• <tspan font-weight="700">D/E:</tspan> Đánh giá GCS, đồng tử; bộc lộ da &amp; đo nhiệt trung tâm</text>
+      <text x="40" y="218" font-size="10.8" font-weight="800" fill="#e11d48">• DEFG: BẮT BUỘC TEST ĐƯỜNG HUYẾT MAO MẠCH NGAY</text>
+      <text x="48" y="236" font-size="10.2" font-weight="600" fill="var(--color-text-muted, #64748b)">(Tiêm Glucose TM ngay nếu &lt; 4 mmol/L ± Thiamine nếu nghiện rượu)</text>
+
+      {/* Step 2: Rapid History */}
+      <rect x="492" y="92" width="444" height="174" rx="10" fill="rgba(2, 132, 199, 0.08)" stroke="#0284c7" stroke-width="1.8" />
+      <rect x="492" y="92" width="444" height="32" rx="10" fill="rgba(2, 132, 199, 0.16)" />
+      <text x="714" y="113" text-anchor="middle" font-size="12" font-weight="800" fill="#0284c7">
+        BƯỚC 2: KHAI THÁC BỆNH SỬ NHANH SONG SONG
+      </text>
+      <text x="508" y="146" font-size="10.8" fill="var(--color-text, #0f172a)">• <tspan font-weight="700">Diễn tiến:</tspan> Khởi phát đột ngột (giờ) hay bán cấp (ngày/tuần)?</text>
+      <text x="508" y="170" font-size="10.8" fill="var(--color-text, #0f172a)">• <tspan font-weight="700">Thuốc:</tspan> Chống loạn thần (NMS), SSRI/MAOI (Serotonin)?</text>
+      <text x="508" y="194" font-size="10.8" fill="var(--color-text, #0f172a)">• <tspan font-weight="700">Dịch tễ:</tspan> Du lịch vùng sốt rét, đi rừng rẫy (sốt mò), tiếp xúc dịch</text>
+      <text x="508" y="218" font-size="10.8" fill="var(--color-text, #0f172a)">• <tspan font-weight="700">Cơ địa:</tspan> Nghiện rượu (DTs, Wernicke), HIV / suy giảm miễn dịch</text>
+      <text x="508" y="242" font-size="10.8" fill="var(--color-text, #0f172a)">• <tspan font-weight="700">Bệnh nền:</tspan> Đái tháo đường, cường giáp, xơ gan, suy thận</text>
+
+      {/* Merge down to Step 3 */}
+      <line x1="246" y1="266" x2="246" y2="280" stroke="var(--color-text-muted, #64748b)" stroke-width="1.8" />
+      <line x1="714" y1="266" x2="714" y2="280" stroke="var(--color-text-muted, #64748b)" stroke-width="1.8" />
+      <line x1="246" y1="280" x2="714" y2="280" stroke="var(--color-text-muted, #64748b)" stroke-width="1.8" />
+      <line x1="480" y1="280" x2="480" y2="296" stroke="var(--color-text-muted, #64748b)" stroke-width="2" marker-end="url(#rltg2Arr)" />
+
+      {/* Step 3: Focused Exam */}
+      <rect x="90" y="298" width="780" height="104" rx="10" fill="rgba(13, 148, 136, 0.09)" stroke="#0d9488" stroke-width="1.8" />
+      <rect x="90" y="298" width="780" height="30" rx="10" fill="rgba(13, 148, 136, 0.16)" />
+      <text x="480" y="318" text-anchor="middle" font-size="12" font-weight="800" fill="#0d9488">
+        BƯỚC 3: THĂM KHÁM LÂM SÀNG TÌM DẤU HIỆU ĐỊNH KHU
+      </text>
+      <text x="110" y="346" font-size="10.8" fill="var(--color-text, #0f172a)">• <tspan font-weight="700">Dấu màng não:</tspan> Cứng gáy, Kernig, Brudzinski</text>
+      <text x="490" y="346" font-size="10.8" fill="var(--color-text, #0f172a)">• <tspan font-weight="700">Khám da:</tspan> Tử ban hoại tử (não mô cầu), vết Eschar (sốt mò)</text>
+      <text x="110" y="370" font-size="10.8" fill="var(--color-text, #0f172a)">• <tspan font-weight="700">Thần kinh khu trú:</tspan> Đồng tử không đều, liệt dây sọ, liệt nửa người</text>
+      <text x="490" y="370" font-size="10.8" fill="var(--color-text, #0f172a)">• <tspan font-weight="700">Trương lực cơ:</tspan> Cứng ống chì (NMS) vs Giật cơ (Serotonin)</text>
+      <text x="480" y="392" text-anchor="middle" font-size="10.2" font-weight="600" fill="var(--color-text-muted, #64748b)">Song song: Soi đáy mắt tìm phù gai thị &amp; tìm ổ nhiễm trùng ngoài sọ (phổi, bụng, tiết niệu)</text>
+
+      {/* Down to Step 4 */}
+      <line x1="480" y1="402" x2="480" y2="424" stroke="var(--color-text-muted, #64748b)" stroke-width="2" marker-end="url(#rltg2Arr)" />
+
+      {/* Step 4: CT vs LP Decision */}
+      <rect x="170" y="426" width="620" height="46" rx="10" fill="rgba(217, 119, 6, 0.12)" stroke="#d97706" stroke-width="2" />
+      <text x="480" y="446" text-anchor="middle" font-size="12.5" font-weight="800" fill="#d97706">
+        BƯỚC 4: CẤY MÁU 2 BỘ + XÉT NGHIỆM KHẨN &amp; QUYẾT ĐỊNH CT SỌ NÃO vs LP
+      </text>
+      <text x="480" y="463" text-anchor="middle" font-size="10.5" font-weight="600" fill="var(--color-text, #0f172a)">
+        Đánh giá tiêu chuẩn chỉ định chụp CT sọ não trước khi chọc dò tủy sống (LP)
+      </text>
+
+      {/* Orthogonal Split: Risk vs No Risk */}
+      <line x1="480" y1="472" x2="480" y2="492" stroke="var(--color-text-muted, #64748b)" stroke-width="2" />
+      <line x1="246" y1="492" x2="714" y2="492" stroke="var(--color-text-muted, #64748b)" stroke-width="2" />
+      <line x1="246" y1="492" x2="246" y2="516" stroke="#e11d48" stroke-width="2" marker-end="url(#rltg2Red)" />
+      <line x1="714" y1="492" x2="714" y2="516" stroke="#059669" stroke-width="2" marker-end="url(#rltg2Green)" />
+
+      {/* Branch Left: High Risk -> CT first */}
+      <rect x="24" y="518" width="444" height="136" rx="10" fill="rgba(225, 29, 72, 0.1)" stroke="#e11d48" stroke-width="2" />
+      <rect x="24" y="518" width="444" height="32" rx="10" fill="#e11d48" />
+      <text x="246" y="539" text-anchor="middle" font-size="11.5" font-weight="800" fill="#ffffff">
+        CÓ YẾU TỐ NGUY CƠ TĂNG ALNS / CHỈ ĐỊNH CT
+      </text>
+      <text x="40" y="568" font-size="10.5" fill="var(--color-text-muted, #64748b)">(GCS &lt; 10–12, dấu khu trú, co giật mới, phù gai thị, SGMD)</text>
+      <text x="40" y="592" font-size="11" font-weight="800" fill="#e11d48">1. TIÊM NGAY KHÁNG SINH + ACYCLOVIR + DEXAMETHASONE</text>
+      <text x="40" y="614" font-size="10.8" font-weight="600" fill="var(--color-text, #0f172a)">2. Sau đó đưa đi chụp CT SỌ NÃO KHẨN CẤP</text>
+      <text x="40" y="636" font-size="10.8" font-weight="600" fill="var(--color-text, #0f172a)">3. Nếu CT không phù não / khối choán chỗ &rarr; Tiến hành LP</text>
+
+      {/* Branch Right: No Risk -> LP first */}
+      <rect x="492" y="518" width="444" height="136" rx="10" fill="rgba(5, 150, 105, 0.1)" stroke="#059669" stroke-width="2" />
+      <rect x="492" y="518" width="444" height="32" rx="10" fill="#059669" />
+      <text x="714" y="539" text-anchor="middle" font-size="11.5" font-weight="800" fill="#ffffff">
+        KHÔNG CÓ YẾU TỐ NGUY CƠ CHỈ ĐỊNH CT
+      </text>
+      <text x="508" y="572" font-size="11" font-weight="800" fill="#059669">1. Thực hiện CHỌC DÒ TỦY SỐNG (LP) NGAY LẬP TỨC</text>
+      <text x="508" y="596" font-size="10.8" font-weight="600" fill="var(--color-text, #0f172a)">2. Gửi ngay DNT: Tế bào, Sinh hóa, Gram, Cấy, PCR HSV</text>
+      <text x="508" y="620" font-size="10.8" font-weight="700" fill="var(--color-text, #0f172a)">3. Khởi trị ngay Kháng sinh + Acyclovir kinh nghiệm</text>
+      <text x="508" y="640" font-size="10.2" font-weight="600" fill="var(--color-text-muted, #64748b)">(Không chờ kết quả xét nghiệm DNT mới tiêm thuốc)</text>
+    </svg>
+  </div>
+</div>
 
 ---
 
@@ -230,9 +387,9 @@ Bệnh nhân cần được chụp CT sọ não có cản quang hoặc không c�
 6.  **Phù gai thị** trên soi đáy mắt.
 
 > ⚠️ **NGUYÊN TẮC VÀNG VỀ THỜI GIAN ĐIỀU TRỊ KHÁNG SINH (Crucial Timing Rule):**
-> *   Nếu bệnh nhân **KHÔNG CÓ** các dấu hiệu chỉ định CT ở trên: Tiến hành **Chọc dò tủy sống ngay lập tức**, sau đó cho kháng sinh tĩnh mạch liều đầu tiên.
-> *   Nếu bệnh nhân **CÓ CHỈ ĐỊNH CHỤP CT**: **BẮT BUỘC LẤY CẤY MÁU VÀ TIÊM NGAY KHÁNG SINH PHỔ RỘNG + ACYCLOVIR + DEXAMETHASONE TRƯỚC KHI ĐƯA ĐI CHỤP CT**.
-> *   **Tuyệt đối không được trì hoãn kháng sinh để chờ đưa bệnh nhân đi chụp CT sọ não hoặc chờ kết quả chọc dò tủy sống**. Việc chậm trễ kháng sinh dù chỉ 1–2 giờ đã được chứng minh làm tăng gấp đôi tỷ lệ tử vong trong viêm màng não mủ. Việc dùng 1 liều kháng sinh duy nhất trước đó vài chục phút không làm thay đổi đáng kể số lượng tế bào hay sinh hóa DNT để chẩn đoán.
+> - Nếu bệnh nhân **KHÔNG CÓ** các dấu hiệu chỉ định CT ở trên: Tiến hành **Chọc dò tủy sống ngay lập tức**, sau đó cho kháng sinh tĩnh mạch liều đầu tiên.
+> - Nếu bệnh nhân **CÓ CHỈ ĐỊNH CHỤP CT**: **BẮT BUỘC LẤY CẤY MÁU VÀ TIÊM NGAY KHÁNG SINH PHỔ RỘNG + ACYCLOVIR + DEXAMETHASONE TRƯỚC KHI ĐƯA ĐI CHỤP CT**.
+> - **Tuyệt đối không được trì hoãn kháng sinh để chờ đưa bệnh nhân đi chụp CT sọ não hoặc chờ kết quả chọc dò tủy sống**. Việc chậm trễ kháng sinh dù chỉ 1–2 giờ đã được chứng minh làm tăng gấp đôi tỷ lệ tử vong trong viêm màng não mủ. Việc dùng 1 liều kháng sinh duy nhất trước đó vài chục phút không làm thay đổi đáng kể số lượng tế bào hay sinh hóa DNT để chẩn đoán.
 
 ---
 

@@ -224,10 +224,24 @@ export const APPROACH_SPECIALTIES: ApproachSpecialty[] = [
     icon: 'fa-lungs',
     color: '#0284c7',
     bgColor: 'rgba(2, 132, 199, 0.12)',
-    badge: '0 bài',
+    badge: '1 bài MDX',
     description: 'Tiếp cận khó thở, ho, ho ra máu, khò khè, tím, ngón tay dùi trống và diễn giải khí máu/X-quang ngực.',
     clinicalObjective: 'Phân loại nhanh suy hô hấp cấp, xác định cơ chế tim vs phổi và nhận diện các dấu hiệu nguy cơ đặt nội khí quản.',
-    lessons: []
+    lessons: buildLessons(5, 'ck05-ho-hap', 'Hô Hấp', 'HH', [
+      {
+        n: 1,
+        slug: 'kho-tho-cap-nl',
+        title: 'Tiếp Cận Khó Thở Cấp Ở Người Lớn (Acute Dyspnea in Adults)',
+        desc: '3 cơ chế sinh lý bệnh, nguyên tắc ổn định ABCDE & chuẩn độ SpO2 mục tiêu (92–96% | COPD 88–92%), tư thế khó thở (Orthopnea, Platypnea, Trepopnea), cận lâm sàng tại giường (ABG, ECG, POCUS, NT-proBNP, CTPA), lưu đồ Pure SVG và phác đồ 4 cấp cứu hàng đầu.',
+        keyTakeaway: 'Ổn định ABCDE và chuẩn độ oxy trước (COPD 88–92%); kết hợp POCUS tim–phổi + NT-proBNP phân biệt tim vs phổi và khởi động sớm CPAP/BiPAP trong phù phổi cấp do tim.',
+        urgency: 'emergent',
+        hasVault: true,
+        tags: ['Khó thở cấp', 'Phù phổi cấp', 'Đợt cấp COPD', 'Hen phế quản', 'Thuyên tắc phổi', 'Tràn khí màng phổi áp lực', 'POCUS', 'NIPPV'],
+        minutes: 25,
+        status: 'published',
+        redFlags: 'SpO2 < 88%, tụt huyết áp, tím tái, lơ mơ, thở rít thanh quản (Stridor), mất rì rào phế nang 1 bên + lệch khí quản (TKMP áp lực), ho bọt hồng.'
+      }
+    ], 13)
   },
 
   // =========================================================================
@@ -243,7 +257,7 @@ export const APPROACH_SPECIALTIES: ApproachSpecialty[] = [
     icon: 'fa-stomach',
     color: '#d97706',
     bgColor: 'rgba(217, 119, 6, 0.12)',
-    badge: '1 bài MDX',
+    badge: '2 bài MDX',
     description: 'Tiếp cận đau bụng cấp theo từng vùng giải phẫu và đối tượng đặc biệt, xuất huyết tiêu hóa, vàng da, bất thường men gan và báng bụng.',
     clinicalObjective: 'Phân định kịp thời bụng ngoại khoa cần mổ cấp cứu vs nội khoa, và tránh bỏ sót thai ngoài tử cung vỡ.',
     lessons: buildLessons(6, 'ck06-tieu-hoa-gan-mat', 'Tiêu Hóa – Gan Mật', 'TH', [
@@ -259,6 +273,19 @@ export const APPROACH_SPECIALTIES: ApproachSpecialty[] = [
         minutes: 25,
         status: 'published',
         redFlags: 'INR ≥ 1.5, bệnh não gan (lú lẫn, Asterixis), DILI thỏa Định luật Hy (ALT > 3× ULN + Bilirubin > 2× ULN không tắc mật), ALT/AST > 1000 U/L kèm tụt HA/sốc, Tam chứng Charcot / Ngũ chứng Reynolds.'
+      },
+      {
+        n: 2,
+        slug: 'dau-bung-cap',
+        title: 'Tiếp Cận Đau Bụng Cấp Ở Người Lớn (Acute Abdominal Pain)',
+        desc: 'Sinh lý thần kinh 3 thể đau (tạng, thành, quy chiếu), phân loại 6 vùng giải phẫu, 5 Red Flags bụng ngoại khoa, thử thai hCG bắt buộc cho 100% nữ sinh đẻ, cận lâm sàng theo bậc (Siêu âm, CT/CTA), lưu đồ Pure SVG và xử trí ban đầu.',
+        keyTakeaway: 'Sàng lọc 5 Red Flags bụng ngoại khoa trước tiên; luôn thử β-hCG cho 100% phụ nữ tuổi sinh đẻ, cảnh giác Thiếu máu mạc treo cấp khi đau không tương xứng khám bụng, và giảm đau Opioid liều thấp an toàn không che lấp chẩn đoán.',
+        urgency: 'emergent',
+        hasVault: true,
+        tags: ['Đau bụng cấp', 'Bụng ngoại khoa', 'Viêm phúc mạc', 'Thiếu máu mạc treo cấp', 'Thai ngoài tử cung', 'CT Scanner bụng'],
+        minutes: 25,
+        status: 'published',
+        redFlags: 'SBP < 90 hoặc MAP < 65 mmHg, bụng cứng như gỗ / phản ứng dội (+), mất nhu động ruột (Silent abdomen), đau dữ dội không tương xứng khám bụng (Thiếu máu mạc treo), khối phồng đập theo nhịp mạch (AAA).'
       }
     ], 11)
   },
@@ -311,10 +338,24 @@ export const APPROACH_SPECIALTIES: ApproachSpecialty[] = [
     icon: 'fa-brain',
     color: '#7c3aed',
     bgColor: 'rgba(124, 58, 237, 0.12)',
-    badge: '0 bài',
+    badge: '1 bài MDX',
     description: 'Tiếp cận đau đầu (SNOOP10), chóng mặt (TiTrATE & HINTS), co giật – trạng thái động kinh và rối loạn ý thức.',
     clinicalObjective: 'Phân biệt nhanh tổn thương thần kinh trung ương đe dọa tính mạng với nguyên nhân ngoại biên lành tính.',
-    lessons: []
+    lessons: buildLessons(8, 'ck08-than-kinh', 'Thần Kinh', 'TK', [
+      {
+        n: 1,
+        slug: 'roi-loan-tri-giac',
+        title: 'Tiếp Cận Rối Loạn Tri Giác Ở Người Lớn (Altered Mental Status & Coma)',
+        desc: 'Sinh lý học ARAS & vỏ não, thang điểm Glasgow (GCS), hồi sức ABCDE & Bộ ba cấp cứu hôn mê (Glucose, Thiamine, Naloxone), khám đồng tử & phản xạ thân não, phân biệt Độc chất–Chuyển hóa vs Cấu trúc, lưu đồ Pure SVG và xử trí bảo vệ não.',
+        keyTakeaway: 'Đo ngay CBG tại giường và ổn định ABCDE (đặt NKQ nếu GCS ≤ 8) trước khám thần kinh chi tiết; đồng tử đều + phản xạ AS (+) gợi ý Độc chất–Chuyển hóa, đồng tử giãn cố định 1 bên là báo động đỏ thoát vị não.',
+        urgency: 'emergent',
+        hasVault: true,
+        tags: ['Rối loạn tri giác', 'Hôn mê', 'Glasgow Coma Scale', 'ARAS', 'Hạ đường huyết', 'Bệnh não gan', 'Thoát vị não'],
+        minutes: 25,
+        status: 'published',
+        redFlags: 'GCS ≤ 8 mất bảo vệ đường thở, đồng tử giãn cố định 1 bên (thoát vị qua lều), CBG ≤ 4.0 mmol/L, sốt + cổ cứng / tử ban, tam chứng Cushing, thở ngáp / loạn nhịp.'
+      }
+    ], 12)
   },
 
   // =========================================================================

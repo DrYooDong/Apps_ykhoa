@@ -1,7 +1,8 @@
 ---
-title: "Tiếp Cận Đau Ngực Cấp & 6 Sát Thủ Đe Dọa Tính Mạng"
+title: "Tiếp Cận Đau Ngực Cấp Ở Người Lớn (Acute Chest Pain in Adults)"
 slug: "tc-04-01-dau-nguc"
 code: "TC-TM-01"
+category: "approach"
 specialty: "ck04-tim-mach"
 specialtyLabel: "CK04: Tim Mạch"
 specialtyNumber: 4
@@ -10,477 +11,543 @@ order: 1
 urgency: "emergent"
 status: "published"
 version: "2.0.0"
-updatedAt: "2026-11-21"
+updatedAt: "2026-12-20"
 estimatedTime: 25
-description: "Phác đồ tiếp cận đau ngực cấp chuẩn AHA/ACC & ESC: đo ECG ≤ 10 phút, loại trừ 6 sát thủ đe dọa tính mạng, phân tầng HEART Score và thuật toán hs-cTn 0h/1h."
+description: "Tiếp cận cấp cứu có hệ thống đau ngực cấp ở người lớn: đánh giá ABCDE và đo ECG 12 chuyển đạo trong 10 phút đầu, khai thác 7 tính chất đau ngực, nhận diện và xử trí khẩn 5 nguyên nhân đe dọa tính mạng (ACS, Bóc tách ĐMC ngực, Thuyên tắc phổi, Chèn ép tim cấp, Tràn khí màng phổi áp lực), lưu đồ Pure SVG và ca lâm sàng Stanford A."
 tags:
   - "Tim mạch"
-  - "Cấp cứu"
   - "Đau ngực cấp"
-  - "ACS"
-  - "HEART Score"
-  - "ESC 0h/1h"
+  - "Hội chứng vành cấp"
+  - "Bóc tách động mạch chủ"
+  - "Thuyên tắc phổi"
+  - "Chèn ép tim cấp"
+  - "Tràn khí màng phổi áp lực"
+  - "ECG 12 chuyển đạo"
 icd10:
   - "R07.9"
   - "R07.2"
-  - "I20.9"
+  - "I21.9"
+  - "I71.0"
+  - "I26.9"
 clinicalPearls:
-  - "Mọi bệnh nhân đau ngực cấp phải được đo và đọc ECG 12 chuyển đạo trong vòng ≤ 10 phút đầu tiên (Door-to-ECG time)."
-  - "Đau khởi phát đột ngột đạt đỉnh ngay giây đầu tiên kiểu xé rách lan ra lưng + chênh huyết áp 2 tay > 20 mmHg: ưu tiên loại trừ Bóc tách động mạch chủ ngực."
-  - "Tràn khí màng phổi áp lực là chẩn đoán LÂM SÀNG CẤP CỨU — chọc kim giải áp ngay lập tức, tuyệt đối không trì hoãn chờ X-quang."
+  - "Đo và phiên giải điện tâm đồ 12 chuyển đạo trong vòng < 10 phút đầu tiên, đồng thời ổn định huyết động theo quy trình ABCDE trước khi đi sâu vào các nguyên nhân lành tính."
+  - "Không bao giờ dùng ngay thuốc chống đông hoặc tiêu sợi huyết cho bệnh nhân đau ngực cấp khi chưa đo huyết áp hai tay và loại trừ Bóc tách động mạch chủ ngực cấp (chênh HA tâm thu 2 tay > 20 mmHg, đau xé lan sau lưng)."
+  - "Một phim ECG ban đầu chưa có dấu hiệu thiếu máu cơ tim không cho phép loại trừ bệnh lý nguy hiểm; luôn đánh giá đầy đủ 5 nguyên nhân đe dọa tính mạng cấp tính (ACS, Bóc tách ĐMC, PE, Chèn ép tim, Tràn khí màng phổi áp lực)."
+  - "Tràn khí màng phổi áp lực là cấp cứu chẩn đoán lâm sàng tối khẩn — tuyệt đối không chờ chụp X-quang ngực nếu bệnh nhân đang suy sụp huyết động; chọc kim lớn 14G–16G giải áp ngay tại KLS 2 đường trung đòn."
 sections:
   - id: "sec-1"
     number: 1
-    title: "Định Nghĩa & Phân Loại"
+    title: "Đại Cương & Tầm Quan Trọng"
     icon: "fa-book-medical"
   - id: "sec-2"
     number: 2
-    title: "Cơ Chế Sinh Lý Bệnh"
-    icon: "fa-dna"
+    title: "ABCDE, 7 Tính Chất & Khám"
+    icon: "fa-stethoscope"
   - id: "sec-3"
     number: 3
-    title: "Red Flags & Phân Tầng"
-    icon: "fa-triangle-exclamation"
-  - id: "sec-4"
-    number: 4
-    title: "Bệnh Sử & Khám Định Hướng"
-    icon: "fa-user-doctor"
-  - id: "sec-5"
-    number: 5
-    title: "Chẩn Đoán Phân Biệt"
-    icon: "fa-list-check"
-  - id: "sec-6"
-    number: 6
-    title: "Cận Lâm Sàng Theo Bậc"
-    icon: "fa-vial"
-  - id: "sec-7"
-    number: 7
     title: "Lưu Đồ Tiếp Cận"
     icon: "fa-diagram-project"
-  - id: "sec-8"
-    number: 8
-    title: "Xử Trí Ban Đầu & Chuyển Tuyến"
+  - id: "sec-4"
+    number: 4
+    title: "5 Bệnh Lý Đe Dọa Tính Mạng"
+    icon: "fa-heart-pulse"
+  - id: "sec-5"
+    number: 5
+    title: "Bảng So Sánh & Xử Trí Khẩn"
     icon: "fa-truck-medical"
-  - id: "sec-9"
-    number: 9
-    title: "Ca Minh Họa, Pearls & EBM"
+  - id: "sec-6"
+    number: 6
+    title: "Ca Lâm Sàng Minh Họa"
+    icon: "fa-user-doctor"
+  - id: "sec-7"
+    number: 7
+    title: "Pearls & Tài Liệu Tham Khảo"
     icon: "fa-gem"
 ---
 
-# 🫀 TIẾP CẬN ĐAU NGỰC CẤP & 6 SÁT THỦ ĐE DỌA TÍNH MẠNG
+# 🫀 TIẾP CẬN ĐAU NGỰC CẤP Ở NGƯỜI LỚN (ACUTE CHEST PAIN IN ADULTS)
 
 <div class="module-badge-group">
   <span class="badge badge-red"><i class="fa-solid fa-stethoscope"></i> Tiếp Cận Lâm Sàng • TC-TM-01</span>
-  <span class="badge badge-blue"><i class="fa-solid fa-heart-pulse"></i> CK04 • Tim Mạch</span>
-  <span class="badge badge-purple"><i class="fa-solid fa-certificate"></i> AHA/ACC 2021 &amp; ESC 2023</span>
+  <span class="badge badge-blue"><i class="fa-solid fa-heart-pulse"></i> CK04 • Tim Mạch – Cấp Cứu</span>
+  <span class="badge badge-purple"><i class="fa-solid fa-certificate"></i> Harrison's • Conn's 2026 • Bates' • EBM</span>
 </div>
 
 <ApproachQuickNav />
 
-<section class="stats-strip" aria-label="Thông số chốt lâm sàng đau ngực cấp">
+<section class="stats-strip" aria-label="Thông số chốt lâm sàng tiếp cận đau ngực cấp ở người lớn">
   <div class="stats-grid">
     <div class="stat-card">
-      <div class="stat-val">&le; 10 phút</div>
-      <div class="stat-lbl">Thời gian Door-to-ECG bắt buộc</div>
+      <div class="stat-val">&gt; 6,5 triệu</div>
+      <div class="stat-lbl">Lượt khám ED mỗi năm tại Hoa Kỳ (4,7% cấp cứu; 1–2% chăm sóc ban đầu)</div>
     </div>
     <div class="stat-card">
-      <div class="stat-val">6 Sát Thủ</div>
-      <div class="stat-lbl">Nhóm Must-Not-Miss cần loại trừ đầu tiên</div>
+      <div class="stat-val">&gt; 50%</div>
+      <div class="stat-lbl">Ca đau ngực tại khoa Cấp cứu liên quan bệnh lý tim mạch nguy kịch (ACS, PE)</div>
     </div>
     <div class="stat-card">
-      <div class="stat-val">0h / 1h</div>
-      <div class="stat-lbl">Thuật toán hs-cTn chuẩn ESC</div>
+      <div class="stat-val">&lt; 10 phút</div>
+      <div class="stat-lbl">Thời gian vàng đo &amp; phiên giải ECG 12 chuyển đạo kể từ lúc tiếp nhận</div>
     </div>
     <div class="stat-card">
-      <div class="stat-val">&ge; 7 điểm</div>
-      <div class="stat-lbl">HEART Score nguy cơ MACE &gt; 50%</div>
+      <div class="stat-val">5 Sát Thủ</div>
+      <div class="stat-lbl">ACS • Bóc tách ĐMC • Thuyên tắc phổi • Chèn ép tim • TKMP áp lực</div>
     </div>
   </div>
 </section>
 
-## 1. Định Nghĩa & Phân Loại {#sec-1}
-**Đau ngực (Chest Pain)** là cảm giác đau, đè ép, siết chặt, nóng rát hoặc khó chịu khu trú giữa hàm dưới và rốn, bao gồm cả vùng sau xương ức, cánh tay, vai hoặc sau lưng. Theo khuyến cáo **AHA/ACC 2021**, thuật ngữ "đau ngực không điển hình" (*atypical*) không còn được khuyến khích sử dụng vì dễ gây chủ quan bỏ sót bệnh mạch vành; thay vào đó chia rõ thành 3 nhóm xác suất lâm sàng:
-
-- **Đau ngực do tim (Cardiac):** Đau đè ép, siết chặt sau xương ức, tăng khi gắng sức hoặc xúc động, giảm khi nghỉ hoặc ngậm Nitroglycerin (trong đau thắt ngực ổn định).
-- **Có thể do tim (Possible Cardiac):** Tính chất chưa hoàn toàn kinh điển nhưng vẫn có yếu tố gợi ý thiếu máu cơ tim (đặc biệt ở **nữ giới, người cao tuổi, bệnh nhân đái tháo đường** thường biểu hiện bằng khó thở, đau thượng vị, mệt lả hoặc vã mồ hôi đơn độc).
-- **Không do tim (Non-Cardiac):** Gợi ý rõ cơ chế thành ngực, màng phổi, tiêu hóa hoặc tâm lý — nhưng chỉ kết luận sau khi đã loại trừ các nguyên nhân nguy hiểm.
-
-Phân loại theo **thời gian khởi phát**:
-- **Đau ngực cấp (Acute):** Mới xuất hiện hoặc thay đổi tính chất (tăng tần suất, cường độ, thời gian kéo dài hoặc đau lúc nghỉ) trong vòng vài phút đến vài ngày → <UrgencyPill level="emergent" label="TỐI KHẨN TẠI CẤP CỨU" />.
-- **Đau ngực ổn định / mạn (Stable):** Kéo dài nhiều tuần–tháng với ngưỡng gắng sức dự đoán được → <UrgencyPill level="routine" label="ĐÁNH GIÁ NGOẠI TRÚ" />.
-
----
-
-## 2. Cơ Chế Sinh Lý Bệnh {#sec-2}
-Cảm giác đau vùng lồng ngực được dẫn truyền qua hai con đường thần kinh chính, giải thích tại sao tổn thương nội tạng lại gây cảm giác đau mơ hồ và lan xa:
-
-1. **Đau nội tạng (Visceral Pain — Tim, Động mạch chủ, Thực quản, Khí phế quản):** Dẫn truyền qua sợi giao cảm không myelin (sợi C) về sừng sau tủy sống tầng $T_1 - T_6$. Do hiện tượng **hội tụ thần kinh (convergence)** tại các đốt tủy này với dây thần kinh cảm giác bản thể, não bộ diễn giải tín hiệu thành đau sâu, đè nặng, khó chỉ rõ một điểm và lan lên hàm dưới ($C_2 - C_3$), vai trái hoặc mặt trong cánh tay trái ($T_1$).
-2. **Đau thành ngực / màng phổi (Somatic Pain — Cơ, Xương sườn, Màng phổi thành, Màng ngoài tim thành):** Dẫn truyền qua sợi có myelin (sợi $A\delta$) thuộc dây thần kinh liên sườn và thần kinh hoành ($C_3 - C_5$), gây đau nhói khu trú rõ một điểm, tăng khi ấn tại chỗ, hít sâu hoặc xoay trở.
-
-> **Cơ chế thiếu máu cục bộ cơ tim:** Khi cung lượng oxy mạch vành ($DO_2$) không đáp ứng nhu cầu tiêu thụ oxy cơ tim ($MVO_2$), tế bào cơ tim chuyển sang chuyển hóa yếm khí tạo Acid Lactic, Adenosine và Bradykinin kích thích đầu mút thần kinh giao cảm.
-
-$$\text{Mất cân bằng tưới máu} \iff \text{Cung cấp } O_2\ (\text{lưu lượng vành, Hb, } SaO_2) < \text{Nhu cầu } O_2\ (\text{tần số tim, sức căng thành, co bóp})$$
-*Liên kết nền tảng:* Xem thêm cơ chế vỡ mảng xơ vữa và huyết khối mạch vành tại [Cơ Chế Bệnh Sinh (CCBS)](#/basic-medical/co-che-benh-sinh) và huyết động tuần hoàn tại [Giải Phẫu & Sinh Lý Tim Mạch](#/basic-medical/giai-phau-sinh-ly).
-
----
-
-## 3. Dấu Hiệu Báo Động (Red Flags) & Phân Tầng {#sec-3}
-Mục tiêu tối thượng trong 10 phút đầu là nhận diện và loại trừ **6 Sát Thủ Đau Ngực Đe Dọa Tính Mạng (The 6 Big Killers)**.
-
-<div class="infobox danger">
-  <div class="infobox-title"><i class="fa-solid fa-triangle-exclamation"></i> RED FLAGS BÁO ĐỘNG ĐỎ — XỬ TRÍ TỐI KHẨN NGAY LẬP TỨC</div>
-  <ul>
-    <li><strong>Rối loạn huyết động / hô hấp:</strong> Tụt huyết áp (HA tâm thu &lt; 90 mmHg), mạch nhanh &gt; 120 l/p hoặc chậm &lt; 50 l/p, SpO2 &lt; 92%, vã mồ hôi lạnh, rối loạn tri giác.</li>
-    <li><strong>Gợi ý Hội chứng vành cấp (ACS):</strong> Đau đè nặng sau xương ức &gt; 20 phút, lan hàm/vai/tay trái, kèm khó thở, buồn nôn; ECG có ST chênh lên/xuống hoặc block nhánh trái mới.</li>
-    <li><strong>Gợi ý Bóc tách động mạch chủ:</strong> Đau xé rách đạt đỉnh ngay giây đầu tiên lan giữa 2 xương bả vai, <strong>chênh HA tâm thu 2 tay &gt; 20 mmHg</strong>, mất mạch chi, âm thổi hở van ĐMC mới hoặc dấu thần kinh khu trú.</li>
-    <li><strong>Gợi ý Tràn khí màng phổi áp lực:</strong> Đau nhói + suy hô hấp tối cấp, mất rì rào phế nang 1 bên, gõ vang trống, <strong>khí quản lệch sang bên đối diện</strong>, tụt HA.</li>
-    <li><strong>Gợi ý Chèn ép tim cấp:</strong> Tam chứng Beck (Tụt HA + Tĩnh mạch cổ nổi + Tiếng tim mờ xa xăm) và mạch nghịch (Pulsus paradoxus &gt; 10 mmHg).</li>
-    <li><strong>Gợi ý Vỡ thực quản (Boerhaave):</strong> Đau ngực dữ dội ngay sau đợt nôn ói mạnh, tràn khí dưới da vùng cổ, sốt và sốc tiến triển nhanh.</li>
-  </ul>
+<div class="infobox info">
+  <div class="infobox-title"><i class="fa-solid fa-bullseye"></i> MỤC TIÊU BÀI HỌC &amp; PHẠM VI LÂM SÀNG</div>
+  <p style="margin-top: 0;"><em>Chuyên ngành: Nội khoa – Tim mạch &amp; Cấp cứu &bull; Đối tượng: Bác sĩ Đa khoa, Bác sĩ Nội khoa Nội trú, Bác sĩ Cấp cứu &amp; Học viên Y khoa.</em></p>
+  <ol style="margin-bottom: 0;">
+    <li>Nắm vững và khai thác đầy đủ <strong>7 tính chất của triệu chứng đau ngực</strong> (<em>7 key characteristics of chest pain</em>).</li>
+    <li>Nhận diện chuẩn xác và phân biệt thành thạo <strong>5 nguyên nhân đe dọa tính mạng cấp tính</strong> (<em>must-not-miss life-threatening causes</em>).</li>
+    <li>Thực hiện quy trình chỉ định và phiên giải cận lâm sàng cốt lõi trong vòng <strong>10 phút đầu</strong> (đặc biệt là điện tâm đồ 12 chuyển đạo và xét nghiệm chất chỉ điểm sinh học cơ tim độ nhạy cao).</li>
+    <li>Áp dụng thành thạo lưu đồ chẩn đoán và phác đồ xử trí cấp cứu ban đầu cho từng bệnh cảnh cụ thể.</li>
+  </ol>
 </div>
 
-### Phân Tầng Mức Độ Khẩn Cấp Tại Tiếp Nhận
+---
 
-| Tầng xử trí | Mức độ | Tiêu chuẩn lâm sàng | Hành động bắt buộc |
-| :--- | :---: | :--- | :--- |
-| **Tầng 1** | <UrgencyPill level="emergent" /> | Bất kỳ Red Flag nào, STEMI trên ECG, huyết động không ổn định | Báo động đỏ, monitor liên tục, đường truyền TM, can thiệp tái tưới máu/chọc giải áp tức thì |
-| **Tầng 2** | <UrgencyPill level="urgent" /> | Đau ngực mới khởi phát, HEART Score 4–6, nghi PE/NSTEMI huyết động ổn | Lưu theo dõi cấp cứu, làm chuỗi hs-cTn 0h/1h, D-dimer/CTPA hoặc siêu âm tim |
-| **Tầng 3** | <UrgencyPill level="routine" /> | HEART Score 0–3, hs-cTn âm tính chuẩn 0h/1h, đau thành ngực/GERD rõ | Xuất viện sớm an toàn, hẹn tái khám ngoại trú &amp; hướng dẫn dấu hiệu quay lại |
+## 1. Đại Cương & Tầm Quan Trọng Lâm Sàng {#sec-1}
+
+- **Quy mô dịch tễ:** **Đau ngực cấp (*Acute chest pain*)** là một trong những lý do nhập viện khẩn cấp phổ biến nhất trên lâm sàng, chiếm khoảng **1% đến 2%** tổng số lượt khám chăm sóc ban đầu ngoại trú (*outpatient primary care visits*) và xếp thứ hai tại các khoa cấp cứu (*Emergency Department – ED*) với hơn **6,5 triệu lượt khám mỗi năm** tại Hoa Kỳ (tương đương **4,7%** tổng số lượt khám cấp cứu).
+- **Mức độ nghiêm trọng:** Mặc dù căn nguyên đau ngực rất đa dạng — từ các rối loạn lành tính (như cơ xương khớp, viêm sụn sườn, trào ngược dạ dày – thực quản) <UrgencyPill level="routine" label="CĂN NGUYÊN LÀNH TÍNH" /> đến các tình huống nguy kịch — thống kê chỉ ra rằng **hơn 50%** số trường hợp đau ngực tại khoa cấp cứu liên quan trực tiếp đến các bệnh lý tim mạch đe dọa tính mạng như **Hội chứng vành cấp (*Acute Coronary Syndrome – ACS*)** hoặc **Thuyên tắc phổi cấp (*Pulmonary Embolism – PE*)** <UrgencyPill level="emergent" label="ĐE DỌA TÍNH MẠNG" />.
+
+<div class="infobox danger">
+  <div class="infobox-title"><i class="fa-solid fa-triangle-exclamation"></i> NGUYÊN TẮC CỐT LÕI: LOẠI TRỪ 5 NGUYÊN NHÂN ĐE DỌA TÍNH MẠNG TRƯỚC TIÊN</div>
+  <p style="margin: 0;">Nhiệm vụ tối thượng của thầy thuốc lâm sàng khi tiếp nhận bệnh nhân đau ngực cấp là phân tầng nguy cơ khẩn cấp, nhận diện và loại trừ ngay lập tức <strong>5 nguyên nhân đe dọa tính mạng cấp tính (<em>Must-not-miss causes</em>)</strong> — gồm: <strong>(1) Hội chứng vành cấp (ACS)</strong>, <strong>(2) Bóc tách động mạch chủ ngực cấp (ATAD)</strong>, <strong>(3) Thuyên tắc phổi cấp (APE)</strong>, <strong>(4) Chèn ép tim cấp (Cardiac Tamponade)</strong> và <strong>(5) Tràn khí màng phổi áp lực (Tension Pneumothorax)</strong> — trước khi thăm dò các nguyên nhân ít nguy hiểm hơn.</p>
+</div>
 
 ---
 
-## 4. Khai Thác Bệnh Sử & Khám Định Hướng {#sec-4}
-### Khai thác cơn đau theo cấu trúc SOCRATES
+## 2. Quy Trình Tiếp Cận & Thăm Khám Lâm Sàng {#sec-2}
 
-| Yếu tố | Câu hỏi trọng tâm | Gợi ý phân định |
-| :--- | :--- | :--- |
-| **S — Site (Vị trí)** | Đau sau xương ức lan tỏa hay chỉ bằng 1 đầu ngón tay? | Lan tỏa nắm tay (dấu Levine) → Tim; 1 điểm ấn đau chói → Thành ngực |
-| **O — Onset (Khởi phát)** | Tăng dần trong vài phút hay đạt đỉnh ngay giây đầu tiên? | Đạt đỉnh tức thì → Bóc tách ĐMC, TKMP, PE; tăng dần → ACS |
-| **C — Character (Tính chất)** | Đè ép, siết chặt, xé rách, nhói như dao đâm hay nóng rát? | Đè ép → ACS; Xé rách → Bóc tách ĐMC; Nhói kiểu màng phổi → PE/Viêm màng phổi |
-| **R — Radiation (Hướng lan)** | Lan hàm dưới, cánh tay trái/hai tay, hay xuyên sau lưng? | Lan 2 tay có LR+ cao nhất cho ACS; lan giữa 2 xương bả vai → Bóc tách ĐMC |
-| **A — Associated (Kèm theo)** | Vã mồ hôi lạnh, khó thở, ngất, ho ra máu, nôn ói dữ dội? | Vã mồ hôi (LR+ cao cho ACS); nôn mạnh trước đau → Boerhaave |
-| **T — Timing (Thời gian)** | Kéo dài vài giây, 5–15 phút hay &gt; 20 phút? | Vài giây thoáng qua ít do tim; &gt; 20 phút không giảm khi nghỉ → ACS |
-| **E — Exacerbating/Relieving** | Tăng khi gắng sức, hít sâu, nằm ngửa hay ấn vào ngực? | Giảm khi ngồi cúi trước → Viêm màng ngoài tim; giảm sau ăn/PPI → GERD |
-| **S — Severity (Mức độ)** | Thang điểm 1–10 và ảnh hưởng sinh hoạt | Đánh giá đáp ứng giảm đau (lưu ý: giảm đau với Nitroglycerin **không** phân biệt chắc chắn tim vs co thắt thực quản) |
+### 2.1. Đánh Giá Sự Ổn Định Huyết Động & Hồi Sức Ban Đầu (*Hemodynamic Assessment & ABCDE*)
 
-### Khám thực thể tập trung (Focused Bedside Exam)
+- Quá trình đánh giá sự ổn định huyết động (*hemodynamic stability*) và khai thác bệnh sử phải diễn ra **đồng thời**.
+- Ngay khi tiếp cận người bệnh: Đánh giá nhanh theo quy trình **ABCDE** (*Airway, Breathing, Circulation, Disability, Exposure*), cho thở oxy duy trì **$\text{SpO}_2 > 95\%$** (trừ trường hợp bệnh nhân có nguy cơ suy hô hấp tăng $\text{CO}_2$ máu), thiết lập đường truyền tĩnh mạch, mắc monitor theo dõi sinh hiệu liên tục và **đo – phiên giải ECG 12 chuyển đạo trong vòng &lt; 10 phút**.
 
-1. **Sinh hiệu 2 bên:** Đo huyết áp cả hai tay (tìm chênh &gt; 20 mmHg), tần số mạch, nhịp thở, $\text{SpO}_2$ và nhiệt độ.
-2. **Tim mạch:** Tĩnh mạch cổ nổi (JVP), mạch nghịch, tiếng $S_3$ gallop, âm thổi hở van 2 lá mới (đứt cơ nhú) hoặc hở van ĐMC mới (bóc tách gốc ĐMC), tiếng cọ màng ngoài tim.
-3. **Hô hấp:** Cân xứng di động lồng ngực, vị trí khí quản, gõ phổi (vang trống vs đục), rì rào phế nang 2 bên, ran ẩm đáy phổi (phân độ Killip).
-4. **Thành ngực, bụng &amp; chi dưới:** Ấn khớp ức–sườn, tìm tràn khí dưới da vùng cổ, mụn nước Zona theo khoanh da, ấn bụng loại trừ đau thượng vị do tụy/mật và đo chu vi bắp chân 2 bên tìm huyết khối tĩnh mạch sâu (DVT).
+### 2.2. Khai Thác 7 Tính Chất Của Triệu Chứng Đau Ngực (*7 Key Characteristics*)
 
----
-
-## 5. Chẩn Đoán Phân Biệt {#sec-5}
-### Tầng A — 6 Sát Thủ Không Được Bỏ Sót (The 6 Big Killers)
+Bệnh sử chi tiết là chìa khóa định hướng chẩn đoán hàng đầu tại giường bệnh:
 
 <div class="table-responsive">
 <table class="table-modern">
   <thead>
     <tr>
-      <th>Bệnh lý đe dọa tính mạng</th>
-      <th>Tính chất đau đặc trưng</th>
-      <th>Dấu hiệu lâm sàng gợi ý</th>
-      <th>Cận lâm sàng xác định</th>
+      <th style="width: 22%;">Tính chất đau ngực</th>
+      <th style="width: 46%;">Biểu hiện lâm sàng ghi nhận</th>
+      <th style="width: 32%;">Định hướng chẩn đoán</th>
     </tr>
   </thead>
   <tbody>
     <tr>
-      <td><strong>1. Hội chứng vành cấp (STEMI / NSTEMI / UA)</strong></td>
-      <td>Đè ép, siết chặt sau xương ức &gt; 20 phút; lan hàm, vai, cánh tay trái hoặc hai tay.</td>
-      <td>Vã mồ hôi lạnh, khó thở, tụt HA, ran ẩm đáy phổi (<em>S3 gallop</em>).</td>
-      <td>ECG 12 chuyển đạo, chuỗi <strong>hs-cTn 0h/1h</strong>, chụp mạch vành qua da.</td>
+      <td><strong>1. Vị trí</strong><br />(<em>Location</em>)</td>
+      <td>Vùng sau xương ức (<em>substernal</em>), trước tim (<em>precordial</em>), hoặc khu trú một bên lồng ngực.</td>
+      <td>Sau xương ức gợi ý tim mạch/thực quản; một bên ngực gợi ý màng phổi/phổi/thành ngực.</td>
     </tr>
     <tr>
-      <td><strong>2. Bóc tách ĐMC ngực cấp (Stanford A/B)</strong></td>
-      <td>Đột ngột đạt đỉnh ngay giây đầu, cảm giác <strong>xé rách</strong> lan ra sau lưng.</td>
-      <td>Chênh HA tâm thu 2 tay &gt; 20 mmHg, mất mạch chi, hở van ĐMC mới, đột quỵ kèm theo.</td>
-      <td><strong>CTA ngực–bụng</strong> có cản quang (tiêu chuẩn vàng), siêu âm tim qua thực quản (TEE).</td>
+      <td><strong>2. Khởi phát</strong><br />(<em>Onset</em>)</td>
+      <td>&bull; <strong>Đột ngột trong vài giây/phút</strong> (<em>abrupt/sudden onset</em>).<br />&bull; <strong>Từ từ tiến triển</strong> (<em>gradual onset</em>).</td>
+      <td>&bull; Bóc tách động mạch chủ ngực, Tràn khí màng phổi.<br />&bull; Hội chứng vành cấp (ACS), Viêm màng ngoài tim.</td>
     </tr>
     <tr>
-      <td><strong>3. Thuyên tắc phổi diện rộng (PE)</strong></td>
-      <td>Đau kiểu màng phổi đột ngột kèm khó thở dữ dội không tương xứng khám phổi.</td>
-      <td>Thở nhanh &gt; 20 l/p, nhịp tim nhanh, tụt HA, dấu DVT 1 bên chân, ho ra máu.</td>
-      <td><strong>CTPA động mạch phổi</strong>, Wells/PERC + D-dimer, siêu âm tim (giãn thất phải, McConnell).</td>
+      <td><strong>3. Hướng lan</strong><br />(<em>Radiation</em>)</td>
+      <td>&bull; Lan vai / tay trái / cả hai tay / hàm.<br />&bull; Lan ra sau lưng giữa hai xương bả vai (<em>interscapular back</em>).<br />&bull; Lan lên cơ thang (<em>trapezius ridge</em>).</td>
+      <td>&bull; Thiếu máu cơ tim (<em>myocardial ischemia</em>).<br />&bull; Bóc tách động mạch chủ ngực.<br />&bull; Viêm màng ngoài tim (<em>pericarditis</em>).</td>
     </tr>
     <tr>
-      <td><strong>4. Tràn khí màng phổi áp lực</strong></td>
-      <td>Đau nhói ngực 1 bên đột ngột kèm suy hô hấp tối cấp.</td>
-      <td>Mất rì rào phế nang 1 bên, gõ vang trống, <strong>khí quản lệch bên đối diện</strong>, tụt HA.</td>
-      <td><strong>Chẩn đoán lâm sàng</strong> (chọc kim giải áp ngay; siêu âm phổi mất lung sliding nếu có tại giường).</td>
+      <td><strong>4. Tính chất / Kiểu đau</strong><br />(<em>Character / Quality</em>)</td>
+      <td>&bull; Đè ép, bóp nghẹt, nặng ngực (<em>crushing/heavy/squeezing/pressure</em>).<br />&bull; Cảm giác <strong>xé rách</strong> (<em>tearing/ripping</em>).<br />&bull; Đau nhói kiểu màng phổi (<em>sharp/pleuritic</em>) tăng khi hít sâu.</td>
+      <td>&bull; Hội chứng vành cấp (ACS).<br />&bull; Bóc tách động mạch chủ ngực.<br />&bull; Thuyên tắc phổi (PE), Viêm phổi, TKMP, Viêm màng ngoài tim.</td>
     </tr>
     <tr>
-      <td><strong>5. Chèn ép tim cấp (Tamponade)</strong></td>
-      <td>Tức nặng ngực, khó thở nặng lên khi nằm ngửa.</td>
-      <td><strong>Tam chứng Beck</strong> (tụt HA, TM cổ nổi, tiếng tim mờ) + mạch nghịch &gt; 10 mmHg.</td>
-      <td><strong>POCUS siêu âm tim tại giường</strong>: tràn dịch màng tim đè sụp thất phải thì tâm trương.</td>
+      <td><strong>5. Mức độ đau</strong><br />(<em>Severity</em>)</td>
+      <td>Đau dữ dội đạt cường độ <strong>tối đa ngay từ khởi phát (10/10)</strong>.</td>
+      <td>Đặc trưng kinh điển của <strong>Bóc tách động mạch chủ ngực cấp</strong>.</td>
     </tr>
     <tr>
-      <td><strong>6. Vỡ thực quản tự phát (Boerhaave)</strong></td>
-      <td>Đau dữ dội sau xương ức / thượng vị ngay sau cơn nôn ói mạnh.</td>
-      <td>Tràn khí dưới da vùng cổ (lạo xạo), sốt cao, sốc nhiễm trùng, tràn dịch màng phổi trái.</td>
-      <td><strong>CT ngực uống cản quang tan trong nước</strong> (Gastrografin), X-quang tràn khí trung thất.</td>
+      <td><strong>6. Thời gian &amp; Diễn tiến</strong><br />(<em>Timing &amp; Duration</em>)</td>
+      <td>&bull; Kéo dài <strong>20 phút đến vài giờ</strong>.<br />&bull; Thoáng qua vài giây hoặc kéo dài <strong>&gt; 24 giờ liên tục</strong>.<br />&bull; Đau ngắn khi gắng sức, dịu khi nghỉ.</td>
+      <td>&bull; Gợi ý Nhồi máu cơ tim (MI).<br />&bull; Làm giảm khả năng ACS.<br />&bull; Đau thắt ngực ổn định (<em>stable angina</em>).</td>
+    </tr>
+    <tr>
+      <td><strong>7. Yếu tố tăng / giảm</strong><br />(<em>Aggravating &amp; Alleviating</em>)</td>
+      <td>&bull; Tăng khi hít vào / ho.<br />&bull; Tăng khi nằm ngửa, giảm rõ khi <strong>ngồi cúi ra trước</strong>.<br />&bull; Giảm sau khi dùng thuốc giãn mạch Nitrat (<em>Nitroglycerin</em>).<br />&bull; Tăng khi ấn tại chỗ thành ngực.</td>
+      <td>&bull; Nguyên nhân màng phổi / sụn sườn.<br />&bull; Viêm màng ngoài tim cấp.<br />&bull; Thiếu máu cơ tim hoặc co thắt thực quản.<br />&bull; Viêm sụn sườn (<em>costochondritis</em>).</td>
     </tr>
   </tbody>
 </table>
 </div>
 
-### Tầng B — Các Nguyên Nhân Thường Gặp Không Đe Dọa Tính Mạng Ngay
+### 2.3. Thăm Khám Thực Thể Có Định Hướng (*Focused Physical Examination*)
 
-| Nhóm nguyên nhân | Bệnh lý tiêu biểu | Đặc điểm phân biệt lâm sàng |
-| :--- | :--- | :--- |
-| **Cơ – Xương – Khớp** | Viêm sụn sườn (Costochondritis / Hội chứng Tietze) | Đau nhói khu trú, ấn khớp ức–sườn tái lập chính xác cơn đau, tăng khi xoay người |
-| **Tiêu hóa** | Trào ngược dạ dày thực quản (GERD), co thắt thực quản, loét dạ dày | Nóng rát sau xương ức tăng sau ăn no/nằm ngửa, ợ chua, giảm với kháng acid/PPI |
-| **Hô hấp** | Viêm phổi, viêm màng phổi (Pleurisy) | Sốt, ho đàm, đau kiểu màng phổi tăng khi hít sâu, nghe tiếng cọ màng phổi hoặc ran nổ |
-| **Tim mạch khác** | Viêm màng ngoài tim cấp không chèn ép | Đau sắc tăng khi hít sâu/nằm ngửa, giảm khi ngồi cúi ra trước; ST chênh lên lõm trên lan tỏa |
-| **Da – Thần kinh** | Zona liên sườn (Herpes Zoster) | Đau rát bỏng dọc 1 khoanh cảm giác (dermatome), mọc mụn nước thành chùm sau 1–3 ngày |
-| **Tâm thần** | Cơn hoảng loạn (Panic Attack) | Thở nhanh nông, tê quanh miệng/đầu ngón tay, sợ chết; ECG &amp; hs-cTn bình thường |
-
----
-
-## 6. Cận Lâm Sàng Theo Bậc {#sec-6}
-### Bảng Chỉ Định Cận Lâm Sàng 3 Bậc
-
-| Bậc | Xét nghiệm / CĐHA | Mục đích &amp; Thời điểm thực hiện |
-| :--- | :--- | :--- |
-| **Bậc 1 (Tối khẩn ≤ 10–30p)** | **ECG 12 chuyển đạo** (lặp lại mỗi 15–30p nếu còn đau), **hs-cTnI/T (0h)**, X-quang ngực tại giường, POCUS tim–phổi, Đường huyết mao mạch | Phát hiện STEMI ngay trong 10 phút; nhận diện tràn dịch màng tim, tràn khí màng phổi, trung thất giãn rộng |
-| **Bậc 2 (Định hướng 1–3h)** | **hs-cTn lúc 1h** (thuật toán ESC 0h/1h), CTM, Điện giải đồ, Creatinin, **D-dimer** (nếu Wells thấp–trung bình), NT-proBNP, Lipase (nếu đau lan thượng vị) | Rule-in / Rule-out NSTEMI trong 1 giờ; sàng lọc PE, suy tim cấp, thiếu máu nặng gây NMCT typ 2 |
-| **Bậc 3 (Chuyên sâu / Tiêu chuẩn vàng)** | **Chụp động mạch vành qua da (ICA)**, **CTA ngực–bụng** (loại trừ bóc tách ĐMC), **CTPA** (loại trừ PE), CT mạch vành (CCTA) hoặc Test gắng sức | Can thiệp mạch vành tức thì (PCI) hoặc xác định chẩn đoán các sát thủ mạch máu lớn |
-
-### Phân Tầng Nguy Cơ Bằng Thang Điểm HEART Score
-
-Thang điểm **HEART** lượng giá nguy cơ Biến cố Tim mạch Lớn (**MACE**: tử vong, NMCT, tái tưới máu vành) trong vòng 6 tuần ở bệnh nhân đau ngực không ST chênh lên:
-
-| Tiêu chí HEART | 0 Điểm | 1 Điểm | 2 Điểm |
-| :--- | :--- | :--- | :--- |
-| **H — History (Bệnh sử)** | Ít nghi ngờ mạch vành | Nghi ngờ mức độ trung bình | **Rất nghi ngờ đau ngực mạch vành kinh điển** |
-| **E — ECG (Điện tâm đồ)** | Hoàn toàn bình thường | Bất thường tái cực không đặc hiệu (LBBB cũ, phì đại thất trái) | **ST chênh xuống / T âm sâu mới rõ rệt** |
-| **A — Age (Tuổi)** | &lt; 45 tuổi | 45 – 64 tuổi | **≥ 65 tuổi** |
-| **R — Risk factors (YTNC)** | Không có YTNC tim mạch | 1 – 2 YTNC tim mạch | **≥ 3 YTNC HOẶC đã có tiền sử ASCVD** |
-| **T — Troponin (Men tim)** | ≤ Giới hạn trên bình thường (URL) | 1 – 3 × URL | **&gt; 3 × URL** |
-
-- **0 – 3 điểm (Nguy cơ thấp, MACE &lt; 1.7%):** Nếu hs-cTn 0h/1h âm tính → cân nhắc xuất viện sớm và theo dõi ngoại trú.
-- **4 – 6 điểm (Nguy cơ vừa, MACE 12 – 16%):** Nhập viện theo dõi, lặp lại hs-cTn, siêu âm tim và làm CCTA / test gắng sức.
-- **7 – 10 điểm (Nguy cơ cao, MACE &gt; 50%):** Nhập đơn vị mạch vành (CCU) và chiến lược chụp mạch vành can thiệp sớm.
+<div class="matrix-grid">
+  <div class="matrix-card">
+    <div class="matrix-card-title"><i class="fa-solid fa-gauge-high" style="color: #e11d48;"></i> Sinh hiệu &amp; Mạch ngoại vi</div>
+    <div class="matrix-card-desc">Đo <strong>huyết áp hai tay</strong>, tìm dấu hiệu <strong>chênh lệch huyết áp tâm thu 2 tay &gt; 20 mmHg</strong> hoặc bất đối xứng mạch ngoại vi (<em>radial-radial delay / pulse deficit</em>) &rarr; Gợi ý <strong>Bóc tách ĐMC ngực</strong>.</div>
+  </div>
+  <div class="matrix-card">
+    <div class="matrix-card-title"><i class="fa-solid fa-heart-pulse" style="color: #d97706;"></i> Khám tim mạch</div>
+    <div class="matrix-card-desc">Tìm tĩnh mạch cổ nổi (<em>JVD</em>), âm thổi mới (<em>hở van ĐMC cấp</em>), tiếng cọ màng tim (<em>pericardial friction rub</em>), tiếng T3 gallop, hoặc <strong>Tam chứng Beck</strong> (tụt HA, TM cổ nổi, tiếng tim mờ xa xăm) &rarr; <strong>Chèn ép tim cấp</strong>.</div>
+  </div>
+  <div class="matrix-card">
+    <div class="matrix-card-title"><i class="fa-solid fa-lungs" style="color: #0284c7;"></i> Khám hô hấp</div>
+    <div class="matrix-card-desc">Nghe rì rào phế nang hai bên. <strong>Mất rì rào phế nang một bên + gõ vang trống + lệch khí quản sang bên lành</strong> &rarr; <strong>Tràn khí màng phổi áp lực</strong>. Nghe rale ẩm/nổ gợi ý suy tim cấp hoặc viêm phổi.</div>
+  </div>
+  <div class="matrix-card">
+    <div class="matrix-card-title"><i class="fa-solid fa-person-walking" style="color: #7c3aed;"></i> Khám chi dưới</div>
+    <div class="matrix-card-desc">Tìm dấu hiệu <strong>huyết khối tĩnh mạch sâu chi dưới (<em>DVT</em>)</strong> như sưng phù, đau căng bắp chân một bên &rarr; Củng cố mạnh chẩn đoán <strong>Thuyên tắc phổi cấp (APE)</strong>.</div>
+  </div>
+</div>
 
 ---
 
-## 7. Lưu Đồ Tiếp Cận {#sec-7}
+## 3. Lưu Đồ Tiếp Cận Đau Ngực Cấp Ở Người Lớn {#sec-3}
+
 <div class="flowchart-card">
   <div class="flowchart-header">
-    <div class="flowchart-title"><i class="fa-solid fa-diagram-project" style="color: var(--color-primary, #e11d48);"></i> LƯU ĐỒ TIẾP CẬN ĐAU NGỰC CẤP TẠI CẤP CỨU (DOOR-TO-ECG &le; 10 PHÚT &amp; ESC 0h/1h)</div>
-    <span class="badge badge-red">Pure Editorial SVG</span>
+    <div class="flowchart-title"><i class="fa-solid fa-diagram-project" style="color: #e11d48;"></i> LƯU ĐỒ CHẨN ĐOÁN &amp; PHÂN TẦNG XỬ TRÍ ĐAU NGỰC CẤP Ở NGƯỜI LỚN</div>
+    <span class="badge badge-blue">Pure Editorial SVG</span>
   </div>
   <div class="flowchart-svg-container">
-    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 640" width="100%" height="100%" style="background: var(--color-surface, #ffffff); border-radius: 12px; font-family: system-ui, -apple-system, sans-serif;">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 720" width="100%" height="100%" style="background: var(--color-surface, #ffffff); border-radius: 12px; font-family: system-ui, -apple-system, sans-serif;">
       <defs>
-        <marker id="arrDark" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+        <marker id="cpArr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
           <path d="M 0 1 L 10 5 L 0 9 z" fill="var(--color-text-muted, #64748b)" />
         </marker>
-        <marker id="arrRed" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+        <marker id="cpRedArr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
           <path d="M 0 1 L 10 5 L 0 9 z" fill="#e11d48" />
         </marker>
-        <marker id="arrGreen" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+        <marker id="cpBlueArr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+          <path d="M 0 1 L 10 5 L 0 9 z" fill="#0284c7" />
+        </marker>
+        <marker id="cpGreenArr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
           <path d="M 0 1 L 10 5 L 0 9 z" fill="#059669" />
         </marker>
       </defs>
 
-      {/* Title */}
-      <text x="480" y="30" text-anchor="middle" font-size="16" font-weight="800" fill="var(--color-text, #0f172a)">
-        THUẬT TOÁN XỬ TRÍ &amp; PHÂN TẦNG ĐAU NGỰC CẤP (AHA/ACC &amp; ESC)
-      </text>
+      {/* Entry Node */}
+      <rect x="240" y="14" width="500" height="42" rx="10" fill="rgba(225, 29, 72, 0.14)" stroke="#e11d48" stroke-width="2" />
+      <text x="490" y="40" text-anchor="middle" font-size="13.5" font-weight="800" fill="#e11d48">BỆNH NHÂN NGƯỜI LỚN ĐAU NGỰC CẤP (ACUTE CHEST PAIN)</text>
 
-      {/* Step 1: Entry */}
-      <rect x="240" y="48" width="480" height="58" rx="10" fill="rgba(225, 29, 72, 0.1)" stroke="#e11d48" stroke-width="2" />
-      <text x="480" y="72" text-anchor="middle" font-size="13.5" font-weight="800" fill="#e11d48">
-        BƯỚC 1 (≤ 10 PHÚT): ABCDE • SINH HIỆU 2 TAY • ECG 12 CHUYỂN ĐẠO
-      </text>
-      <text x="480" y="92" text-anchor="middle" font-size="11.5" font-weight="600" fill="var(--color-text, #0f172a)">
-        Đặt đường truyền TM • Monitor liên tục • SpO2 • Sàng lọc huyết động không ổn định
-      </text>
+      <line x1="490" y1="56" x2="490" y2="82" stroke="var(--color-text-muted, #64748b)" stroke-width="2" marker-end="url(#cpArr)" />
 
-      {/* Arrow Down */}
-      <line x1="480" y1="106" x2="480" y2="140" stroke="var(--color-text-muted, #64748b)" stroke-width="2" marker-end="url(#arrDark)" />
+      {/* Step 1: ABCDE + ECG < 10 min */}
+      <rect x="130" y="88" width="720" height="72" rx="12" fill="rgba(2, 132, 199, 0.08)" stroke="#0284c7" stroke-width="2" />
+      <text x="490" y="110" text-anchor="middle" font-size="12.5" font-weight="800" fill="#0284c7">ĐÁNH GIÁ ỔN ĐỊNH HUYẾT ĐỘNG &amp; QUY TRÌNH ABCDE</text>
+      <text x="490" y="130" text-anchor="middle" font-size="11.2" fill="var(--color-text, #0f172a)">Thở Oxy (SpO2 &gt; 95%) • Lập đường truyền IV • Mắc Monitor sinh hiệu liên tục</text>
+      <text x="490" y="148" text-anchor="middle" font-size="11.2" font-weight="700" fill="#e11d48">ĐO &amp; PHIÊN GIẢI ECG 12 CHUYỂN ĐẠO TRONG &lt; 10 PHÚT ĐẦU + ĐO HA 2 TAY</text>
 
-      {/* Step 2: Decision Row */}
-      <rect x="290" y="142" width="380" height="44" rx="8" fill="var(--color-bg, #f8fafc)" stroke="var(--color-border, #cbd5e1)" stroke-width="1.8" />
-      <text x="480" y="169" text-anchor="middle" font-size="13" font-weight="800" fill="var(--color-text, #0f172a)">
-        ECG có ST chênh lên (STEMI) hoặc Sốc / TKMP áp lực?
-      </text>
+      {/* Split Orthogonal */}
+      <path d="M 490 160 L 490 186 L 200 186 L 200 214" fill="none" stroke="#e11d48" stroke-width="2" marker-end="url(#cpRedArr)" />
+      <path d="M 490 186 L 730 186 L 730 214" fill="none" stroke="#0284c7" stroke-width="2" marker-end="url(#cpBlueArr)" />
 
-      {/* Left Branch: YES (Emergent) */}
-      <path d="M 290 164 L 165 164 L 165 216" fill="none" stroke="#e11d48" stroke-width="2" marker-end="url(#arrRed)" />
-      <rect x="195" y="146" width="52" height="20" rx="4" fill="#e11d48" />
-      <text x="221" y="160" text-anchor="middle" font-size="11" font-weight="800" fill="#ffffff">CÓ</text>
+      {/* Split Labels */}
+      <rect x="52" y="174" width="296" height="22" rx="6" fill="var(--color-surface, #ffffff)" stroke="#e11d48" stroke-width="1.2" />
+      <text x="200" y="189" text-anchor="middle" font-size="10.2" font-weight="800" fill="#e11d48">MẤT ỔN ĐỊNH HUYẾT ĐỘNG (TỤT HA / SUY HÔ HẤP)</text>
 
-      <rect x="25" y="218" width="280" height="122" rx="10" fill="rgba(225, 29, 72, 0.12)" stroke="#e11d48" stroke-width="2" />
-      <text x="165" y="242" text-anchor="middle" font-size="13" font-weight="800" fill="#e11d48">
-        BÁO ĐỘNG ĐỎ CẤP CỨU
-      </text>
-      <text x="165" y="264" text-anchor="middle" font-size="11.5" font-weight="600" fill="var(--color-text, #0f172a)">
-        • STEMI: Kích hoạt Cath-lab (PCI &lt; 90p)
-      </text>
-      <text x="165" y="284" text-anchor="middle" font-size="11.5" font-weight="600" fill="var(--color-text, #0f172a)">
-        • TKMP áp lực: Chọc giải áp ngay
-      </text>
-      <text x="165" y="304" text-anchor="middle" font-size="11.5" font-weight="600" fill="var(--color-text, #0f172a)">
-        • Tamponade: Chọc hút màng tim (POCUS)
-      </text>
-      <text x="165" y="324" text-anchor="middle" font-size="11.5" font-weight="600" fill="var(--color-text, #0f172a)">
-        • Nghi Bóc tách ĐMC: Kiểm soát HA + CTA
-      </text>
+      <rect x="582" y="174" width="296" height="22" rx="6" fill="var(--color-surface, #ffffff)" stroke="#0284c7" stroke-width="1.2" />
+      <text x="730" y="189" text-anchor="middle" font-size="10.2" font-weight="800" fill="#0284c7">HUYẾT ĐỘNG ỔN ĐỊNH (7 TÍNH CHẤT + KHÁM)</text>
 
-      {/* Right Branch: NO */}
-      <path d="M 670 164 L 740 164 L 740 216" fill="none" stroke="var(--color-text-muted, #64748b)" stroke-width="2" marker-end="url(#arrDark)" />
-      <rect x="678" y="146" width="60" height="20" rx="4" fill="#0284c7" />
-      <text x="708" y="160" text-anchor="middle" font-size="11" font-weight="800" fill="#ffffff">KHÔNG</text>
+      {/* Left Branch: Unstable */}
+      <rect x="24" y="220" width="352" height="148" rx="12" fill="rgba(225, 29, 72, 0.06)" stroke="#e11d48" stroke-width="1.8" />
+      <rect x="24" y="220" width="352" height="30" rx="12" fill="rgba(225, 29, 72, 0.16)" />
+      <text x="200" y="240" text-anchor="middle" font-size="11.5" font-weight="800" fill="#e11d48">TÌM KIẾM &amp; XỬ TRÍ CẤP CỨU NGUY KỊCH TỨC THÌ</text>
+      <text x="38" y="272" font-size="11" fill="var(--color-text, #0f172a)"><tspan font-weight="700" fill="#e11d48">1. TKMP áp lực:</tspan> Chọc kim lớn KLS 2 ngay!</text>
+      <text x="38" y="296" font-size="11" fill="var(--color-text, #0f172a)"><tspan font-weight="700" fill="#e11d48">2. Chèn ép tim cấp:</tspan> TTE &amp; Chọc tháo dịch màng tim!</text>
+      <text x="38" y="320" font-size="11" fill="var(--color-text, #0f172a)"><tspan font-weight="700" fill="#e11d48">3. Bóc tách ĐMC / STEMI / PE sốc:</tspan></text>
+      <text x="48" y="338" font-size="10.5" fill="var(--color-text-muted, #64748b)">Hồi sức tích cực • Can thiệp mạch / Tiêu sợi huyết / Mổ khẩn</text>
+      <text x="200" y="358" text-anchor="middle" font-size="10" font-weight="700" fill="#e11d48">KHÔNG trì hoãn can thiệp để chờ X-quang</text>
 
-      <rect x="360" y="218" width="575" height="72" rx="10" fill="rgba(2, 132, 199, 0.09)" stroke="#0284c7" stroke-width="1.8" />
-      <text x="647" y="242" text-anchor="middle" font-size="13" font-weight="800" fill="#0284c7">
-        BƯỚC 2: SOCRATES • RÀ SOÁT 5 SÁT THỦ CÒN LẠI • hs-cTn (0h &amp; 1h)
-      </text>
-      <text x="647" y="264" text-anchor="middle" font-size="11.5" font-weight="600" fill="var(--color-text, #0f172a)">
-        Làm hs-cTn 0h, X-quang ngực, tính HEART Score • Nếu nghi PE/Bóc tách: Wells+D-dimer / CTA
-      </text>
+      {/* Right Branch: Stable -> Evaluate 5 Must-Not-Miss */}
+      <rect x="424" y="220" width="532" height="148" rx="12" fill="rgba(2, 132, 199, 0.06)" stroke="#0284c7" stroke-width="1.8" />
+      <rect x="424" y="220" width="532" height="30" rx="12" fill="rgba(2, 132, 199, 0.16)" />
+      <text x="690" y="240" text-anchor="middle" font-size="11.5" font-weight="800" fill="#0284c7">ĐÁNH GIÁ CÓ HỆ THỐNG 5 NGUYÊN NHÂN ĐE DỌA TÍNH MẠNG</text>
+      <text x="440" y="272" font-size="11" fill="var(--color-text, #0f172a)">• Khai thác đầy đủ <tspan font-weight="700">7 tính chất đau ngực</tspan> (Vị trí, Khởi phát, Lan, Kiểu đau, Mức độ, Thời gian, Yếu tố tăng/giảm)</text>
+      <text x="440" y="296" font-size="11" fill="var(--color-text, #0f172a)">• Khám định hướng: <tspan font-weight="700">HA 2 tay</tspan>, mạch quay, JVD, âm thổi mới, cọ màng tim, rì rào phế nang, DVT chi dưới</text>
+      <text x="440" y="320" font-size="11" fill="var(--color-text, #0f172a)">• Cận lâm sàng nền: <tspan font-weight="700">ECG 12 chuyển đạo</tspan>, <tspan font-weight="700">hs-cTnI/T</tspan>, D-Dimer (nếu nghi PE), X-quang ngực, TTE/CTA/CTPA</text>
+      <text x="690" y="352" text-anchor="middle" font-size="10.8" font-weight="800" fill="#0284c7">PHÂN TẦNG &amp; PHÂN NHÁNH 5 BỆNH LÝ MUST-NOT-MISS BÊN DƯỚI</text>
 
-      {/* Split to 3 ESC 0h/1h arms */}
-      <line x1="647" y1="290" x2="647" y2="330" stroke="var(--color-text-muted, #64748b)" stroke-width="2" />
-      <line x1="185" y1="330" x2="800" y2="330" stroke="var(--color-text-muted, #64748b)" stroke-width="2" />
-      <line x1="185" y1="330" x2="185" y2="372" stroke="#059669" stroke-width="2" marker-end="url(#arrGreen)" />
-      <line x1="490" y1="330" x2="490" y2="372" stroke="var(--color-text-muted, #64748b)" stroke-width="2" marker-end="url(#arrDark)" />
-      <line x1="800" y1="330" x2="800" y2="372" stroke="#e11d48" stroke-width="2" marker-end="url(#arrRed)" />
+      {/* Connector to 5 Must-Not-Miss Cards */}
+      <line x1="490" y1="368" x2="490" y2="392" stroke="var(--color-text-muted, #64748b)" stroke-width="1.8" />
+      <path d="M 106 392 L 874 392" fill="none" stroke="var(--color-text-muted, #64748b)" stroke-width="1.8" />
+      <line x1="106" y1="392" x2="106" y2="414" stroke="#e11d48" stroke-width="1.8" marker-end="url(#cpRedArr)" />
+      <line x1="298" y1="392" x2="298" y2="414" stroke="#d97706" stroke-width="1.8" marker-end="url(#cpArr)" />
+      <line x1="490" y1="392" x2="490" y2="414" stroke="#0284c7" stroke-width="1.8" marker-end="url(#cpBlueArr)" />
+      <line x1="682" y1="392" x2="682" y2="414" stroke="#7c3aed" stroke-width="1.8" marker-end="url(#cpArr)" />
+      <line x1="874" y1="392" x2="874" y2="414" stroke="#0d9488" stroke-width="1.8" marker-end="url(#cpArr)" />
 
-      {/* Arm 1: Rule-Out */}
-      <rect x="45" y="374" width="280" height="145" rx="10" fill="rgba(16, 185, 129, 0.1)" stroke="#059669" stroke-width="1.8" />
-      <text x="185" y="398" text-anchor="middle" font-size="13" font-weight="800" fill="#059669">
-        RULE-OUT (LOẠI TRỪ NMCT)
-      </text>
-      <text x="185" y="420" text-anchor="middle" font-size="11.5" font-weight="600" fill="var(--color-text, #0f172a)">
-        hs-cTn 0h rất thấp (đau &gt; 3h)
-      </text>
-      <text x="185" y="438" text-anchor="middle" font-size="11.5" font-weight="600" fill="var(--color-text, #0f172a)">
-        HOẶC 0h thấp &amp; Δ1h &lt; ngưỡng
-      </text>
-      <text x="185" y="464" text-anchor="middle" font-size="11.5" font-weight="700" fill="#059669">
-        HEART 0–3: Xuất viện an toàn
-      </text>
-      <text x="185" y="484" text-anchor="middle" font-size="11" fill="var(--color-text-muted, #64748b)">
-        Tìm nguyên nhân GERD, cơ xương, phổi
-      </text>
-      <text x="185" y="502" text-anchor="middle" font-size="11" fill="var(--color-text-muted, #64748b)">
-        Hẹn tái khám ngoại trú có kiểm soát
-      </text>
+      {/* Card 1: ACS */}
+      <rect x="20" y="420" width="172" height="176" rx="10" fill="rgba(225, 29, 72, 0.06)" stroke="#e11d48" stroke-width="1.6" />
+      <rect x="20" y="420" width="172" height="34" rx="10" fill="rgba(225, 29, 72, 0.16)" />
+      <text x="106" y="436" text-anchor="middle" font-size="10.5" font-weight="800" fill="#e11d48">1. HỘI CHỨNG VÀNH CẤP</text>
+      <text x="106" y="449" text-anchor="middle" font-size="9.5" font-weight="700" fill="var(--color-text, #0f172a)">(ACS / STEMI / NSTEMI)</text>
+      <text x="29" y="474" font-size="9.8" fill="var(--color-text, #0f172a)">• Đau đè ép &gt; 20 phút</text>
+      <text x="29" y="492" font-size="9.8" fill="var(--color-text, #0f172a)">• ECG: ST chênh lên/</text>
+      <text x="36" y="506" font-size="9.8" fill="var(--color-text, #0f172a)">xuống, T âm, new LBBB</text>
+      <text x="29" y="524" font-size="9.8" fill="var(--color-text, #0f172a)">• hs-cTnI/T tăng</text>
+      <text x="29" y="546" font-size="9.8" font-weight="700" fill="#e11d48">&rarr; Primary PCI &lt; 90'</text>
+      <text x="29" y="564" font-size="9.8" font-weight="700" fill="#e11d48">&rarr; DAPT + Anticoag</text>
+      <text x="29" y="582" font-size="9.5" fill="var(--color-text-muted, #64748b)">* Tránh Nitrat nếu MI thất P</text>
 
-      {/* Arm 2: Observe */}
-      <rect x="350" y="374" width="280" height="145" rx="10" fill="rgba(245, 158, 11, 0.1)" stroke="#d97706" stroke-width="1.8" />
-      <text x="490" y="398" text-anchor="middle" font-size="13" font-weight="800" fill="#d97706">
-        OBSERVE (VÙNG QUAN SÁT)
-      </text>
-      <text x="490" y="420" text-anchor="middle" font-size="11.5" font-weight="600" fill="var(--color-text, #0f172a)">
-        Không thuộc Rule-Out hay Rule-In
-      </text>
-      <text x="490" y="438" text-anchor="middle" font-size="11.5" font-weight="600" fill="var(--color-text, #0f172a)">
-        Hoặc HEART Score 4–6 điểm
-      </text>
-      <text x="490" y="464" text-anchor="middle" font-size="11.5" font-weight="700" fill="#d97706">
-        Lặp lại hs-cTn giờ thứ 3 + Echo tim
-      </text>
-      <text x="490" y="484" text-anchor="middle" font-size="11" fill="var(--color-text-muted, #64748b)">
-        Đo lại ECG khi đau tái phát
-      </text>
-      <text x="490" y="502" text-anchor="middle" font-size="11" fill="var(--color-text-muted, #64748b)">
-        Cân nhắc CCTA hoặc Test gắng sức
-      </text>
+      {/* Card 2: Aortic Dissection */}
+      <rect x="212" y="420" width="172" height="176" rx="10" fill="rgba(217, 119, 6, 0.06)" stroke="#d97706" stroke-width="1.6" />
+      <rect x="212" y="420" width="172" height="34" rx="10" fill="rgba(217, 119, 6, 0.16)" />
+      <text x="298" y="436" text-anchor="middle" font-size="10.5" font-weight="800" fill="#d97706">2. BÓC TÁCH ĐMC NGỰC</text>
+      <text x="298" y="449" text-anchor="middle" font-size="9.5" font-weight="700" fill="var(--color-text, #0f172a)">(Aortic Dissection)</text>
+      <text x="221" y="474" font-size="9.8" fill="var(--color-text, #0f172a)">• Đau xé rách 10/10</text>
+      <text x="228" y="488" font-size="9.8" fill="var(--color-text, #0f172a)">lan ra sau lưng</text>
+      <text x="221" y="506" font-size="9.8" fill="var(--color-text, #0f172a)">• Lệch HA 2 tay &gt; 20</text>
+      <text x="221" y="524" font-size="9.8" fill="var(--color-text, #0f172a)">• CTA ngực / TEE</text>
+      <text x="221" y="546" font-size="9.8" font-weight="700" fill="#d97706">&rarr; Hạ HR/HA (Labetalol)</text>
+      <text x="221" y="564" font-size="9.8" font-weight="700" fill="#d97706">&rarr; Mổ khẩn Stanford A</text>
+      <text x="221" y="582" font-size="9.5" font-weight="700" fill="#e11d48">* CẤM kháng đông/TSH</text>
 
-      {/* Arm 3: Rule-In */}
-      <rect x="655" y="374" width="280" height="145" rx="10" fill="rgba(225, 29, 72, 0.1)" stroke="#e11d48" stroke-width="1.8" />
-      <text x="795" y="398" text-anchor="middle" font-size="13" font-weight="800" fill="#e11d48">
-        RULE-IN (XÁC ĐỊNH NSTEMI)
-      </text>
-      <text x="795" y="420" text-anchor="middle" font-size="11.5" font-weight="600" fill="var(--color-text, #0f172a)">
-        hs-cTn 0h rất cao HOẶC Δ1h tăng mạnh
-      </text>
-      <text x="795" y="438" text-anchor="middle" font-size="11.5" font-weight="600" fill="var(--color-text, #0f172a)">
-        Hoặc HEART Score 7–10 điểm
-      </text>
-      <text x="795" y="464" text-anchor="middle" font-size="11.5" font-weight="700" fill="#e11d48">
-        Nhập CCU • Kháng kết tập + Kháng đông
-      </text>
-      <text x="795" y="484" text-anchor="middle" font-size="11" fill="var(--color-text-muted, #64748b)">
-        Phân tầng GRACE Score can thiệp &lt; 24h
-      </text>
-      <text x="795" y="502" text-anchor="middle" font-size="11" fill="var(--color-text-muted, #64748b)">
-        Lưu ý phân biệt NMCT typ 1 vs typ 2
-      </text>
+      {/* Card 3: PE */}
+      <rect x="404" y="420" width="172" height="176" rx="10" fill="rgba(2, 132, 199, 0.06)" stroke="#0284c7" stroke-width="1.6" />
+      <rect x="404" y="420" width="172" height="34" rx="10" fill="rgba(2, 132, 199, 0.16)" />
+      <text x="490" y="436" text-anchor="middle" font-size="10.5" font-weight="800" fill="#0284c7">3. THUYÊN TẮC PHỔI</text>
+      <text x="490" y="449" text-anchor="middle" font-size="9.5" font-weight="700" fill="var(--color-text, #0f172a)">(Pulmonary Embolism)</text>
+      <text x="413" y="474" font-size="9.8" fill="var(--color-text, #0f172a)">• Đau màng phổi, khó</text>
+      <text x="420" y="488" font-size="9.8" fill="var(--color-text, #0f172a)">thở đột ngột, DVT (+)</text>
+      <text x="413" y="506" font-size="9.8" fill="var(--color-text, #0f172a)">• Wells + D-Dimer</text>
+      <text x="413" y="524" font-size="9.8" fill="var(--color-text, #0f172a)">• CTPA (Gold Std)</text>
+      <text x="413" y="546" font-size="9.8" font-weight="700" fill="#0284c7">&rarr; Kháng đông (LMWH/</text>
+      <text x="420" y="560" font-size="9.8" font-weight="700" fill="#0284c7">UFH) ngay lập tức</text>
+      <text x="413" y="582" font-size="9.5" fill="var(--color-text-muted, #64748b)">* rtPA 100mg nếu sốc</text>
 
-      {/* Footer bar */}
-      <rect x="45" y="548" width="890" height="62" rx="10" fill="var(--color-bg, #f8fafc)" stroke="var(--color-border, #e2e8f0)" stroke-width="1.5" />
-      <text x="490" y="574" text-anchor="middle" font-size="12" font-weight="800" fill="var(--color-text, #0f172a)">
-        NGUYÊN TẮC AN TOÀN: Nếu ECG đầu tiên bình thường nhưng bệnh nhân vẫn còn đau ngực dai dẳng
-      </text>
-      <text x="490" y="595" text-anchor="middle" font-size="11.5" font-weight="600" fill="#e11d48">
-        → Lặp lại ECG mỗi 15–30 phút và đo thêm chuyển đạo thành sau (V7–V9) + thất phải (V3R–V4R)
-      </text>
+      {/* Card 4: Tamponade */}
+      <rect x="596" y="420" width="172" height="176" rx="10" fill="rgba(124, 58, 237, 0.06)" stroke="#7c3aed" stroke-width="1.6" />
+      <rect x="596" y="420" width="172" height="34" rx="10" fill="rgba(124, 58, 237, 0.16)" />
+      <text x="682" y="436" text-anchor="middle" font-size="10.5" font-weight="800" fill="#7c3aed">4. CHÈN ÉP TIM CẤP</text>
+      <text x="682" y="449" text-anchor="middle" font-size="9.5" font-weight="700" fill="var(--color-text, #0f172a)">(Cardiac Tamponade)</text>
+      <text x="605" y="474" font-size="9.8" fill="var(--color-text, #0f172a)">• Tam chứng Beck:</text>
+      <text x="612" y="488" font-size="9.8" fill="var(--color-text, #0f172a)">Tụt HA, JVD, tim mờ</text>
+      <text x="605" y="506" font-size="9.8" fill="var(--color-text, #0f172a)">• Mạch nghịch &gt; 10</text>
+      <text x="605" y="524" font-size="9.8" fill="var(--color-text, #0f172a)">• TTE: Đè sụp nhĩ/thất P</text>
+      <text x="605" y="546" font-size="9.8" font-weight="700" fill="#7c3aed">&rarr; Chọc tháo dịch màng</text>
+      <text x="612" y="560" font-size="9.8" font-weight="700" fill="#7c3aed">tim khẩn dưới siêu âm</text>
+      <text x="605" y="582" font-size="9.5" fill="var(--color-text-muted, #64748b)">* Hồi sức dịch tạm thời</text>
+
+      {/* Card 5: Tension PTX */}
+      <rect x="788" y="420" width="172" height="176" rx="10" fill="rgba(13, 148, 136, 0.06)" stroke="#0d9488" stroke-width="1.6" />
+      <rect x="788" y="420" width="172" height="34" rx="10" fill="rgba(13, 148, 136, 0.16)" />
+      <text x="874" y="436" text-anchor="middle" font-size="10.5" font-weight="800" fill="#0d9488">5. TKMP ÁP LỰC</text>
+      <text x="874" y="449" text-anchor="middle" font-size="9.5" font-weight="700" fill="var(--color-text, #0f172a)">(Tension Pneumothorax)</text>
+      <text x="797" y="474" font-size="9.8" fill="var(--color-text, #0f172a)">• Mất RRPN 1 bên</text>
+      <text x="797" y="492" font-size="9.8" fill="var(--color-text, #0f172a)">• Gõ vang trống</text>
+      <text x="797" y="510" font-size="9.8" fill="var(--color-text, #0f172a)">• Lệch khí quản bên lành</text>
+      <text x="797" y="528" font-size="9.8" fill="var(--color-text, #0f172a)">• Suy hô hấp / JVD (+)</text>
+      <text x="797" y="548" font-size="9.8" font-weight="700" fill="#0d9488">&rarr; Chọc kim 14G–16G</text>
+      <text x="804" y="562" font-size="9.8" font-weight="700" fill="#0d9488">KLS 2 trung đòn ngay</text>
+      <text x="797" y="582" font-size="9.5" fill="var(--color-text-muted, #64748b)">* Sau đó đặt DLMP KLS 4–5</text>
+
+      {/* Merge to Benign Evaluation */}
+      <path d="M 106 596 L 106 616 L 874 616 L 874 596" fill="none" stroke="var(--color-text-muted, #64748b)" stroke-width="1.6" />
+      <line x1="490" y1="616" x2="490" y2="638" stroke="#059669" stroke-width="2" marker-end="url(#cpGreenArr)" />
+
+      {/* Bottom Node: Benign */}
+      <rect x="80" y="644" width="820" height="58" rx="10" fill="rgba(5, 150, 105, 0.12)" stroke="#059669" stroke-width="1.8" />
+      <text x="490" y="666" text-anchor="middle" font-size="11.5" font-weight="800" fill="#059669">NẾU PHÂN TẦNG NGUY CƠ LOẠI TRỪ HOÀN TOÀN 5 BỆNH LÝ ĐE DỌA TÍNH MẠNG</text>
+      <text x="490" y="688" text-anchor="middle" font-size="11" fill="var(--color-text, #0f172a)">&rarr; Thăm dò nguyên nhân không nguy hiểm: GERD (Thử PPI), Viêm sụn sườn (Costochondritis), Cơn hoảng sợ / Tâm lý, v.v.</text>
     </svg>
   </div>
 </div>
 
 ---
 
-## 8. Xử Trí Ban Đầu & Chuyển Tuyến {#sec-8}
-### Nguyên Tắc Xử Trí Tức Thì Tại Giường Bệnh
+## 4. Phân Tích Chi Tiết 5 Bệnh Lý Đe Dọa Tính Mạng {#sec-4}
 
-1. **Ổn định ABCDE &amp; Oxy có chọn lọc:** Chỉ thở oxy khi $\text{SpO}_2 < 90\%$ hoặc suy hô hấp (tránh lạm dụng oxy gây co mạch vành ở bệnh nhân $\text{SpO}_2$ bình thường).
-2. **Nghi ngờ Hội chứng vành cấp (khi đã loại trừ bóc tách ĐMC):**
-   - Nhai **Aspirin 162–325 mg** ngay lập tức (nếu không chống chỉ định).
-   - Giảm đau ngực bằng Nitroglycerin ngậm dưới lưỡi (tránh nếu HA tâm thu &lt; 90 mmHg, nghi NMCT thất phải, hoặc dùng chất ức chế PDE-5 trong 24–48 giờ qua).
-   - Báo động Cath-lab với mục tiêu **Door-to-Balloon ≤ 90 phút** (hoặc ≤ 120 phút nếu chuyển viện).
-3. **Nghi ngờ Bóc tách động mạch chủ ngực:**
-   - **Tuyệt đối không dùng kháng đông / tiêu sợi huyết / Aspirin trước khi loại trừ.**
-   - Kiểm soát nhịp tim trước (mục tiêu 60–65 l/p bằng chẹn beta tĩnh mạch như Esmolol/Labetalol) rồi mới hạ huyết áp tâm thu về 100–120 mmHg để giảm lực xé thành mạch ($dP/dt$).
-4. **Chống sai lệch nhận thức (Cognitive Biases):**
-   - *Không dùng nghiệm pháp giảm đau bằng "GI cocktail" (Antacid/Lidocaine) hay Nitroglycerin để loại trừ ACS* — cả ACS và co thắt thực quản đều có thể đáp ứng.
+### 4.1. Hội Chứng Vành Cấp (*Acute Coronary Syndrome – ACS*) <UrgencyPill level="emergent" label="TÁI TƯỚI MÁU KHẨN" />
 
-### Tiêu Chuẩn Nhập Viện / Chuyển Tuyến Khẩn
+- **Sinh lý bệnh:** Nứt vỡ hoặc bào mòn mảng xơ vữa động mạch vành dẫn đến hình thành huyết khối gây tắc nghẽn lòng mạch.
+- **Đặc điểm lâm sàng:** Đau ngực đè ép sau xương ức kéo dài **&gt; 20 phút**, lan vai / tay trái / hàm, kèm vã mồ hôi, khó thở, buồn nôn.
+- **Cận lâm sàng cốt lõi:**
+  - **Điện tâm đồ 12 chuyển đạo (*12-lead ECG*):** Thực hiện và đọc trong vòng **10 phút đầu**. **STEMI** được chẩn đoán khi ST chênh lên $\ge 1\text{ mm}$ ở ít nhất 2 chuyển đạo chi liên tiếp hoặc $\ge 2\text{ mm}$ ở các chuyển đạo trước ngực, hoặc xuất hiện **Block nhánh trái mới (*new LBBB*)**. Với nhồi máu thành dưới, **bắt buộc đo thêm chuyển đạo thất phải ($V_3\text{R}, V_4\text{R}$)**.
+  - **Troponin tim độ nhạy cao (*hs-cTnI/T*):** Tiêu chuẩn vàng phát hiện hoại tử cơ tim.
+- **Phác đồ điều trị ban đầu:**
+  - **STEMI:** Tái tưới máu khẩn cấp với **Can thiệp mạch vành qua da thì đầu (*Primary PCI*)** nếu Thời gian Cửa – Bóng (*Door-to-Balloon*) **&lt; 90 phút**, hoặc **Tiêu sợi huyết (*Fibrinolysis*)** nếu triệu chứng **&lt; 12 giờ** và không thể chuyển PCI trong **90–120 phút**.
+  - **Thuốc phối hợp:** Kháng kết tập tiểu cầu kép **DAPT** (*Aspirin 150–325 mg + Ticagrelor 180 mg / Prasugrel 60 mg / Clopidogrel 300–600 mg*); Chống đông (*Enoxaparin 1 mg/kg SC bid* hoặc *UFH*); Chẹn beta (*Metoprolol*); Statin liều cao (*Atorvastatin 80 mg*).
 
-<div class="infobox pearl">
-  <div class="infobox-title"><i class="fa-solid fa-truck-medical"></i> CHỈ ĐỊNH CHUYỂN TUYẾN / NHẬP CCU–ICU NGAY</div>
-  <ul>
-    <li>Bất kỳ 1 trong 6 sát thủ đau ngực được xác định hoặc còn nghi ngờ cao chưa loại trừ được.</li>
-    <li>ECG có biến đổi thiếu máu mới, rối loạn nhịp nguy hiểm hoặc HEART Score ≥ 4 điểm.</li>
-    <li>Cơ sở tuyến đầu không có xét nghiệm hs-cTn hoặc không có năng lực can thiệp mạch vành (chuyển tuyến có xe cấp cứu, monitor, bác sĩ/điều dưỡng đi kèm).</li>
-  </ul>
+<div class="infobox danger">
+  <div class="infobox-title"><i class="fa-solid fa-ban"></i> LƯU Ý NHỒI MÁU CƠ TIM THẤT PHẢI</div>
+  <p style="margin: 0;">Trong nhồi máu cơ tim thất phải (chẩn đoán qua chuyển đạo $V_3\text{R}, V_4\text{R}$), <strong>tuyệt đối không dùng Nitrat và Lợi tiểu</strong> (gây sụp đổ tiền tải và tụt huyết áp nặng); tiến hành <strong>truyền dịch 1–2 lít</strong> để duy trì tiền tải thất phải.</p>
+</div>
+
+### 4.2. Bóc Tách Động Mạch Chủ Ngực Cấp (*Acute Thoracic Aortic Dissection – ATAD*) <UrgencyPill level="emergent" label="CẤM KHÁNG ĐÔNG • MỔ KHẨN" />
+
+- **Đặc điểm lâm sàng:** Đau ngực dữ dội khởi phát đột ngột (*sudden onset*), cảm giác **xé rách (*tearing/ripping*)** lan ra sau lưng giữa hai xương bả vai. Thăm khám thấy **chênh lệch huyết áp hai tay &gt; 20 mmHg**, mất mạch ngoại vi, hoặc tiếng thổi hở van ĐMC mới xuất hiện.
+- **Cận lâm sàng:** X-quang ngực thấy **trung thất giãn rộng (*widened mediastinum*)**. Chẩn đoán xác định bằng **Chụp cắt lớp vi tính động mạch chủ ngực cản quang (*CT Angiography – CTA*)** hoặc **Siêu âm tim qua thực quản (*TEE*)** tại giường.
+- **Xử trí cấp cứu:**
+  - **Chống chỉ định tuyệt đối** thuốc chống đông và tiêu sợi huyết.
+  - Hạ tần số tim và huyết áp khẩn cấp bằng **Chẹn beta đường tĩnh mạch (*Labetalol IV / Esmolol IV*)** đưa tần số tim xuống **60–70 chu kỳ/phút**, sau đó phối hợp **Sodium Nitroprusside IV** để đưa huyết áp tâm thu xuống **100–120 mmHg**.
+  - **Phẫu thuật mổ mở cấp cứu tối khẩn** cho bóc tách đoạn lên (**Stanford A**).
+
+### 4.3. Thuyên Tắc Phổi Cấp (*Acute Pulmonary Embolism – APE*) <UrgencyPill level="emergent" label="KHÁNG ĐÔNG / TIÊU SỢI HUYẾT" />
+
+- **Đặc điểm lâm sàng:** Đau ngực màng phổi (*pleuritic chest pain*) đột ngột, khó thở không tương xứng tổn thương nhu mô, thở nhanh, nhịp nhanh xoang, ho ra máu, ngất, kèm dấu hiệu **DVT** chi dưới.
+- **Cận lâm sàng:** Phân tầng nguy cơ theo **thang điểm Wells**. Định lượng **D-Dimer** có giá trị loại trừ cao ở nhóm nguy cơ thấp – trung bình. Chẩn đoán xác định bằng **Chụp cắt lớp vi tính động mạch phổi (*CTPA*)** — tiêu chuẩn vàng. ECG có thể thấy hình ảnh quá tải thất phải kinh điển **$\text{S}_1\text{Q}_3\text{T}_3$**.
+- **Xử trí cấp cứu:** Kháng đông ngay với **LMWH (*Enoxaparin 1 mg/kg SC bid*)** hoặc **Heparin không phân đoạn (UFH)**. Nếu thuyên tắc phổi nguy cơ cao có tụt huyết áp hoặc sốc tim: **Tiêu sợi huyết toàn thân (*rtPA 100 mg IV*)** hoặc phẫu thuật lấy huyết khối.
+
+### 4.4. Chèn Ép Tim Cấp (*Cardiac Tamponade*) & Viêm Màng Ngoài Tim Cấp (*Acute Pericarditis*) <UrgencyPill level="emergent" label="CHỌC DỊCH MÀNG TIM KHẨN" />
+
+- **Đặc điểm lâm sàng:**
+  - *Viêm màng ngoài tim cấp:* Đau ngực nhói kiểu màng phổi, tăng khi nằm ngửa, giảm khi ngồi cúi ra trước; nghe **tiếng cọ màng tim (*pericardial friction rub*)**. ECG thấy **ST chênh lên dạng lõm lan tỏa** và **PR chênh xuống**.
+  - *Chèn ép tim cấp:* Biểu hiện **Tam chứng Beck (*Beck's triad*)** gồm tụt huyết áp, tĩnh mạch cổ nổi, tiếng tim mờ xa xăm; kèm **mạch nghịch (*pulsus paradoxus &gt; 10 mmHg*)**.
+- **Cận lâm sàng:** **Siêu âm tim tại giường (*TTE*)** thấy dịch màng tim lượng nhiều kèm **đè sụp buồng nhĩ phải và thất phải trong thì tâm trương**.
+- **Xử trí cấp cứu:** Cấp cứu tối khẩn! Hồi sức dịch tạm thời và tiến hành **chọc tháo dịch màng tim cấp cứu (*Pericardiocentesis*)** dưới hướng dẫn siêu âm.
+
+### 4.5. Tràn Khí Màng Phổi Áp Lực (*Tension Pneumothorax*) <UrgencyPill level="emergent" label="CHỌC KIM GIẢI ÁP NGAY" />
+
+- **Đặc điểm lâm sàng:** Đau ngực đột ngột một bên, suy hô hấp dữ dội tiến triển nhanh, tĩnh mạch cổ nổi, **lệch khí quản sang bên lành**, **gõ vang trống** và **mất rì rào phế nang hoàn toàn** bên tổn thương.
+- **Xử trí cấp cứu:** Cấp cứu tối khẩn dựa vào lâm sàng — **tuyệt đối không chờ chụp X-quang ngực** nếu bệnh nhân đang suy sụp huyết động. Tiến hành **chọc kim lớn (*14G–16G*) giải áp khẩn cấp tại khoang liên sườn 2 đường trung đòn** bên tổn thương, sau đó đặt **ống dẫn lưu màng phổi tại khoang liên sườn 4–5 đường nách giữa**.
+
+---
+
+## 5. Bảng So Sánh Nhanh & Xử Trí Khẩn 5 Sát Thủ Đau Ngực {#sec-5}
+
+<div class="table-responsive">
+<table class="table-modern">
+  <thead>
+    <tr>
+      <th style="width: 18%;">Bệnh lý Must-Not-Miss</th>
+      <th style="width: 28%;">Dấu hiệu Lâm sàng Chốt</th>
+      <th style="width: 24%;">Cận lâm sàng Xác định</th>
+      <th style="width: 30%;">Xử trí Cấp cứu &amp; Lưu ý An toàn</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><strong>1. Hội chứng vành cấp (ACS)</strong></td>
+      <td>Đau đè ép sau xương ức &gt; 20 phút, lan vai/tay trái/hàm, vã mồ hôi.</td>
+      <td><strong>ECG &lt; 10 phút</strong> (ST chênh lên/xuống, T âm, new LBBB), <strong>hs-cTnI/T</strong>, đo $V_3\text{R}, V_4\text{R}$ nếu MI dưới.</td>
+      <td><strong>Primary PCI &lt; 90'</strong> hoặc TSH &lt; 12h; DAPT + Anticoag + Statin 80 mg. <strong>Cấm Nitrat/Lợi tiểu</strong> nếu MI thất phải.</td>
+    </tr>
+    <tr>
+      <td><strong>2. Bóc tách ĐMC ngực (ATAD)</strong></td>
+      <td>Đau xé rách 10/10 đột ngột lan sau lưng; <strong>lệch HA 2 tay &gt; 20 mmHg</strong>; hở van ĐMC mới.</td>
+      <td>X-quang trung thất rộng; xác định bằng <strong>CTA ngực</strong> hoặc <strong>TEE</strong> tại giường.</td>
+      <td><strong>Labetalol/Esmolol IV</strong> (HR 60–70) + Nitroprusside (SBP 100–120); mổ khẩn Stanford A. <strong>Cấm tuyệt đối kháng đông &amp; TSH</strong>.</td>
+    </tr>
+    <tr>
+      <td><strong>3. Thuyên tắc phổi cấp (APE)</strong></td>
+      <td>Đau màng phổi, khó thở đột ngột, nhịp nhanh xoang, ho máu, ngất, <strong>DVT (+)</strong>.</td>
+      <td>Thang điểm <strong>Wells</strong>, D-Dimer, ECG ($\text{S}_1\text{Q}_3\text{T}_3$); xác định bằng <strong>CTPA</strong>.</td>
+      <td><strong>LMWH (Enoxaparin)</strong> hoặc <strong>UFH</strong> ngay; <strong>rtPA 100 mg IV</strong> hoặc lấy huyết khối nếu tụt HA / sốc tim.</td>
+    </tr>
+    <tr>
+      <td><strong>4. Chèn ép tim cấp</strong></td>
+      <td><strong>Tam chứng Beck</strong> (tụt HA, JVD, tiếng tim mờ), mạch nghịch &gt; 10 mmHg.</td>
+      <td><strong>TTE tại giường:</strong> Dịch màng tim lượng nhiều, đè sụp nhĩ/thất phải thì tâm trương.</td>
+      <td>Hồi sức dịch tạm thời + <strong>Chọc tháo dịch màng tim cấp cứu</strong> dưới hướng dẫn siêu âm.</td>
+    </tr>
+    <tr>
+      <td><strong>5. TKMP áp lực</strong></td>
+      <td>Suy hô hấp nhanh, JVD (+), <strong>mất RRPN + gõ vang trống + lệch khí quản bên lành</strong>.</td>
+      <td><strong>Chẩn đoán lâm sàng</strong> — tuyệt đối không chờ X-quang khi mất ổn định.</td>
+      <td><strong>Chọc kim 14G–16G KLS 2 đường trung đòn</strong> giải áp ngay &rarr; Đặt dẫn lưu màng phổi KLS 4–5 đường nách giữa.</td>
+    </tr>
+  </tbody>
+</table>
 </div>
 
 ---
 
-## 9. Ca Minh Họa, Pearls & Trích Dẫn {#sec-9}
-### Ca Lâm Sàng Ngắn
+## 6. Ca Lâm Sàng Minh Họa (*Illustrative Clinical Case Study*) {#sec-6}
 
-> **Bệnh nhân:** Nam 58 tuổi, tiền sử tăng huyết áp bỏ trị 2 năm, vào cấp cứu vì đau ngực dữ dội khởi phát đột ngột 45 phút trước khi đang khiêng chậu cây, mô tả cảm giác "như dao xé xuyên ra giữa hai xương bả vai". Khám: HA tay phải 195/105 mmHg, HA tay trái 150/85 mmHg, mạch 108 l/p, nghe âm thổi tâm trương nhẹ 2/6 cạnh ức phải. ECG: phì đại thất trái, không ST chênh lên.
->
-> **Biện luận theo khung 9 bước:**
-> - **Red Flags:** Khởi phát đạt đỉnh ngay giây đầu + tính chất xé rách lan lưng + chênh HA 2 tay 45 mmHg (&gt; 20 mmHg) + âm thổi hở van ĐMC mới → gợi ý rất cao **Bóc tách động mạch chủ Stanford A**.
-> - **Hành động đúng:** **Không** cho Aspirin hay Heparin; kiểm soát tần số tim và huyết áp tĩnh mạch ngay (Labetalol/Nicardipine), chỉ định **CTA ngực–bụng khẩn cấp** và báo động phẫu thuật tim mạch.
+> **Hành chính &amp; Lý do vào viện:** Bệnh nhân **Nguyễn Văn T., Nam, 58 tuổi**, nhập viện vì **đau ngực dữ dội đột ngột lan ra sau lưng giờ thứ 2**.
+> - **Bệnh sử:** Cách nhập viện 2 giờ, khi đang nghỉ ngơi, bệnh nhân xuất hiện cơn đau ngực vùng sau xương ức đột ngột dữ dội mức độ **10/10**, mô tả cảm giác đau như **"xé ngực" (*tearing pain*)** lan trực tiếp ra sau lưng giữa hai xương bả vai. Cơn đau kèm vã mồ hôi lạnh, hoảng sợ và khó thở nhẹ. Không ngất, không ho ra máu, không sốt.
+> - **Tiền sử:** **Tăng huyết áp 10 năm** điều trị không liên tục; hút thuốc lá **35 gói.năm**. Không có tiền sử bệnh lý mạch vành trước đó.
 
-### Điểm Ngọc Lâm Sàng (Spaced Repetition Pearls)
+### 6.1. Thăm Khám Lâm Sàng & Cận Lâm Sàng Ban Đầu
 
-1. **Mốc thời gian vàng Door-to-ECG:** Bắt buộc đo và đọc ECG 12 chuyển đạo trong vòng **≤ 10 phút** kể từ khi tiếp nhận.
-2. **Đừng bỏ sót nhóm biểu hiện tương đương đau thắt ngực:** Ở bệnh nhân đái tháo đường, nữ giới và người cao tuổi, NMCT cấp có thể chỉ biểu hiện bằng khó thở cấp, đau thượng vị, buồn nôn hoặc mệt lả đột ngột.
-3. **HEART Score 7–10 điểm:** Nguy cơ biến cố tim mạch lớn (MACE) &gt; 50% trong 6 tuần — chỉ định nhập CCU và chiến lược xâm lấn sớm.
+<div class="table-responsive">
+<table class="table-modern">
+  <thead>
+    <tr>
+      <th style="width: 24%;">Hạng mục</th>
+      <th style="width: 44%;">Kết quả ghi nhận lúc vào viện</th>
+      <th style="width: 32%;">Ý nghĩa biện luận</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><strong>Sinh hiệu &amp; Huyết áp 2 tay</strong></td>
+      <td>Mạch: <strong>110 lần/phút</strong> (nhanh xoang) &bull; HA tay phải: <strong>185/105 mmHg</strong> &bull; HA tay trái: <strong>142/82 mmHg</strong> (<strong>chênh HA tâm thu 2 tay = 43 mmHg</strong>) &bull; Thân nhiệt $36.8^\circ\text{C}$ &bull; Thở 24 lần/phút &bull; $\text{SpO}_2$ 96% (khí trời).</td>
+      <td>Tăng huyết áp kịch phát kèm <strong>chênh lệch HA 2 tay &gt; 20 mmHg</strong> — dấu hiệu đặc hiệu cao của bóc tách động mạch chủ ngực.</td>
+    </tr>
+    <tr>
+      <td><strong>Khám Tim mạch</strong></td>
+      <td>T1, T2 rõ, không T3/T4 &bull; Nghe thấy <strong>tiếng thổi dạng phụt 2/6 ở KLS 2 bờ phải xương ức</strong> (nghi hở van ĐMC mới) &bull; TM cổ không nổi ở tư thế $45^\circ$ &bull; <strong>Mạch quay tay trái yếu rõ rệt</strong> (<em>radial-radial delay / pulse deficit</em>).</td>
+      <td>Xác nhận tổn thương gốc ĐMC và nhánh động mạch dưới đòn trái do lòng giả chèn ép.</td>
+    </tr>
+    <tr>
+      <td><strong>Hô hấp, Thần kinh &amp; CXK</strong></td>
+      <td>Thông khí đều 2 phổi, không rale ẩm, không cọ màng phổi &bull; Không dấu thần kinh định vị &bull; Ấn không đau điểm sụn sườn.</td>
+      <td>Loại trừ tràn khí màng phổi áp lực, viêm màng ngoài tim và viêm sụn sườn.</td>
+    </tr>
+    <tr>
+      <td><strong>ECG 12 chuyển đạo (phút thứ 5)</strong></td>
+      <td>Nhịp nhanh xoang 110 chu kỳ/phút, <strong>không có ST chênh lên hay ST chênh xuống điển hình của ACS</strong>, có dấu hiệu phì đại thất trái theo tiêu chuẩn Sokolow–Lyon.</td>
+      <td>Phù hợp tăng huyết áp lâu năm; chưa thấy bằng chứng STEMI/NSTEMI ban đầu.</td>
+    </tr>
+    <tr>
+      <td><strong>Xét nghiệm máu cấp</strong></td>
+      <td><strong>hs-cTnT: 0,012 ng/mL</strong> (bình thường &lt; 0,014 ng/mL) &bull; <strong>D-Dimer: 3.200 ng/mL</strong> (tăng cao).</td>
+      <td>hs-cTnT âm tính giờ thứ 2 giảm khả năng NMCT; D-Dimer tăng rất cao gặp trong cả PE và bóc tách ĐMC cấp.</td>
+    </tr>
+    <tr>
+      <td><strong>X-quang ngực tại giường</strong></td>
+      <td>Hình ảnh <strong>bóng trung thất giãn rộng (<em>widened mediastinum</em>)</strong>, chỉ số tim/lồng ngực 0,55.</td>
+      <td>Mảnh ghép X-quang kinh điển củng cố mạnh chỉ định chụp CTA ngực cấp cứu.</td>
+    </tr>
+  </tbody>
+</table>
+</div>
+
+### 6.2. Biện Luận Chẩn Đoán Phân Biệt & Xử Trí Xác Định
+
+1. **Hội chứng vành cấp (ACS):** Tuy đau ngực dữ dội nhưng tính chất đau xé lan sau lưng, chênh huyết áp 2 tay 43 mmHg, ECG không ST chênh và hs-cTnT âm tính giờ thứ 2 giúp loại trừ STEMI/NSTEMI ban đầu.
+2. **Thuyên tắc phổi cấp (APE):** D-Dimer tăng cao nhưng bệnh nhân không đau ngực kiểu màng phổi, không dấu DVT; chênh HA 2 tay và trung thất giãn rộng hướng ưu tiên về bệnh lý động mạch chủ.
+3. **Bóc tách động mạch chủ ngực cấp (ATAD) — Chẩn đoán ưu tiên:** Thỏa mãn đầy đủ yếu tố nguy cơ và tam chứng lâm sàng điển hình: *(1)* Đau ngực đột ngột dữ dội kiểu xé lan sau lưng; *(2)* Chênh lệch HA tâm thu 2 tay &gt; 20 mmHg và bất đối xứng mạch ngoại vi; *(3)* Bóng trung thất giãn rộng trên X-quang.
+4. **Cận lâm sàng xác định (CTA ngực cấp cứu):** Ghi nhận **lòng giả động mạch chủ (*false lumen*)** bắt nguồn từ **động mạch chủ lên (*ascending aorta*)** lan qua quai động mạch chủ xuống động mạch chủ bụng, gây hẹp lòng thật và hở van ĐMC cấp &rarr; **Chẩn đoán xác định: Bóc tách động mạch chủ ngực cấp Stanford A**.
+5. **Phác đồ điều trị cấp cứu tại chỗ:**
+   - **Bước 1 (An toàn thuốc):** **Tuyệt đối chống chỉ định** thuốc kháng đông (Heparin) và tiêu sợi huyết.
+   - **Bước 2 (Kiểm soát nhịp tim &amp; huyết áp tĩnh mạch):** Tiêm tĩnh mạch chậm **Labetalol 20 mg mỗi 10 phút** đưa tần số tim xuống **60–65 lần/phút**; phối hợp truyền tĩnh mạch **Sodium Nitroprusside** chỉnh liều đưa huyết áp tâm thu xuống **100–110 mmHg**.
+   - **Bước 3 (Phẫu thuật tối khẩn):** Hội chẩn Phẫu thuật Tim mạch tối khẩn, chuyển thẳng bệnh nhân lên phòng mổ cấp cứu để **thay đoạn động mạch chủ lên và tái tạo van động mạch chủ**.
+
+---
+
+## 7. Bài Học Lâm Sàng (Clinical Pearls) & Tài Liệu Tham Khảo {#sec-7}
+
+<div class="infobox pearl">
+  <div class="infobox-title"><i class="fa-solid fa-gem"></i> BÀI HỌC LÂM SÀNG CỐT LÕI (CLINICAL PEARLS)</div>
+  <ol style="margin-bottom: 0;">
+    <li><strong>Không bao giờ dùng ngay thuốc chống đông hoặc tiêu sợi huyết</strong> cho bệnh nhân đau ngực cấp khi chưa kiểm tra huyết áp hai tay và loại trừ Bóc tách động mạch chủ ngực cấp.</li>
+    <li><strong>Một phim ECG ban đầu chưa có dấu hiệu thiếu máu cơ tim không cho phép loại trừ bệnh lý nguy hiểm:</strong> Luôn nhạy bén với dấu hiệu chênh lệch huyết áp 2 tay &gt; 20 mmHg, đau xé lan sau lưng và trung thất giãn rộng.</li>
+    <li><strong>Đo ECG 12 chuyển đạo trong vòng &lt; 10 phút</strong> là nguyên tắc bất di bất dịch; khi có nhồi máu thành dưới, luôn đo thêm chuyển đạo thất phải ($V_3\text{R}, V_4\text{R}$) trước khi chỉ định Nitrat.</li>
+    <li><strong>Tràn khí màng phổi áp lực là chẩn đoán lâm sàng tối khẩn</strong> — chọc kim lớn 14G–16G tại KLS 2 đường trung đòn ngay lập tức mà không chờ X-quang nếu huyết động mất ổn định.</li>
+  </ol>
+</div>
 
 <div class="citation-box">
   <strong>Tài Liệu Tham Khảo (Chuẩn AMA):</strong>
   <ol>
-    <li>Gulati M, Levy PD, Mukherjee D, et al. 2021 AHA/ACC/ASE/CHEST/SAEM/SCCT/SCMR Guideline for the Evaluation and Diagnosis of Chest Pain. <em>Circulation</em>. 2021;144(22):e368-e454.</li>
-    <li>Byrne RA, Rossello X, Coughlan JJ, et al. 2023 ESC Guidelines for the management of acute coronary syndromes. <em>Eur Heart J</em>. 2023;44(38):3720-3826.</li>
-    <li>Six AJ, Backus BE, Kelder JC. Chest pain in the emergency room: value of the HEART score. <em>Neth Heart J</em>. 2008;16(6):191-196.</li>
-    <li>Isselbacher EM, Preventza O, Hamilton Black J 3rd, et al. 2022 ACC/AHA Guideline for the Diagnosis and Management of Aortic Disease. <em>Circulation</em>. 2022;146(24):e334-e482.</li>
+    <li>Swart R, Nischal N, Gupta S, Madan K. <em>BATES’ Pocket Guide to Physical Examination and History Taking</em>. 2nd South Asian ed. Wolters Kluwer; 2021.</li>
+    <li>Kellerman RD, Heidelbaugh JJ, Lee EM, Cayley WE Jr. Chest pain. In: <em>Conn’s Current Therapy 2026</em>. Elsevier; 2026:1-8.</li>
+    <li>Jameson JL, Fauci AS, Kasper DL, Hauser SL, Longo DL, Loscalzo J. <em>Harrison's Manual of Medicine</em>. 20th ed. McGraw-Hill Education; 2020.</li>
+    <li>Stern SC, Cifu AS, Altkorn D. <em>Symptoms to Diagnosis: An Evidence-Based Guide</em>. 4th ed. McGraw-Hill Education; 2020.</li>
+    <li>Trường Đại học Y Dược. <em>Các Vấn Đề Lâm Sàng Thiết Yếu của Chương Trình Đào Tạo Bác Sĩ Y Khoa</em>. Nhà xuất bản Y học; 2025:68-71.</li>
+    <li>Bộ môn Nội. <em>Tiếp Cận Các Vấn Đề Thiết Yếu Trong Chuyên Ngành Nội Khoa</em>. Nhà xuất bản Y học; 2026:1-15.</li>
+    <li>National Department of Health. <em>Clinical Guidelines for Management Level 4 Primary Care Hospitals Level 5 Secondary Hospitals Level 6 Tertiary Hospitals</em>. National Department of Health; 2023.</li>
+    <li>Emergency Medicine Association. <em>Algorithms for Emergency Medicine 2023</em>. Wiley-Blackwell; 2023.</li>
   </ol>
 </div>
 
 <div class="btn-row">
   <a href="#/basic-medical/tiep-can" class="btn btn-primary"><i class="fa-solid fa-arrow-left"></i> Quay lại Tiếp Cận Lâm Sàng</a>
-  <a href="#/basic-medical/co-che-benh-sinh" class="btn"><i class="fa-solid fa-microscope"></i> Xem CCBS Hội Chứng Vành Cấp</a>
+  <a href="#/basic-medical/tiep-can/ck06-tieu-hoa-gan-mat/tc-06-02-dau-bung-cap" class="btn"><i class="fa-solid fa-stethoscope"></i> Tiếp Cận Đau Bụng Cấp</a>
+  <a href="#/basic-medical/tiep-can/ck03-truyen-nhiem-sot/tc-03-sot-cap-tinh-nl" class="btn"><i class="fa-solid fa-temperature-high"></i> Tiếp Cận Sốt Cấp Tính</a>
 </div>

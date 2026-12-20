@@ -118,45 +118,182 @@ Sự xuất hiện triệu chứng lâm sàng và biến đổi điện tim ph�
 
 *Quy trình chẩn đoán 3 bước dựa trên Hướng dẫn Quốc gia Hà Lan và Hướng dẫn AAFP*:
 
-```
-                     HẠ KALI MÁU (Serum K+ < 3.5 mmol/L)
-                                    │
-       ┌────────────────────────────┴────────────────────────────┐
-       ▼                                                         ▼
-[Bước 1] Loại trừ Giả hạ Kali & Dịch chuyển Nội bào       Loại trừ Giả hạ K+
-       │                                              (Mẫu máu tăng bạch cầu
-       ├───────────────────────────────┐              > 100,000/mm3 để lâu)
-       ▼                               ▼
-  Có yếu tố dịch chuyển           Không do dịch chuyển
-  • Dùng Insulin / Salbutamol    (Mất K+ thực sự)
-  • Nhiễm kiềm máu cấp                 │
-  • Hạ nhiệt độ cơ thể                 ▼
-  • Liệt chu kỳ do hạ K+      [Bước 2] Kali nước tiểu (Urine K+)
-                                       │
-                       ┌───────────────┴───────────────┐
-                       ▼                               ▼
-               Urine K+ ≤ 15 - 20 mmol/L         Urine K+ > 15 - 20 mmol/L
-           (Mất Kali qua ngoài thận)             (Mất Kali qua thận)
-                       │                               │
-            ┌──────────┴──────────┐                    ▼
-            ▼                     ▼          [Bước 3] Huyết áp & Axit-Bazơ
-        Mất qua GI             Mất qua da              │
-    • Tiêu chảy, nôn mửa     • Vỗ mồ hôi       ┌───────┴───────┐
-    • Thuốc nhuận tràng                       ▼               ▼
-                                         Huyết áp TĂNG    Huyết áp BÌNH THƯỜNG / THẤP
-                                              │               │
-                                              ▼               ├─────────────────────────┐
-                                     Cường Aldosterone        ▼                         ▼
-                                     • Nguyên phát/Thứ phát  Toan chuyển hóa      Kiềm chuyển hóa
-                                     • HC Cushing            (RTA typ 1, typ 2)         │
-                                                                       ┌────────────────┴────────────────┐
-                                                                       ▼                                 ▼
-                                                                Clo nước tiểu CAO                Clo nước tiểu THẤP
-                                                                (Urine Cl- > 20)                 (Urine Cl- ≤ 10)
-                                                                • Dùng lợi tiểu                  • Nôn mửa kéo dài
-                                                                • Hạ Magnesium máu               • Hút dịch dạ dày
-                                                                • HC Bartter/Gitelman
-```
+<div class="flowchart-card">
+  <div class="flowchart-header">
+    <div class="flowchart-title"><i class="fa-solid fa-diagram-project" style="color: var(--color-primary, #0891b2);"></i> THUẬT TOÁN CHẨN ĐOÁN HẠ KALI MÁU 3 BƯỚC (NHG / AAFP)</div>
+    <span class="badge badge-blue">Pure Editorial SVG</span>
+  </div>
+  <div class="flowchart-svg-container">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 698" width="100%" height="100%" style="background: var(--color-surface, #ffffff); border-radius: 12px; font-family: system-ui, -apple-system, sans-serif;">
+      <defs>
+        <marker id="hkArr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+          <path d="M 0 1 L 10 5 L 0 9 z" fill="var(--color-text-muted, #64748b)" />
+        </marker>
+        <marker id="hkTeal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+          <path d="M 0 1 L 10 5 L 0 9 z" fill="#0891b2" />
+        </marker>
+        <marker id="hkAmber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+          <path d="M 0 1 L 10 5 L 0 9 z" fill="#d97706" />
+        </marker>
+        <marker id="hkRed" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+          <path d="M 0 1 L 10 5 L 0 9 z" fill="#e11d48" />
+        </marker>
+        <marker id="hkGreen" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+          <path d="M 0 1 L 10 5 L 0 9 z" fill="#059669" />
+        </marker>
+      </defs>
+
+      {/* Entry Node */}
+      <rect x="240" y="14" width="500" height="44" rx="10" fill="rgba(225, 29, 72, 0.12)" stroke="#e11d48" stroke-width="2" />
+      <text x="490" y="34" text-anchor="middle" font-size="13.5" font-weight="800" fill="#e11d48">
+        HẠ KALI MÁU (Serum K+ &lt; 3.5 mmol/L)
+      </text>
+      <text x="490" y="50" text-anchor="middle" font-size="10.5" font-weight="600" fill="var(--color-text, #0f172a)">
+        Đánh giá ngay ECG 12 chuyển đạo &amp; nồng độ Magnesium máu song song
+      </text>
+
+      {/* Down to Step 1 */}
+      <line x1="490" y1="58" x2="490" y2="82" stroke="var(--color-text-muted, #64748b)" stroke-width="2" marker-end="url(#hkArr)" />
+
+      {/* Step 1 */}
+      <rect x="210" y="84" width="560" height="46" rx="10" fill="rgba(2, 132, 199, 0.12)" stroke="#0284c7" stroke-width="2" />
+      <text x="490" y="104" text-anchor="middle" font-size="12.5" font-weight="800" fill="#0284c7">
+        BƯỚC 1: LOẠI TRỪ GIẢ HẠ KALI &amp; DỊCH CHUYỂN VÀO NỘI BÀO
+      </text>
+      <text x="490" y="121" text-anchor="middle" font-size="10.5" font-weight="600" fill="var(--color-text, #0f172a)">
+        Kiểm tra mẫu máu bạch cầu &gt; 100.000/mm³ để lâu &amp; rà soát yếu tố đẩy K+ vào tế bào
+      </text>
+
+      {/* Split from Step 1 */}
+      <line x1="490" y1="130" x2="490" y2="148" stroke="var(--color-text-muted, #64748b)" stroke-width="2" />
+      <line x1="158" y1="148" x2="610" y2="148" stroke="var(--color-text-muted, #64748b)" stroke-width="2" />
+      <line x1="158" y1="148" x2="158" y2="174" stroke="#7c3aed" stroke-width="2" marker-end="url(#hkArr)" />
+      <line x1="610" y1="148" x2="610" y2="174" stroke="#0891b2" stroke-width="2" marker-end="url(#hkTeal)" />
+
+      {/* Branch Labels Step 1 */}
+      <rect x="68" y="138" width="180" height="19" rx="4" fill="#7c3aed" />
+      <text x="158" y="151" text-anchor="middle" font-size="9.5" font-weight="800" fill="#ffffff">CÓ DỊCH CHUYỂN / GIẢ HẠ K+</text>
+
+      <rect x="515" y="138" width="190" height="19" rx="4" fill="#0891b2" />
+      <text x="610" y="151" text-anchor="middle" font-size="9.5" font-weight="800" fill="#ffffff">KHÔNG DO DỊCH CHUYỂN (MẤT K+)</text>
+
+      {/* Left Box: Shift / Pseudo */}
+      <rect x="18" y="176" width="280" height="154" rx="10" fill="rgba(124, 58, 237, 0.08)" stroke="#7c3aed" stroke-width="1.8" />
+      <text x="158" y="198" text-anchor="middle" font-size="11.5" font-weight="800" fill="#7c3aed">
+        DỊCH CHUYỂN NỘI BÀO / GIẢ HẠ K+
+      </text>
+      <text x="32" y="220" font-size="10.5" fill="var(--color-text, #0f172a)">• Dùng Insulin / Kích thích &beta;2 (Salbutamol)</text>
+      <text x="32" y="240" font-size="10.5" fill="var(--color-text, #0f172a)">• Nhiễm kiềm máu cấp tính</text>
+      <text x="32" y="260" font-size="10.5" fill="var(--color-text, #0f172a)">• Hạ thân nhiệt cơ thể</text>
+      <text x="32" y="280" font-size="10.5" fill="var(--color-text, #0f172a)">• Liệt chu kỳ do hạ Kali (cường giáp)</text>
+      <text x="32" y="302" font-size="10.2" font-weight="600" fill="var(--color-text-muted, #64748b)">• Giả hạ K+: Mẫu BC &gt; 100k/mm³ để lâu</text>
+
+      {/* Step 2: Urine K+ */}
+      <rect x="350" y="176" width="520" height="48" rx="10" fill="rgba(8, 145, 178, 0.12)" stroke="#0891b2" stroke-width="2" />
+      <text x="610" y="197" text-anchor="middle" font-size="12.5" font-weight="800" fill="#0891b2">
+        BƯỚC 2: ĐO KALI NƯỚC TIỂU (Urine K+ hoặc Tỷ lệ K+/Cre)
+      </text>
+      <text x="610" y="214" text-anchor="middle" font-size="10.5" font-weight="600" fill="var(--color-text, #0f172a)">
+        Phân biệt mất Kali ngoài thận vs đào thải Kali bất thường qua thận
+      </text>
+
+      {/* Split from Step 2 (orthogonal path routed cleanly around Left Box) */}
+      <line x1="610" y1="224" x2="610" y2="246" stroke="var(--color-text-muted, #64748b)" stroke-width="2" />
+      <path d="M 610 246 L 310 246 L 310 354 L 158 354 L 158 372" fill="none" stroke="#059669" stroke-width="2" marker-end="url(#hkGreen)" />
+      <path d="M 610 246 L 650 246 L 650 274" fill="none" stroke="#d97706" stroke-width="2" marker-end="url(#hkAmber)" />
+
+      {/* Branch Labels Step 2 */}
+      <rect x="364" y="236" width="194" height="19" rx="4" fill="#059669" />
+      <text x="461" y="249" text-anchor="middle" font-size="9.5" font-weight="800" fill="#ffffff">Urine K+ &le; 15–20 mmol/L</text>
+
+      <rect x="662" y="248" width="186" height="19" rx="4" fill="#d97706" />
+      <text x="755" y="261" text-anchor="middle" font-size="9.5" font-weight="800" fill="#ffffff">Urine K+ &gt; 15–20 mmol/L</text>
+
+      {/* Left Leaf Step 2: Extrarenal Loss */}
+      <rect x="18" y="374" width="280" height="172" rx="10" fill="rgba(5, 150, 105, 0.08)" stroke="#059669" stroke-width="1.8" />
+      <rect x="18" y="374" width="280" height="36" rx="10" fill="rgba(5, 150, 105, 0.16)" />
+      <text x="158" y="396" text-anchor="middle" font-size="11.5" font-weight="800" fill="#059669">
+        MẤT KALI NGOÀI THẬN
+      </text>
+      <text x="32" y="430" font-size="10.8" font-weight="700" fill="#059669">1. Mất qua đường tiêu hóa (GI):</text>
+      <text x="40" y="448" font-size="10.5" fill="var(--color-text, #0f172a)">• Tiêu chảy mạn, rò/dẫn lưu tiêu hóa</text>
+      <text x="40" y="466" font-size="10.5" fill="var(--color-text, #0f172a)">• Lạm dụng thuốc nhuận tràng</text>
+      <text x="32" y="494" font-size="10.8" font-weight="700" fill="#059669">2. Mất qua da / thiếu nhập:</text>
+      <text x="40" y="512" font-size="10.5" fill="var(--color-text, #0f172a)">• Vã mồ hôi nặng kéo dài</text>
+      <text x="40" y="530" font-size="10.5" fill="var(--color-text, #0f172a)">• Suy dinh dưỡng nặng (hiếm đơn độc)</text>
+
+      {/* Step 3: BP & Acid-Base */}
+      <rect x="370" y="276" width="560" height="48" rx="10" fill="rgba(217, 119, 6, 0.12)" stroke="#d97706" stroke-width="2" />
+      <text x="650" y="297" text-anchor="middle" font-size="12.5" font-weight="800" fill="#d97706">
+        BƯỚC 3: ĐÁNH GIÁ HUYẾT ÁP &amp; TOAN – KIỀM (MẤT KALI QUA THẬN)
+      </text>
+      <text x="650" y="314" text-anchor="middle" font-size="10.5" font-weight="600" fill="var(--color-text, #0f172a)">
+        Phân nhánh theo Huyết áp (Tăng vs Bình thường/Thấp) và pH máu động mạch
+      </text>
+
+      {/* Split from Step 3 to 3 Columns */}
+      <line x1="650" y1="324" x2="650" y2="346" stroke="var(--color-text-muted, #64748b)" stroke-width="2" />
+      <line x1="422" y1="346" x2="854" y2="346" stroke="var(--color-text-muted, #64748b)" stroke-width="2" />
+      <line x1="422" y1="346" x2="422" y2="372" stroke="#e11d48" stroke-width="2" marker-end="url(#hkRed)" />
+      <line x1="636" y1="346" x2="636" y2="372" stroke="#0284c7" stroke-width="2" marker-end="url(#hkArr)" />
+      <line x1="854" y1="346" x2="854" y2="372" stroke="#d97706" stroke-width="2" marker-end="url(#hkAmber)" />
+
+      {/* Step 3 Col 1: High BP */}
+      <rect x="322" y="374" width="200" height="172" rx="10" fill="rgba(225, 29, 72, 0.08)" stroke="#e11d48" stroke-width="1.8" />
+      <rect x="322" y="374" width="200" height="36" rx="10" fill="rgba(225, 29, 72, 0.16)" />
+      <text x="422" y="396" text-anchor="middle" font-size="11.5" font-weight="800" fill="#e11d48">
+        HUYẾT ÁP TĂNG
+      </text>
+      <text x="334" y="432" font-size="10.5" font-weight="700" fill="#e11d48">• Cường Aldosterone</text>
+      <text x="342" y="450" font-size="10" fill="var(--color-text-muted, #64748b)">Nguyên phát (HC Conn)</text>
+      <text x="342" y="466" font-size="10" fill="var(--color-text-muted, #64748b)">Thứ phát / Hẹp ĐM thận</text>
+      <text x="334" y="492" font-size="10.5" font-weight="600" fill="var(--color-text, #0f172a)">• Hội chứng Cushing</text>
+      <text x="334" y="516" font-size="10.5" font-weight="600" fill="var(--color-text, #0f172a)">• Hội chứng Liddle</text>
+
+      {/* Step 3 Col 2: Normal/Low BP + Acidosis */}
+      <rect x="538" y="374" width="196" height="172" rx="10" fill="rgba(2, 132, 199, 0.08)" stroke="#0284c7" stroke-width="1.8" />
+      <rect x="538" y="374" width="196" height="44" rx="10" fill="rgba(2, 132, 199, 0.16)" />
+      <text x="636" y="393" text-anchor="middle" font-size="11" font-weight="800" fill="#0284c7">HA BÌNH THƯỜNG / THẤP</text>
+      <text x="636" y="409" text-anchor="middle" font-size="10.5" font-weight="700" fill="var(--color-text, #0f172a)">+ Toan chuyển hóa</text>
+      <text x="550" y="444" font-size="10.8" font-weight="700" fill="#0284c7">• Toan hóa ống thận</text>
+      <text x="558" y="464" font-size="10.5" fill="var(--color-text, #0f172a)">- RTA typ 1 (ống xa)</text>
+      <text x="558" y="484" font-size="10.5" fill="var(--color-text, #0f172a)">- RTA typ 2 (ống gần)</text>
+      <text x="550" y="514" font-size="10.2" fill="var(--color-text-muted, #64748b)">• DKA (giai đoạn mất K+)</text>
+
+      {/* Step 3 Col 3: Normal/Low BP + Alkalosis -> Urine Cl- */}
+      <rect x="750" y="374" width="210" height="92" rx="10" fill="rgba(217, 119, 6, 0.1)" stroke="#d97706" stroke-width="1.8" />
+      <rect x="750" y="374" width="210" height="44" rx="10" fill="rgba(217, 119, 6, 0.18)" />
+      <text x="855" y="393" text-anchor="middle" font-size="11" font-weight="800" fill="#d97706">HA BÌNH THƯỜNG / THẤP</text>
+      <text x="855" y="409" text-anchor="middle" font-size="10.5" font-weight="700" fill="var(--color-text, #0f172a)">+ Kiềm chuyển hóa</text>
+      <text x="855" y="440" text-anchor="middle" font-size="10.8" font-weight="700" fill="var(--color-text, #0f172a)">Đo Clo nước tiểu</text>
+      <text x="855" y="456" text-anchor="middle" font-size="10" fill="var(--color-text-muted, #64748b)">(Urine Chloride)</text>
+
+      {/* Split from Urine Cl- */}
+      <line x1="855" y1="466" x2="855" y2="564" stroke="var(--color-text-muted, #64748b)" stroke-width="2" />
+      <line x1="636" y1="564" x2="855" y2="564" stroke="var(--color-text-muted, #64748b)" stroke-width="2" />
+      <line x1="636" y1="564" x2="636" y2="582" stroke="#e11d48" stroke-width="2" marker-end="url(#hkRed)" />
+      <line x1="855" y1="564" x2="855" y2="582" stroke="#0891b2" stroke-width="2" marker-end="url(#hkTeal)" />
+
+      {/* Leaf Urine Cl- High */}
+      <rect x="526" y="584" width="220" height="102" rx="10" fill="rgba(225, 29, 72, 0.08)" stroke="#e11d48" stroke-width="1.8" />
+      <text x="636" y="604" text-anchor="middle" font-size="11" font-weight="800" fill="#e11d48">
+        Urine Cl- &gt; 20 mmol/L (CAO)
+      </text>
+      <text x="540" y="626" font-size="10.5" fill="var(--color-text, #0f172a)">• Dùng thuốc lợi tiểu (quai / thiazide)</text>
+      <text x="540" y="646" font-size="10.5" font-weight="700" fill="#e11d48">• Hạ Magnesium máu (kháng trị K+)</text>
+      <text x="540" y="666" font-size="10.5" fill="var(--color-text, #0f172a)">• Hội chứng Bartter / Gitelman</text>
+
+      {/* Leaf Urine Cl- Low */}
+      <rect x="760" y="584" width="200" height="102" rx="10" fill="rgba(8, 145, 178, 0.08)" stroke="#0891b2" stroke-width="1.8" />
+      <text x="860" y="604" text-anchor="middle" font-size="11" font-weight="800" fill="#0891b2">
+        Urine Cl- &le; 10–15 mmol/L
+      </text>
+      <text x="774" y="628" font-size="10.5" fill="var(--color-text, #0f172a)">• Nôn mửa kéo dài</text>
+      <text x="774" y="650" font-size="10.5" fill="var(--color-text, #0f172a)">• Hút dịch dạ dày (mất HCl)</text>
+      <text x="774" y="670" font-size="10" fill="var(--color-text-muted, #64748b)">(Cường aldosterone thứ phát)</text>
+    </svg>
+  </div>
+</div>
 
 #### Bước 1: Loại trừ Giả hạ Kali máu và Nguyên nhân do Dịch chuyển Nội bào
 * **Giả hạ kali máu (pseudohypokalemic state)**: Xảy ra khi mẫu máu phân tích bị hoãn lại ở nhiệt độ phòng trên bệnh nhân có lượng bạch cầu tăng cực cao (> 100,000/mm³), khiến bạch cầu hấp thu Kali ngoại bào.
