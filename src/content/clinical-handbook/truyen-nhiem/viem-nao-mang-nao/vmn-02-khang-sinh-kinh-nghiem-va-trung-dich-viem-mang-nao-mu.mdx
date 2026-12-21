@@ -1,0 +1,589 @@
+---
+title: "Điều trị kháng sinh theo kinh nghiệm và trúng đích trong viêm màng não vi khuẩn cấp tính"
+slug: "vmn-02-khang-sinh-kinh-nghiem-va-trung-dich-viem-mang-nao-mu"
+specialty: "truyen-nhiem"
+specialtyLabel: "Bệnh truyền nhiễm & nhiệt đới"
+disease: "viem-nao-mang-nao"
+diseaseLabel: "Viêm màng não mủ & viêm não virus"
+order: 2
+tags:
+  - "Viêm màng não vi khuẩn"
+  - "Kháng sinh kinh nghiệm"
+  - "Kháng sinh trúng đích"
+  - "Cửa sổ vàng 1 giờ"
+  - "Dexamethasone"
+  - "Listeria monocytogenes"
+  - "ESBL Việt Nam"
+  - "Neisseria meningitidis"
+  - "Real-time PCR"
+  - "QĐ 4068/QĐ-BYT"
+  - "WHO 2024"
+  - "NICE NG240"
+difficulty: "intermediate"
+estimatedTime: 18
+lastUpdated: "2026-12-21"
+evidenceLevel: "EBM 2026 • WHO 2024 • NICE NG240 • IDSA / ESCMID • QĐ 4068/QĐ-BYT"
+sections:
+  - id: "sec-takeaway"
+    number: 1
+    title: "Đúc kết 30 giây & cửa sổ vàng 1 giờ"
+    icon: "fa-bolt"
+  - id: "sec-empiric-stratification"
+    number: 2
+    title: "Phân tầng phác đồ kinh nghiệm theo lứa tuổi & cơ địa"
+    icon: "fa-layer-group"
+  - id: "sec-adjunctive-duration"
+    number: 3
+    title: "Liệu pháp Corticoid hỗ trợ & thời gian điều trị kinh nghiệm"
+    icon: "fa-syringe"
+  - id: "sec-algorithm-svg"
+    number: 4
+    title: "Lưu đồ tổng hợp kháng sinh kinh nghiệm & trúng đích"
+    icon: "fa-diagram-project"
+  - id: "sec-pitfalls"
+    number: 5
+    title: "Cạm bẫy lâm sàng sống còn cần tránh"
+    icon: "fa-triangle-exclamation"
+  - id: "sec-case-study"
+    number: 6
+    title: "Ca lâm sàng thực chiến: VMN Não mô cầu & giá trị Real-time PCR"
+    icon: "fa-user-doctor"
+  - id: "sec-summary"
+    number: 7
+    title: "Tổng kết & khuyến cáo thực hành lâm sàng"
+    icon: "fa-clipboard-check"
+  - id: "sec-references"
+    number: 8
+    title: "Tài liệu tham khảo (định dạng AMA)"
+    icon: "fa-book-bookmark"
+---
+
+# 💊 Điều trị kháng sinh theo kinh nghiệm và trúng đích trong viêm màng não vi khuẩn cấp tính
+
+<div class="module-badge-group" style="display: flex; gap: 0.5rem; flex-wrap: wrap; margin-bottom: 1.5rem;">
+  <span class="badge" style="background: rgba(2, 132, 199, 0.12); color: #0284c7; padding: 4px 10px; border-radius: 9999px; font-size: 0.78rem; font-weight: 700; border: 1px solid rgba(2, 132, 199, 0.25);"><i class="fa-solid fa-stethoscope"></i> Bệnh truyền nhiễm &amp; thần kinh</span>
+  <span class="badge" style="background: rgba(16, 185, 129, 0.12); color: #059669; padding: 4px 10px; border-radius: 9999px; font-size: 0.78rem; font-weight: 700; border: 1px solid rgba(16, 185, 129, 0.25);"><i class="fa-solid fa-file-shield"></i> QĐ 4068/QĐ-BYT</span>
+  <span class="badge" style="background: rgba(239, 68, 68, 0.12); color: #ef4444; padding: 4px 10px; border-radius: 9999px; font-size: 0.78rem; font-weight: 700; border: 1px solid rgba(239, 68, 68, 0.25);"><i class="fa-solid fa-syringe"></i> WHO 2024 • NICE NG240 • IDSA / ESCMID</span>
+  <span class="badge" style="background: rgba(245, 158, 11, 0.12); color: #d97706; padding: 4px 10px; border-radius: 9999px; font-size: 0.78rem; font-weight: 700; border: 1px solid rgba(245, 158, 11, 0.25);"><i class="fa-solid fa-shield-halved"></i> EBM 2026</span>
+</div>
+
+<section class="stats-strip">
+  <div class="stats-grid">
+    <div class="stat-card">
+      <div class="stat-val blue">&le; 1 giờ</div>
+      <div class="stat-lbl">Cửa sổ vàng khởi động kháng sinh IV ngay khi nghi ngờ viêm màng não mủ; không trì hoãn vì CT sọ não hay chọc dò DNT</div>
+    </div>
+    <div class="stat-card">
+      <div class="stat-val red">75,9% ESBL (+)</div>
+      <div class="stat-lbl">Tỷ lệ <em>E. coli</em> sinh ESBL trong VMN Gram âm cộng đồng tại Việt Nam (35,6% thất bại với Ceftriaxone ban đầu)</div>
+    </div>
+    <div class="stat-card">
+      <div class="stat-val amber">15 &ndash; 20 phút</div>
+      <div class="stat-lbl">Thời điểm tiêm Dexamethasone 10 mg IV (0,15 mg/kg ở trẻ) trước hoặc cùng lúc liều kháng sinh đầu (tối đa &le; 4 giờ sau)</div>
+    </div>
+    <div class="stat-card">
+      <div class="stat-val green">5 &ndash; 21 ngày</div>
+      <div class="stat-lbl">Thời gian điều trị trúng đích theo tác nhân (Não mô cầu 5&ndash;7 ngày, Phế cầu 10&ndash;14 ngày, <em>Listeria</em> / Gram âm &ge; 21 ngày)</div>
+    </div>
+  </div>
+</section>
+
+<nav class="pillars-nav">
+  <div class="pillars-nav-inner">
+    <a href="#sec-takeaway" class="pillar-link active"><i class="fa-solid fa-bolt"></i> 1. Cửa sổ vàng 1h</a>
+    <a href="#sec-empiric-stratification" class="pillar-link"><i class="fa-solid fa-layer-group"></i> 2. Phác đồ kinh nghiệm</a>
+    <a href="#sec-adjunctive-duration" class="pillar-link"><i class="fa-solid fa-syringe"></i> 3. Corticoid &amp; thời gian</a>
+    <a href="#sec-algorithm-svg" class="pillar-link"><i class="fa-solid fa-diagram-project"></i> 4. Lưu đồ &amp; trúng đích</a>
+    <a href="#sec-pitfalls" class="pillar-link"><i class="fa-solid fa-triangle-exclamation"></i> 5. Cạm bẫy lâm sàng</a>
+    <a href="#sec-case-study" class="pillar-link"><i class="fa-solid fa-user-doctor"></i> 6. Ca thực chiến</a>
+    <a href="#sec-summary" class="pillar-link"><i class="fa-solid fa-clipboard-check"></i> 7. Tổng kết</a>
+    <a href="#sec-references" class="pillar-link"><i class="fa-solid fa-book-bookmark"></i> 8. Tài liệu</a>
+  </div>
+</nav>
+
+---
+
+## ⚡ 1. Đúc kết 30 giây &amp; cửa sổ vàng 1 giờ {#sec-takeaway}
+
+Viêm màng não vi khuẩn cấp tính (*acute bacterial meningitis*) là một **cấp cứu nội khoa tối khẩn** với tỷ lệ tử vong và di chứng thần kinh (*neurological sequelae*) rất cao. Mọi quyết định xử trí ban đầu xoay quanh nguyên tắc **khởi động kháng sinh tĩnh mạch sớm nhất có thể** song song với hồi sức và định hướng tác nhân theo cơ địa.
+
+<div class="callout callout-danger">
+  <div class="callout-title"><i class="fa-solid fa-stopwatch"></i> KHÁI NIỆM "CỬA SỔ VÀNG 1 GIỜ" (1-HOUR GOLDEN WINDOW)</div>
+  <div class="callout-body">
+    <ul>
+      <li><strong>Khởi động ngay trong &le; 1 giờ:</strong> Kháng sinh đường tĩnh mạch (<em>intravenous antibiotics</em>) phải được truyền càng sớm càng tốt ngay khi nghi ngờ viêm màng não mủ, lý tưởng nhất trong vòng <strong>1 giờ</strong> kể từ khi bệnh nhân tiếp cận cơ sở y tế.</li>
+      <li><strong>Không trì hoãn vì chẩn đoán hình ảnh hay thủ thuật:</strong> Chọc dò thắt lưng (<em>lumbar puncture &ndash; LP</em>) và cấy máu (<em>blood culture</em>) cần thực hiện trước khi cho kháng sinh. Tuy nhiên, <strong>tuyệt đối không được làm hoãn việc dùng kháng sinh</strong> nếu quá trình chụp CT sọ não hoặc chọc dò thắt lưng bị trì hoãn.</li>
+      <li><strong>Kháng sinh trước chuyển tuyến (&gt; 30 phút):</strong> Khi dự kiến thời gian vận chuyển bệnh nhân lên tuyến trên kéo dài <strong>&gt; 30 phút</strong>, cần cân nhắc chỉ định liệu pháp kháng sinh tiêm trước khi chuyển tuyến (<em>pre-referral / pre-hospital antibiotic therapy</em>).</li>
+    </ul>
+  </div>
+</div>
+
+---
+
+## 🧬 2. Phân tầng phác đồ kinh nghiệm theo lứa tuổi &amp; cơ địa {#sec-empiric-stratification}
+
+Lựa chọn kháng sinh kinh nghiệm (*risk-stratified empiric regimens*) không thể dùng một công thức duy nhất mà phải cá thể hóa theo **lứa tuổi, yếu tố nguy cơ *Listeria*, tỷ lệ Phế cầu kháng thuốc tại địa phương, tiền sử phẫu thuật/chấn thương sọ não và đặc điểm dịch tễ Gram âm tại Việt Nam**:
+
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 1rem; margin: 1.5rem 0;">
+
+  <div style="background: var(--handbook-surface); border: 1px solid var(--handbook-border); border-top: 4px solid #0284c7; border-radius: var(--handbook-radius-md); padding: 1.15rem; box-shadow: var(--handbook-card-shadow);">
+    <div style="font-size: 0.72rem; font-weight: 800; color: #0284c7; text-transform: uppercase; margin-bottom: 0.35rem;">NHÓM 1 &bull; TRẺ SƠ SINH (&lt; 1 THÁNG TUỔI)</div>
+    <div style="font-size: 1.05rem; font-weight: 800; color: var(--handbook-text); margin-bottom: 0.5rem;">Phủ GBS, <em>E. coli</em> &amp; <em>Listeria</em></div>
+    <div style="font-size: 0.86rem; line-height: 1.55; color: var(--handbook-muted);">
+      <div>&bull; <strong>Tác nhân phổ biến:</strong> <em>Streptococcus agalactiae</em> (Group B Streptococcus), <em>Escherichia coli</em>, <em>Listeria monocytogenes</em>.</div>
+      <div style="margin-top: 0.65rem; padding: 0.5rem 0.65rem; background: rgba(2, 132, 199, 0.08); border-radius: 6px; font-weight: 700; color: #0284c7;">
+        Phác đồ ưu tiên: Ampicillin IV + Gentamicin IV/IM <em>hoặc</em> Cefotaxime IV/IM + Gentamicin IV/IM
+      </div>
+    </div>
+  </div>
+
+  <div style="background: var(--handbook-surface); border: 1px solid var(--handbook-border); border-top: 4px solid #10b981; border-radius: var(--handbook-radius-md); padding: 1.15rem; box-shadow: var(--handbook-card-shadow);">
+    <div style="font-size: 0.72rem; font-weight: 800; color: #059669; text-transform: uppercase; margin-bottom: 0.35rem;">NHÓM 2 &bull; TRẺ &gt; 1 THÁNG &amp; NGƯỜI LỚN (&lt; 50&ndash;60 TUỔI)</div>
+    <div style="font-size: 1.05rem; font-weight: 800; color: var(--handbook-text); margin-bottom: 0.5rem;">Không có yếu tố nguy cơ đặc biệt</div>
+    <div style="font-size: 0.86rem; line-height: 1.55; color: var(--handbook-muted);">
+      <div>&bull; <strong>Tác nhân hàng đầu:</strong> <em>Streptococcus pneumoniae</em> và <em>Neisseria meningitidis</em>.</div>
+      <div>&bull; <strong>Ceftriaxone IV:</strong> 2 g mỗi 12 giờ (người lớn); 50 mg/kg mỗi 12 giờ (trẻ em).</div>
+      <div>&bull; <strong>Cefotaxime IV:</strong> 2 g mỗi 4&ndash;6 giờ (người lớn); 50 mg/kg mỗi 4&ndash;6 giờ (trẻ em).</div>
+      <div style="margin-top: 0.65rem; padding: 0.5rem 0.65rem; background: rgba(16, 185, 129, 0.08); border-radius: 6px; font-weight: 700; color: #059669;">
+        Nền tảng cốt lõi: Ceftriaxone IV hoặc Cefotaxime IV liều màng não
+      </div>
+    </div>
+  </div>
+
+  <div style="background: var(--handbook-surface); border: 1px solid var(--handbook-border); border-top: 4px solid #f59e0b; border-radius: var(--handbook-radius-md); padding: 1.15rem; box-shadow: var(--handbook-card-shadow);">
+    <div style="font-size: 0.72rem; font-weight: 800; color: #d97706; text-transform: uppercase; margin-bottom: 0.35rem;">NHÓM 3 &bull; NGUY CƠ <em>LISTERIA MONOCYTOGENES</em></div>
+    <div style="font-size: 1.05rem; font-weight: 800; color: var(--handbook-text); margin-bottom: 0.5rem;">Bắt buộc bổ sung Ampicillin / Amoxicillin IV</div>
+    <div style="font-size: 0.86rem; line-height: 1.55; color: var(--handbook-muted);">
+      <div>&bull; <strong>Khi có &ge; 1 yếu tố nguy cơ:</strong> Tuổi <strong>&gt; 50&ndash;60 tuổi</strong>, phụ nữ mang thai, hoặc cơ địa suy giảm miễn dịch (<em>immunocompromised state</em>: đái tháo đường, ung thư, dùng thuốc ức chế miễn dịch).</div>
+      <div style="margin-top: 0.65rem; padding: 0.5rem 0.65rem; background: rgba(245, 158, 11, 0.09); border-radius: 6px; font-weight: 700; color: #d97706;">
+        Phối hợp thêm: Ampicillin IV 2 g mỗi 4 giờ (vì Cephalosporin không phủ <em>Listeria</em>)
+      </div>
+    </div>
+  </div>
+
+  <div style="background: var(--handbook-surface); border: 1px solid var(--handbook-border); border-top: 4px solid #8b5cf6; border-radius: var(--handbook-radius-md); padding: 1.15rem; box-shadow: var(--handbook-card-shadow);">
+    <div style="font-size: 0.72rem; font-weight: 800; color: #7c3aed; text-transform: uppercase; margin-bottom: 0.35rem;">NHÓM 4 &bull; VÙNG PHẾ CẦU KHÁNG THUỐC CAO</div>
+    <div style="font-size: 1.05rem; font-weight: 800; color: var(--handbook-text); margin-bottom: 0.5rem;">Bổ sung Vancomycin IV</div>
+    <div style="font-size: 0.86rem; line-height: 1.55; color: var(--handbook-muted);">
+      <div>&bull; <strong>Chỉ định:</strong> Vùng địa lý có tỷ lệ <em>S. pneumoniae</em> đề kháng Penicillin hoặc Cephalosporin thế hệ 3 cao.</div>
+      <div>&bull; <strong>Mục tiêu dược động học:</strong> Duy trì nồng độ đáy (<em>target trough level</em>) <strong>15&ndash;20 &mu;g/mL</strong>.</div>
+      <div style="margin-top: 0.65rem; padding: 0.5rem 0.65rem; background: rgba(139, 92, 246, 0.08); border-radius: 6px; font-weight: 700; color: #7c3aed;">
+        Phối hợp thêm: Vancomycin IV 15&ndash;20 mg/kg mỗi 8&ndash;12 giờ (người lớn)
+      </div>
+    </div>
+  </div>
+
+  <div style="background: var(--handbook-surface); border: 1px solid var(--handbook-border); border-top: 4px solid #ef4444; border-radius: var(--handbook-radius-md); padding: 1.15rem; box-shadow: var(--handbook-card-shadow);">
+    <div style="font-size: 0.72rem; font-weight: 800; color: #dc2626; text-transform: uppercase; margin-bottom: 0.35rem;">NHÓM 5 &bull; HẬU PHẪU / CTSN / DẪN LƯU NÃO THẤT</div>
+    <div style="font-size: 1.05rem; font-weight: 800; color: var(--handbook-text); margin-bottom: 0.5rem;">Phủ MRSA, CoNS &amp; <em>Pseudomonas</em></div>
+    <div style="font-size: 0.86rem; line-height: 1.55; color: var(--handbook-muted);">
+      <div>&bull; <strong>Bối cảnh:</strong> Nhiễm trùng hậu phẫu thần kinh, chấn thương sọ não, dẫn lưu não thất (<em>CSF shunt</em>).</div>
+      <div>&bull; <strong>Tác nhân nguy cơ cao:</strong> <em>Staphylococcus aureus</em> (bao gồm MRSA), CoNS (<em>Staphylococcus epidermidis</em>), trực khuẩn Gram âm đa kháng (<em>Pseudomonas aeruginosa</em>).</div>
+      <div style="margin-top: 0.65rem; padding: 0.5rem 0.65rem; background: rgba(239, 68, 68, 0.08); border-radius: 6px; font-weight: 700; color: #dc2626;">
+        Phác đồ: Vancomycin IV + Cefepime IV <em>hoặc</em> Ceftazidime IV <em>hoặc</em> Meropenem IV
+      </div>
+    </div>
+  </div>
+
+  <div style="background: var(--handbook-surface); border: 1px solid var(--handbook-border); border-top: 4px solid #dc2626; border-radius: var(--handbook-radius-md); padding: 1.15rem; box-shadow: var(--handbook-card-shadow);">
+    <div style="font-size: 0.72rem; font-weight: 800; color: #dc2626; text-transform: uppercase; margin-bottom: 0.35rem;">NHÓM 6 &bull; DỊCH TỄ GRAM ÂM CỘNG ĐỒNG TẠI VIỆT NAM</div>
+    <div style="font-size: 1.05rem; font-weight: 800; color: var(--handbook-text); margin-bottom: 0.5rem;">Cảnh giác cao <em>E. coli</em> sinh ESBL (75,9%)</div>
+    <div style="font-size: 0.86rem; line-height: 1.55; color: var(--handbook-muted);">
+      <div>&bull; <strong>Cơ địa đặc thù tại Việt Nam:</strong> Nam giới trung niên có bệnh nền <strong>đái tháo đường (41,2%)</strong>, <strong>lạm dụng corticoid (30,9%)</strong> hoặc <strong>đồng nhiễm giun lươn</strong> (<em>Strongyloides stercoralis</em>, <strong>35,7%</strong>).</div>
+      <div>&bull; <strong>Tác nhân &amp; đề kháng:</strong> <em>E. coli</em> (<strong>42,5%</strong>) và <em>Klebsiella pneumoniae</em> (<strong>32,3%</strong>); trong đó <em>E. coli</em> tiết men ESBL chiếm <strong>75,9%</strong>, khiến <strong>35,6%</strong> bệnh nhân thất bại với Ceftriaxone ban đầu.</div>
+      <div style="margin-top: 0.65rem; padding: 0.5rem 0.65rem; background: rgba(220, 38, 38, 0.09); border-radius: 6px; font-weight: 700; color: #dc2626;">
+        Ưu tiên kinh nghiệm: Nhóm Carbapenem (Meropenem IV) trên nhóm cơ địa đặc biệt này
+      </div>
+    </div>
+  </div>
+
+</div>
+
+---
+
+## 💉 3. Liệu pháp Corticoid hỗ trợ &amp; thời gian điều trị kinh nghiệm {#sec-adjunctive-duration}
+
+### 3.1. Liệu pháp Corticoid hỗ trợ (Adjunctive Corticosteroid Therapy)
+
+<div class="callout callout-rule">
+  <div class="callout-title"><i class="fa-solid fa-ruler-combined"></i> QUY TẮC DÙNG &amp; QUY TẮC NGƯNG DEXAMETHASONE</div>
+  <div class="callout-body">
+    <ul>
+      <li><strong>Liều chuẩn:</strong> <strong>Dexamethasone IV 10 mg</strong> ở người lớn; <strong>0,15 mg/kg</strong> ở trẻ em, tiêm mỗi <strong>6 giờ</strong> trong <strong>4 ngày</strong>.</li>
+      <li><strong>Thời điểm vàng:</strong> Khuyến cáo tiêm <strong>cùng lúc hoặc trước liều kháng sinh đầu tiên 15&ndash;20 phút</strong> (hoặc tối đa trong vòng <strong>4 giờ</strong> sau khi khởi đầu kháng sinh).</li>
+      <li><strong>Lợi ích chứng minh:</strong> Giảm đáng kể di chứng điếc (<em>hearing loss</em>) và biến chứng thần kinh trong viêm màng não do <em>Haemophilus influenzae</em> type b và <em>Streptococcus pneumoniae</em>.</li>
+      <li><strong>Quy tắc ngưng &amp; chống chỉ định:</strong> Phải <strong>ngưng Dexamethasone</strong> ngay nếu xác định tác nhân không phải <em>S. pneumoniae</em> hoặc <em>H. influenzae</em>. <strong>Chống chỉ định</strong> dùng Corticoid nếu nghi ngờ <strong>sốt rét thể não</strong> (<em>cerebral malaria</em>) hoặc <strong>viêm màng não do nấm <em>Cryptococcus</em></strong>.</li>
+    </ul>
+  </div>
+</div>
+
+### 3.2. Thời gian điều trị theo kinh nghiệm &amp; bối cảnh dịch bùng phát
+
+<div class="table-card">
+  <div class="table-header">
+    <div class="table-title"><i class="fa-solid fa-clock"></i> Thời gian điều trị kháng sinh kinh nghiệm &amp; trong dịch bùng phát</div>
+    <span class="table-badge"><i class="fa-solid fa-calendar-check"></i> WHO 2024 / ESCMID</span>
+  </div>
+  <div class="handbook-table-container">
+    <table class="handbook-table">
+      <thead>
+        <tr>
+          <th style="width: 32%;">Tình huống lâm sàng</th>
+          <th style="width: 24%;">Thời gian khuyến cáo</th>
+          <th style="width: 44%;">Điều kiện áp dụng &amp; ghi chú thực hành</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>Không tìm thấy tác nhân vi khuẩn</strong> (điều trị kinh nghiệm)</td>
+          <td><span class="badge" style="background: rgba(2, 132, 199, 0.12); color: #0284c7; font-weight: 700;">7 ngày</span></td>
+          <td>Có thể ngừng kháng sinh sau 7 ngày nếu bệnh nhân phục hồi lâm sàng tốt: <strong>hết sốt, sinh hiệu ổn định, tri giác bình thường trong &ge; 48 giờ</strong>.</td>
+        </tr>
+        <tr>
+          <td><strong>Bối cảnh dịch bùng phát &ndash; Não mô cầu</strong> (<em>N. meningitidis</em>)</td>
+          <td><span class="badge" style="background: rgba(16, 185, 129, 0.12); color: #059669; font-weight: 700;">5 ngày</span></td>
+          <td>Điều trị <strong>Ceftriaxone đơn độc</strong> trong 5 ngày.</td>
+        </tr>
+        <tr>
+          <td><strong>Bối cảnh dịch bùng phát &ndash; Phế cầu</strong> (<em>S. pneumoniae</em>)</td>
+          <td><span class="badge" style="background: rgba(245, 158, 11, 0.12); color: #d97706; font-weight: 700;">10 ngày</span></td>
+          <td>Đảm bảo đủ liệu trình tối thiểu 10 ngày cho viêm màng não do Phế cầu.</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+</div>
+
+---
+
+## 🧭 4. Lưu đồ tổng hợp kháng sinh kinh nghiệm &amp; trúng đích {#sec-algorithm-svg}
+
+Sơ đồ thuật toán dưới đây tổng hợp toàn trình xử trí từ tiếp cận ban đầu, lựa chọn phác đồ kinh nghiệm đến điều trị trúng đích (*definitive therapy*) theo căn nguyên vi khuẩn:
+
+<div class="flowchart-editorial-card">
+  <div class="flowchart-editorial-header">
+    <div class="flowchart-editorial-title">
+      <i class="fa-solid fa-diagram-project" style="color: var(--handbook-primary);"></i>
+      <span>Thuật toán kháng sinh kinh nghiệm &amp; trúng đích trong viêm màng não vi khuẩn cấp tính</span>
+    </div>
+    <div class="flowchart-editorial-badges">
+      <span class="flowchart-editorial-badge">WHO 2024 • IDSA / ESCMID • QĐ 4068/QĐ-BYT</span>
+    </div>
+  </div>
+
+  <div class="flowchart-editorial-viewport" style="overflow-x: auto; padding: 1rem 0.5rem;">
+    <svg viewBox="0 0 960 660" width="100%" style="min-width: 720px; height: auto; display: block; margin: 0 auto;" role="img" aria-label="Lưu đồ tiếp cận kháng sinh kinh nghiệm và trúng đích viêm màng não vi khuẩn cấp tính">
+      <defs>
+        <marker id="arrow-vmn" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+          <path d="M 0 1 L 10 5 L 0 9 z" fill="var(--handbook-muted)" />
+        </marker>
+        <marker id="arrow-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+          <path d="M 0 1 L 10 5 L 0 9 z" fill="#ef4444" />
+        </marker>
+      </defs>
+
+      {/* BƯỚC 1: NGHI NGỜ & ABCDE */}
+      <rect x="230" y="14" width="500" height="50" rx="10" fill="rgba(239, 68, 68, 0.12)" stroke="#ef4444" stroke-width="2" />
+      <text x="480" y="36" text-anchor="middle" font-size="13" font-weight="800" fill="#ef4444">BỆNH NHÂN NGHI NGỜ VIÊM MÀNG NÃO VI KHUẨN CẤP TÍNH</text>
+      <text x="480" y="54" text-anchor="middle" font-size="11.5" font-weight="600" fill="var(--handbook-text)">Đánh giá ban đầu &amp; Hồi sức (ABCDE) • Cấy máu + Chọc dò DNT (LP) trong &le; 1 giờ</text>
+
+      <line x1="480" y1="64" x2="480" y2="92" stroke="#ef4444" stroke-width="2" marker-end="url(#arrow-red)" />
+
+      {/* BƯỚC 2: KHỞI ĐẦU KHÁNG SINH KINH NGHIỆM */}
+      <rect x="240" y="96" width="480" height="48" rx="10" fill="rgba(2, 132, 199, 0.12)" stroke="#0284c7" stroke-width="2" />
+      <text x="480" y="117" text-anchor="middle" font-size="13" font-weight="800" fill="#0284c7">KHỞI ĐẦU KHÁNG SINH KINH NGHIỆM NGAY (&le; 1 GIỜ)</text>
+      <text x="480" y="135" text-anchor="middle" font-size="11.5" font-weight="600" fill="var(--handbook-text)">Phối hợp Dexamethasone 10 mg IV mỗi 6 giờ (trước hoặc cùng lúc liều KS đầu)</text>
+
+      {/* PHÂN NHÁNH LỨA TUỔI */}
+      <path d="M 480 144 L 480 166 M 180 166 L 700 166 M 180 166 L 180 186 M 700 166 L 700 186" fill="none" stroke="var(--handbook-muted)" stroke-width="1.8" marker-end="url(#arrow-vmn)" />
+      <line x1="180" y1="166" x2="180" y2="186" stroke="var(--handbook-muted)" stroke-width="1.8" marker-end="url(#arrow-vmn)" />
+
+      {/* NHÁNH TRÁI: TRẺ SƠ SINH */}
+      <rect x="30" y="190" width="300" height="72" rx="8" fill="var(--handbook-surface)" stroke="#0284c7" stroke-width="1.8" />
+      <text x="180" y="211" text-anchor="middle" font-size="12" font-weight="800" fill="#0284c7">TRẺ SƠ SINH (&lt; 1 THÁNG)</text>
+      <text x="180" y="230" text-anchor="middle" font-size="11.5" fill="var(--handbook-text)">Ampicillin IV + Gentamicin IV/IM</text>
+      <text x="180" y="248" text-anchor="middle" font-size="11.5" fill="var(--handbook-muted)">hoặc Cefotaxime IV/IM + Gentamicin</text>
+
+      {/* NHÁNH PHẢI: TRẺ > 1 THÁNG & NGƯỜI LỚN */}
+      <rect x="430" y="190" width="500" height="72" rx="8" fill="var(--handbook-surface)" stroke="#10b981" stroke-width="1.8" />
+      <text x="680" y="211" text-anchor="middle" font-size="12" font-weight="800" fill="#059669">TRẺ &gt; 1 THÁNG &amp; NGƯỜI LỚN</text>
+      <text x="680" y="230" text-anchor="middle" font-size="11.5" font-weight="700" fill="var(--handbook-text)">Ceftriaxone IV (2 g q12h) HOẶC Cefotaxime IV (2 g q4&ndash;6h)</text>
+      <text x="680" y="248" text-anchor="middle" font-size="11" fill="var(--handbook-muted)">(Ưu tiên Meropenem IV nếu cơ địa ĐTĐ / corticoid / giun lươn nghi ESBL tại VN)</text>
+
+      {/* NHÁNH PHỐI HỢP BỔ SUNG */}
+      <path d="M 680 262 L 680 282 M 520 282 L 820 282 M 520 282 L 520 298 M 820 282 L 820 298" fill="none" stroke="var(--handbook-muted)" stroke-width="1.6" />
+      <line x1="520" y1="282" x2="520" y2="298" stroke="var(--handbook-muted)" stroke-width="1.6" marker-end="url(#arrow-vmn)" />
+      <line x1="820" y1="282" x2="820" y2="298" stroke="var(--handbook-muted)" stroke-width="1.6" marker-end="url(#arrow-vmn)" />
+
+      <rect x="370" y="302" width="300" height="68" rx="8" fill="rgba(245, 158, 11, 0.08)" stroke="#f59e0b" stroke-width="1.5" />
+      <text x="520" y="321" text-anchor="middle" font-size="11.5" font-weight="800" fill="#d97706">+ Nguy cơ Listeria monocytogenes</text>
+      <text x="520" y="338" text-anchor="middle" font-size="10.5" fill="var(--handbook-muted)">Tuổi &gt; 50&ndash;60, mang thai, SGMD / ĐTĐ</text>
+      <text x="520" y="356" text-anchor="middle" font-size="11.5" font-weight="700" fill="var(--handbook-text)">Bổ sung Ampicillin IV (2 g q4h)</text>
+
+      <rect x="690" y="302" width="250" height="68" rx="8" fill="rgba(139, 92, 246, 0.08)" stroke="#8b5cf6" stroke-width="1.5" />
+      <text x="815" y="321" text-anchor="middle" font-size="11.5" font-weight="800" fill="#7c3aed">+ Phế cầu kháng C3G cao</text>
+      <text x="815" y="338" text-anchor="middle" font-size="10.5" fill="var(--handbook-muted)">Hoặc hậu phẫu / CTSN / CSF shunt</text>
+      <text x="815" y="356" text-anchor="middle" font-size="11.5" font-weight="700" fill="var(--handbook-text)">Bổ sung Vancomycin IV (15&ndash;20 mg/kg)</text>
+
+      {/* HỘI TỤ VỀ KẾT QUẢ VI SINH */}
+      <path d="M 180 262 L 180 398 L 480 398 M 520 370 L 520 398 M 815 370 L 815 398 L 480 398" fill="none" stroke="var(--handbook-muted)" stroke-width="1.6" />
+      <line x1="480" y1="398" x2="480" y2="416" stroke="var(--handbook-muted)" stroke-width="1.8" marker-end="url(#arrow-vmn)" />
+
+      <rect x="275" y="420" width="410" height="40" rx="8" fill="rgba(2, 132, 199, 0.14)" stroke="#0284c7" stroke-width="1.8" />
+      <text x="480" y="445" text-anchor="middle" font-size="12.5" font-weight="800" fill="#0284c7">KẾT QUẢ SOI GRAM / REAL-TIME PCR / NUÔI CẤY DNT</text>
+
+      {/* 5 NHÁNH ĐIỀU TRỊ TRÚNG ĐÍCH */}
+      <path d="M 480 460 L 480 482 M 102 482 L 858 482" fill="none" stroke="var(--handbook-muted)" stroke-width="1.6" />
+      <line x1="102" y1="482" x2="102" y2="500" stroke="var(--handbook-muted)" stroke-width="1.6" marker-end="url(#arrow-vmn)" />
+      <line x1="291" y1="482" x2="291" y2="500" stroke="var(--handbook-muted)" stroke-width="1.6" marker-end="url(#arrow-vmn)" />
+      <line x1="480" y1="482" x2="480" y2="500" stroke="var(--handbook-muted)" stroke-width="1.6" marker-end="url(#arrow-vmn)" />
+      <line x1="669" y1="482" x2="669" y2="500" stroke="var(--handbook-muted)" stroke-width="1.6" marker-end="url(#arrow-vmn)" />
+      <line x1="858" y1="482" x2="858" y2="500" stroke="var(--handbook-muted)" stroke-width="1.6" marker-end="url(#arrow-vmn)" />
+
+      {/* CỘT 1: S. PNEUMONIAE */}
+      <rect x="16" y="504" width="172" height="142" rx="8" fill="var(--handbook-surface)" stroke="#ef4444" stroke-width="1.6" />
+      <text x="102" y="523" text-anchor="middle" font-size="11.5" font-weight="800" fill="#ef4444">S. pneumoniae</text>
+      <text x="102" y="542" text-anchor="middle" font-size="10.2" fill="var(--handbook-text)">Pen nhạy: Pen G / Ampi</text>
+      <text x="102" y="559" text-anchor="middle" font-size="10.2" fill="var(--handbook-text)">Pen kháng: C3G</text>
+      <text x="102" y="576" text-anchor="middle" font-size="10.2" font-weight="700" fill="var(--handbook-text)">C3G kháng: Vanco +</text>
+      <text x="102" y="592" text-anchor="middle" font-size="10.2" font-weight="700" fill="var(--handbook-text)">Ceftriaxone (+/- Rifam)</text>
+      <text x="102" y="632" text-anchor="middle" font-size="10.5" font-weight="800" fill="#ef4444">10 &ndash; 14 ngày</text>
+
+      {/* CỘT 2: N. MENINGITIDIS */}
+      <rect x="205" y="504" width="172" height="142" rx="8" fill="var(--handbook-surface)" stroke="#0284c7" stroke-width="1.6" />
+      <text x="291" y="523" text-anchor="middle" font-size="11.5" font-weight="800" fill="#0284c7">N. meningitidis</text>
+      <text x="291" y="546" text-anchor="middle" font-size="10.2" fill="var(--handbook-text)">Pen nhạy: Penicillin G</text>
+      <text x="291" y="563" text-anchor="middle" font-size="10.2" fill="var(--handbook-text)">hoặc Ampicillin IV</text>
+      <text x="291" y="584" text-anchor="middle" font-size="10.2" font-weight="700" fill="var(--handbook-text)">Pen kháng: Ceftriaxone</text>
+      <text x="291" y="600" text-anchor="middle" font-size="10.2" font-weight="700" fill="var(--handbook-text)">hoặc Cefotaxime IV</text>
+      <text x="291" y="632" text-anchor="middle" font-size="10.5" font-weight="800" fill="#0284c7">5 &ndash; 7 ngày</text>
+
+      {/* CỘT 3: H. INFLUENZAE */}
+      <rect x="394" y="504" width="172" height="142" rx="8" fill="var(--handbook-surface)" stroke="#10b981" stroke-width="1.6" />
+      <text x="480" y="523" text-anchor="middle" font-size="11.5" font-weight="800" fill="#059669">H. influenzae</text>
+      <text x="480" y="546" text-anchor="middle" font-size="10.2" fill="var(--handbook-text)">&beta;-lactamase (-):</text>
+      <text x="480" y="563" text-anchor="middle" font-size="10.2" fill="var(--handbook-text)">Ampicillin IV</text>
+      <text x="480" y="584" text-anchor="middle" font-size="10.2" font-weight="700" fill="var(--handbook-text)">&beta;-lactamase (+):</text>
+      <text x="480" y="600" text-anchor="middle" font-size="10.2" font-weight="700" fill="var(--handbook-text)">Ceftriaxone / Cefotaxime</text>
+      <text x="480" y="632" text-anchor="middle" font-size="10.5" font-weight="800" fill="#059669">7 &ndash; 10 ngày</text>
+
+      {/* CỘT 4: L. MONOCYTOGENES */}
+      <rect x="583" y="504" width="172" height="142" rx="8" fill="var(--handbook-surface)" stroke="#f59e0b" stroke-width="1.6" />
+      <text x="669" y="523" text-anchor="middle" font-size="11.5" font-weight="800" fill="#d97706">L. monocytogenes</text>
+      <text x="669" y="546" text-anchor="middle" font-size="10.2" font-weight="700" fill="var(--handbook-text)">Ampicillin IV (hoặc Pen G)</text>
+      <text x="669" y="563" text-anchor="middle" font-size="10.2" font-weight="700" fill="var(--handbook-text)">+ Gentamicin</text>
+      <text x="669" y="588" text-anchor="middle" font-size="10.2" fill="var(--handbook-muted)">Thay thế: Meropenem</text>
+      <text x="669" y="632" text-anchor="middle" font-size="10.5" font-weight="800" fill="#d97706">21 ngày</text>
+
+      {/* CỘT 5: TRỰC KHUẨN GRAM ÂM */}
+      <rect x="772" y="504" width="172" height="142" rx="8" fill="var(--handbook-surface)" stroke="#dc2626" stroke-width="1.6" />
+      <text x="858" y="523" text-anchor="middle" font-size="11.5" font-weight="800" fill="#dc2626">Gram âm (E. coli / K.p)</text>
+      <text x="858" y="546" text-anchor="middle" font-size="10.2" fill="var(--handbook-text)">C3G nhạy:</text>
+      <text x="858" y="563" text-anchor="middle" font-size="10.2" fill="var(--handbook-text)">Ceftriaxone IV</text>
+      <text x="858" y="586" text-anchor="middle" font-size="10.2" font-weight="700" fill="#dc2626">ESBL (+):</text>
+      <text x="858" y="602" text-anchor="middle" font-size="10.2" font-weight="700" fill="#dc2626">Meropenem IV</text>
+      <text x="858" y="632" text-anchor="middle" font-size="10.5" font-weight="800" fill="#dc2626">&ge; 21 ngày</text>
+    </svg>
+  </div>
+</div>
+
+<div class="table-card">
+  <div class="table-header">
+    <div class="table-title"><i class="fa-solid fa-table-list"></i> Bảng tra cứu nhanh điều trị kháng sinh trúng đích (Definitive Therapy)</div>
+    <span class="table-badge"><i class="fa-solid fa-bullseye"></i> Theo kết quả vi sinh</span>
+  </div>
+  <div class="handbook-table-container">
+    <table class="handbook-table">
+      <thead>
+        <tr>
+          <th style="width: 22%;">Tác nhân vi khuẩn</th>
+          <th style="width: 26%;">Kiểu hình nhạy cảm</th>
+          <th style="width: 36%;">Phác đồ trúng đích ưu tiên</th>
+          <th style="width: 16%;">Thời gian</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong><em>Streptococcus pneumoniae</em></strong></td>
+          <td>
+            &bull; Nhạy Penicillin<br />
+            &bull; Kháng Penicillin<br />
+            &bull; Kháng Cephalosporin thế hệ 3
+          </td>
+          <td>
+            &bull; Penicillin G hoặc Ampicillin IV<br />
+            &bull; Ceftriaxone hoặc Cefotaxime IV<br />
+            &bull; <strong>Vancomycin + Ceftriaxone (&plusmn; Rifampicin)</strong>
+          </td>
+          <td><span class="badge" style="background: rgba(239, 68, 68, 0.12); color: #dc2626; font-weight: 700;">10 &ndash; 14 ngày</span></td>
+        </tr>
+        <tr>
+          <td><strong><em>Neisseria meningitidis</em></strong></td>
+          <td>
+            &bull; Nhạy Penicillin<br />
+            &bull; Kháng Penicillin
+          </td>
+          <td>
+            &bull; Penicillin G hoặc Ampicillin IV<br />
+            &bull; <strong>Ceftriaxone hoặc Cefotaxime IV</strong>
+          </td>
+          <td><span class="badge" style="background: rgba(2, 132, 199, 0.12); color: #0284c7; font-weight: 700;">5 &ndash; 7 ngày</span></td>
+        </tr>
+        <tr>
+          <td><strong><em>Haemophilus influenzae</em></strong></td>
+          <td>
+            &bull; &beta;-lactamase (-)<br />
+            &bull; &beta;-lactamase (+)
+          </td>
+          <td>
+            &bull; Ampicillin IV<br />
+            &bull; <strong>Ceftriaxone hoặc Cefotaxime IV</strong>
+          </td>
+          <td><span class="badge" style="background: rgba(16, 185, 129, 0.12); color: #059669; font-weight: 700;">7 &ndash; 10 ngày</span></td>
+        </tr>
+        <tr>
+          <td><strong><em>Listeria monocytogenes</em></strong></td>
+          <td>Đề kháng tự nhiên với mọi Cephalosporin</td>
+          <td>
+            <strong>Ampicillin IV (hoặc Penicillin G) + Gentamicin</strong><br />
+            <em>Thay thế:</em> Meropenem IV
+          </td>
+          <td><span class="badge" style="background: rgba(245, 158, 11, 0.12); color: #d97706; font-weight: 700;">21 ngày</span></td>
+        </tr>
+        <tr>
+          <td><strong>Trực khuẩn Gram âm</strong> (<em>E. coli</em> / <em>K. pneumoniae</em>)</td>
+          <td>
+            &bull; Nhạy C3G<br />
+            &bull; Sinh men ESBL (+)
+          </td>
+          <td>
+            &bull; Ceftriaxone IV<br />
+            &bull; <strong style="color: #dc2626;">Meropenem IV</strong>
+          </td>
+          <td><span class="badge" style="background: rgba(220, 38, 38, 0.12); color: #dc2626; font-weight: 700;">&ge; 21 ngày</span></td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+</div>
+
+---
+
+## ⚠️ 5. Cạm bẫy lâm sàng sống còn cần tránh {#sec-pitfalls}
+
+<div class="pitfall-grid">
+
+  <div class="pitfall-card danger">
+    <div class="pitfall-header">
+      <div class="pitfall-badge"><i class="fa-solid fa-skull-crossbones"></i> CẠM BẪY CHẾT NGƯỜI 01</div>
+      <div class="pitfall-title">Trì hoãn kháng sinh để chờ chụp CT sọ não hoặc chọc dò DNT</div>
+    </div>
+    <div class="pitfall-body">
+      Nhiều kíp trực giữ bệnh nhân chờ xếp lịch CT sọ não hoặc chờ hội chẩn chọc dò thắt lưng nhiều giờ mới bắt đầu truyền kháng sinh tĩnh mạch.
+    </div>
+    <div class="pitfall-consequence">
+      <i class="fa-solid fa-ban"></i> HẬU QUẢ &amp; HÀNH ĐỘNG: Làm tăng trực tiếp tỷ lệ tử vong và di chứng thần kinh. Hãy cấy máu rồi truyền ngay kháng sinh + Dexamethasone trong &le; 1 giờ, kể cả khi chưa làm được LP.
+    </div>
+  </div>
+
+  <div class="pitfall-card danger">
+    <div class="pitfall-header">
+      <div class="pitfall-badge"><i class="fa-solid fa-skull-crossbones"></i> CẠM BẪY CHẾT NGƯỜI 02</div>
+      <div class="pitfall-title">Dùng Ceftriaxone đơn độc ở nhóm nguy cơ <em>Listeria</em> hoặc <em>E. coli</em> ESBL tại VN</div>
+    </div>
+    <div class="pitfall-body">
+      <em>Listeria monocytogenes</em> đề kháng tự nhiên với mọi Cephalosporin; trong khi tại Việt Nam, 75,9% <em>E. coli</em> gây VMN cộng đồng sinh ESBL trên cơ địa đái tháo đường / corticoid / giun lươn (35,6% thất bại Ceftriaxone).
+    </div>
+    <div class="pitfall-consequence">
+      <i class="fa-solid fa-circle-check"></i> HÀNH ĐỘNG: Bổ sung Ampicillin IV 2 g q4h khi tuổi &gt; 50&ndash;60, mang thai hoặc SGMD; cân nhắc khởi trị Meropenem IV ngay ở nam trung niên ĐTĐ / lạm dụng corticoid / nhiễm giun lươn.
+    </div>
+  </div>
+
+  <div class="pitfall-card warning">
+    <div class="pitfall-header">
+      <div class="pitfall-badge"><i class="fa-solid fa-triangle-exclamation"></i> CẠM BẪY ĐIỀU TRỊ 03</div>
+      <div class="pitfall-title">Tiếp tục Dexamethasone sai tác nhân hoặc dùng khi nghi Sốt rét / Nấm</div>
+    </div>
+    <div class="pitfall-body">
+      Corticoid chỉ chứng minh giảm điếc và biến chứng thần kinh ở <em>S. pneumoniae</em> và <em>H. influenzae</em> type b; ngược lại gây bất lợi nghiêm trọng ở sốt rét thể não hoặc viêm màng não do nấm <em>Cryptococcus</em>.
+    </div>
+    <div class="pitfall-consequence">
+      <i class="fa-solid fa-circle-check"></i> HÀNH ĐỘNG: Ngưng ngay Dexamethasone khi xác định không phải Phế cầu hoặc <em>H. influenzae</em>; tuyệt đối tránh dùng nếu nghi sốt rét thể não hoặc <em>Cryptococcus</em>.
+    </div>
+  </div>
+
+  <div class="pitfall-card warning">
+    <div class="pitfall-header">
+      <div class="pitfall-badge"><i class="fa-solid fa-triangle-exclamation"></i> CẠM BẪY CHẨN ĐOÁN 04</div>
+      <div class="pitfall-title">Loại trừ viêm màng não mủ vì soi Gram âm tính sau dùng kháng sinh tuyến trước</div>
+    </div>
+    <div class="pitfall-body">
+      Kháng sinh tiêm tuyến trước (như Cefotaxime) ức chế tổng hợp thành tế bào và ly giải vi khuẩn nhanh chóng, làm kết quả nhuộm Gram máu và DNT âm tính giả dù bệnh cảnh vẫn tiến triển nặng.
+    </div>
+    <div class="pitfall-consequence">
+      <i class="fa-solid fa-circle-check"></i> GIẢI PHÁP: Chỉ định ngay <strong>Real-time PCR</strong> mẫu máu và DNT để định danh chính xác căn nguyên không bị ảnh hưởng bởi kháng sinh đã dùng trước đó.
+    </div>
+  </div>
+
+</div>
+
+---
+
+## 🩺 6. Ca lâm sàng thực chiến: VMN Não mô cầu &amp; giá trị Real-time PCR {#sec-case-study}
+
+<div class="case-study-card">
+  <div class="case-header">
+    <div class="case-badge"><i class="fa-solid fa-stethoscope"></i> CA THỰC CHIẾN &bull; HỒI SỨC TRUYỀN NHIỄM (VIỆT NAM)</div>
+    <div class="case-title">Nam, 20 tuổi, tân binh quân đội &ndash; Sốt cao đột ngột, đau đầu dữ dội &amp; rối loạn tri giác</div>
+  </div>
+  <div class="case-scenario-box">
+    <strong>Bệnh sử &amp; tiền sử:</strong> Khởi phát 24 giờ trước nhập viện với sốt rét run, đau đầu liên tục vùng trán&ndash;chẩm, nôn mửa nhiều lần. Tuyến quân y đã tiêm <strong>Cefotaxime 2 g IV</strong> nhưng bệnh nhân không cải thiện, xuất hiện lơ mơ, kích động nên chuyển cấp cứu lên bệnh viện tuyến trung ương. Tiền sử khỏe mạnh, không dị ứng thuốc; đơn vị đang huấn luyện tân binh (môi trường tập trung đông người).
+  </div>
+  <div class="case-analysis">
+    <strong>Khám lâm sàng &amp; cận lâm sàng lúc nhập viện:</strong>
+    <ul>
+      <li><strong>Sinh hiệu:</strong> Huyết áp 110/70 mmHg, mạch 115 lần/phút, nhiệt độ 39,2 &deg;C, nhịp thở 24 lần/phút.</li>
+      <li><strong>Thần kinh &amp; da niêm:</strong> GCS 12 điểm (E3V4M5); hội chứng màng não điển hình (cổ cứng dương tính, dấu hiệu Kernig dương tính); rải rác <strong>ban xuất huyết chấm nốt</strong> (<em>purpuric skin lesions</em>) ở vùng cẳng tay và đùi.</li>
+      <li><strong>Máu ngoại vi:</strong> Bạch cầu (WBC) tăng cao <strong>18,5 &times; 10<sup>9</sup>/L</strong> (Neutrophil 88%), CRP tăng <strong>142 mg/L</strong>.</li>
+      <li><strong>Dịch não tủy (CSF Analysis):</strong> Áp lực mở <strong>280 mmH<sub>2</sub>O</strong> (tăng cao); đại thể <strong>dịch đục</strong> (<em>turbid</em>); tế bào <strong>2.450 tế bào/mm<sup>3</sup></strong> (Đa nhân trung tính 92%); Protein DNT <strong>3,2 g/L</strong>; Glucose DNT <strong>1,1 mmol/L</strong> (tỷ lệ Glucose DNT/máu = <strong>0,18</strong>).</li>
+      <li><strong>Vi sinh &amp; sinh học phân tử:</strong> <strong>Soi Gram</strong> máu và DNT âm tính (do đã tiêm Cefotaxime tuyến trước gây ức chế thành tế bào và ly giải vi khuẩn). <strong>Real-time PCR</strong> máu và DNT <strong>dương tính với <em>Neisseria meningitidis</em></strong>.</li>
+      <li><strong>Phác đồ xử trí:</strong> Chỉ định ngay tại khoa Hồi sức phác đồ <strong>Meropenem IV 2 g mỗi 8 giờ</strong> (theo khuyến cáo quốc gia và quốc tế đối với trường hợp VMN Não mô cầu có tiền sử điều trị không đáp ứng hoặc nguy cơ kháng thuốc), phối hợp <strong>Dexamethasone IV 10 mg mỗi 6 giờ trong 4 ngày đầu</strong>.</li>
+      <li><strong>Diễn tiến lâm sàng:</strong> <strong>Ngày 3:</strong> Tỉnh táo hoàn toàn (GCS 15 điểm), hết sốt (36,8 &deg;C), cổ còn gượng nhẹ. &bull; <strong>Ngày 7:</strong> Các triệu chứng màng não âm tính; xét nghiệm máu và DNT cải thiện rõ rệt. &bull; <strong>Ngày 20:</strong> Phục hồi hoàn toàn, không di chứng thần kinh hay giảm thính lực, xuất viện an toàn.</li>
+    </ul>
+  </div>
+  <div class="case-takeaway">
+    <i class="fa-solid fa-lightbulb"></i> <strong>BÀI HỌC XƯƠNG MÁU:</strong> Ở bệnh nhân trẻ sống trong môi trường tập trung đông người có sốt cao, hội chứng màng não và ban xuất huyết chấm nốt, phải nghĩ ngay đến <em>Neisseria meningitidis</em>. Khi đã dùng kháng sinh tuyến trước khiến soi Gram âm tính, <strong>Real-time PCR</strong> là công cụ định danh quyết định giúp tối ưu hóa phác đồ kịp thời.
+  </div>
+</div>
+
+---
+
+## 📋 7. Tổng kết &amp; khuyến cáo thực hành lâm sàng {#sec-summary}
+
+<div class="callout callout-pearl">
+  <div class="callout-title"><i class="fa-solid fa-lightbulb"></i> 3 TRỤ CỘT QUYẾT ĐỊNH TRONG THỰC HÀNH VIÊM MÀNG NÃO MỦ</div>
+  <div class="callout-body">
+    <ul>
+      <li><strong>Tính cấp thiết:</strong> Viêm màng não mủ là tình huống đe dọa tính mạng; mọi sự chậm trễ khởi động kháng sinh đều làm tăng trực tiếp tỷ lệ tử vong và biến chứng thần kinh.</li>
+      <li><strong>Lựa chọn tối ưu:</strong> Ceftriaxone hoặc Cefotaxime là nền tảng điều trị kinh nghiệm cho hầu hết các lứa tuổi; bắt buộc đánh giá yếu tố nguy cơ nhiễm <em>Listeria monocytogenes</em> để bổ sung Ampicillin kịp thời.</li>
+      <li><strong>Bối cảnh Việt Nam:</strong> Đặc biệt cảnh giác tỷ lệ <em>E. coli</em> sinh ESBL cao ở bệnh nhân đái tháo đường / lạm dụng corticoid / đồng nhiễm giun lươn (ưu tiên Meropenem), đồng thời tận dụng giá trị vượt trội của <strong>Real-time PCR</strong> khi soi cấy âm tính do đã dùng kháng sinh tuyến trước.</li>
+    </ul>
+  </div>
+</div>
+
+---
+
+## 📚 8. Tài liệu tham khảo (định dạng AMA) {#sec-references}
+
+<div style="font-size: 0.88rem; line-height: 1.65; color: var(--handbook-muted); background: var(--handbook-surface); border: 1px solid var(--handbook-border); border-radius: var(--handbook-radius-md); padding: 1.25rem 1.5rem;">
+  <ol style="margin: 0; padding-left: 1.25rem;">
+    <li>Nguyen HV, Le TTT, Tran TH, et al. Meningococcal sepsis and meningitis in a Vietnamese military recruit: Diagnostic value of real-time PCR and clinical management. <em>Orig Res J</em>. 2024;43(2):10-18.</li>
+    <li>World Health Organization. <em>WHO Guidelines on Meningitis Diagnosis, Treatment and Care</em>. Geneva: World Health Organization; 2024.</li>
+    <li>Tunkel AR, Hartman BJ, Kaplan SL, et al. Practice guidelines for the management of bacterial meningitis. <em>Clin Infect Dis</em>. 2004;39(9):1267-1284.</li>
+    <li>van de Beek D, Cabellos C, Dzupova O, et al. ESCMID guideline: diagnosis and treatment of acute bacterial meningitis. <em>Clin Microbiol Infect</em>. 2016;22(Suppl 3):S37-S62.</li>
+    <li>National Institute for Health and Care Excellence. <em>Meningitis (bacterial) and meningococcal disease: recognition, diagnosis and management (NICE Guideline NG240)</em>. London: NICE; 2024.</li>
+    <li>Ministry of Health of Vietnam. <em>Guidelines for Diagnosis and Treatment of Infectious Diseases (Issued with Decision 4068/QD-BYT)</em>. Hanoi: Ministry of Health; 2015.</li>
+    <li>Ho DTN, Le TTT, Nguyen TTH, et al. Clinical features and prognostic factors of community-acquired Gram-negative bacillary meningitis in Vietnam. <em>J Clin Med Res</em>. 2022;18(3):50-58.</li>
+    <li>Brouwer MC, Tunkel AR, van de Beek D. Epidemiology, diagnosis, and antimicrobial treatment of acute bacterial meningitis. <em>Clin Microbiol Rev</em>. 2010;23(3):467-492.</li>
+  </ol>
+</div>

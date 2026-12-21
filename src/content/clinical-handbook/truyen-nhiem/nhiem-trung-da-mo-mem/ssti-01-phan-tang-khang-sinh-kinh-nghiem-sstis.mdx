@@ -1,0 +1,657 @@
+---
+title: "Phân Tầng Kháng Sinh Kinh Nghiệm Trong Nhiễm Trùng Da & Mô Mềm (SSTIs)"
+slug: "ssti-01-phan-tang-khang-sinh-kinh-nghiem-sstis"
+specialty: "truyen-nhiem"
+specialtyLabel: "Bệnh Truyền Nhiễm & Nhiệt Đới"
+disease: "nhiem-trung-da-mo-mem"
+diseaseLabel: "Nhiễm Trùng Da & Mô Mềm (SSTIs)"
+order: 1
+tags:
+  - "SSTIs"
+  - "Nhiễm trùng da và mô mềm"
+  - "NSTIs"
+  - "Viêm mạc hoại tử"
+  - "CA-MRSA"
+  - "IDSA"
+  - "Phân loại Eron"
+  - "LRINEC"
+  - "Kháng sinh kinh nghiệm"
+  - "Anti-toxin"
+  - "Source control"
+  - "EBM 2026"
+difficulty: "intermediate"
+estimatedTime: 18
+lastUpdated: "2026-12-21"
+evidenceLevel: "EBM 2026 • IDSA SSTI Guidelines • WSES 2022 • SIS 2020"
+sections:
+  - id: "sec-takeaway"
+    number: 1
+    title: "Đúc Kết 30 Giây & Thông Điệp Lâm Sàng Cốt Lõi (The Bottom Line)"
+    icon: "fa-bolt"
+  - id: "sec-rationale-stratification"
+    number: 2
+    title: "Cơ Sở Lý Luận & Phân Tầng Nguy Cơ Vi Sinh (IDSA & Eron)"
+    icon: "fa-layer-group"
+  - id: "sec-empiric-flowchart"
+    number: 3
+    title: "Sơ Đồ Phân Tầng Các Tầng Kháng Sinh Kinh Nghiệm Trong SSTIs"
+    icon: "fa-diagram-project"
+  - id: "sec-tier-regimens"
+    number: 4
+    title: "Phân Tích Chi Tiết 3 Tầng Kháng Sinh Kinh Nghiệm & Phác Đồ Liều Dùng"
+    icon: "fa-pills"
+  - id: "sec-pitfalls"
+    number: 5
+    title: "Lưới Cạm Bẫy Lâm Sàng & Cờ Đỏ Tử Vong Trong Xử Trí SSTIs"
+    icon: "fa-triangle-exclamation"
+  - id: "sec-case-study"
+    number: 6
+    title: "Ca Lâm Sàng Minh Họa: Viêm Mạc Hoại Tử & Sốc Nhiễm Khuẩn (LRINEC Nguy Cơ Rất Cao)"
+    icon: "fa-user-doctor"
+  - id: "sec-references"
+    number: 7
+    title: "Tài Liệu Tham Khảo (Theo Chuẩn AMA)"
+    icon: "fa-book-bookmark"
+---
+
+# 🩹 Phân Tầng Kháng Sinh Kinh Nghiệm Trong Nhiễm Trùng Da &amp; Mô Mềm (SSTIs)
+
+<div class="module-badge-group" style="display: flex; gap: 0.5rem; flex-wrap: wrap; margin-bottom: 1.5rem;">
+  <span class="badge" style="background: rgba(2, 132, 199, 0.12); color: #0284c7; padding: 4px 10px; border-radius: 9999px; font-size: 0.78rem; font-weight: 700; border: 1px solid rgba(2, 132, 199, 0.25);"><i class="fa-solid fa-virus-covid"></i> Bệnh Truyền Nhiễm &amp; Nhiệt Đới</span>
+  <span class="badge" style="background: rgba(239, 68, 68, 0.12); color: #dc2626; padding: 4px 10px; border-radius: 9999px; font-size: 0.78rem; font-weight: 700; border: 1px solid rgba(239, 68, 68, 0.25);"><i class="fa-solid fa-scalpel"></i> Cấp Cứu NSTIs &bull; 6 Giờ Vàng</span>
+  <span class="badge" style="background: rgba(16, 185, 129, 0.12); color: #059669; padding: 4px 10px; border-radius: 9999px; font-size: 0.78rem; font-weight: 700; border: 1px solid rgba(16, 185, 129, 0.25);"><i class="fa-solid fa-file-shield"></i> IDSA &bull; WSES 2022 &bull; SIS 2020</span>
+  <span class="badge" style="background: rgba(245, 158, 11, 0.12); color: #d97706; padding: 4px 10px; border-radius: 9999px; font-size: 0.78rem; font-weight: 700; border: 1px solid rgba(245, 158, 11, 0.25);"><i class="fa-solid fa-pills"></i> Kháng Sinh Kinh Nghiệm 3 Tầng</span>
+</div>
+
+{/* DẢI CHỈ SỐ NHANH 30S */}
+<section class="stats-strip">
+  <div class="stats-grid">
+    <div class="stat-card">
+      <div class="stat-val blue">2 Trục</div>
+      <div class="stat-lbl">Phân tầng bắt buộc: IDSA (Không tụ mủ vs. Có tụ mủ) &amp; Eron (Class 1–4)</div>
+    </div>
+    <div class="stat-card">
+      <div class="stat-val red">&le; 6 giờ</div>
+      <div class="stat-lbl">Cửa sổ vàng phẫu thuật cắt lọc kiểm soát nguồn nhiễm (Source Control) trong NSTIs</div>
+    </div>
+    <div class="stat-card">
+      <div class="stat-val amber">&gt; 5 cm</div>
+      <div class="stat-lbl">Ngưỡng đường kính áp xe da chỉ định bổ sung kháng sinh uống phủ CA-MRSA sau I&amp;D</div>
+    </div>
+    <div class="stat-card">
+      <div class="stat-val green">3 Thuốc</div>
+      <div class="stat-lbl">Phác đồ Tầng 3 NSTIs: Phủ MRSA + Phủ Gram âm/Kỵ khí + Ức chế độc tố (Anti-toxin)</div>
+    </div>
+  </div>
+</section>
+
+{/* THANH ĐIỀU HƯỚNG NHANH CỐ ĐỊNH */}
+<nav class="pillars-nav">
+  <div class="pillars-nav-inner">
+    <a href="#sec-takeaway" class="pillar-link active"><i class="fa-solid fa-bolt"></i> 1. Đúc Kết 30s</a>
+    <a href="#sec-rationale-stratification" class="pillar-link"><i class="fa-solid fa-layer-group"></i> 2. Phân Tầng IDSA &amp; Eron</a>
+    <a href="#sec-empiric-flowchart" class="pillar-link"><i class="fa-solid fa-diagram-project"></i> 3. Sơ Đồ 3 Tầng</a>
+    <a href="#sec-tier-regimens" class="pillar-link"><i class="fa-solid fa-pills"></i> 4. Phác Đồ Chi Tiết</a>
+    <a href="#sec-pitfalls" class="pillar-link"><i class="fa-solid fa-triangle-exclamation"></i> 5. Cạm Bẫy Lâm Sàng</a>
+    <a href="#sec-case-study" class="pillar-link"><i class="fa-solid fa-user-doctor"></i> 6. Ca Thực Chiến NSTIs</a>
+    <a href="#sec-references" class="pillar-link"><i class="fa-solid fa-book-bookmark"></i> 7. Tài Liệu Tham Khảo</a>
+  </div>
+</nav>
+
+---
+
+## ⚡ 1. Đúc Kết 30 Giây &amp; Thông Điệp Lâm Sàng Cốt Lõi (The Bottom Line) {#sec-takeaway}
+
+<div class="callout callout-pearl">
+  <div class="callout-title"><i class="fa-solid fa-lightbulb"></i> 3 NGUYÊN TẮC VÀNG TRONG XỬ TRÍ NHIỄM TRÙNG DA &amp; MÔ MỀM (SSTIs)</div>
+  <div class="callout-body">
+    <ol>
+      <li><strong>Phân tầng tổn thương là bắt buộc:</strong> Luôn đánh giá tổn thương da mô mềm dựa trên đặc tính <em>tụ mủ (purulent)</em> vs. <em>không tụ mủ (non-purulent)</em> (IDSA) kết hợp dấu hiệu <em>độc tính toàn thân &amp; bệnh nền</em> (Eron Class 1–4) để chọn đúng tầng kháng sinh kinh nghiệm.</li>
+      <li><strong>Kháng sinh không thay thế được phẫu thuật:</strong> Trong áp xe da, <strong>rạch và dẫn lưu (Incision &amp; Drainage - I&amp;D)</strong> là điều trị tiên quyết. Trong nhiễm trùng mô mềm hoại tử (<em>NSTIs</em>), <strong>cắt lọc phẫu thuật khẩn cấp trong 6 giờ đầu</strong> là yếu tố quyết định sống còn giúp giảm tỷ lệ tử vong.</li>
+      <li><strong>Phác đồ Tầng 3 bắt buộc phải bao phủ độc tố:</strong> Đối với <em>NSTIs</em>, ngoài việc phối hợp kháng sinh phổ rộng phủ <strong>MRSA</strong> và <strong>Trực khuẩn Gram âm hiếu khí / Kỵ khí</strong>, bắt buộc phải bổ sung tác nhân <strong>ức chế tổng hợp ngoại độc tố (anti-toxin agents)</strong> như <strong>Clindamycin</strong> hoặc <strong>Linezolid</strong>.</li>
+    </ol>
+  </div>
+</div>
+
+<div class="callout callout-rule">
+  <div class="callout-title"><i class="fa-solid fa-ruler-combined"></i> NGUYÊN TẮC BỎ TÚI BÊN GIƯỜNG BỆNH (RULE OF THUMB)</div>
+  <div class="callout-body">
+    <strong>Không mủ &rarr; Nghĩ Liên cầu (<em>S. pyogenes</em>) &amp; MSSA</strong> (chọn Beta-lactam). <strong>Có mủ &rarr; Nghĩ Tụ cầu vàng &amp; CA-MRSA</strong> (chọn I&amp;D &plusmn; kháng sinh phủ MRSA). <strong>Đau dữ dội vượt quá tổn thương nhìn thấy (<em>pain out of proportion</em>) + bọng nước sẫm màu / lạo xạo hơi &rarr; Báo động đỏ Viêm mạc hoại tử (NSTIs)</strong>: Mổ cắt lọc trong 6 giờ + Triple-Therapy!
+  </div>
+</div>
+
+---
+
+## 🧬 2. Cơ Sở Lý Luận &amp; Phân Tầng Nguy Cơ Vi Sinh (IDSA &amp; Eron) {#sec-rationale-stratification}
+
+Nhiễm trùng da và mô mềm (*Skin and Soft-Tissue Infections - SSTIs*) đại diện cho một phổ bệnh lý lâm sàng đa dạng, kéo dài từ các tổn thương nông không có biến chứng đến các nhiễm trùng hoại tử đe dọa tính mạng (*Necrotizing Soft-Tissue Infections - NSTIs*). Để tối ưu hóa liệu pháp kháng sinh kinh nghiệm (*empiric antibiotic therapy*), việc phân tầng nguy cơ lâm sàng dựa trên **hai hệ thống phân loại cốt lõi** là bắt buộc:
+
+### 2.1. Trục 1 — Phân loại IDSA (Dựa trên đặc tính tụ mủ &amp; mức độ nặng)
+
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(290px, 1fr)); gap: 1rem; margin: 1.25rem 0;">
+
+  <div style="background: var(--handbook-surface); border: 1px solid var(--handbook-border); border-top: 4px solid #0284c7; border-radius: var(--handbook-radius-md); padding: 1.15rem; box-shadow: var(--handbook-card-shadow);">
+    <div style="font-size: 0.72rem; font-weight: 800; color: #0284c7; text-transform: uppercase; margin-bottom: 0.35rem;">IDSA NHÁNH 1 &bull; KHÔNG TỤ MỦ</div>
+    <div style="font-size: 1.05rem; font-weight: 800; color: var(--handbook-text); margin-bottom: 0.5rem;">Nhiễm trùng không tụ mủ (Non-purulent SSTIs)</div>
+    <div style="font-size: 0.86rem; line-height: 1.6; color: var(--handbook-muted);">
+      <div>&bull; <strong>Thể lâm sàng điển hình:</strong> Thắt lở (<em>erysipelas</em>), viêm mô tế bào điển hình (<em>typical cellulitis</em>), và viêm mạc hoại tử (<em>necrotizing fasciitis</em>).</div>
+      <div>&bull; <strong>Tác nhân vi sinh chủ đạo:</strong> Các chủng <strong>Cầu khuẩn Gram dương</strong>, đặc biệt là <em>Streptococcus pyogenes</em> (Liên cầu nhóm A) và <em>Staphylococcus aureus</em> nhạy Methicillin (<strong>MSSA</strong>).</div>
+      <div style="margin-top: 0.65rem; padding: 0.45rem 0.65rem; background: rgba(2, 132, 199, 0.08); border-radius: 6px; font-weight: 700; color: #0284c7;">
+        Định hướng: Ưu tiên Beta-lactam phủ Liên cầu &amp; MSSA (trừ khi nặng/có yếu tố nguy cơ MRSA)
+      </div>
+    </div>
+  </div>
+
+  <div style="background: var(--handbook-surface); border: 1px solid var(--handbook-border); border-top: 4px solid #f59e0b; border-radius: var(--handbook-radius-md); padding: 1.15rem; box-shadow: var(--handbook-card-shadow);">
+    <div style="font-size: 0.72rem; font-weight: 800; color: #d97706; text-transform: uppercase; margin-bottom: 0.35rem;">IDSA NHÁNH 2 &bull; CÓ TỤ MỦ</div>
+    <div style="font-size: 1.05rem; font-weight: 800; color: var(--handbook-text); margin-bottom: 0.5rem;">Nhiễm trùng có tụ mủ (Purulent SSTIs)</div>
+    <div style="font-size: 0.86rem; line-height: 1.6; color: var(--handbook-muted);">
+      <div>&bull; <strong>Thể lâm sàng điển hình:</strong> Nhọt (<em>furuncles</em>), hậu bối (<em>carbuncles</em>), áp xe da (<em>cutaneous abscesses</em>), và viêm mô tế bào có mủ.</div>
+      <div>&bull; <strong>Tác nhân vi sinh chủ đạo:</strong> Chiếm ưu thế hàng đầu là <em>S. aureus</em>, trong đó tỷ lệ <em>S. aureus</em> kháng Methicillin mắc phải tại cộng đồng (<strong>Community-Associated MRSA - CA-MRSA</strong>) ngày càng gia tăng.</div>
+      <div style="margin-top: 0.65rem; padding: 0.45rem 0.65rem; background: rgba(245, 158, 11, 0.1); border-radius: 6px; font-weight: 700; color: #d97706;">
+        Định hướng: Rạch dẫn lưu (I&amp;D) là nền tảng + Kháng sinh bao phủ CA-MRSA khi có chỉ định
+      </div>
+    </div>
+  </div>
+
+</div>
+
+### 2.2. Trục 2 — Phân loại Eron (Dựa trên độc tính toàn thân &amp; bệnh lý kết hợp)
+
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 1rem; margin: 1.25rem 0;">
+
+  <div style="background: var(--handbook-surface); border: 1px solid var(--handbook-border); border-top: 4px solid #10b981; border-radius: var(--handbook-radius-md); padding: 1.05rem; box-shadow: var(--handbook-card-shadow);">
+    <div style="font-size: 0.72rem; font-weight: 800; color: #059669; text-transform: uppercase; margin-bottom: 0.3rem;">ERON CLASS 1 &bull; NHẸ</div>
+    <div style="font-size: 1rem; font-weight: 800; color: var(--handbook-text); margin-bottom: 0.45rem;">Ổn định, Không Bệnh Nền</div>
+    <div style="font-size: 0.85rem; line-height: 1.55; color: var(--handbook-muted);">
+      Không có dấu hiệu độc tính toàn thân, không có bệnh kết hợp phức tạp.
+      <div style="margin-top: 0.55rem; padding: 0.35rem 0.55rem; background: rgba(16, 185, 129, 0.08); border-radius: 4px; font-weight: 700; color: #059669;">
+        Tầng 1: Điều trị ngoại trú đường uống
+      </div>
+    </div>
+  </div>
+
+  <div style="background: var(--handbook-surface); border: 1px solid var(--handbook-border); border-top: 4px solid #0284c7; border-radius: var(--handbook-radius-md); padding: 1.05rem; box-shadow: var(--handbook-card-shadow);">
+    <div style="font-size: 0.72rem; font-weight: 800; color: #0284c7; text-transform: uppercase; margin-bottom: 0.3rem;">ERON CLASS 2 &bull; TRUNG BÌNH</div>
+    <div style="font-size: 1rem; font-weight: 800; color: var(--handbook-text); margin-bottom: 0.45rem;">Toàn Thân Nhẹ / Có Bệnh Nền</div>
+    <div style="font-size: 0.85rem; line-height: 1.55; color: var(--handbook-muted);">
+      Có biểu hiện toàn thân nhẹ hoặc toàn thân ổn định nhưng có bệnh kết hợp chậm lành tổn thương như <strong>đái tháo đường</strong> (<em>diabetes mellitus</em>), <strong>béo phì</strong> (<em>obesity</em>), hoặc <strong>bệnh mạch máu ngoại biên</strong>.
+      <div style="margin-top: 0.55rem; padding: 0.35rem 0.55rem; background: rgba(2, 132, 199, 0.08); border-radius: 4px; font-weight: 700; color: #0284c7;">
+        Tầng 2: Cân nhắc nội trú / IV ngắn hạn
+      </div>
+    </div>
+  </div>
+
+  <div style="background: var(--handbook-surface); border: 1px solid var(--handbook-border); border-top: 4px solid #f59e0b; border-radius: var(--handbook-radius-md); padding: 1.05rem; box-shadow: var(--handbook-card-shadow);">
+    <div style="font-size: 0.72rem; font-weight: 800; color: #d97706; text-transform: uppercase; margin-bottom: 0.3rem;">ERON CLASS 3 &bull; TRUNG BÌNH – NẶNG</div>
+    <div style="font-size: 1rem; font-weight: 800; color: var(--handbook-text); margin-bottom: 0.45rem;">Nhiễm Độc Toàn Thân Rõ</div>
+    <div style="font-size: 0.85rem; line-height: 1.55; color: var(--handbook-muted);">
+      Bệnh nhân có biểu hiện nhiễm độc rõ (<strong>sốt cao, nhịp tim nhanh, thở nhanh, tụt huyết áp</strong>) hoặc bệnh kết hợp mất kiểm soát.
+      <div style="margin-top: 0.55rem; padding: 0.35rem 0.55rem; background: rgba(245, 158, 11, 0.1); border-radius: 4px; font-weight: 700; color: #d97706;">
+        Tầng 2: Nhập viện bắt buộc, kháng sinh IV
+      </div>
+    </div>
+  </div>
+
+  <div style="background: var(--handbook-surface); border: 1px solid var(--handbook-border); border-top: 4px solid #ef4444; border-radius: var(--handbook-radius-md); padding: 1.05rem; box-shadow: var(--handbook-card-shadow);">
+    <div style="font-size: 0.72rem; font-weight: 800; color: #dc2626; text-transform: uppercase; margin-bottom: 0.3rem;">ERON CLASS 4 &bull; NGUY KỊCH</div>
+    <div style="font-size: 1rem; font-weight: 800; color: var(--handbook-text); margin-bottom: 0.45rem;">Sepsis / Sốc / Hoại Tử (NSTIs)</div>
+    <div style="font-size: 0.85rem; line-height: 1.55; color: var(--handbook-muted);">
+      Hội chứng nhiễm khuẩn huyết (<em>sepsis</em>), sốc nhiễm khuẩn (<em>septic shock</em>) hoặc nhiễm trùng hoại tử đe dọa tính mạng (<em>NSTIs</em>).
+      <div style="margin-top: 0.55rem; padding: 0.35rem 0.55rem; background: rgba(239, 68, 68, 0.1); border-radius: 4px; font-weight: 700; color: #dc2626;">
+        Tầng 3: Mổ cắt lọc &le; 6h + Triple-Therapy IV
+      </div>
+    </div>
+  </div>
+
+</div>
+
+---
+
+## 🗺️ 3. Sơ Đồ Phân Tầng Các Tầng Kháng Sinh Kinh Nghiệm Trong SSTIs {#sec-empiric-flowchart}
+
+Sơ đồ dưới đây tổng hợp lưu đồ quyết định phân tầng lựa chọn kháng sinh kinh nghiệm theo 2 nhánh đặc tính tổn thương (**Không tụ mủ** vs. **Có tụ mủ**) và 3 bậc mức độ nghiêm trọng lâm sàng (**Nhẹ – Trung bình – Nặng**):
+
+<div class="flowchart-editorial-card" style="background: var(--handbook-surface); border: 1px solid var(--handbook-border); border-radius: var(--handbook-radius-md); padding: 1.25rem; margin: 1.5rem 0; overflow-x: auto;">
+  <div style="font-size: 0.8rem; font-weight: 800; color: var(--handbook-primary); text-transform: uppercase; letter-spacing: 0.04em; margin-bottom: 0.85rem;">
+    <i class="fa-solid fa-diagram-project"></i> Lưu Đồ Quyết Định Kháng Sinh Kinh Nghiệm SSTIs (IDSA &times; Eron)
+  </div>
+  <svg viewBox="0 0 960 460" width="100%" role="img" aria-label="Sơ đồ phân tầng 3 tầng kháng sinh kinh nghiệm trong SSTIs theo hai nhánh Không tụ mủ và Có tụ mủ" style="display: block; min-width: 760px; height: auto; font-family: inherit;">
+    <defs>
+      <marker id="ssti-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+        <path d="M 0 1 L 10 5 L 0 9 z" fill="currentColor" />
+      </marker>
+    </defs>
+
+    {/* ROOT NODE */}
+    <rect x="290" y="12" width="380" height="48" rx="10" fill="rgba(2, 132, 199, 0.12)" stroke="#0284c7" strokeWidth="2" />
+    <text x="480" y="41" textAnchor="middle" fill="var(--handbook-text)" fontSize="14" fontWeight="800">ĐÁNH GIÁ BAN ĐẦU SSTIs TRÊN LÂM SÀNG</text>
+
+    {/* CONNECTORS ROOT -> 2 BRANCHES */}
+    <g stroke="var(--handbook-muted)" strokeWidth="2" fill="none" style="color: var(--handbook-muted);">
+      <path d="M 480 60 L 480 86 L 235 86 L 235 106" markerEnd="url(#ssti-arrow)" />
+      <path d="M 480 86 L 725 86 L 725 106" markerEnd="url(#ssti-arrow)" />
+    </g>
+
+    {/* BRANCH 1: NON-PURULENT */}
+    <rect x="75" y="108" width="320" height="44" rx="8" fill="rgba(2, 132, 199, 0.1)" stroke="#0284c7" strokeWidth="1.8" />
+    <text x="235" y="135" textAnchor="middle" fill="#0284c7" fontSize="13.5" fontWeight="800">KHÔNG TỤ MỦ (NON-PURULENT)</text>
+
+    {/* BRANCH 2: PURULENT */}
+    <rect x="565" y="108" width="320" height="44" rx="8" fill="rgba(245, 158, 11, 0.12)" stroke="#f59e0b" strokeWidth="1.8" />
+    <text x="725" y="135" textAnchor="middle" fill="#d97706" fontSize="13.5" fontWeight="800">CÓ TỤ MỦ (PURULENT)</text>
+
+    {/* CONNECTORS BRANCHES -> 6 SEVERITY NODES */}
+    <g stroke="var(--handbook-muted)" strokeWidth="1.7" fill="none" style="color: var(--handbook-muted);">
+      {/* Left 3 */}
+      <path d="M 235 152 L 235 174 L 82 174 L 82 194" markerEnd="url(#ssti-arrow)" />
+      <path d="M 235 174 L 235 194" markerEnd="url(#ssti-arrow)" />
+      <path d="M 235 174 L 388 174 L 388 194" markerEnd="url(#ssti-arrow)" />
+      {/* Right 3 */}
+      <path d="M 725 152 L 725 174 L 572 174 L 572 194" markerEnd="url(#ssti-arrow)" />
+      <path d="M 725 174 L 725 194" markerEnd="url(#ssti-arrow)" />
+      <path d="M 725 174 L 878 174 L 878 194" markerEnd="url(#ssti-arrow)" />
+    </g>
+
+    {/* ROW 3: SEVERITY BADGES */}
+    {/* Non-Purulent Mild */}
+    <rect x="16" y="196" width="132" height="54" rx="8" fill="rgba(16, 185, 129, 0.1)" stroke="#10b981" strokeWidth="1.6" />
+    <text x="82" y="218" textAnchor="middle" fill="#059669" fontSize="12" fontWeight="800">NHẸ (Mild)</text>
+    <text x="82" y="238" textAnchor="middle" fill="var(--handbook-muted)" fontSize="11" fontWeight="600">Eron Class 1</text>
+
+    {/* Non-Purulent Moderate */}
+    <rect x="169" y="196" width="132" height="54" rx="8" fill="rgba(2, 132, 199, 0.1)" stroke="#0284c7" strokeWidth="1.6" />
+    <text x="235" y="218" textAnchor="middle" fill="#0284c7" fontSize="12" fontWeight="800">TRUNG BÌNH</text>
+    <text x="235" y="238" textAnchor="middle" fill="var(--handbook-muted)" fontSize="11" fontWeight="600">Eron Class 2–3</text>
+
+    {/* Non-Purulent Severe */}
+    <rect x="322" y="196" width="132" height="54" rx="8" fill="rgba(239, 68, 68, 0.12)" stroke="#ef4444" strokeWidth="1.6" />
+    <text x="388" y="218" textAnchor="middle" fill="#dc2626" fontSize="12" fontWeight="800">NẶNG (Severe)</text>
+    <text x="388" y="238" textAnchor="middle" fill="var(--handbook-muted)" fontSize="11" fontWeight="600">Class 4 / NSTI</text>
+
+    {/* Purulent Mild */}
+    <rect x="506" y="196" width="132" height="54" rx="8" fill="rgba(16, 185, 129, 0.1)" stroke="#10b981" strokeWidth="1.6" />
+    <text x="572" y="218" textAnchor="middle" fill="#059669" fontSize="12" fontWeight="800">NHẸ (Mild)</text>
+    <text x="572" y="238" textAnchor="middle" fill="var(--handbook-muted)" fontSize="11" fontWeight="600">Eron Class 1</text>
+
+    {/* Purulent Moderate */}
+    <rect x="659" y="196" width="132" height="54" rx="8" fill="rgba(245, 158, 11, 0.12)" stroke="#f59e0b" strokeWidth="1.6" />
+    <text x="725" y="218" textAnchor="middle" fill="#d97706" fontSize="12" fontWeight="800">TRUNG BÌNH</text>
+    <text x="725" y="238" textAnchor="middle" fill="var(--handbook-muted)" fontSize="11" fontWeight="600">Eron Class 2–3</text>
+
+    {/* Purulent Severe */}
+    <rect x="812" y="196" width="132" height="54" rx="8" fill="rgba(239, 68, 68, 0.12)" stroke="#ef4444" strokeWidth="1.6" />
+    <text x="878" y="218" textAnchor="middle" fill="#dc2626" fontSize="12" fontWeight="800">NẶNG (Severe)</text>
+    <text x="878" y="238" textAnchor="middle" fill="var(--handbook-muted)" fontSize="11" fontWeight="600">Class 4 / Sepsis</text>
+
+    {/* CONNECTORS ROW 3 -> ROW 4 */}
+    <g stroke="var(--handbook-muted)" strokeWidth="1.7" fill="none" style="color: var(--handbook-muted);">
+      <line x1="82" y1="250" x2="82" y2="274" markerEnd="url(#ssti-arrow)" />
+      <line x1="235" y1="250" x2="235" y2="274" markerEnd="url(#ssti-arrow)" />
+      <line x1="388" y1="250" x2="388" y2="274" markerEnd="url(#ssti-arrow)" />
+      <line x1="572" y1="250" x2="572" y2="274" markerEnd="url(#ssti-arrow)" />
+      <line x1="725" y1="250" x2="725" y2="274" markerEnd="url(#ssti-arrow)" />
+      <line x1="878" y1="250" x2="878" y2="274" markerEnd="url(#ssti-arrow)" />
+    </g>
+
+    {/* ROW 4: TIER ACTION BOXES */}
+    {/* Box 1: NP Tier 1 */}
+    <rect x="12" y="276" width="140" height="170" rx="8" fill="var(--handbook-bg)" stroke="#10b981" strokeWidth="1.8" />
+    <rect x="12" y="276" width="140" height="28" rx="8" fill="#10b981" />
+    <text x="82" y="295" textAnchor="middle" fill="#ffffff" fontSize="12" fontWeight="800">TẦNG 1</text>
+    <text x="82" y="324" textAnchor="middle" fill="var(--handbook-text)" fontSize="11.5" fontWeight="700">Đường uống phủ</text>
+    <text x="82" y="341" textAnchor="middle" fill="var(--handbook-text)" fontSize="11.5" fontWeight="700">Streptococcus</text>
+    <text x="82" y="365" textAnchor="middle" fill="var(--handbook-muted)" fontSize="11">&bull; Cephalexin</text>
+    <text x="82" y="383" textAnchor="middle" fill="var(--handbook-muted)" fontSize="11">&bull; Amox-Clav</text>
+    <text x="82" y="405" textAnchor="middle" fill="var(--handbook-muted)" fontSize="10.5">(Dị ứng: Clindamycin)</text>
+
+    {/* Box 2: NP Tier 2 */}
+    <rect x="165" y="276" width="140" height="170" rx="8" fill="var(--handbook-bg)" stroke="#0284c7" strokeWidth="1.8" />
+    <rect x="165" y="276" width="140" height="28" rx="8" fill="#0284c7" />
+    <text x="235" y="295" textAnchor="middle" fill="#ffffff" fontSize="12" fontWeight="800">TẦNG 2</text>
+    <text x="235" y="324" textAnchor="middle" fill="var(--handbook-text)" fontSize="11.5" fontWeight="700">Tĩnh mạch phủ</text>
+    <text x="235" y="341" textAnchor="middle" fill="var(--handbook-text)" fontSize="11.5" fontWeight="700">Strep + MSSA</text>
+    <text x="235" y="365" textAnchor="middle" fill="var(--handbook-muted)" fontSize="11">&bull; Cefazolin IV</text>
+    <text x="235" y="383" textAnchor="middle" fill="var(--handbook-muted)" fontSize="11">&bull; Oxacillin IV</text>
+    <text x="235" y="401" textAnchor="middle" fill="var(--handbook-muted)" fontSize="11">&bull; Ampi-Sulbactam</text>
+    <text x="235" y="423" textAnchor="middle" fill="#0284c7" fontSize="10.2" fontWeight="700">(+ MRSA nếu SIRS)</text>
+
+    {/* Box 3: NP Tier 3 */}
+    <rect x="318" y="276" width="140" height="170" rx="8" fill="var(--handbook-bg)" stroke="#ef4444" strokeWidth="1.8" />
+    <rect x="318" y="276" width="140" height="28" rx="8" fill="#ef4444" />
+    <text x="388" y="295" textAnchor="middle" fill="#ffffff" fontSize="12" fontWeight="800">TẦNG 3</text>
+    <text x="388" y="322" textAnchor="middle" fill="#dc2626" fontSize="11.5" fontWeight="800">Cắt lọc &le; 6 giờ +</text>
+    <text x="388" y="339" textAnchor="middle" fill="var(--handbook-text)" fontSize="11.2" fontWeight="700">IV Phổ rộng 3 thuốc</text>
+    <text x="388" y="363" textAnchor="middle" fill="var(--handbook-muted)" fontSize="10.8">&bull; Vanco / Linezolid</text>
+    <text x="388" y="381" textAnchor="middle" fill="var(--handbook-muted)" fontSize="10.8">&bull; Pip-Tazo / Mero</text>
+    <text x="388" y="399" textAnchor="middle" fill="var(--handbook-muted)" fontSize="10.8">&bull; + Clindamycin</text>
+    <text x="388" y="423" textAnchor="middle" fill="#dc2626" fontSize="10.2" fontWeight="700">(Ức chế độc tố)</text>
+
+    {/* Box 4: P Tier 1 */}
+    <rect x="502" y="276" width="140" height="170" rx="8" fill="var(--handbook-bg)" stroke="#10b981" strokeWidth="1.8" />
+    <rect x="502" y="276" width="140" height="28" rx="8" fill="#10b981" />
+    <text x="572" y="295" textAnchor="middle" fill="#ffffff" fontSize="12" fontWeight="800">TẦNG 1</text>
+    <text x="572" y="324" textAnchor="middle" fill="var(--handbook-text)" fontSize="11.5" fontWeight="700">Rạch dẫn lưu (I&amp;D)</text>
+    <text x="572" y="341" textAnchor="middle" fill="var(--handbook-text)" fontSize="11.5" fontWeight="700">đơn thuần</text>
+    <text x="572" y="365" textAnchor="middle" fill="var(--handbook-muted)" fontSize="10.8">&plusmn; KS uống phủ MRSA</text>
+    <text x="572" y="383" textAnchor="middle" fill="var(--handbook-muted)" fontSize="10.8">(TMP-SMX, Doxy,</text>
+    <text x="572" y="401" textAnchor="middle" fill="var(--handbook-muted)" fontSize="10.8">Minocycline)</text>
+    <text x="572" y="423" textAnchor="middle" fill="#059669" fontSize="10.2" fontWeight="700">nếu áp xe &gt; 5 cm</text>
+
+    {/* Box 5: P Tier 2 */}
+    <rect x="655" y="276" width="140" height="170" rx="8" fill="var(--handbook-bg)" stroke="#f59e0b" strokeWidth="1.8" />
+    <rect x="655" y="276" width="140" height="28" rx="8" fill="#f59e0b" />
+    <text x="725" y="295" textAnchor="middle" fill="#ffffff" fontSize="12" fontWeight="800">TẦNG 2</text>
+    <text x="725" y="324" textAnchor="middle" fill="var(--handbook-text)" fontSize="11.5" fontWeight="700">I&amp;D + KS tĩnh mạch</text>
+    <text x="725" y="341" textAnchor="middle" fill="var(--handbook-text)" fontSize="11.5" fontWeight="700">bao phủ CA-MRSA</text>
+    <text x="725" y="365" textAnchor="middle" fill="var(--handbook-muted)" fontSize="11">&bull; Vancomycin IV</text>
+    <text x="725" y="383" textAnchor="middle" fill="var(--handbook-muted)" fontSize="11">&bull; Linezolid IV</text>
+    <text x="725" y="401" textAnchor="middle" fill="var(--handbook-muted)" fontSize="11">&bull; Daptomycin IV</text>
+    <text x="725" y="419" textAnchor="middle" fill="var(--handbook-muted)" fontSize="11">&bull; Ceftaroline IV</text>
+
+    {/* Box 6: P Tier 3 */}
+    <rect x="808" y="276" width="140" height="170" rx="8" fill="var(--handbook-bg)" stroke="#ef4444" strokeWidth="1.8" />
+    <rect x="808" y="276" width="140" height="28" rx="8" fill="#ef4444" />
+    <text x="878" y="295" textAnchor="middle" fill="#ffffff" fontSize="12" fontWeight="800">TẦNG 3</text>
+    <text x="878" y="322" textAnchor="middle" fill="#dc2626" fontSize="11.5" fontWeight="800">Cắt lọc khẩn +</text>
+    <text x="878" y="339" textAnchor="middle" fill="var(--handbook-text)" fontSize="11.2" fontWeight="700">KS phối hợp rộng</text>
+    <text x="878" y="363" textAnchor="middle" fill="var(--handbook-muted)" fontSize="10.8">&bull; Vanco / Linezolid</text>
+    <text x="878" y="381" textAnchor="middle" fill="var(--handbook-muted)" fontSize="10.8">&bull; Pip-Tazo / Mero</text>
+    <text x="878" y="399" textAnchor="middle" fill="var(--handbook-muted)" fontSize="10.8">&bull; + Clindamycin</text>
+    <text x="878" y="423" textAnchor="middle" fill="#dc2626" fontSize="10.2" fontWeight="700">(Hồi sức Sepsis)</text>
+  </svg>
+</div>
+
+---
+
+## 💊 4. Phân Tích Chi Tiết 3 Tầng Kháng Sinh Kinh Nghiệm &amp; Phác Đồ Liều Dùng {#sec-tier-regimens}
+
+### 4.1. Tầng 1: Nhiễm trùng Nhẹ / Ngoại trú (Mild / Outpatient SSTIs — Eron Class 1)
+
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(290px, 1fr)); gap: 1rem; margin: 1.25rem 0;">
+
+  <div style="background: var(--handbook-surface); border: 1px solid var(--handbook-border); border-top: 4px solid #10b981; border-radius: var(--handbook-radius-md); padding: 1.15rem; box-shadow: var(--handbook-card-shadow);">
+    <div style="font-size: 0.72rem; font-weight: 800; color: #059669; text-transform: uppercase; margin-bottom: 0.35rem;">TẦNG 1 &bull; KHÔNG TỤ MỦ (VIÊM MÔ TẾ BÀO, THẮT LỞ)</div>
+    <div style="font-size: 1rem; font-weight: 800; color: var(--handbook-text); margin-bottom: 0.5rem;">Đường uống 5–7 ngày phủ <em>Streptococcus spp.</em> &amp; MSSA</div>
+    <div style="font-size: 0.86rem; line-height: 1.6; color: var(--handbook-muted);">
+      <div>&bull; <strong>Phác đồ ưu tiên:</strong> <strong>Cephalexin</strong> 500 mg PO q6h HOẶC <strong>Amoxicillin-clavulanate</strong> 1 g PO q8h.</div>
+      <div>&bull; <strong>Bệnh nhân dị ứng Beta-lactam:</strong> Thay thế bằng <strong>Clindamycin</strong> 300–450 mg PO q8h (lưu ý tỷ lệ kháng thuốc tại địa phương).</div>
+    </div>
+  </div>
+
+  <div style="background: var(--handbook-surface); border: 1px solid var(--handbook-border); border-top: 4px solid #f59e0b; border-radius: var(--handbook-radius-md); padding: 1.15rem; box-shadow: var(--handbook-card-shadow);">
+    <div style="font-size: 0.72rem; font-weight: 800; color: #d97706; text-transform: uppercase; margin-bottom: 0.35rem;">TẦNG 1 &bull; CÓ TỤ MỦ (ÁP XE DA, NHỌT)</div>
+    <div style="font-size: 1rem; font-weight: 800; color: var(--handbook-text); margin-bottom: 0.5rem;">Rạch &amp; Dẫn lưu (I&amp;D) là điều trị chính</div>
+    <div style="font-size: 0.86rem; line-height: 1.6; color: var(--handbook-muted);">
+      <div>&bull; <strong>Chỉ định bổ sung kháng sinh uống (5–7 ngày):</strong> Áp xe đường kính <strong>&gt; 5 cm</strong>, có viêm mô tế bào diện rộng xung quanh, hoặc trên cơ địa đái tháo đường / suy giảm miễn dịch.</div>
+      <div>&bull; <strong>Phác đồ ưu tiên phủ CA-MRSA:</strong> <strong>Trimethoprim-sulfamethoxazole (TMP-SMX)</strong> 160/800 mg – 320/1600 mg PO q12h, HOẶC <strong>Doxycycline</strong> 100 mg PO q12h, HOẶC <strong>Minocycline</strong> 100 mg PO q12h.</div>
+    </div>
+  </div>
+
+</div>
+
+### 4.2. Tầng 2: Nhiễm trùng Trung bình / Nội trú (Moderate / Inpatient SSTIs — Eron Class 2 &amp; 3)
+
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(290px, 1fr)); gap: 1rem; margin: 1.25rem 0;">
+
+  <div style="background: var(--handbook-surface); border: 1px solid var(--handbook-border); border-top: 4px solid #0284c7; border-radius: var(--handbook-radius-md); padding: 1.15rem; box-shadow: var(--handbook-card-shadow);">
+    <div style="font-size: 0.72rem; font-weight: 800; color: #0284c7; text-transform: uppercase; margin-bottom: 0.35rem;">TẦNG 2 &bull; KHÔNG TỤ MỦ (CẦN NHẬP VIỆN IV)</div>
+    <div style="font-size: 1rem; font-weight: 800; color: var(--handbook-text); margin-bottom: 0.5rem;">Beta-lactam tĩnh mạch &amp; Ngưỡng bổ sung MRSA</div>
+    <div style="font-size: 0.86rem; line-height: 1.6; color: var(--handbook-muted);">
+      <div>&bull; <strong>Phác đồ ưu tiên IV:</strong> <strong>Cefazolin</strong> 1–2 g IV q8h, HOẶC <strong>Oxacillin / Nafcillin</strong> 2 g IV q6h, HOẶC <strong>Ampicillin-sulbactam</strong> 1.5–3 g IV q6h.</div>
+      <div>&bull; <strong>Bổ sung bao phủ MRSA khi:</strong> Đáp ứng kém với Beta-lactam đơn thuần, có tiền sử nhiễm MRSA, chấn thương xuyên thấu (<em>penetrating trauma</em>), hoặc hội chứng đáp ứng viêm toàn thân (<em>SIRS</em>) &rarr; Chuyển sang <strong>Vancomycin</strong> (liều nạp 25–30 mg/kg, sau đó 15–20 mg/kg IV q12h) HOẶC <strong>Linezolid</strong> 600 mg IV q12h.</div>
+    </div>
+  </div>
+
+  <div style="background: var(--handbook-surface); border: 1px solid var(--handbook-border); border-top: 4px solid #f59e0b; border-radius: var(--handbook-radius-md); padding: 1.15rem; box-shadow: var(--handbook-card-shadow);">
+    <div style="font-size: 0.72rem; font-weight: 800; color: #d97706; text-transform: uppercase; margin-bottom: 0.35rem;">TẦNG 2 &bull; CÓ TỤ MỦ PHỨC TẠP (cSSTIs / ABSSSI)</div>
+    <div style="font-size: 1rem; font-weight: 800; color: var(--handbook-text); margin-bottom: 0.5rem;">I&amp;D + Kháng sinh IV phủ CA-MRSA</div>
+    <div style="font-size: 0.86rem; line-height: 1.6; color: var(--handbook-muted);">
+      <div>&bull; <strong>Phác đồ ưu tiên IV:</strong> <strong>Vancomycin</strong> (IV q12h giữ nồng độ đáy trough <strong>15–20 &mu;g/mL</strong>), <strong>Linezolid</strong> 600 mg IV q12h, <strong>Daptomycin</strong> 4–6 mg/kg IV q24h, hoặc <strong>Ceftaroline</strong> 600 mg IV q12h.</div>
+      <div>&bull; <strong>Chứng cứ Linezolid vs. Vancomycin:</strong> Linezolid đã chứng minh tỷ lệ tiệt căn vi sinh và khỏi lâm sàng tương đương hoặc vượt trội Vancomycin trong nhiễm trùng mô mềm do MRSA.</div>
+    </div>
+  </div>
+
+</div>
+
+<div class="callout callout-pearl">
+  <div class="callout-title"><i class="fa-solid fa-arrows-rotate"></i> TIÊU CHUẨN CHUYỂN ĐỔI TĨNH MẠCH SANG UỐNG (IV-TO-PO SWITCH)</div>
+  <div class="callout-body">
+    Cân nhắc chuyển kháng sinh từ đường tĩnh mạch sang đường uống khi bệnh nhân đáp ứng đầy đủ 4 tiêu chí: (1) <strong>Hết sốt &gt; 24 giờ</strong>; (2) <strong>Sinh hiệu ổn định</strong>; (3) <strong>Số lượng bạch cầu dần trở về bình thường</strong>; và (4) <strong>Khả năng hấp thu qua đường tiêu hóa tốt</strong>.
+  </div>
+</div>
+
+### 4.3. Tầng 3: Nhiễm trùng Nặng / Đe dọa Tính mạng (Severe SSTIs &amp; NSTIs — Eron Class 4)
+
+<div class="callout callout-danger">
+  <div class="callout-title"><i class="fa-solid fa-scalpel"></i> NGUYÊN TẮC SỐNG CÒN: PHẪU THUẬT CẮT LỌC TRONG 6 GIỜ VÀNG</div>
+  <div class="callout-body">
+    Phẫu thuật cắt lọc kiểm soát nguồn nhiễm (<em>source control</em>) triệt để trong vòng <strong>6 giờ vàng</strong> là yếu tố quyết định giảm tỷ lệ tử vong trong nhiễm trùng mô mềm hoại tử (<em>NSTIs</em>). Không được trì hoãn phòng mổ để chờ thêm chẩn đoán hình ảnh không cần thiết.
+  </div>
+</div>
+
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 1rem; margin: 1.25rem 0;">
+
+  <div style="background: var(--handbook-surface); border: 1px solid var(--handbook-border); border-top: 4px solid #ef4444; border-radius: var(--handbook-radius-md); padding: 1.1rem; box-shadow: var(--handbook-card-shadow);">
+    <div style="font-size: 0.72rem; font-weight: 800; color: #dc2626; text-transform: uppercase; margin-bottom: 0.3rem;">TRỤ CỘT 1 &bull; PHỦ MRSA</div>
+    <div style="font-size: 1rem; font-weight: 800; color: var(--handbook-text); margin-bottom: 0.45rem;">Cầu khuẩn Gram dương kháng thuốc</div>
+    <div style="font-size: 0.85rem; line-height: 1.6; color: var(--handbook-muted);">
+      <strong>Vancomycin</strong> (Liều nạp 25–30 mg/kg, duy trì 15–20 mg/kg IV q8–12h)<br />
+      <strong>HOẶC Linezolid</strong> 600 mg IV q12h (ưu thế khi có tổn thương thận cấp).
+    </div>
+  </div>
+
+  <div style="background: var(--handbook-surface); border: 1px solid var(--handbook-border); border-top: 4px solid #0284c7; border-radius: var(--handbook-radius-md); padding: 1.1rem; box-shadow: var(--handbook-card-shadow);">
+    <div style="font-size: 0.72rem; font-weight: 800; color: #0284c7; text-transform: uppercase; margin-bottom: 0.3rem;">TRỤ CỘT 2 &bull; PHỦ GRAM ÂM &amp; KỴ KHÍ</div>
+    <div style="font-size: 1rem; font-weight: 800; color: var(--handbook-text); margin-bottom: 0.45rem;">Trực khuẩn Gram âm hiếu khí &amp; Kỵ khí</div>
+    <div style="font-size: 0.85rem; line-height: 1.6; color: var(--handbook-muted);">
+      <strong>Piperacillin-tazobactam</strong> 4.5 g IV q6h<br />
+      <strong>HOẶC Meropenem</strong> 1 g IV q8h.
+    </div>
+  </div>
+
+  <div style="background: var(--handbook-surface); border: 1px solid var(--handbook-border); border-top: 4px solid #f59e0b; border-radius: var(--handbook-radius-md); padding: 1.1rem; box-shadow: var(--handbook-card-shadow);">
+    <div style="font-size: 0.72rem; font-weight: 800; color: #d97706; text-transform: uppercase; margin-bottom: 0.3rem;">TRỤ CỘT 3 &bull; ANTI-TOXIN EFFECT</div>
+    <div style="font-size: 1rem; font-weight: 800; color: var(--handbook-text); margin-bottom: 0.45rem;">Ức chế tổng hợp ngoại độc tố Exotoxin</div>
+    <div style="font-size: 0.85rem; line-height: 1.6; color: var(--handbook-muted);">
+      <strong>Clindamycin</strong> 600–900 mg IV q8h bổ sung để ức chế <em>pyrogenic exotoxins</em> từ Liên cầu nhóm A và <em>S. aureus</em>. (<strong>Linezolid</strong> cũng có tác dụng ức chế độc tố tương tự và có thể thay thế Clindamycin khi Liên cầu gia tăng kháng Clindamycin).
+    </div>
+  </div>
+
+</div>
+
+### 4.4. Bảng Tra Cứu Nhanh Phác Đồ Kháng Sinh Kinh Nghiệm Theo Tầng
+
+<div class="table-card">
+  <div class="table-header">
+    <div class="table-title"><i class="fa-solid fa-table-list"></i> BẢNG TỔNG HỢP PHÁC ĐỒ KHÁNG SINH KINH NGHIỆM SSTIs (TẦNG 1 – TẦNG 3)</div>
+    <span class="table-badge"><i class="fa-solid fa-pills"></i> Tra cứu 10 giây</span>
+  </div>
+  <div class="handbook-table-container">
+    <table class="handbook-table">
+      <thead>
+        <tr>
+          <th style="width: 16%;">Tầng &amp; Eron</th>
+          <th style="width: 18%;">Đặc tính tổn thương</th>
+          <th style="width: 34%;">Phác đồ ưu tiên &amp; Liều chuẩn</th>
+          <th style="width: 32%;">Thay thế / Lưu ý thực chiến</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><span class="badge" style="background: rgba(16, 185, 129, 0.12); color: #059669; font-weight: 700;">Tầng 1 (Class 1)</span></td>
+          <td><strong>Không tụ mủ</strong><br />(Viêm mô tế bào, Thắt lở)</td>
+          <td>
+            &bull; <strong>Cephalexin</strong> 500 mg PO q6h (5–7 ngày)<br />
+            &bull; <strong>Amox-Clav</strong> 1 g PO q8h (5–7 ngày)
+          </td>
+          <td>Dị ứng Beta-lactam: <strong>Clindamycin</strong> 300–450 mg PO q8h (lưu ý tỷ lệ kháng địa phương).</td>
+        </tr>
+        <tr>
+          <td><span class="badge" style="background: rgba(16, 185, 129, 0.12); color: #059669; font-weight: 700;">Tầng 1 (Class 1)</span></td>
+          <td><strong>Có tụ mủ</strong><br />(Áp xe da, Nhọt)</td>
+          <td>
+            &bull; <strong>I&amp;D là điều trị chính</strong><br />
+            &bull; KS uống phủ CA-MRSA (5–7 ngày): <strong>TMP-SMX</strong> 160/800–320/1600 mg PO q12h, hoặc <strong>Doxycycline</strong> / <strong>Minocycline</strong> 100 mg PO q12h
+          </td>
+          <td>Chỉ định KS kèm I&amp;D: Áp xe <strong>&gt; 5 cm</strong>, viêm mô tế bào lan rộng quanh ổ, ĐTĐ hoặc suy giảm miễn dịch.</td>
+        </tr>
+        <tr>
+          <td><span class="badge" style="background: rgba(2, 132, 199, 0.12); color: #0284c7; font-weight: 700;">Tầng 2 (Class 2–3)</span></td>
+          <td><strong>Không tụ mủ</strong><br />(Nội trú IV)</td>
+          <td>
+            &bull; <strong>Cefazolin</strong> 1–2 g IV q8h<br />
+            &bull; <strong>Oxacillin / Nafcillin</strong> 2 g IV q6h<br />
+            &bull; <strong>Ampicillin-sulbactam</strong> 1.5–3 g IV q6h
+          </td>
+          <td>Kém đáp ứng, tiền sử MRSA, chấn thương xuyên thấu hoặc SIRS &rarr; Chuyển <strong>Vancomycin</strong> (nạp 25–30 mg/kg, duy trì 15–20 mg/kg IV q12h) hoặc <strong>Linezolid</strong> 600 mg IV q12h.</td>
+        </tr>
+        <tr>
+          <td><span class="badge" style="background: rgba(245, 158, 11, 0.12); color: #d97706; font-weight: 700;">Tầng 2 (Class 2–3)</span></td>
+          <td><strong>Có tụ mủ phức tạp</strong><br />(cSSTIs / ABSSSI)</td>
+          <td>
+            &bull; <strong>Vancomycin</strong> IV q12h (trough 15–20 &mu;g/mL)<br />
+            &bull; <strong>Linezolid</strong> 600 mg IV q12h<br />
+            &bull; <strong>Daptomycin</strong> 4–6 mg/kg IV q24h<br />
+            &bull; <strong>Ceftaroline</strong> 600 mg IV q12h
+          </td>
+          <td>Luôn kết hợp I&amp;D. Linezolid hiệu quả tương đương/vượt trội Vancomycin trên mô mềm do MRSA. Đánh giá chuyển IV-to-PO khi hết sốt &gt; 24h.</td>
+        </tr>
+        <tr>
+          <td><span class="badge" style="background: rgba(239, 68, 68, 0.12); color: #dc2626; font-weight: 700;">Tầng 3 (Class 4)</span></td>
+          <td><strong>Nặng / NSTIs / Sepsis</strong><br />(Đe dọa tính mạng)</td>
+          <td>
+            <strong>Phối hợp 3 thuốc (Empiric Triple-Therapy):</strong><br />
+            1. <strong>Vancomycin</strong> (nạp 25–30, duy trì 15–20 mg/kg IV q8–12h) HOẶC <strong>Linezolid</strong> 600 mg IV q12h<br />
+            2. <strong>Piperacillin-tazobactam</strong> 4.5 g IV q6h HOẶC <strong>Meropenem</strong> 1 g IV q8h<br />
+            3. <strong>Clindamycin</strong> 600–900 mg IV q8h
+          </td>
+          <td><strong style="color: #dc2626;">BẮT BUỘC CẮT LỌC PHẪU THUẬT &le; 6 GIỜ.</strong> Linezolid có thể thay thế Vancomycin (khi AKI) và có thêm hiệu ứng Anti-toxin.</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+</div>
+
+---
+
+## ⚠️ 5. Lưới Cạm Bẫy Lâm Sàng &amp; Cờ Đỏ Tử Vong Trong Xử Trí SSTIs {#sec-pitfalls}
+
+<div class="pitfall-grid">
+
+  <div class="pitfall-card danger">
+    <div class="pitfall-header">
+      <div class="pitfall-badge"><i class="fa-solid fa-skull-crossbones"></i> CẠM BẪY TỬ VONG 01</div>
+      <div class="pitfall-title">Chậm trễ cắt lọc phẫu thuật quá 6 giờ vàng trong Viêm mạc hoại tử (NSTIs)</div>
+    </div>
+    <div class="pitfall-body">
+      Chần chừ chờ kết quả cấy máu, chờ đáp ứng kháng sinh thử nghiệm hoặc trì hoãn mổ ở bệnh nhân có đau vượt quá tổn thương bề mặt (<em>pain out of proportion</em>), bọng nước sẫm màu hay lạo xạo hơi (<em>crepitus</em>).
+    </div>
+    <div class="pitfall-consequence">
+      <i class="fa-solid fa-ban"></i> HẬU QUẢ &amp; HÀNH ĐỘNG: Mô hoại tử lan dọc cân mạc cực nhanh gây sốc nhiễm khuẩn không hồi phục. Phải hội chẩn ngoại khoa và mở mạc cắt lọc triệt để trong vòng &le; 6 giờ đầu.
+    </div>
+  </div>
+
+  <div class="pitfall-card danger">
+    <div class="pitfall-header">
+      <div class="pitfall-badge"><i class="fa-solid fa-skull-crossbones"></i> CẠM BẪY DƯỢC LÝ 02</div>
+      <div class="pitfall-title">Bỏ sót tác nhân ức chế độc tố (Anti-toxin) trong phác đồ Tầng 3</div>
+    </div>
+    <div class="pitfall-body">
+      Chỉ phối hợp Beta-lactam phổ rộng + Vancomycin mà quên bổ sung Clindamycin (hoặc Linezolid). Beta-lactam tác động lên thành tế bào nhưng không ngăn được quá trình tổng hợp <em>pyrogenic exotoxins</em> đang thúc đẩy sốc độc tố do <em>S. pyogenes</em> và <em>S. aureus</em>.
+    </div>
+    <div class="pitfall-consequence">
+      <i class="fa-solid fa-circle-check"></i> GIẢI PHÁP: Luôn gắn Clindamycin 600–900 mg IV q8h (hoặc chọn Linezolid 600 mg IV q12h) trong phác đồ kinh nghiệm NSTIs.
+    </div>
+  </div>
+
+  <div class="pitfall-card warning">
+    <div class="pitfall-header">
+      <div class="pitfall-badge"><i class="fa-solid fa-triangle-exclamation"></i> CẠM BẪY NGOẠI TRÚ 03</div>
+      <div class="pitfall-title">Kê kháng sinh đơn thuần mà không rạch dẫn lưu (I&amp;D) áp xe da</div>
+    </div>
+    <div class="pitfall-body">
+      Kháng sinh thấm rất kém vào ổ mủ kín có vỏ bọc. Việc chỉ kê đơn uống cho áp xe da hoặc dùng Beta-lactam đơn thuần (Cephalexin) cho tổn thương tụ mủ có nguy cơ CA-MRSA sẽ dẫn đến thất bại điều trị kéo dài.
+    </div>
+    <div class="pitfall-consequence">
+      <i class="fa-solid fa-circle-check"></i> GIẢI PHÁP: Rạch và dẫn lưu (I&amp;D) là điều trị nền tảng; chỉ bổ sung kháng sinh uống phủ CA-MRSA (TMP-SMX, Doxycycline, Minocycline) khi áp xe &gt; 5 cm, viêm mô tế bào rộng hoặc cơ địa ĐTĐ/SGMD.
+    </div>
+  </div>
+
+  <div class="pitfall-card warning">
+    <div class="pitfall-header">
+      <div class="pitfall-badge"><i class="fa-solid fa-triangle-exclamation"></i> CẠM BẪY AN TOÀN THẬN 04</div>
+      <div class="pitfall-title">Cứng nhắc dùng Vancomycin trên nền sốc nhiễm khuẩn kèm Tổn thương thận cấp (AKI)</div>
+    </div>
+    <div class="pitfall-body">
+      Vancomycin phối hợp Piperacillin-tazobactam hoặc sử dụng ở bệnh nhân sốc nhiễm khuẩn đã tăng Creatinine làm tăng nguy cơ độc thận nặng và khó đạt nồng độ đáy trough 15–20 &mu;g/mL ổn định.
+    </div>
+    <div class="pitfall-consequence">
+      <i class="fa-solid fa-circle-check"></i> GIẢI PHÁP: Cân nhắc chọn <strong>Linezolid 600 mg IV q12h</strong> (không cần chỉnh liều theo thận, thấm mô mềm vượt trội, đồng thời có tác dụng ức chế ngoại độc tố).
+    </div>
+  </div>
+
+</div>
+
+---
+
+## 🩺 6. Ca Lâm Sàng Minh Họa: Viêm Mạc Hoại Tử &amp; Sốc Nhiễm Khuẩn (LRINEC Nguy Cơ Rất Cao) {#sec-case-study}
+
+<div class="case-study-card">
+  <div class="case-header">
+    <div class="case-badge"><i class="fa-solid fa-truck-medical"></i> CA THỰC CHIẾN TẦNG 3 &bull; CẤP CỨU NGOẠI – HỒI SỨC</div>
+    <div class="case-title">Bệnh nhân nam 56 tuổi, Đái tháo đường týp 2, nhập viện vì sưng nề cẳng – đùi trái tiến triển cực nhanh kèm tụt huyết áp</div>
+  </div>
+
+  <div class="case-scenario-box">
+    <strong>1. Hành chính, Tiền sử &amp; Bệnh sử:</strong><br />
+    &bull; <strong>Bệnh nhân:</strong> Nam, 56 tuổi, nghề nghiệp thợ cơ khí.<br />
+    &bull; <strong>Tiền sử:</strong> Đái tháo đường týp 2 điều trị không đều (HbA1c <strong>9.8%</strong>), béo phì (BMI <strong>31.5 kg/m&sup2;</strong>).<br />
+    &bull; <strong>Bệnh sử:</strong> 3 ngày trước nhập viện, bệnh nhân bị tổn thương xước da nhỏ vùng cẳng chân trái. Trong 24 giờ qua, vùng cẳng chân và đùi trái sưng nề nhanh chóng, xuất hiện các <strong>bọng nước chứa dịch sẫm màu</strong>, đau dữ dội dồn dập vượt quá tỷ lệ tổn thương nhìn thấy trên da (<em>pain out of proportion</em>).<br /><br />
+    <strong>2. Khám Lâm sàng &amp; Cận lâm sàng ban đầu:</strong><br />
+    &bull; <strong>Sinh hiệu lúc nhập viện:</strong> Thân nhiệt <strong>39.4&deg;C</strong>; Nhịp tim <strong>124 lần/phút</strong>; Nhịp thở <strong>26 lần/phút</strong>; Huyết áp <strong>85/50 mmHg</strong> (<em>Sốc nhiễm khuẩn</em>).<br />
+    &bull; <strong>Khám tại chỗ:</strong> Cẳng chân và đùi trái căng cứng, hồng ban sẫm màu lan rộng, có <strong>tiếng lạo xạo hơi (<em>crepitus</em>)</strong> khi ấn nhẹ mô dưới da.<br />
+    &bull; <strong>Cận lâm sàng:</strong> Bạch cầu (<em>WBC</em>): <strong>24.500/&mu;L</strong> (chuyển trái 88% Neutrophil); Hemoglobin (<em>Hb</em>): <strong>10.2 g/dL</strong>; Natri huyết thanh: <strong>131 mmol/L</strong>; Creatinine huyết thanh: <strong>1.85 mg/dL</strong> (<em>Suy thận cấp</em>); Glucose máu: <strong>260 mg/dL</strong>; C-reactive protein (<em>CRP</em>): <strong>240 mg/L</strong>.
+  </div>
+
+  <div class="katex-display-card" style="margin: 1rem 0;">
+    <div class="equation-box">
+      $$\text{LRINEC} = 1\text{ (WBC)} + 2\text{ (Hb)} + 2\text{ (Na)} + 2\text{ (Cr)} + 1\text{ (Glu)} + 4\text{ (CRP)} = 12 \text{ điểm } (\ge 8)$$
+    </div>
+    <div class="equation-legend">
+      <strong>Phiên giải thang điểm LRINEC (Laboratory Risk Indicator for Necrotizing Infection):</strong><br />
+      &bull; Tổng điểm <strong>12/13 điểm</strong> (vượt xa ngưỡng <strong>&ge; 8 điểm</strong>) &rarr; <strong>Nguy cơ rất cao Viêm mạc hoại tử (<em>Necrotizing Fasciitis</em>)</strong>, củng cố chỉ định can thiệp ngoại khoa khẩn cấp ngay lập tức.<br />
+      &bull; <strong>Chẩn đoán xác định:</strong> Viêm mạc hoại tử đùi – cẳng chân trái biến chứng Sốc nhiễm khuẩn / Bệnh nhân Đái tháo đường týp 2.
+    </div>
+  </div>
+
+  <div class="case-analysis">
+    <strong>3. Chiến lược Điều trị &amp; Biện luận Kháng sinh (3 Bước Song Hành):</strong>
+    <ul>
+      <li><strong>Bước 1 — Phẫu thuật Kiểm soát Nguồn nhiễm (Source Control):</strong> Bệnh nhân được chuyển khẩn cấp lên phòng mổ trong vòng <strong>3 giờ</strong> sau nhập viện (đạt chuẩn &le; 6 giờ vàng). Tiến hành rạch mở mạc rộng rãi, giải phóng áp lực, cắt lọc triệt để toàn bộ mô hoại tử đến vùng mô lành có máu nuôi. <strong>Nghiệm pháp ngón tay (<em>Finger test</em>) dương tính</strong> với dịch xám bẩn như &ldquo;nước rửa chén&rdquo; (<em>dishwater fluid</em>).</li>
+      <li><strong>Bước 2 — Hồi sức Tích cực:</strong> Truyền dịch tinh thể cân bằng <strong>30 mL/kg</strong>, đặt catheter tĩnh mạch trung tâm, khởi đầu <strong>Norepinephrine</strong> nâng và duy trì Huyết áp trung bình (<em>MAP</em>) <strong>&ge; 65 mmHg</strong>.</li>
+      <li><strong>Bước 3 — Liệu pháp Kháng sinh Kinh nghiệm Tầng 3 (Broad-Spectrum Tier 3) ngay tại khoa Cấp cứu:</strong> <strong>Linezolid 600 mg IV q12h</strong> (thay thế Vancomycin do bệnh nhân có tổn thương thận cấp Creatinine 1.85 mg/dL, vừa phủ MRSA vừa ức chế ngoại độc tố); phối hợp <strong>Meropenem 1 g IV q8h</strong> (phủ rộng Trực khuẩn Gram âm hiếu khí và vi khuẩn Kỵ khí màng bụng/sinh dục); và <strong>Clindamycin 900 mg IV q8h</strong> (tăng cường ức chế tổng hợp ngoại độc tố exotoxin của Liên cầu nhóm A).</li>
+    </ul>
+
+    <strong>4. Diễn tiến, Kết quả Vi sinh &amp; Xuống thang (De-escalation):</strong>
+    <ul>
+      <li><strong>Kết quả Cấy mủ &amp; Cấy máu (Ngày 3):</strong> Phân lập được <em>Streptococcus pyogenes</em> (Group A Streptococcus) kết hợp <em>Bacteroides fragilis</em> (<strong>Nhiễm trùng hoại tử đa vi khuẩn Týp I</strong>). <em>S. pyogenes</em> nhạy cảm hoàn toàn với Penicillin và Clindamycin.</li>
+      <li><strong>Điều chỉnh Kháng sinh Xuống tầng (De-escalation):</strong> Ngưng Meropenem và Linezolid; chuyển sang <strong>Penicillin G 4 triệu đơn vị IV q4h</strong> phối hợp <strong>Clindamycin 900 mg IV q8h</strong>.</li>
+      <li><strong>Kết quả điều trị:</strong> Bệnh nhân trải qua 2 lần cắt lọc sạch bổ sung, vết thương được đặt gạc hút áp lực âm (<em>NPWT</em>), cai được thuốc vận mạch sau <strong>48 giờ</strong>. Xuất viện an toàn sau <strong>16 ngày</strong> điều trị, chức năng thận hồi phục hoàn toàn.</li>
+    </ul>
+  </div>
+
+  <div class="case-takeaway">
+    <i class="fa-solid fa-lightbulb"></i> <strong>BÀI HỌC XƯƠNG MÁU:</strong> Sự kết hợp giữa nhận diện sớm tam chứng cờ đỏ NSTIs (<em>pain out of proportion</em> + bọng nước sẫm màu + <em>crepitus</em>), phẫu thuật mở mạc cắt lọc trong 3 giờ đầu, lựa chọn <strong>Linezolid</strong> khôn ngoan thay Vancomycin trên nền AKI, và xuống thang chính xác theo kháng sinh đồ (Penicillin G + Clindamycin) đã cứu sống bệnh nhân khỏi sốc nhiễm khuẩn đa vi khuẩn.
+  </div>
+</div>
+
+---
+
+## 📚 7. Tài Liệu Tham Khảo (Theo Chuẩn AMA) {#sec-references}
+
+1. Stevens DL, Bisno AL, Chambers HF, et al. Practice guidelines for the diagnosis and management of skin and soft tissue infections: 2014 update by the Infectious Diseases Society of America. *Clin Infect Dis*. 2014;59(2):e10-e52. doi:10.1093/cid/ciu296.
+2. Sartelli M, Coccolini F, Kluger Y, et al. WSES/GAIS/WSIS/SIS-E/AAST global clinical pathways for patients with skin and soft tissue infections. *World J Emerg Surg*. 2022;17(1):3. doi:10.1186/s13017-022-00406-2.
+3. Duane TM, Huston JM, Collom M, et al. Surgical Infection Society 2020 updated guidelines on the management of complicated skin and soft tissue infections. *Surg Infect (Larchmt)*. 2021;22(4):383-399. doi:10.1089/sur.2020.436.
+4. Itani KM, Dryden MS, Bhattacharyya H, et al. Efficacy and safety of linezolid versus vancomycin for the treatment of complicated skin and soft-tissue infections proven to be caused by methicillin-resistant *Staphylococcus aureus*. *Am J Surg*. 2010;199(6):804-816. doi:10.1016/j.amjsurg.2009.08.045.
+5. Tessier JM, Sanders J, Sartelli M, et al. Top unanswered questions in antimicrobial management of necrotizing soft tissue infections. *Surg Infect (Larchmt)*. 2022;23(7):601-611.

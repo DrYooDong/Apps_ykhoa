@@ -16,7 +16,7 @@ export const HANDBOOK_SPECIALTIES: HandbookSpecialty[] = [
     icon: 'fa-virus-covid',
     color: '#0284c7',
     bgColor: 'rgba(2, 132, 199, 0.1)',
-    badge: '16 Bệnh lý Trọng tâm',
+    badge: '17 Bệnh lý Trọng tâm',
     description: 'Đúc kết lâm sàng thực chiến từ chẩn đoán huyết thanh học, bẫy xét nghiệm, phác đồ điều trị và nghệ thuật kiểm soát biến chứng truyền nhiễm tại Việt Nam.',
     order: 1,
     diseases: [] // Populated below
@@ -55,7 +55,7 @@ export const HANDBOOK_SPECIALTIES: HandbookSpecialty[] = [
     icon: 'fa-lungs',
     color: '#06b6d4',
     bgColor: 'rgba(6, 182, 212, 0.1)',
-    badge: 'Đang biên soạn',
+    badge: '1 bệnh lý • 1 bài học',
     description: 'Đúc kết phân tầng đợt cấp COPD, kiểm soát cơn hen phế quản nặng, bẫy đọc khí máu động mạch và tràn dịch màng phổi.',
     order: 4,
     diseases: []
@@ -827,6 +827,33 @@ export const INFECTIOUS_DISEASES: HandbookDisease[] = [
           { id: 'sec-key-pearls', number: 8, title: '4 Thông Điệp Thực Hành Cốt Lõi (Key Pearls)', icon: 'fa-lightbulb' },
           { id: 'sec-references', number: 9, title: 'Tài Liệu Tham Khảo (Định Dạng AMA)', icon: 'fa-book-bookmark' }
         ]
+      },
+      {
+        id: 'vmn-02-khang-sinh-kinh-nghiem-va-trung-dich-viem-mang-nao-mu',
+        slug: 'vmn-02-khang-sinh-kinh-nghiem-va-trung-dich-viem-mang-nao-mu',
+        diseaseId: 'viem-nao-mang-nao',
+        specialtyId: 'truyen-nhiem',
+        title: 'Điều Trị Kháng Sinh Theo Kinh Nghiệm & Trúng Đích Trong Viêm Màng Não Vi Khuẩn Cấp Tính',
+        subtitle: 'Cửa sổ vàng 1 giờ, phân tầng 6 nhóm cơ địa (bao gồm ESBL Việt Nam), Dexamethasone, lưu đồ SVG và ca bệnh Não mô cầu PCR',
+        description: 'Hướng dẫn thực chiến lựa chọn kháng sinh kinh nghiệm và trúng đích trong viêm màng não mủ: cửa sổ vàng 1 giờ, phân tầng theo lứa tuổi/Listeria/Phế cầu kháng C3G/hậu phẫu/ESBL cộng đồng tại Việt Nam, quy tắc dùng và ngưng Dexamethasone, lưu đồ SVG tổng hợp và ca lâm sàng Não mô cầu định danh bằng Real-time PCR.',
+        estimatedMinutes: 18,
+        tags: ['Viêm màng não vi khuẩn', 'Kháng sinh kinh nghiệm', 'Kháng sinh trúng đích', 'Cửa sổ vàng 1 giờ', 'Dexamethasone', 'Listeria monocytogenes', 'ESBL Việt Nam', 'Neisseria meningitidis', 'Real-time PCR', 'QĐ 4068/QĐ-BYT', 'WHO 2024', 'NICE NG240'],
+        keyTakeaway: 'Khởi động kháng sinh IV trong ≤ 1 giờ (không trì hoãn vì CT/LP); nền tảng Ceftriaxone/Cefotaxime + Ampicillin nếu nguy cơ Listeria, cân nhắc Meropenem ở cơ địa ĐTĐ/corticoid/giun lươn tại Việt Nam (75,9% E. coli ESBL) và tận dụng Real-time PCR khi soi Gram âm tính do kháng sinh tuyến trước.',
+        order: 2,
+        filePath: 'truyen-nhiem/viem-nao-mang-nao/vmn-02-khang-sinh-kinh-nghiem-va-trung-dich-viem-mang-nao-mu.mdx',
+        isFeatured: true,
+        lastUpdated: '2026-12-21',
+        evidenceLevel: 'EBM 2026 • WHO 2024 • NICE NG240 • IDSA / ESCMID • QĐ 4068/QĐ-BYT',
+        sections: [
+          { id: 'sec-takeaway', number: 1, title: 'Đúc Kết 30 Giây & Cửa Sổ Vàng 1 Giờ', icon: 'fa-bolt' },
+          { id: 'sec-empiric-stratification', number: 2, title: 'Phân Tầng Phác Đồ Kinh Nghiệm Theo Lứa Tuổi & Cơ Địa', icon: 'fa-layer-group' },
+          { id: 'sec-adjunctive-duration', number: 3, title: 'Liệu Pháp Corticoid Hỗ Trợ & Thời Gian Điều Trị Kinh Nghiệm', icon: 'fa-syringe' },
+          { id: 'sec-algorithm-svg', number: 4, title: 'Lưu Đồ Tổng Hợp Kháng Sinh Kinh Nghiệm & Trúng Đích', icon: 'fa-diagram-project' },
+          { id: 'sec-pitfalls', number: 5, title: 'Cạm Bẫy Lâm Sàng Sống Còn Cần Tránh', icon: 'fa-triangle-exclamation' },
+          { id: 'sec-case-study', number: 6, title: 'Ca Lâm Sàng Thực Chiến: VMN Não Mô Cầu & Giá Trị Real-time PCR', icon: 'fa-user-doctor' },
+          { id: 'sec-summary', number: 7, title: 'Tổng Kết & Khuyến Cáo Thực Hành Lâm Sàng', icon: 'fa-clipboard-check' },
+          { id: 'sec-references', number: 8, title: 'Tài Liệu Tham Khảo (Định Dạng AMA)', icon: 'fa-book-bookmark' }
+        ]
       }
     ]
   },
@@ -1489,6 +1516,67 @@ export const INFECTIOUS_DISEASES: HandbookDisease[] = [
         ]
       }
     ]
+  },
+  {
+    id: 'nhiem-trung-da-mo-mem',
+    slug: 'nhiem-trung-da-mo-mem',
+    specialtyId: 'truyen-nhiem',
+    name: 'Nhiễm Trùng Da & Mô Mềm (SSTIs)',
+    nameEn: 'Skin and Soft-Tissue Infections (SSTIs & NSTIs)',
+    icd10: 'L03 / M72.6',
+    icon: 'fa-bandage',
+    color: '#e11d48',
+    badge: 'EBM 2026 • IDSA & WSES',
+    summary: 'Đúc kết phân tầng kháng sinh kinh nghiệm 3 tầng trong nhiễm trùng da và mô mềm (SSTIs) theo 2 trục IDSA (không tụ mủ vs. có tụ mủ) & Eron (Class 1–4), chỉ định rạch dẫn lưu I&D, cửa sổ vàng cắt lọc ≤ 6 giờ trong NSTIs và phác đồ phối hợp ức chế độc tố.',
+    keyPearlsPreview: [
+      'Phân tầng bắt buộc theo 2 trục: IDSA (Non-purulent: Liên cầu/MSSA vs. Purulent: S. aureus/CA-MRSA) kết hợp Eron Class 1–4',
+      'Áp xe da: Rạch dẫn lưu (I&D) là điều trị nền tảng; chỉ thêm kháng sinh uống phủ CA-MRSA khi đường kính > 5 cm, viêm mô tế bào rộng hoặc ĐTĐ/SGMD',
+      'Viêm mạc hoại tử (NSTIs): Phẫu thuật cắt lọc kiểm soát nguồn nhiễm trong vòng ≤ 6 giờ vàng là yếu tố sống còn',
+      'Phác đồ Tầng 3 NSTIs bắt buộc phối hợp 3 trụ cột: Phủ MRSA (Vancomycin/Linezolid) + Phủ Gram âm/Kỵ khí (Pip-Tazo/Meropenem) + Ức chế độc tố (Clindamycin/Linezolid)'
+    ],
+    guidelines: ['IDSA SSTI Guidelines (2014)', 'WSES/GAIS/WSIS/SIS-E/AAST Clinical Pathways (2022)', 'Surgical Infection Society (SIS 2020)'],
+    order: 15,
+    articles: [
+      {
+        id: 'ssti-01-phan-tang-khang-sinh-kinh-nghiem-sstis',
+        slug: 'ssti-01-phan-tang-khang-sinh-kinh-nghiem-sstis',
+        diseaseId: 'nhiem-trung-da-mo-mem',
+        specialtyId: 'truyen-nhiem',
+        title: 'Phân Tầng Kháng Sinh Kinh Nghiệm Trong Nhiễm Trùng Da & Mô Mềm (SSTIs)',
+        subtitle: 'Cơ sở vi sinh IDSA & Eron (Class 1–4), lưu đồ quyết định 3 tầng kháng sinh, bảng liều dùng chi tiết, cạm bẫy lâm sàng và ca thực chiến Viêm mạc hoại tử',
+        description: 'Hướng dẫn thực chiến phân tầng kháng sinh kinh nghiệm 3 tầng cho nhiễm trùng da và mô mềm từ nhẹ ngoại trú đến nhiễm trùng hoại tử đe dọa tính mạng (NSTIs): phân loại IDSA & Eron, sơ đồ quyết định SVG trực quan, phác đồ liều chuẩn, tiêu chuẩn IV-to-PO switch, cạm bẫy sống còn và ca lâm sàng viêm mạc hoại tử đa vi khuẩn Týp I.',
+        estimatedMinutes: 18,
+        tags: [
+          'SSTIs',
+          'Nhiễm trùng da và mô mềm',
+          'NSTIs',
+          'Viêm mạc hoại tử',
+          'CA-MRSA',
+          'IDSA',
+          'Phân loại Eron',
+          'LRINEC',
+          'Kháng sinh kinh nghiệm',
+          'Anti-toxin',
+          'Source control',
+          'EBM 2026'
+        ],
+        keyTakeaway: 'Phân tầng theo IDSA (có/không tụ mủ) & Eron (Class 1–4); kháng sinh không thay thế được phẫu thuật (I&D trong áp xe da, cắt lọc ≤ 6 giờ trong NSTIs); phác đồ Tầng 3 bắt buộc có tác nhân ức chế độc tố (Clindamycin hoặc Linezolid).',
+        order: 1,
+        filePath: 'truyen-nhiem/nhiem-trung-da-mo-mem/ssti-01-phan-tang-khang-sinh-kinh-nghiem-sstis.mdx',
+        isFeatured: true,
+        lastUpdated: '2026-12-21',
+        evidenceLevel: 'EBM 2026 • IDSA SSTI Guidelines • WSES 2022 • SIS 2020',
+        sections: [
+          { id: 'sec-takeaway', number: 1, title: 'Đúc Kết 30 Giây & Thông Điệp Lâm Sàng Cốt Lõi (The Bottom Line)', icon: 'fa-bolt' },
+          { id: 'sec-rationale-stratification', number: 2, title: 'Cơ Sở Lý Luận & Phân Tầng Nguy Cơ Vi Sinh (IDSA & Eron)', icon: 'fa-layer-group' },
+          { id: 'sec-empiric-flowchart', number: 3, title: 'Sơ Đồ Phân Tầng Các Tầng Kháng Sinh Kinh Nghiệm Trong SSTIs', icon: 'fa-diagram-project' },
+          { id: 'sec-tier-regimens', number: 4, title: 'Phân Tích Chi Tiết 3 Tầng Kháng Sinh Kinh Nghiệm & Phác Đồ Liều Dùng', icon: 'fa-pills' },
+          { id: 'sec-pitfalls', number: 5, title: 'Lưới Cạm Bẫy Lâm Sàng & Cờ Đỏ Tử Vong Trong Xử Trí SSTIs', icon: 'fa-triangle-exclamation' },
+          { id: 'sec-case-study', number: 6, title: 'Ca Lâm Sàng Minh Họa: Viêm Mạc Hoại Tử & Sốc Nhiễm Khuẩn (LRINEC Nguy Cơ Rất Cao)', icon: 'fa-user-doctor' },
+          { id: 'sec-references', number: 7, title: 'Tài Liệu Tham Khảo (Theo Chuẩn AMA)', icon: 'fa-book-bookmark' }
+        ]
+      }
+    ]
   }
 ];
 
@@ -1556,9 +1644,61 @@ export const CARDIOLOGY_DISEASES: HandbookDisease[] = [
   }
 ];
 
+const PULMONOLOGY_DISEASES: HandbookDisease[] = [
+  {
+    id: 'copd',
+    slug: 'copd',
+    specialtyId: 'ho-hap',
+    name: 'Bệnh Phổi Tắc Nghẽn Mạn Tính (COPD)',
+    nameEn: 'Chronic Obstructive Pulmonary Disease',
+    icd10: 'J44.1 / J44.9',
+    icon: 'fa-lungs',
+    color: '#06b6d4',
+    badge: 'GOLD 2026 • QĐ 8834/QĐ-BYT',
+    summary: 'Phân tầng mức độ nặng đợt cấp COPD theo Khung phân loại Rome, tiêu chuẩn Anthonisen, phác đồ 5 trụ cột (Oxy SpO2 88-92%, SABA+SAMA khí nén, Corticoid đúng 5 ngày, Kháng sinh theo nguy cơ Pseudomonas, NPPV/HFNC/IMV).',
+    keyPearlsPreview: [
+      'Oxy liệu pháp kiểm soát chặt SpO2 88–92% (PaO2 60–70 mmHg), kiểm tra lại ABG sau 30–60 phút',
+      'Phun khí dung SABA + SAMA bằng máy nén khí (air-driven), tránh dùng oxy đẩy và tránh Methylxanthines IV',
+      'Glucocorticoid toàn thân 40 mg/ngày dùng đúng 5 ngày; khởi động ngay NPPV/NIV khi pH ≤ 7,35 và PaCO2 ≥ 45 mmHg'
+    ],
+    guidelines: ['GOLD 2026 Report', 'Quyết định 8834/QĐ-BYT (2026)', 'JRS COPD Guidelines 2026', 'Rome Proposal'],
+    order: 1,
+    articles: [
+      {
+        id: 'copd-01-xu-tri-ban-dau-dot-cap-copd',
+        slug: 'copd-01-xu-tri-ban-dau-dot-cap-copd',
+        diseaseId: 'copd',
+        specialtyId: 'ho-hap',
+        title: 'Phân Tầng Mức Độ Nặng & Xử Trí Ban Đầu Đợt Cấp COPD',
+        subtitle: 'Khung phân loại Rome, tiêu chuẩn Anthonisen, lưu đồ SVG 5 trụ cột, phân tầng Pseudomonas, NPPV/HFNC/IMV và ca bệnh toan hô hấp cấp',
+        description: 'Hướng dẫn thực chiến phân tầng mức độ nặng theo Rome Proposal và xử trí ban đầu đợt cấp COPD chuẩn GOLD 2026 & QĐ 8834/QĐ-BYT: oxy kiểm soát SpO2 88–92%, SABA+SAMA khí nén, Corticoid đúng 5 ngày, kháng sinh theo Anthonisen/Pseudomonas, hỗ trợ hô hấp NPPV/HFNC/IMV và ca lâm sàng thực chiến.',
+        estimatedMinutes: 20,
+        tags: ['Đợt cấp COPD', 'Rome Proposal', 'Tiêu chuẩn Anthonisen', 'Oxy kiểm soát SpO2 88-92%', 'SABA + SAMA', 'Corticoid 5 ngày', 'NPPV / NIV', 'HFNC', 'GOLD 2026', 'QĐ 8834/QĐ-BYT'],
+        keyTakeaway: 'Phân tầng ngay bằng Khung Rome & ABG; giữ đích SpO2 88–92%, khí dung SABA+SAMA bằng máy nén khí, Glucocorticoid 40 mg/ngày đúng 5 ngày, kháng sinh 5–7 ngày theo Anthonisen/Pseudomonas và khởi động NPPV sớm khi pH ≤ 7,35.',
+        order: 1,
+        filePath: 'ho-hap/copd/copd-01-xu-tri-ban-dau-dot-cap-copd.mdx',
+        isFeatured: true,
+        lastUpdated: '2026-12-21',
+        evidenceLevel: 'EBM 2026 • GOLD 2026 • QĐ 8834/QĐ-BYT • JRS 2026 • Rome Proposal',
+        sections: [
+          { id: 'sec-takeaway', number: 1, title: 'Đúc Kết 30 Giây & Định Nghĩa Đợt Cấp COPD', icon: 'fa-bolt' },
+          { id: 'sec-severity-classification', number: 2, title: 'Phân Tầng Rome Proposal & Tiêu Chuẩn Anthonisen', icon: 'fa-layer-group' },
+          { id: 'sec-algorithm-svg', number: 3, title: 'Lưu Đồ Tổng Hợp Xử Trí Ban Đầu Đợt Cấp COPD', icon: 'fa-diagram-project' },
+          { id: 'sec-core-therapies', number: 4, title: 'Chi Tiết 5 Trụ Cột Điều Trị Ban Đầu Chuẩn Hóa', icon: 'fa-pills' },
+          { id: 'sec-respiratory-support', number: 5, title: 'Hỗ Trợ Hô Hấp Nâng Cao (NPPV, HFNC & IMV)', icon: 'fa-lungs' },
+          { id: 'sec-pitfalls', number: 6, title: 'Cạm Bẫy Lâm Sàng Cần Tránh Trong Cấp Cứu COPD', icon: 'fa-triangle-exclamation' },
+          { id: 'sec-case-study', number: 7, title: 'Ca Lâm Sàng Thực Chiến: Đợt Cấp COPD Nặng Toan Hô Hấp', icon: 'fa-user-doctor' },
+          { id: 'sec-references', number: 8, title: 'Tài Liệu Tham Khảo (Định Dạng AMA)', icon: 'fa-book-bookmark' }
+        ]
+      }
+    ]
+  }
+];
+
 // Gán danh sách bệnh lý vào từng chuyên khoa
 HANDBOOK_SPECIALTIES[0].diseases = INFECTIOUS_DISEASES;
 HANDBOOK_SPECIALTIES[1].diseases = CARDIOLOGY_DISEASES;
+HANDBOOK_SPECIALTIES[3].diseases = PULMONOLOGY_DISEASES;
 
 /**
  * Helper tra cứu nhanh
