@@ -1,0 +1,603 @@
+---
+title: "Xử trí ban đầu đột quỵ trong nội viện (In-Hospital Stroke - IHS)"
+slug: "dot-quy-01-xu-tri-ban-dau-dot-quy-noi-vien"
+specialty: "than-kinh"
+specialtyLabel: "Thần kinh học"
+disease: "dot-quy"
+diseaseLabel: "Đột quỵ não cấp (Acute Stroke)"
+order: 1
+tags:
+  - "Đột quỵ nội viện (IHS)"
+  - "Code Stroke"
+  - "NIHSS"
+  - "ASPECTS"
+  - "NCCT & CTA"
+  - "Tiêu sợi huyết (IVT)"
+  - "Alteplase & Tenecteplase"
+  - "Lấy huyết khối cơ học (EVT)"
+  - "AHA/ASA 2026"
+  - "Bộ Y tế 2024"
+difficulty: "intermediate"
+estimatedTime: 18
+lastUpdated: "2026-12-21"
+evidenceLevel: "EBM 2026 • AHA/ASA 2026 • ESO Tenecteplase • Bộ Y tế 2024"
+sections:
+  - id: "sec-takeaway"
+    number: 1
+    title: "Đúc kết 30 giây & đặc thù đột quỵ nội viện (IHS)"
+    icon: "fa-bolt"
+  - id: "sec-code-stroke"
+    number: 2
+    title: "Nhận diện sớm, đường huyết tại giường & kích hoạt Code Stroke"
+    icon: "fa-bell"
+  - id: "sec-stabilization"
+    number: 3
+    title: "Hồi sức ABC, thang điểm NIHSS & kiểm soát huyết áp"
+    icon: "fa-heart-pulse"
+  - id: "sec-neuroimaging"
+    number: 4
+    title: "Chẩn đoán hình ảnh khẩn cấp (NCCT, ASPECTS & CTA)"
+    icon: "fa-brain"
+  - id: "sec-reperfusion"
+    number: 5
+    title: "Điều trị tái tưới máu (IVT & EVT)"
+    icon: "fa-syringe"
+  - id: "sec-algorithm-svg"
+    number: 6
+    title: "Lưu đồ xử trí ban đầu đột quỵ nội viện (IHS)"
+    icon: "fa-diagram-project"
+  - id: "sec-pitfalls"
+    number: 7
+    title: "Cạm bẫy lâm sàng sống còn trong đột quỵ nội viện"
+    icon: "fa-triangle-exclamation"
+  - id: "sec-case-study"
+    number: 8
+    title: "Ca lâm sàng thực chiến: Đột quỵ nội viện sau PCI (Tắc M1 trái)"
+    icon: "fa-user-doctor"
+  - id: "sec-references"
+    number: 9
+    title: "Tài liệu tham khảo (theo chuẩn AMA)"
+    icon: "fa-book-bookmark"
+---
+
+# 🧠 Xử trí ban đầu đột quỵ trong nội viện (*In-Hospital Stroke &ndash; IHS*)
+
+<div class="module-badge-group" style="display: flex; gap: 0.5rem; flex-wrap: wrap; margin-bottom: 1.5rem;">
+  <span class="badge" style="background: rgba(99, 102, 241, 0.12); color: #4f46e5; padding: 4px 10px; border-radius: 9999px; font-size: 0.78rem; font-weight: 700; border: 1px solid rgba(99, 102, 241, 0.28);"><i class="fa-solid fa-brain"></i> Thần kinh học</span>
+  <span class="badge" style="background: rgba(16, 185, 129, 0.12); color: #059669; padding: 4px 10px; border-radius: 9999px; font-size: 0.78rem; font-weight: 700; border: 1px solid rgba(16, 185, 129, 0.25);"><i class="fa-solid fa-file-shield"></i> Bộ Y tế Việt Nam (2024)</span>
+  <span class="badge" style="background: rgba(2, 132, 199, 0.12); color: #0284c7; padding: 4px 10px; border-radius: 9999px; font-size: 0.78rem; font-weight: 700; border: 1px solid rgba(2, 132, 199, 0.25);"><i class="fa-solid fa-bolt"></i> AHA/ASA 2026 &bull; ESO</span>
+  <span class="badge" style="background: rgba(239, 68, 68, 0.12); color: #dc2626; padding: 4px 10px; border-radius: 9999px; font-size: 0.78rem; font-weight: 700; border: 1px solid rgba(239, 68, 68, 0.25);"><i class="fa-solid fa-bell"></i> Code Stroke Nội Viện</span>
+</div>
+
+<section class="stats-strip">
+  <div class="stats-grid">
+    <div class="stat-card">
+      <div class="stat-val blue">&le; 20&ndash;25 phút</div>
+      <div class="stat-lbl">Mục tiêu thời gian từ phát hiện/kích hoạt <strong>Code Stroke</strong> đến hoàn tất chụp hình ảnh (<em>Door-to-Imaging</em>)</div>
+    </div>
+    <div class="stat-card">
+      <div class="stat-val red">&lt; 50 mg/dL</div>
+      <div class="stat-lbl">Ngưỡng hạ đường huyết (&lt; 2,8 mmol/L) &mdash; <strong>xét nghiệm bắt buộc duy nhất</strong> trước tái tưới máu để loại trừ <em>Stroke Mimics</em></div>
+    </div>
+    <div class="stat-card">
+      <div class="stat-val amber">&lt; 185/110 mmHg</div>
+      <div class="stat-lbl">Ngưỡng huyết áp bắt buộc trước IVT (duy trì &lt; 180/105 mmHg trong 24h); không hạ nếu không tái tưới máu trừ khi &ge; 220/120</div>
+    </div>
+    <div class="stat-card">
+      <div class="stat-val green">&le; 4,5h &bull; &le; 24h</div>
+      <div class="stat-lbl">Cửa sổ tiêu chuẩn <strong>IVT</strong> (&le; 4,5h; mở rộng 4,5&ndash;9h) và <strong>EVT</strong> (&le; 6h; mở rộng 6&ndash;24h / tắc ĐM nền &le; 24h)</div>
+    </div>
+  </div>
+</section>
+
+<nav class="pillars-nav">
+  <div class="pillars-nav-inner">
+    <a href="#sec-takeaway" class="pillar-link active"><i class="fa-solid fa-bolt"></i> 1. Đúc kết 30s</a>
+    <a href="#sec-code-stroke" class="pillar-link"><i class="fa-solid fa-bell"></i> 2. Code Stroke</a>
+    <a href="#sec-stabilization" class="pillar-link"><i class="fa-solid fa-heart-pulse"></i> 3. ABC &amp; Huyết áp</a>
+    <a href="#sec-neuroimaging" class="pillar-link"><i class="fa-solid fa-brain"></i> 4. NCCT &amp; CTA</a>
+    <a href="#sec-reperfusion" class="pillar-link"><i class="fa-solid fa-syringe"></i> 5. IVT &amp; EVT</a>
+    <a href="#sec-algorithm-svg" class="pillar-link"><i class="fa-solid fa-diagram-project"></i> 6. Lưu đồ IHS</a>
+    <a href="#sec-pitfalls" class="pillar-link"><i class="fa-solid fa-triangle-exclamation"></i> 7. Cạm bẫy</a>
+    <a href="#sec-case-study" class="pillar-link"><i class="fa-solid fa-user-doctor"></i> 8. Ca thực chiến</a>
+    <a href="#sec-references" class="pillar-link"><i class="fa-solid fa-book-bookmark"></i> 9. Tài liệu</a>
+  </div>
+</nav>
+
+---
+
+## ⚡ 1. Đúc kết 30 giây &amp; đặc thù đột quỵ nội viện (IHS) {#sec-takeaway}
+
+<div class="callout callout-pearl">
+  <div class="callout-title"><i class="fa-solid fa-lightbulb"></i> TƯ DUY CỐT LÕI: TỪ "TIME IS BRAIN" SANG "TISSUE IS BRAIN"</div>
+  <div class="callout-body">
+    <ul>
+      <li><strong>Nghịch lý Đột quỵ nội viện (<em>In-Hospital Stroke &ndash; IHS</em>):</strong> Dù bệnh nhân đã nằm sẵn trong bệnh viện, thời gian từ lúc xuất hiện triệu chứng đến khi chẩn đoán và can thiệp tái tưới máu thường bị <strong>trì hoãn nhiều hơn</strong> so với đột quỵ ngoài cộng đồng, do triệu chứng dễ bị nhầm lẫn với bệnh lý nền hoặc tác dụng phụ của thuốc / thủ thuật can thiệp.</li>
+      <li><strong>Chiến lược tối ưu hóa kết cục:</strong> Kết hợp chuyển dịch tư duy từ <em>&ldquo;Time is Brain&rdquo;</em> sang <em>&ldquo;Tissue is Brain&rdquo;</em> (chọn lọc mô não còn cứu vãn &ndash; <em>ischemic penumbra</em>) cùng quy trình phản ứng nhanh <strong>Code Stroke</strong> chuẩn hóa đa chuyên khoa.</li>
+      <li><strong>4 nhịp hành động tức thì:</strong> <em>Kiểm tra đường huyết mao mạch tại giường &rarr; Kích hoạt Code Stroke &amp; hồi sức ABC/HA &rarr; Chụp đồng thời NCCT + CTA trong &le; 20&ndash;25 phút (không chờ Creatinine) &rarr; Khởi động IVT (Tenecteplase/Alteplase) &amp; chuyển thẳng phòng can thiệp EVT nếu có LVO.</em></li>
+    </ul>
+  </div>
+</div>
+
+---
+
+## 🔔 2. Nhận diện sớm, đường huyết tại giường &amp; kích hoạt Code Stroke {#sec-code-stroke}
+
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 1rem; margin: 1.5rem 0;">
+
+  <div style="background: var(--handbook-surface); border: 1px solid var(--handbook-border); border-top: 4px solid #ef4444; border-radius: var(--handbook-radius-md); padding: 1.15rem; box-shadow: var(--handbook-card-shadow);">
+    <div style="font-size: 0.72rem; font-weight: 800; color: #dc2626; text-transform: uppercase; margin-bottom: 0.35rem;">BƯỚC 1 &bull; DẤU HIỆU CẢNH BÁO</div>
+    <div style="font-size: 1.05rem; font-weight: 800; color: var(--handbook-text); margin-bottom: 0.5rem;">Khiếm khuyết thần kinh khu trú đột ngột</div>
+    <div style="font-size: 0.86rem; line-height: 1.55; color: var(--handbook-muted);">
+      <div>&bull; Bệnh nhân đang điều trị nội viện đột ngột xuất hiện <em>focal neurological deficit</em>:</div>
+      <div>&bull; <strong>Liệt nửa người</strong>, <strong>méo miệng</strong></div>
+      <div>&bull; <strong>Rối loạn ngôn ngữ</strong> (nói ngọng, thất ngôn)</div>
+      <div>&bull; <strong>Mất thị giác</strong> hoặc <strong>thất điều</strong> (<em>ataxia</em>)</div>
+      <div style="margin-top: 0.65rem; padding: 0.45rem 0.65rem; background: rgba(239, 68, 68, 0.08); border-radius: 6px; font-weight: 700; color: #dc2626;">
+        Ghi nhận chính xác mốc giờ khởi phát (Last Known Well)
+      </div>
+    </div>
+  </div>
+
+  <div style="background: var(--handbook-surface); border: 1px solid var(--handbook-border); border-top: 4px solid #f59e0b; border-radius: var(--handbook-radius-md); padding: 1.15rem; box-shadow: var(--handbook-card-shadow);">
+    <div style="font-size: 0.72rem; font-weight: 800; color: #d97706; text-transform: uppercase; margin-bottom: 0.35rem;">BƯỚC 2 &bull; HÀNH ĐỘNG TỨC THÌ TẠI GIƯỜNG</div>
+    <div style="font-size: 1.05rem; font-weight: 800; color: var(--handbook-text); margin-bottom: 0.5rem;">Đường huyết mao mạch (POC Glucose)</div>
+    <div style="font-size: 0.86rem; line-height: 1.55; color: var(--handbook-muted);">
+      <div>&bull; Nhân viên y tế tại khoa phòng lập tức đo <strong>đường huyết mao mạch tại giường</strong> (<em>Point-of-Care Capillary Blood Glucose</em>).</div>
+      <div>&bull; Đây là <strong>xét nghiệm bắt buộc duy nhất</strong> phải hoàn thành trước khi quyết định tái tưới máu.</div>
+      <div>&bull; Mục đích: Loại trừ <strong>hạ đường huyết</strong> (<strong>&lt; 50 mg/dL</strong> hoặc <strong>&lt; 2,8 mmol/L</strong>) &mdash; nguyên nhân hàng đầu gây giả đột quỵ (<em>Stroke Mimics</em>).</div>
+      <div style="margin-top: 0.65rem; padding: 0.45rem 0.65rem; background: rgba(245, 158, 11, 0.09); border-radius: 6px; font-weight: 700; color: #d97706;">
+        Nếu hạ đường huyết &rarr; Bổ sung Glucose IV &amp; đánh giá lại
+      </div>
+    </div>
+  </div>
+
+  <div style="background: var(--handbook-surface); border: 1px solid var(--handbook-border); border-top: 4px solid #4f46e5; border-radius: var(--handbook-radius-md); padding: 1.15rem; box-shadow: var(--handbook-card-shadow);">
+    <div style="font-size: 0.72rem; font-weight: 800; color: #4f46e5; text-transform: uppercase; margin-bottom: 0.35rem;">BƯỚC 3 &bull; KÍCH HOẠT MÃ CẤP CỨU</div>
+    <div style="font-size: 1.05rem; font-weight: 800; color: var(--handbook-text); margin-bottom: 0.5rem;">Huy động Nhóm Đột quỵ Đa chuyên khoa</div>
+    <div style="font-size: 0.86rem; line-height: 1.55; color: var(--handbook-muted);">
+      <div>&bull; Ngay khi nghi ngờ đột quỵ và đã loại trừ hạ đường huyết, kích hoạt ngay <strong>Code Stroke</strong>.</div>
+      <div>&bull; Huy động đồng thời <em>Multidisciplinary Stroke Team</em>:</div>
+      <div>&bull; <strong>Bác sĩ Thần kinh</strong> + <strong>Bác sĩ Chẩn đoán hình ảnh</strong></div>
+      <div>&bull; <strong>Kỹ thuật viên CT/MRI</strong> + <strong>Nhóm Can thiệp nội mạch</strong> (<em>Endovascular Team</em>)</div>
+      <div style="margin-top: 0.65rem; padding: 0.45rem 0.65rem; background: rgba(99, 102, 241, 0.09); border-radius: 6px; font-weight: 700; color: #4f46e5;">
+        Chuẩn bị đường truyền &amp; bàn chụp CT ưu tiên tối đa
+      </div>
+    </div>
+  </div>
+
+</div>
+
+---
+
+## 🫀 3. Hồi sức ABC, thang điểm NIHSS &amp; kiểm soát huyết áp {#sec-stabilization}
+
+### 3.1. Hô hấp (ABC) &amp; Đánh giá mức độ nặng (NIHSS)
+
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(290px, 1fr)); gap: 1rem; margin: 1.25rem 0;">
+
+  <div style="background: var(--handbook-surface); border: 1px solid var(--handbook-border); border-top: 4px solid #0284c7; border-radius: var(--handbook-radius-md); padding: 1.15rem; box-shadow: var(--handbook-card-shadow);">
+    <div style="font-size: 0.72rem; font-weight: 800; color: #0284c7; text-transform: uppercase; margin-bottom: 0.35rem;">ĐƯỜNG THỞ &amp; HÔ HẤP (ABC)</div>
+    <div style="font-size: 1.02rem; font-weight: 800; color: var(--handbook-text); margin-bottom: 0.5rem;">Tư thế đầu cao 30&deg; &amp; Đích SpO<sub>2</sub> &gt; 94%</div>
+    <div style="font-size: 0.86rem; line-height: 1.55; color: var(--handbook-muted);">
+      <div>&bull; Duy trì tư thế <strong>đầu cao 30&deg;</strong> để bảo vệ đường thở và tối ưu hồi lưu tĩnh mạch não.</div>
+      <div>&bull; <strong>Oxy bổ sung:</strong> Chỉ chỉ định khi <strong>SpO<sub>2</sub> &le; 94%</strong> (mục tiêu duy trì SpO<sub>2</sub> &gt; 94%).</div>
+      <div>&bull; <strong>Không khuyến cáo</strong> thở oxy hệ thống thường quy cho bệnh nhân không giảm oxy máu (SpO<sub>2</sub> &gt; 94%) vì không mang lại lợi ích lâm sàng.</div>
+    </div>
+  </div>
+
+  <div style="background: var(--handbook-surface); border: 1px solid var(--handbook-border); border-top: 4px solid #6366f1; border-radius: var(--handbook-radius-md); padding: 1.15rem; box-shadow: var(--handbook-card-shadow);">
+    <div style="font-size: 0.72rem; font-weight: 800; color: #4f46e5; text-transform: uppercase; margin-bottom: 0.35rem;">LƯỢNG GIÁ ĐỘ NẶNG LÂM SÀNG</div>
+    <div style="font-size: 1.02rem; font-weight: 800; color: var(--handbook-text); margin-bottom: 0.5rem;">Thang điểm NIHSS (Baseline)</div>
+    <div style="font-size: 0.86rem; line-height: 1.55; color: var(--handbook-muted);">
+      <div>&bull; Thực hiện nhanh <strong>Thang điểm Đột quỵ Viện Sức khỏe Quốc gia Hoa Kỳ</strong> (<em>National Institutes of Health Stroke Scale &ndash; NIHSS</em>).</div>
+      <div>&bull; Vai trò quyết định: Lượng hóa mức độ khiếm khuyết gây tàn phế, làm cơ sở chỉ định <strong>EVT</strong> (ví dụ NIHSS &ge; 6 với LVO tuần hoàn trước; NIHSS &ge; 10 với tắc ĐM nền) và theo dõi đáp ứng sau tái tưới máu.</div>
+    </div>
+  </div>
+
+</div>
+
+### 3.2. Kiểm soát huyết áp phân tầng theo chiến lược tái tưới máu
+
+<div class="table-card">
+  <div class="table-header">
+    <div class="table-title"><i class="fa-solid fa-gauge-high"></i> Mục tiêu kiểm soát huyết áp trong đột quỵ thiếu máu cục bộ cấp</div>
+    <span class="table-badge"><i class="fa-solid fa-shield-heart"></i> 2 kịch bản đối lập</span>
+  </div>
+  <div class="handbook-table-container">
+    <table class="handbook-table">
+      <thead>
+        <tr>
+          <th style="width: 28%;">Kịch bản lâm sàng</th>
+          <th style="width: 34%;">Ngưỡng huyết áp mục tiêu</th>
+          <th style="width: 38%;">Nguyên tắc thực hành &amp; ngoại lệ</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong style="color: #dc2626;">Ứng viên Tiêu sợi huyết (IVT)</strong></td>
+          <td>
+            <span class="badge" style="background: rgba(239, 68, 68, 0.12); color: #dc2626; font-weight: 700;">Trước IVT: SBP &lt; 185 &amp; DBP &lt; 110 mmHg</span><br />
+            <span style="font-size: 0.84rem; color: var(--handbook-muted);">Sau IVT (24 giờ đầu): duy trì <strong>&lt; 180/105 mmHg</strong></span>
+          </td>
+          <td>Bắt buộc đạt ngưỡng ổn định trước khi khởi động truyền/tiêm thuốc tiêu sợi huyết và kiểm soát chặt trong 24 giờ đầu để giảm nguy cơ xuất huyết chuyển dạng.</td>
+        </tr>
+        <tr>
+          <td><strong style="color: #0284c7;">Không điều trị tái tưới máu cấp</strong></td>
+          <td>
+            <span class="badge" style="background: rgba(2, 132, 199, 0.12); color: #0284c7; font-weight: 700;">Chỉ hạ khi HA &ge; 220/120 mmHg</span><br />
+            <span style="font-size: 0.84rem; color: var(--handbook-muted);">Mục tiêu: giảm khoảng <strong>15%</strong> trong 24 giờ đầu</span>
+          </td>
+          <td><strong>Không hạ huyết áp hệ thống</strong> tích cực nếu HA &lt; 220/120 mmHg, <em>trừ khi</em> có biến cố tổn thương cơ quan đích cấp tính đi kèm: <strong>hội chứng mạch vành cấp, suy tim cấp, bóc tách động mạch chủ</strong>.</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+</div>
+
+---
+
+## 🔬 4. Chẩn đoán hình ảnh khẩn cấp (NCCT, ASPECTS &amp; CTA) {#sec-neuroimaging}
+
+<div class="callout callout-rule">
+  <div class="callout-title"><i class="fa-solid fa-stopwatch"></i> MỤC TIÊU THỜI GIAN HÌNH ẢNH HỌC (DOOR-TO-IMAGING TIME)</div>
+  <div class="callout-body">
+    Thời gian từ lúc phát hiện triệu chứng / kích hoạt <strong>Code Stroke</strong> đến khi hoàn tất chụp hình ảnh học sọ não phải đạt <strong>&le; 20&ndash;25 phút</strong>. Thực hiện đồng thời <strong>NCCT + CTA</strong> ngay trong một lần chụp.
+  </div>
+</div>
+
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(290px, 1fr)); gap: 1rem; margin: 1.5rem 0;">
+
+  <div style="background: var(--handbook-surface); border: 1px solid var(--handbook-border); border-top: 4px solid #0284c7; border-radius: var(--handbook-radius-md); padding: 1.15rem; box-shadow: var(--handbook-card-shadow);">
+    <div style="font-size: 0.72rem; font-weight: 800; color: #0284c7; text-transform: uppercase; margin-bottom: 0.35rem;">PHƯƠNG TIỆN 1 &bull; NCCT SỌ NÃO</div>
+    <div style="font-size: 1.05rem; font-weight: 800; color: var(--handbook-text); margin-bottom: 0.5rem;">Cắt lớp vi tính không tiêm thuốc cản quang</div>
+    <div style="font-size: 0.86rem; line-height: 1.55; color: var(--handbook-muted);">
+      <div>&bull; <strong>Mục tiêu số 1:</strong> Loại trừ <strong>xuất huyết nội sọ</strong> (<em>Intracerebral Hemorrhage &ndash; ICH</em>) ngay lập tức.</div>
+      <div>&bull; <strong>Mục tiêu số 2:</strong> Đánh giá mức độ tổn thương nhu mô não sớm thông qua thang điểm <strong>ASPECTS</strong> (<em>Alberta Stroke Program Early CT Score</em>).</div>
+      <div style="margin-top: 0.65rem; padding: 0.45rem 0.65rem; background: rgba(2, 132, 199, 0.08); border-radius: 6px; font-weight: 700; color: #0284c7;">
+        Không có ICH &rarr; Đủ điều kiện xem xét IVT ngay lập tức
+      </div>
+    </div>
+  </div>
+
+  <div style="background: var(--handbook-surface); border: 1px solid var(--handbook-border); border-top: 4px solid #8b5cf6; border-radius: var(--handbook-radius-md); padding: 1.15rem; box-shadow: var(--handbook-card-shadow);">
+    <div style="font-size: 0.72rem; font-weight: 800; color: #7c3aed; text-transform: uppercase; margin-bottom: 0.35rem;">PHƯƠNG TIỆN 2 &bull; CTA MẠCH MÁU NÃO</div>
+    <div style="font-size: 1.05rem; font-weight: 800; color: var(--handbook-text); margin-bottom: 0.5rem;">Dựng hình mạch máu nội / ngoại sọ cùng lúc NCCT</div>
+    <div style="font-size: 0.86rem; line-height: 1.55; color: var(--handbook-muted);">
+      <div>&bull; Xác định <strong>tắc mạch máu lớn nội sọ</strong> (<em>Large Vessel Occlusion &ndash; LVO</em>):</div>
+      <div>&bull; <em>Hệ tuần hoàn trước:</em> Động mạch cảnh trong (ICA), động mạch não giữa đoạn <strong>M1 / M2</strong>.</div>
+      <div>&bull; <em>Hệ tuần hoàn sau:</em> <strong>Động mạch nền</strong> (<em>Basilar Artery</em>).</div>
+      <div style="margin-top: 0.65rem; padding: 0.45rem 0.65rem; background: rgba(139, 92, 246, 0.09); border-radius: 6px; font-weight: 700; color: #7c3aed;">
+        KHÔNG trì hoãn CTA chờ kết quả Creatinine ở BN không có tiền sử bệnh thận
+      </div>
+    </div>
+  </div>
+
+</div>
+
+---
+
+## 💉 5. Điều trị tái tưới máu (IVT &amp; EVT) {#sec-reperfusion}
+
+### 5.1. Tiêu sợi huyết đường tĩnh mạch (*Intravenous Thrombolysis &ndash; IVT*)
+
+<div class="table-card">
+  <div class="table-header">
+    <div class="table-title"><i class="fa-solid fa-pills"></i> Lựa chọn thuốc tiêu sợi huyết đường tĩnh mạch (Cửa sổ &le; 4,5 giờ &amp; mở rộng)</div>
+    <span class="table-badge"><i class="fa-solid fa-bolt"></i> AHA/ASA 2026 &bull; ESO</span>
+  </div>
+  <div class="handbook-table-container">
+    <table class="handbook-table">
+      <thead>
+        <tr>
+          <th style="width: 22%;">Hoạt chất</th>
+          <th style="width: 24%;">Liều &amp; Cách dùng</th>
+          <th style="width: 24%;">Cửa sổ thời gian</th>
+          <th style="width: 30%;">Ưu thế lâm sàng</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong style="color: #059669;">Tenecteplase (TNK)</strong></td>
+          <td><strong>0,25 mg/kg</strong><br />Tiêm tĩnh mạch nhanh <strong>1 liều duy nhất</strong> (5&ndash;10 giây)</td>
+          <td><strong>&le; 4,5 giờ</strong> (cửa sổ tiêu chuẩn)</td>
+          <td>An toàn, hiệu quả tương đương Alteplase; <strong>ưu việt hơn ở bệnh nhân có tắc mạch máu lớn (LVO)</strong> nhờ khả năng tái thông cao hơn và thao tác thuận tiện, rút ngắn thời gian chuyển phòng EVT.</td>
+        </tr>
+        <tr>
+          <td><strong style="color: #0284c7;">Alteplase (rt-PA)</strong></td>
+          <td><strong>0,9 mg/kg</strong><br />Đường tĩnh mạch (bolus + truyền 60 phút)</td>
+          <td><strong>&le; 4,5 giờ</strong> (tiêu chuẩn)<br /><strong>4,5&ndash;9 giờ</strong> hoặc <em>Wake-up Stroke</em> (khi có hình ảnh học nâng cao)</td>
+          <td>Phác đồ kinh điển cho đột quỵ thiếu máu cục bộ cấp (<em>AIS</em>) có khiếm khuyết thần kinh gây tàn phế. Cửa sổ mở rộng cần chọn lọc bằng <strong>MRI DWI-FLAIR mismatch</strong> hoặc <strong>CT/MR Perfusion mismatch</strong> để xác định <em>ischemic penumbra</em>.</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+</div>
+
+### 5.2. Can thiệp lấy huyết khối cơ học (*Endovascular Thrombectomy &ndash; EVT*)
+
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 1rem; margin: 1.5rem 0;">
+
+  <div style="background: var(--handbook-surface); border: 1px solid var(--handbook-border); border-top: 4px solid #059669; border-radius: var(--handbook-radius-md); padding: 1.15rem; box-shadow: var(--handbook-card-shadow);">
+    <div style="font-size: 0.72rem; font-weight: 800; color: #059669; text-transform: uppercase; margin-bottom: 0.35rem;">CỬA SỔ TIÊU CHUẨN &bull; &le; 6 GIỜ</div>
+    <div style="font-size: 1.05rem; font-weight: 800; color: var(--handbook-text); margin-bottom: 0.5rem;">Tắc mạch lớn (LVO) tuần hoàn trước</div>
+    <div style="font-size: 0.86rem; line-height: 1.55; color: var(--handbook-muted);">
+      <div>&bull; <strong>Chỉ định bắt buộc</strong> cho bệnh nhân tắc động mạch lớn hệ tuần hoàn trước (ICA, MCA M1/M2).</div>
+      <div>&bull; Tiêu chuẩn cổ điển: <strong>ASPECTS &ge; 6</strong> và <strong>NIHSS &ge; 6</strong>.</div>
+      <div style="margin-top: 0.65rem; padding: 0.45rem 0.65rem; background: rgba(16, 185, 129, 0.08); border-radius: 6px; font-weight: 700; color: #059669;">
+        Nếu đủ điều kiện IVT: Tiêm IVT trước rồi chuyển thẳng EVT (không trì hoãn EVT chờ đáp ứng IVT)
+      </div>
+    </div>
+  </div>
+
+  <div style="background: var(--handbook-surface); border: 1px solid var(--handbook-border); border-top: 4px solid #0284c7; border-radius: var(--handbook-radius-md); padding: 1.15rem; box-shadow: var(--handbook-card-shadow);">
+    <div style="font-size: 0.72rem; font-weight: 800; color: #0284c7; text-transform: uppercase; margin-bottom: 0.35rem;">CỬA SỔ MỞ RỘNG &bull; 6 &ndash; 24 GIỜ</div>
+    <div style="font-size: 1.05rem; font-weight: 800; color: var(--handbook-text); margin-bottom: 0.5rem;">Chọn lọc bằng hình ảnh học tưới máu</div>
+    <div style="font-size: 0.86rem; line-height: 1.55; color: var(--handbook-muted);">
+      <div>&bull; Áp dụng tiêu chuẩn <strong>bất tương xứng lâm sàng &ndash; lõi nhồi máu</strong> (<em>clinical-core mismatch</em>).</div>
+      <div>&bull; Hoặc đánh giá vùng tranh tối tranh sáng bằng <strong>CT/MR Perfusion</strong> theo khuyến cáo AHA/ASA.</div>
+      <div style="margin-top: 0.65rem; padding: 0.45rem 0.65rem; background: rgba(2, 132, 199, 0.08); border-radius: 6px; font-weight: 700; color: #0284c7;">
+        Chiến lược "Tissue is Brain": Cứu mô não còn sống
+      </div>
+    </div>
+  </div>
+
+  <div style="background: var(--handbook-surface); border: 1px solid var(--handbook-border); border-top: 4px solid #ef4444; border-radius: var(--handbook-radius-md); padding: 1.15rem; box-shadow: var(--handbook-card-shadow);">
+    <div style="font-size: 0.72rem; font-weight: 800; color: #dc2626; text-transform: uppercase; margin-bottom: 0.35rem;">TUẦN HOÀN SAU &bull; &le; 24 GIỜ</div>
+    <div style="font-size: 1.05rem; font-weight: 800; color: var(--handbook-text); margin-bottom: 0.5rem;">Tắc động mạch nền (Basilar Artery Occlusion)</div>
+    <div style="font-size: 0.86rem; line-height: 1.55; color: var(--handbook-muted);">
+      <div>&bull; <strong>EVT được khuyến cáo mạnh mẽ</strong> trong vòng <strong>24 giờ</strong> kể từ khi khởi phát triệu chứng.</div>
+      <div>&bull; Đặc biệt ưu tiên và lợi ích rõ rệt ở nhóm bệnh nhân có <strong>NIHSS &ge; 10</strong>.</div>
+      <div style="margin-top: 0.65rem; padding: 0.45rem 0.65rem; background: rgba(239, 68, 68, 0.09); border-radius: 6px; font-weight: 700; color: #dc2626;">
+        Cảnh giác cao: Tắc ĐM nền tử vong rất cao nếu không tái thông
+      </div>
+    </div>
+  </div>
+
+</div>
+
+---
+
+## 🧭 6. Lưu đồ xử trí ban đầu đột quỵ nội viện (IHS) {#sec-algorithm-svg}
+
+<div class="flowchart-editorial-card">
+  <div class="flowchart-editorial-header">
+    <div class="flowchart-editorial-title">
+      <i class="fa-solid fa-diagram-project" style="color: var(--handbook-primary);"></i>
+      <span>Lưu đồ phản ứng nhanh Code Stroke &amp; Tái tưới máu Đột quỵ Nội viện (In-Hospital Stroke)</span>
+    </div>
+    <div class="flowchart-editorial-badges">
+      <span class="flowchart-editorial-badge">AHA/ASA 2026 &bull; Bộ Y tế 2024</span>
+    </div>
+  </div>
+
+  <div class="flowchart-editorial-viewport" style="overflow-x: auto; padding: 1rem 0.5rem;">
+    <svg viewBox="0 0 960 760" width="100%" style="min-width: 720px; height: auto; display: block; margin: 0 auto;" role="img" aria-label="Lưu đồ xử trí ban đầu đột quỵ nội viện In-Hospital Stroke">
+      <defs>
+        <marker id="arrow-ihs" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+          <path d="M 0 1 L 10 5 L 0 9 z" fill="var(--handbook-muted)" />
+        </marker>
+        <marker id="arrow-indigo" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+          <path d="M 0 1 L 10 5 L 0 9 z" fill="#4f46e5" />
+        </marker>
+        <marker id="arrow-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+          <path d="M 0 1 L 10 5 L 0 9 z" fill="#dc2626" />
+        </marker>
+        <marker id="arrow-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+          <path d="M 0 1 L 10 5 L 0 9 z" fill="#059669" />
+        </marker>
+      </defs>
+
+      {/* BƯỚC 0: PHÁT HIỆN TẠI KHOA PHÒNG */}
+      <rect x="170" y="14" width="620" height="50" rx="10" fill="rgba(239, 68, 68, 0.12)" stroke="#dc2626" stroke-width="2" />
+      <text x="480" y="36" text-anchor="middle" font-size="13" font-weight="800" fill="#dc2626">BỆNH NHÂN NỘI VIỆN XUẤT HIỆN KHIẾM KHUYẾT THẦN KINH KHU TRÚ ĐỘT NGỘT</text>
+      <text x="480" y="54" text-anchor="middle" font-size="11" font-weight="600" fill="var(--handbook-text)">Liệt nửa người &bull; Méo miệng &bull; Rối loạn ngôn ngữ &bull; Mất thị giác &bull; Thất điều</text>
+
+      <line x1="480" y1="64" x2="480" y2="86" stroke="var(--handbook-muted)" stroke-width="1.8" marker-end="url(#arrow-ihs)" />
+
+      {/* BƯỚC 1: ĐƯỜNG HUYẾT TẠI GIƯỜNG */}
+      <rect x="190" y="90" width="580" height="54" rx="8" fill="var(--handbook-surface)" stroke="#f59e0b" stroke-width="2" />
+      <text x="480" y="112" text-anchor="middle" font-size="12.2" font-weight="800" fill="#d97706">1. Đánh giá nhanh sinh hiệu &amp; Kiểm tra đường huyết mao mạch tại giường</text>
+      <text x="480" y="132" text-anchor="middle" font-size="11.2" fill="var(--handbook-text)">Loại trừ Hạ đường huyết (&lt; 50 mg/dL hoặc &lt; 2,8 mmol/L) &mdash; Nguyên nhân giả đột quỵ hàng đầu</text>
+
+      {/* PHÂN NHÁNH ĐƯỜNG HUYẾT */}
+      <path d="M 480 144 L 480 164 M 300 164 L 745 164" fill="none" stroke="var(--handbook-muted)" stroke-width="1.8" />
+      <line x1="300" y1="164" x2="300" y2="188" stroke="#4f46e5" stroke-width="2" marker-end="url(#arrow-indigo)" />
+      <line x1="745" y1="164" x2="745" y2="188" stroke="#d97706" stroke-width="1.8" marker-end="url(#arrow-ihs)" />
+
+      <text x="292" y="158" text-anchor="end" font-size="10.5" font-weight="800" fill="#4f46e5">Đường huyết bình thường</text>
+      <text x="752" y="158" text-anchor="start" font-size="10.5" font-weight="800" fill="#d97706">Hạ đường huyết (&lt; 50 mg/dL)</text>
+
+      {/* NHÁNH TRÁI: CODE STROKE */}
+      <rect x="100" y="192" width="400" height="54" rx="8" fill="rgba(99, 102, 241, 0.12)" stroke="#4f46e5" stroke-width="2" />
+      <text x="300" y="214" text-anchor="middle" font-size="12.5" font-weight="800" fill="#4f46e5">KÍCH HOẠT MÃ &ldquo;CODE STROKE&rdquo;</text>
+      <text x="300" y="233" text-anchor="middle" font-size="11" fill="var(--handbook-text)">Huy động Nhóm Đột quỵ Đa chuyên khoa (Thần kinh, CĐHA, CT/MRI, EVT)</text>
+
+      {/* NHÁNH PHẢI: BỔ SUNG GLUCOSE */}
+      <rect x="570" y="192" width="350" height="54" rx="8" fill="rgba(245, 158, 11, 0.1)" stroke="#f59e0b" stroke-width="1.8" />
+      <text x="745" y="214" text-anchor="middle" font-size="12" font-weight="800" fill="#d97706">Bổ sung Glucose tĩnh mạch ngay</text>
+      <text x="745" y="233" text-anchor="middle" font-size="11" fill="var(--handbook-text)">Đánh giá lại triệu chứng thần kinh sau khi hồi phục đường huyết</text>
+
+      <line x1="300" y1="246" x2="300" y2="274" stroke="#4f46e5" stroke-width="2" marker-end="url(#arrow-indigo)" />
+
+      {/* BƯỚC 2: HỒI SỨC & SINH HIỆU */}
+      <rect x="60" y="278" width="840" height="82" rx="10" fill="var(--handbook-surface)" stroke="#0284c7" stroke-width="1.8" />
+      <text x="480" y="299" text-anchor="middle" font-size="12.2" font-weight="800" fill="#0284c7">2. HỒI SỨC BAN ĐẦU &amp; KIỂM SOÁT SINH HIỆU</text>
+      <text x="80" y="319" font-size="11.2" fill="var(--handbook-text)">&bull; Đầu cao 30&deg; &bull; Thở O2 bổ sung CHỈ khi SpO2 &le; 94% (duy trì SpO2 &gt; 94%) &bull; Đánh giá điểm NIHSS ban đầu</text>
+      <text x="80" y="340" font-size="11.2" fill="var(--handbook-muted)">&bull; Kiểm soát Huyết áp: SBP &lt; 185 &amp; DBP &lt; 110 mmHg (nếu chọn ứng viên IVT); hoặc không hạ trừ khi HA &ge; 220/120 mmHg</text>
+
+      <line x1="480" y1="360" x2="480" y2="386" stroke="#4f46e5" stroke-width="2" marker-end="url(#arrow-indigo)" />
+
+      {/* BƯỚC 3: HÌNH ẢNH HỌC TỐC ĐỘ */}
+      <rect x="130" y="390" width="700" height="58" rx="10" fill="rgba(2, 132, 199, 0.1)" stroke="#0284c7" stroke-width="2" />
+      <text x="480" y="413" text-anchor="middle" font-size="12.5" font-weight="800" fill="#0284c7">3. CHẨN ĐOÁN HÌNH ẢNH HỌC TỐC ĐỘ (Target Door-to-Imaging &le; 20&ndash;25 phút)</text>
+      <text x="480" y="433" text-anchor="middle" font-size="11.2" font-weight="600" fill="var(--handbook-text)">Thực hiện đồng thời NCCT sọ não (đánh giá ICH, ASPECTS) + CTA mạch máu nội/ngoại sọ (không chờ Creatinine)</text>
+
+      {/* PHÂN NHÁNH 3 KẾT QUẢ HÌNH ẢNH */}
+      <path d="M 480 448 L 480 472 M 165 472 L 795 472" fill="none" stroke="var(--handbook-muted)" stroke-width="1.8" />
+      <line x1="165" y1="472" x2="165" y2="496" stroke="#dc2626" stroke-width="2" marker-end="url(#arrow-red)" />
+      <line x1="480" y1="472" x2="480" y2="496" stroke="#0284c7" stroke-width="2" marker-end="url(#arrow-indigo)" />
+      <line x1="795" y1="472" x2="795" y2="496" stroke="#059669" stroke-width="2" marker-end="url(#arrow-green)" />
+
+      {/* CỘT 1: XUẤT HUYẾT NÃO */}
+      <rect x="30" y="500" width="270" height="46" rx="8" fill="rgba(239, 68, 68, 0.12)" stroke="#dc2626" stroke-width="2" />
+      <text x="165" y="520" text-anchor="middle" font-size="12" font-weight="800" fill="#dc2626">XUẤT HUYẾT NÃO (ICH)</text>
+      <text x="165" y="537" text-anchor="middle" font-size="10.8" fill="var(--handbook-text)">Có khối máu tụ trên NCCT</text>
+
+      <line x1="165" y1="546" x2="165" y2="572" stroke="#dc2626" stroke-width="1.8" marker-end="url(#arrow-red)" />
+
+      <rect x="30" y="576" width="270" height="92" rx="8" fill="var(--handbook-surface)" stroke="#dc2626" stroke-width="1.6" />
+      <text x="165" y="598" text-anchor="middle" font-size="11.5" font-weight="800" fill="#dc2626">XỬ TRÍ CẤP CỨU ICH</text>
+      <text x="46" y="618" font-size="10.8" fill="var(--handbook-text)">&bull; Chuyển ICU Thần kinh ngay</text>
+      <text x="46" y="636" font-size="10.8" fill="var(--handbook-text)">&bull; Kiểm soát huyết áp khẩn cấp</text>
+      <text x="46" y="654" font-size="10.8" fill="var(--handbook-text)">&bull; Đảo ngược rối loạn đông máu</text>
+
+      {/* CỘT 2: NHỒI MÁU NÃO KHÔNG LVO */}
+      <rect x="345" y="500" width="270" height="46" rx="8" fill="rgba(2, 132, 199, 0.12)" stroke="#0284c7" stroke-width="2" />
+      <text x="480" y="520" text-anchor="middle" font-size="12" font-weight="800" fill="#0284c7">NHỒI MÁU NÃO (KHÔNG LVO)</text>
+      <text x="480" y="537" text-anchor="middle" font-size="10.8" fill="var(--handbook-text)">Loại trừ ICH &bull; CTA không tắc mạch lớn</text>
+
+      <line x1="480" y1="546" x2="480" y2="572" stroke="#0284c7" stroke-width="1.8" marker-end="url(#arrow-indigo)" />
+
+      <rect x="345" y="576" width="270" height="58" rx="8" fill="var(--handbook-surface)" stroke="#0284c7" stroke-width="1.6" />
+      <text x="480" y="597" text-anchor="middle" font-size="11.2" font-weight="800" fill="#0284c7">Khởi phát &le; 4,5 giờ</text>
+      <text x="480" y="614" text-anchor="middle" font-size="10.5" fill="var(--handbook-muted)">(hoặc 4,5&ndash;9h / Wake-up có mismatch)</text>
+
+      <line x1="480" y1="634" x2="480" y2="660" stroke="#0284c7" stroke-width="1.8" marker-end="url(#arrow-indigo)" />
+
+      <rect x="345" y="664" width="270" height="74" rx="8" fill="rgba(2, 132, 199, 0.08)" stroke="#0284c7" stroke-width="1.8" />
+      <text x="480" y="685" text-anchor="middle" font-size="11.5" font-weight="800" fill="#0284c7">TIÊM IVT TĨNH MẠCH</text>
+      <text x="480" y="704" text-anchor="middle" font-size="10.8" fill="var(--handbook-text)">Tenecteplase 0,25 mg/kg</text>
+      <text x="480" y="722" text-anchor="middle" font-size="10.8" fill="var(--handbook-text)">hoặc Alteplase 0,9 mg/kg</text>
+
+      {/* CỘT 3: NHỒI MÁU NÃO TẮC MẠCH LỚN LVO (+) */}
+      <rect x="660" y="500" width="270" height="46" rx="8" fill="rgba(16, 185, 129, 0.14)" stroke="#059669" stroke-width="2" />
+      <text x="795" y="520" text-anchor="middle" font-size="12" font-weight="800" fill="#059669">NHỒI MÁU NÃO TẮC MẠCH LỚN</text>
+      <text x="795" y="537" text-anchor="middle" font-size="10.8" font-weight="700" fill="var(--handbook-text)">LVO (+) trên CTA (ICA, M1/M2, ĐM nền)</text>
+
+      <line x1="795" y1="546" x2="795" y2="572" stroke="#059669" stroke-width="1.8" marker-end="url(#arrow-green)" />
+
+      <rect x="660" y="576" width="270" height="68" rx="8" fill="var(--handbook-surface)" stroke="#059669" stroke-width="1.6" />
+      <text x="795" y="596" text-anchor="middle" font-size="11.2" font-weight="800" fill="#059669">Tiêm IVT tĩnh mạch (nếu &le; 4,5h)</text>
+      <text x="795" y="614" text-anchor="middle" font-size="10.6" fill="var(--handbook-text)">Ưu tiên Tenecteplase 0,25 mg/kg</text>
+      <text x="795" y="631" text-anchor="middle" font-size="10.6" fill="var(--handbook-muted)">hoặc Alteplase 0,9 mg/kg</text>
+
+      <line x1="795" y1="644" x2="795" y2="668" stroke="#059669" stroke-width="2" marker-end="url(#arrow-green)" />
+
+      <rect x="660" y="672" width="270" height="66" rx="8" fill="rgba(16, 185, 129, 0.14)" stroke="#059669" stroke-width="2" />
+      <text x="795" y="694" text-anchor="middle" font-size="11.8" font-weight="800" fill="#059669">CHUYỂN KHẨN PHÒNG CAN THIỆP</text>
+      <text x="795" y="712" text-anchor="middle" font-size="10.8" font-weight="700" fill="var(--handbook-text)">Lấy huyết khối cơ học (EVT)</text>
+      <text x="795" y="728" text-anchor="middle" font-size="10.2" fill="var(--handbook-muted)">&le; 6h (ASPECTS &ge; 6) &bull; 6&ndash;24h (Perfusion / ĐM nền)</text>
+    </svg>
+  </div>
+</div>
+
+---
+
+## ⚠️ 7. Cạm bẫy lâm sàng sống còn trong đột quỵ nội viện {#sec-pitfalls}
+
+<div class="pitfall-grid">
+
+  <div class="pitfall-card danger">
+    <div class="pitfall-header">
+      <div class="pitfall-badge"><i class="fa-solid fa-skull-crossbones"></i> CẠM BẪY SỐNG CÒN 01</div>
+      <div class="pitfall-title">Nhầm triệu chứng đột quỵ với bệnh nền / thuốc &amp; bỏ sót hạ đường huyết</div>
+    </div>
+    <div class="pitfall-body">
+      Ở bệnh nhân đang nằm viện (sau thủ thuật tim mạch, phẫu thuật, dùng an thần), tình trạng nói ngọng hay yếu chi rất dễ bị quy cho mệt mỏi hoặc tác dụng phụ thuốc, dẫn đến <strong>trì hoãn kích hoạt Code Stroke</strong>. Ngược lại, không bấm đường huyết mao mạch tại giường dễ nhầm <strong>hạ đường huyết (&lt; 50 mg/dL)</strong> với đột quỵ thật.
+    </div>
+    <div class="pitfall-consequence">
+      <i class="fa-solid fa-ban"></i> HÀNH ĐỘNG BẮT BUỘC: Bấm đường huyết mao mạch ngay lập tức; nếu bình thường, kích hoạt Code Stroke không chậm trễ.
+    </div>
+  </div>
+
+  <div class="pitfall-card danger">
+    <div class="pitfall-header">
+      <div class="pitfall-badge"><i class="fa-solid fa-skull-crossbones"></i> CẠM BẪY SỐNG CÒN 02</div>
+      <div class="pitfall-title">Trì hoãn chụp CTA để chờ kết quả Creatinine máu</div>
+    </div>
+    <div class="pitfall-body">
+      Nhiều kíp trực giữ bệnh nhân chờ kết quả sinh hóa Creatinine trước khi bơm thuốc cản quang chụp CTA, làm kéo dài <em>Door-to-Imaging</em> quá 20&ndash;25 phút và trì hoãn phát hiện tắc mạch máu lớn (LVO).
+    </div>
+    <div class="pitfall-consequence">
+      <i class="fa-solid fa-circle-check"></i> KHUYẾN CÁO: Chụp CTA ngay cùng lúc với NCCT, <strong>không chờ Creatinine máu</strong> ở bệnh nhân không có tiền sử bệnh thận.
+    </div>
+  </div>
+
+  <div class="pitfall-card warning">
+    <div class="pitfall-header">
+      <div class="pitfall-badge"><i class="fa-solid fa-triangle-exclamation"></i> CẠM BẪY HỒI SỨC 03</div>
+      <div class="pitfall-title">Hạ huyết áp quá mức khi không tái tưới máu &amp; thở oxy thường quy</div>
+    </div>
+    <div class="pitfall-body">
+      Hạ huyết áp tích cực khi bệnh nhân không phải ứng viên IVT (và HA &lt; 220/120 mmHg, không có tổn thương cơ quan đích cấp) có thể làm sụp đổ tưới máu tuần hoàn bàng hệ nuôi vùng tranh tối tranh sáng. Tương tự, cho thở oxy thường quy khi <strong>SpO<sub>2</sub> &gt; 94%</strong> không mang lại lợi ích lâm sàng.
+    </div>
+    <div class="pitfall-consequence">
+      <i class="fa-solid fa-ruler-combined"></i> NGUYÊN TẮC: Chỉ thở O<sub>2</sub> khi SpO<sub>2</sub> &le; 94%; chỉ hạ HA cấp khi chọn IVT (&lt; 185/110) hoặc HA &ge; 220/120 mmHg (giảm ~15%/24h).
+    </div>
+  </div>
+
+  <div class="pitfall-card warning">
+    <div class="pitfall-header">
+      <div class="pitfall-badge"><i class="fa-solid fa-triangle-exclamation"></i> CẠM BẪY TÁI TƯỚI MÁU 04</div>
+      <div class="pitfall-title">Bỏ qua cơ hội tái thông ở cửa sổ mở rộng &amp; tắc động mạch nền</div>
+    </div>
+    <div class="pitfall-body">
+      Chỉ nhìn đồng hồ (&gt; 4,5 giờ hoặc &gt; 6 giờ) mà loại trừ sớm bệnh nhân khỏi điều trị tái tưới máu sẽ tước đi cơ hội hồi phục của những trường hợp còn nhu mô não cứu vãn được (<em>penumbra</em>) hoặc tắc động mạch nền.
+    </div>
+    <div class="pitfall-consequence">
+      <i class="fa-solid fa-brain"></i> GIẢI PHÁP: Áp dụng tư duy <strong>&ldquo;Tissue is Brain&rdquo;</strong> &mdash; dùng MRI DWI-FLAIR / CT-MR Perfusion mismatch cho IVT (4,5&ndash;9h) và EVT (6&ndash;24h; tắc ĐM nền &le; 24h).
+    </div>
+  </div>
+
+</div>
+
+---
+
+## 👨‍⚕️ 8. Ca lâm sàng thực chiến: Đột quỵ nội viện sau PCI (Tắc M1 trái) {#sec-case-study}
+
+<div class="case-study-card">
+  <div class="case-header">
+    <div class="case-badge"><i class="fa-solid fa-stethoscope"></i> CA THỰC CHIẾN &bull; KHOA TIM MẠCH CAN THIỆP &rarr; PHÒNG DSA</div>
+    <div class="case-title">Bệnh nhân nam, 66 tuổi &mdash; Đột quỵ thiếu máu cục bộ cấp ngày thứ 3 sau can thiệp mạch vành qua da (PCI)</div>
+  </div>
+
+  <div class="case-scenario-box">
+    <strong>Diễn biến lâm sàng &amp; Phản ứng theo từng phút (Minute-by-Minute Timeline):</strong>
+    <ul>
+      <li><strong>08:15 (Khởi phát):</strong> Điều dưỡng phát hiện bệnh nhân đột ngột nói ngọng (<em>dysarthria</em>), liệt nửa người phải (<em>right hemiparesis</em>), miệng lệch sang trái.</li>
+      <li><strong>08:17 (+2 phút):</strong> Bác sĩ trực bấm đường huyết mao mạch tại giường: <strong>112 mg/dL</strong> (loại trừ hạ đường huyết). Sinh hiệu: HA <strong>175/95 mmHg</strong>, mạch 82 lần/phút (nhịp xoang), <strong>SpO<sub>2</sub> 96%</strong> khí trời (<em>không chỉ định thở O<sub>2</sub> bổ sung</em>).</li>
+      <li><strong>08:18 (+3 phút):</strong> Kích hoạt <strong>Code Stroke</strong> nội viện.</li>
+      <li><strong>08:22 (+7 phút):</strong> Bác sĩ Thần kinh đánh giá <strong>NIHSS = 14 điểm</strong> (liệt mặt trung ương 2, yếu chi trên phải 4, yếu chi dưới phải 4, thất ngôn vận động 3, cảm giác 1).</li>
+      <li><strong>08:35 (Door-to-Imaging: 20 phút):</strong> <strong>NCCT sọ não</strong> không thấy khối máu tụ (loại trừ ICH), chưa có vùng giảm tỷ trọng diện rộng, <strong>ASPECTS = 9 điểm</strong> (chỉ mờ dải ruy-băng thùy đảo trái).</li>
+      <li><strong>08:40 (+25 phút):</strong> <strong>CTA mạch máu não</strong> (chụp ngay không chờ Creatinine máu) phát hiện <strong>tắc hoàn toàn đoạn M1 động mạch não giữa trái</strong> (<em>Left MCA M1 Occlusion</em>).</li>
+    </ul>
+  </div>
+
+  <div class="case-analysis">
+    <strong>Chẩn đoán xác định &amp; Quy trình Can thiệp Tái tưới máu:</strong>
+    <ul>
+      <li><strong>Chẩn đoán xác định:</strong> Đột quỵ thiếu máu cục bộ cấp tính giờ thứ 1 (ngày thứ 3 sau PCI), tắc đoạn M1 động mạch não giữa trái, <strong>NIHSS 14 điểm</strong>, <strong>ASPECTS 9 điểm</strong>.</li>
+      <li><strong>08:45 (Door-to-Needle: 30 phút):</strong> Huyết áp 170/90 mmHg (đạt điều kiện &lt; 185/110 mmHg). Tiêm tĩnh mạch nhanh 1 liều duy nhất <strong>Tenecteplase 0,25 mg/kg</strong> trong 5&ndash;10 giây.</li>
+      <li><strong>08:55 (Door-to-Puncture: 40 phút):</strong> Chuyển thẳng sang Phòng Can thiệp Mạch máu (<em>Angiography Suite</em>).</li>
+      <li><strong>09:20 (+65 phút):</strong> Lấy huyết khối cơ học (<strong>EVT</strong>) thành công bằng kỹ thuật kết hợp dụng cụ kéo huyết khối (<em>Stent Retriever</em>) và ống thông hút áp lực âm (<em>Contact Aspiration</em>), đạt tái thông hoàn toàn <strong>mTICI 3</strong> (<em>modified Treatment in Cerebral Ischemia grade 3</em>).</li>
+      <li><strong>Theo dõi 24 giờ sau IVT/EVT:</strong> Kiểm soát nghiêm ngặt huyết áp <strong>&lt; 180/105 mmHg</strong>.</li>
+      <li><strong>Kết cục lâm sàng:</strong> Sau 24 giờ, <strong>NIHSS giảm từ 14 xuống 2 điểm</strong> (chỉ còn liệt nhẹ mặt). Sau 90 ngày, điểm <strong>mRS = 0 điểm</strong> (hồi phục hoàn toàn).</li>
+    </ul>
+  </div>
+
+  <div class="case-takeaway">
+    <i class="fa-solid fa-lightbulb"></i> <strong>BÀI HỌC XƯƠNG MÁU:</strong> Quy trình Code Stroke nội viện kỷ luật &mdash; bấm đường huyết trong 2 phút, không thở oxy thừa khi SpO<sub>2</sub> 96%, chụp NCCT + CTA trong 20 phút không chờ Creatinine, chọn Tenecteplase bolus 1 liều và chuyển thẳng phòng DSA (<em>Door-to-Puncture 40 phút</em>) &mdash; đã biến một ca tắc M1 nặng (NIHSS 14) thành hồi phục hoàn toàn (mRS 0).
+  </div>
+</div>
+
+---
+
+## 📚 9. Tài liệu tham khảo (theo chuẩn AMA) {#sec-references}
+
+1. Prabhakaran S, Bushnell C, Elkind MSV, et al. 2026 Guideline for the Early Management of Patients With Acute Ischemic Stroke: A Guideline From the American Heart Association/American Stroke Association. *Stroke*. 2026;57(2):e1-e115. doi:10.1161/STR.0000000000000513
+2. Bộ Y tế Việt Nam. *Hướng dẫn Chẩn đoán và Điều trị Đột quỵ Não*. Hà Nội: Nhà xuất bản Y học; 2024.
+3. Turc G, Tsivgoulis G, Audebert HJ, et al. European Stroke Organisation (ESO) expedited recommendation on tenecteplase for acute ischaemic stroke. *Eur Stroke J*. 2023;8(1):15-28. doi:10.1177/23969873221150022
+4. Powers WJ, Rabinstein AA, Ackerson T, et al. Guidelines for the early management of patients with acute ischemic stroke: 2019 update to the 2018 guidelines for the early management of acute ischemic stroke: a guideline for healthcare professionals from the American Heart Association/American Stroke Association. *Stroke*. 2019;50(12):e344-e418. doi:10.1161/STR.0000000000000211
+5. Sarraj A, Hassan AE, Abraham MG, et al. Mechanical thrombectomy for large ischemic stroke: a critical appraisal of evidence from 6 randomized clinical trials. *Stroke*. 2025;56(3):780-792. doi:10.1161/STROKEAHA.124.047811
+6. Standridge SM, Mehta A, Kirton A, et al. In-hospital acute stroke management and evaluation paradigms: a systematic review of clinical mimicry and triage protocols. *Int J Stroke*. 2021;16(5):512-524. doi:10.1177/1747493021100437

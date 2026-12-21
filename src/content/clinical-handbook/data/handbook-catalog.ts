@@ -107,8 +107,8 @@ export const HANDBOOK_SPECIALTIES: HandbookSpecialty[] = [
     icon: 'fa-brain',
     color: '#6366f1',
     bgColor: 'rgba(99, 102, 241, 0.1)',
-    badge: 'Đang biên soạn',
-    description: 'Cửa sổ vàng đột quỵ thiếu máu não cấp, xử trí trạng thái động kinh và chẩn đoán phân biệt yếu liệt chi.',
+    badge: 'EBM 2026 • AHA/ASA 2026',
+    description: 'Cửa sổ vàng đột quỵ thiếu máu não cấp, xử trí đột quỵ nội viện (Code Stroke), trạng thái động kinh và chẩn đoán phân biệt yếu liệt chi.',
     order: 8,
     diseases: []
   }
@@ -1695,10 +1695,75 @@ const PULMONOLOGY_DISEASES: HandbookDisease[] = [
   }
 ];
 
+const NEUROLOGY_DISEASES: HandbookDisease[] = [
+  {
+    id: 'dot-quy',
+    slug: 'dot-quy',
+    specialtyId: 'than-kinh',
+    name: 'Đột Quỵ Não Cấp (Acute Stroke)',
+    nameEn: 'Acute Cerebrovascular Accident / Stroke',
+    icd10: 'I63 / I61 / I64',
+    icon: 'fa-brain',
+    color: '#6366f1',
+    badge: 'AHA/ASA 2026 • Bộ Y tế 2024',
+    summary: 'Quy trình phản ứng nhanh Code Stroke cho đột quỵ nội viện (In-Hospital Stroke): bấm đường huyết tại giường loại trừ giả đột quỵ, hồi sức ABC & kiểm soát huyết áp phân tầng, chụp đồng thời NCCT + CTA ≤ 20–25 phút (không chờ Creatinine) và tái tưới máu IVT (Tenecteplase/Alteplase) – EVT.',
+    keyPearlsPreview: [
+      'Đường huyết mao mạch tại giường (< 50 mg/dL) là xét nghiệm bắt buộc duy nhất trước tái tưới máu nhằm loại trừ Stroke Mimics',
+      'Mục tiêu Door-to-Imaging ≤ 20–25 phút: chụp đồng thời NCCT (loại trừ ICH, ASPECTS) + CTA (tìm LVO) mà không trì hoãn chờ Creatinine máu',
+      'Huyết áp trước IVT phải < 185/110 mmHg (duy trì < 180/105 mmHg trong 24h); nếu không tái tưới máu không hạ HA trừ khi ≥ 220/120 mmHg',
+      'Tenecteplase 0,25 mg/kg tiêm 1 liều ưu việt ở bệnh nhân LVO; EVT áp dụng ≤ 6h (ASPECTS ≥ 6) và mở rộng 6–24h (Perfusion / tắc ĐM nền)'
+    ],
+    guidelines: ['AHA/ASA Acute Ischemic Stroke Guideline 2026', 'Hướng dẫn Chẩn đoán & Điều trị Đột quỵ Não - Bộ Y tế (2024)', 'ESO Expedited Recommendation on Tenecteplase (2023)'],
+    order: 1,
+    articles: [
+      {
+        id: 'dot-quy-01-xu-tri-ban-dau-dot-quy-noi-vien',
+        slug: 'dot-quy-01-xu-tri-ban-dau-dot-quy-noi-vien',
+        diseaseId: 'dot-quy',
+        specialtyId: 'than-kinh',
+        title: 'Xử Trí Ban Đầu Đột Quỵ Trong Nội Viện (In-Hospital Stroke - IHS)',
+        subtitle: 'Quy trình Code Stroke đa chuyên khoa, đường huyết tại giường, hồi sức ABC & huyết áp phân tầng, NCCT/ASPECTS + CTA, IVT (Tenecteplase/Alteplase) & EVT',
+        description: 'Hướng dẫn thực chiến xử trí ban đầu đột quỵ nội viện chuẩn AHA/ASA 2026 & Bộ Y tế 2024: chuyển dịch tư duy Time is Brain sang Tissue is Brain, kích hoạt Code Stroke, kiểm soát SpO2 > 94% & huyết áp phân tầng, chụp NCCT + CTA ≤ 20–25 phút không chờ Creatinine, chỉ định IVT/EVT theo cửa sổ chuẩn và mở rộng cùng ca lâm sàng tắc M1 sau PCI.',
+        estimatedMinutes: 18,
+        tags: [
+          'Đột quỵ nội viện (IHS)',
+          'Code Stroke',
+          'NIHSS',
+          'ASPECTS',
+          'NCCT & CTA',
+          'Tiêu sợi huyết (IVT)',
+          'Alteplase & Tenecteplase',
+          'Lấy huyết khối cơ học (EVT)',
+          'AHA/ASA 2026',
+          'Bộ Y tế 2024'
+        ],
+        keyTakeaway: 'Bấm đường huyết tại giường loại trừ hạ đường huyết (< 50 mg/dL), kích hoạt Code Stroke tức thì, chụp đồng thời NCCT + CTA trong ≤ 20–25 phút không chờ Creatinine, kiểm soát HA < 185/110 mmHg trước IVT (ưu tiên Tenecteplase 0,25 mg/kg khi có LVO) và chuyển thẳng phòng DSA lấy huyết khối cơ học (EVT).',
+        order: 1,
+        filePath: 'than-kinh/dot-quy/dot-quy-01-xu-tri-ban-dau-dot-quy-noi-vien.mdx',
+        isFeatured: true,
+        lastUpdated: '2026-12-21',
+        evidenceLevel: 'EBM 2026 • AHA/ASA 2026 • ESO Tenecteplase • Bộ Y tế 2024',
+        sections: [
+          { id: 'sec-takeaway', number: 1, title: 'Đúc Kết 30 Giây & Đặc Thù Đột Quỵ Nội Viện (IHS)', icon: 'fa-bolt' },
+          { id: 'sec-code-stroke', number: 2, title: 'Nhận Diện Sớm, Đường Huyết Tại Giường & Kích Hoạt Code Stroke', icon: 'fa-bell' },
+          { id: 'sec-stabilization', number: 3, title: 'Hồi Sức ABC, Thang Điểm NIHSS & Kiểm Soát Huyết Áp', icon: 'fa-heart-pulse' },
+          { id: 'sec-neuroimaging', number: 4, title: 'Chẩn Đoán Hình Ảnh Khẩn Cấp (NCCT, ASPECTS & CTA)', icon: 'fa-brain' },
+          { id: 'sec-reperfusion', number: 5, title: 'Điều Trị Tái Tưới Máu (IVT & EVT)', icon: 'fa-syringe' },
+          { id: 'sec-algorithm-svg', number: 6, title: 'Lưu Đồ Xử Trí Ban Đầu Đột Quỵ Nội Viện (IHS)', icon: 'fa-diagram-project' },
+          { id: 'sec-pitfalls', number: 7, title: 'Cạm Bẫy Lâm Sàng Sống Còn Trong Đột Quỵ Nội Viện', icon: 'fa-triangle-exclamation' },
+          { id: 'sec-case-study', number: 8, title: 'Ca Lâm Sàng Thực Chiến: Đột Quỵ Nội Viện Sau PCI (Tắc M1 Trái)', icon: 'fa-user-doctor' },
+          { id: 'sec-references', number: 9, title: 'Tài Liệu Tham Khảo (Theo Chuẩn AMA)', icon: 'fa-book-bookmark' }
+        ]
+      }
+    ]
+  }
+];
+
 // Gán danh sách bệnh lý vào từng chuyên khoa
 HANDBOOK_SPECIALTIES[0].diseases = INFECTIOUS_DISEASES;
 HANDBOOK_SPECIALTIES[1].diseases = CARDIOLOGY_DISEASES;
 HANDBOOK_SPECIALTIES[3].diseases = PULMONOLOGY_DISEASES;
+HANDBOOK_SPECIALTIES[7].diseases = NEUROLOGY_DISEASES;
 
 /**
  * Helper tra cứu nhanh
