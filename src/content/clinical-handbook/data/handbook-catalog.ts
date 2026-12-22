@@ -626,6 +626,32 @@ export const INFECTIOUS_DISEASES: HandbookDisease[] = [
           { id: 'sec-recommendations', number: 7, title: 'Kết Luận & 5 Thông Điệp Lâm Sàng Cốt Lõi', icon: 'fa-lightbulb' },
           { id: 'sec-references', number: 8, title: 'Tài Liệu Tham Khảo (Chuẩn AMA)', icon: 'fa-book-bookmark' }
         ]
+      },
+      {
+        id: 'dengue-08-xuat-huyet-tieu-hoa-tren-nang',
+        slug: 'dengue-08-xuat-huyet-tieu-hoa-tren-nang',
+        diseaseId: 'sot-xuat-huyet-dengue',
+        specialtyId: 'truyen-nhiem',
+        title: 'Xuất Huyết Tiêu Hóa Trên Trong Sốt Xuất Huyết Dengue Nặng: Bệnh Học, Chiến Lược Cấp Cứu & Hồi Sức Lâm Sàng',
+        subtitle: '4 cơ chế vi mô, phân ly huyết động – Hct (< 35% hoặc giảm > 20%), phác đồ PRBC + CPT song song, chỉnh đông máu, PPI tĩnh mạch & xử trí ABCS',
+        description: 'Hướng dẫn hồi sức cấp cứu toàn diện xuất huyết tiêu hóa trên (UGIB) trong sốt xuất huyết Dengue nặng: 4 cơ chế bệnh học vi mô (giảm tiểu cầu TLR4/NS1, DIC, thiếu máu niêm mạc, suy gan cấp), nhận diện sớm sốc mất máu, phác đồ truyền PRBC 5–10 mL/kg song song CPT 10 mL/kg/giờ, FFP, kết tủa lạnh, tiểu cầu, Vitamin K1, Omeprazol TTM, xử trí ABCS + hạ Natri máu nặng, lưu đồ xử trí nhanh và ca thực chiến suy đa tạng.',
+        estimatedMinutes: 22,
+        tags: ['Sốt xuất huyết Dengue nặng', 'Xuất huyết tiêu hóa trên', 'Sốc mất máu', 'Truyền hồng cầu lắng', 'Rối loạn đông máu', 'DIC', 'Giảm tiểu cầu nặng', 'ABCS', 'Omeprazol tĩnh mạch', 'QĐ 2760/QĐ-BYT', 'WHO 2025'],
+        keyTakeaway: 'Huyết động bất ổn kèm Hct ≤ 35% hoặc giảm nhanh > 20% nền là sốc mất máu cấp do XHTH: truyền ngay PRBC 5–10 mL/kg trong 1–2 giờ song song duy trì CPT 10 mL/kg/giờ, cấm NGT đường mũi, dùng Omeprazol TTM và điều chỉnh đồng bộ đông máu + ABCS + hạ Natri máu.',
+        order: 8,
+        filePath: 'truyen-nhiem/sot-xuat-huyet-dengue/dengue-08-xuat-huyet-tieu-hoa-tren-nang.mdx',
+        isFeatured: true,
+        lastUpdated: '2026-12-22',
+        evidenceLevel: 'EBM 2026 • QĐ 2760/QĐ-BYT (2023) • WHO 2025',
+        sections: [
+          { id: 'sec-takeaway', number: 1, title: 'Đúc Kết 30 Giây, Tổng Quan & 4 Cơ Chế Bệnh Học Vi Mô', icon: 'fa-bolt' },
+          { id: 'sec-diagnosis', number: 2, title: 'Tiếp Cận Chẩn Đoán, Nhận Diện Sớm & Cận Lâm Sàng Bắt Buộc', icon: 'fa-magnifying-glass' },
+          { id: 'sec-resuscitation', number: 3, title: 'Phác Đồ Điều Trị Hồi Sức, Truyền Chế Phẩm Máu & Xử Trí ABCS', icon: 'fa-kit-medical' },
+          { id: 'sec-algorithm', number: 4, title: 'Lưu Đồ Tiếp Cận Xử Trí Nhanh XHTH Trên Trong SXH Dengue Nặng', icon: 'fa-route' },
+          { id: 'sec-pitfalls', number: 5, title: 'Lưới Cạm Bẫy Lâm Sàng Sống Còn Trong Hồi Sức XHTH Dengue', icon: 'fa-triangle-exclamation' },
+          { id: 'sec-case-study', number: 6, title: 'Ca Lâm Sàng Thực Chiến & Diễn Tiến Sau 12 Giờ Hồi Sức Tích Cực', icon: 'fa-user-doctor' },
+          { id: 'sec-references', number: 7, title: 'Tài Liệu Tham Khảo (Chuẩn AMA)', icon: 'fa-book-bookmark' }
+        ]
       }
     ]
   },
