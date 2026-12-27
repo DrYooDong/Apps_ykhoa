@@ -11,6 +11,40 @@ import { Study } from './guidelines-types';
 
 export const KHO_GUIDELINES_STATIC: Study[] = [
   {
+      "id": "2026-shea-idsa-pids-sidp-asp-leaders",
+      "title": "SHEA/IDSA/PIDS/SIDP 2026: Hướng Dẫn Kiến Thức & Kỹ Năng Dành Cho Lãnh Đạo Chương Trình Quản Lý Kháng Sinh (ASP)",
+      "titleEn": "Guidance for the Knowledge and Skills required for Antimicrobial Stewardship Leaders: an update from SHEA, IDSA, PIDS, and SIDP (2026)",
+      "drug": "Kháng sinh phổ rộng, Vancomycin, Beta-lactam, Fluoroquinolone, Thuốc kháng nấm, Kháng sinh dự phòng phẫu thuật",
+      "sourceType": "intl-guideline",
+      "specialty": "infect",
+      "design": "consensus",
+      "intervention": "Khung năng lực kiến thức và kỹ năng cập nhật (từ bản gốc 2014) chia theo 3 cấp độ trưởng thành (Cơ bản — Trung cấp — Nâng cao) trên 3 trụ cột cốt lõi (Bảng 1: Bệnh truyền nhiễm lâm sàng & Vi sinh; Bảng 2: Can thiệp ASP & Tin học y tế; Bảng 3: Xây dựng chương trình, Đo lường & Y tế công cộng), kèm chiến lược hợp tác liên khoa và giải pháp vượt 4 rào cản triển khai.",
+      "primaryEndpoint": "Nâng chuẩn từ chương trình ASP chỉ đáp ứng tuân thủ ('active') sang chương trình đạt hiệu quả thực chất ('effective'): tối ưu kết cục lâm sàng, giảm vi khuẩn đa kháng (MDRO) và Clostridioides difficile, giảm chi phí y tế không cần thiết.",
+      "keyResults": "3 cấp độ phát triển ASP (Basic — Intermediate — Advanced) phân tầng ưu tiên cho 3 bối cảnh (Acute Care, Outpatient, Long-Term Care) | Bảng 1 (22 nhóm năng lực Truyền nhiễm, PK/PD, TDM & Vi sinh/Diagnostic Stewardship) | Bảng 2 (14 nhóm Can thiệp cấp thuốc, cấp người bệnh, cấp cơ sở & EHR/AI/CDSS) | Bảng 3 (18 nhóm Lãnh đạo, Đo lường DOT/LOT/NHSN AUR, C. difficile/MDRO & One Health) | 4 nhóm rào cản triển khai và bộ giải pháp thực chiến.",
+      "impact": "practice-changing",
+      "year": 2026,
+      "organization": "SHEA / IDSA / PIDS / SIDP",
+      "journal": "Antimicrobial Stewardship & Healthcare Epidemiology",
+      "phase": "Multi-Society Consensus Guidance / EBM",
+      "population": "Lãnh đạo chương trình Quản lý Kháng sinh (ASP — Bác sĩ, Dược sĩ, Chuyên gia Kiểm soát Nhiễm khuẩn), đội ngũ quản lý kháng sinh đa ngành, học viên chuyên khoa và ban giám đốc tại 3 bối cảnh: Nội trú cấp tính, Ngoại trú và Chăm sóc dài hạn.",
+      "summary": "Hướng dẫn đồng thuận liên hội SHEA, IDSA, PIDS và SIDP năm 2026 (Holubar M, Bhowmick T, Buckel WR et al., Antimicrob Steward Healthc Epidemiol 2026;6:e130:1–13) cập nhật toàn diện khung kiến thức và kỹ năng dành cho lãnh đạo Chương trình Quản lý Kháng sinh (ASP) sau 12 năm kể từ bản gốc 2014, phân tầng rõ theo cấp độ Cơ bản — Trung cấp — Nâng cao cho nội trú cấp tính, ngoại trú và chăm sóc dài hạn.",
+      "detailedConclusion": "Tài liệu đóng vai trò khung tham chiếu chiến lược (không phải bảng kiểm kiểm định cứng nhắc), giúp trưởng nhóm bác sĩ/dược sĩ ASP, đội ngũ quản lý kháng sinh và lãnh đạo bệnh viện tự đánh giá khoảng trống năng lực (kèm Gap Assessment Tool), ưu tiên can thiệp theo nguồn lực từng tuyến và mở rộng hợp tác IPC — Vi sinh — CNTT nhằm nâng cao an toàn người bệnh.",
+      "file": "2026-shea-idsa-pids-sidp-asp-leaders.mdx",
+      "conditionKey": "ams-resistance",
+      "icd10": [
+          "A49.02",
+          "B95",
+          "B96",
+          "U82",
+          "U83",
+          "Y40",
+          "Z16",
+          "Z88.0"
+      ],
+      "asianData": false,
+      "bookmarked": false
+  },
+  {
       "id": "2025-idsa-gas-pharyngitis",
       "title": "IDSA 2025: Cập Nhật Hướng Dẫn Viêm Họng Do Liên Cầu Nhóm A (GAS) — Đánh Giá Nguy Cơ Bằng Thang Điểm Lâm Sàng",
       "titleEn": "2025 Clinical Practice Guideline Update by the Infectious Diseases Society of America on Group A Streptococcal Pharyngitis: Risk Assessment Using Clinical Scoring Systems in Children and Adults",
