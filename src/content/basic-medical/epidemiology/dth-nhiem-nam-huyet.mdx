@@ -1,0 +1,449 @@
+---
+title: "Dịch Tễ Học Nhiễm Nấm Huyết & Sự Dịch Chuyển Mô Hình Bệnh Tật (Fungemia / Candidemia)"
+slug: "dth-nhiem-nam-huyet"
+code: "DTH-B37.7"
+icd10: "ICD-10: B37.7 – B49"
+specialtyId: "epi-truyen-nhiem"
+category: "epidemiology"
+status: "published"
+version: "2.0.0"
+updatedAt: "2026-12-29"
+description: "Dịch tễ học Nhiễm nấm huyết (Candidemia / Invasive Candidiasis) toàn cầu và tại Việt Nam: Gánh nặng 75%–88% nhiễm nấm xâm lấn bệnh viện, tử vong 20%–50% (tới 90% khi sốc nhiễm khuẩn), dịch chuyển sang chủng Non-albicans Candida (50%–66,7%), dữ liệu BV Bạch Mai & Viện Huyết học TW, mối đe dọa siêu đa kháng Candida auris và phác đồ quản lý IDSA / Bộ Y tế."
+tags:
+  - "nhiem-nam-huyet"
+  - "candidemia"
+  - "invasive-candidiasis"
+  - "non-albicans-candida"
+  - "candida-auris"
+  - "echinocandin"
+  - "antifungal-stewardship"
+clinicalPearls:
+  - "Cấy máu truyền thống chỉ đạt độ nhạy khoảng 40%, khiến gánh nặng nhiễm Candida xâm lấn thực tế có thể cao gấp 2,5 lần ước tính; cần phối hợp real-time PCR, β-D-glucan hoặc T2 Biosystems."
+  - "Tại Việt Nam, C. albicans (38,2%–39,9%) và C. tropicalis (36,1%–39,2%) chiếm ưu thế tuyệt đối; đặt ống thông tĩnh mạch trung tâm (CVC) có mặt ở ≥ 70% ca không giảm bạch cầu."
+  - "Echinocandin (Caspofungin, Micafungin, Anidulafungin) là lựa chọn đầu tay bắt buộc ở bệnh nhân ICU, huyết động không ổn định hoặc đã tiếp xúc azole; chỉ xuống thang sang Fluconazole sau 5–7 ngày khi cấy máu âm tính và xác định nhạy cảm."
+  - "Candida auris kháng Fluconazole tới 87%–100% và dễ bị định danh nhầm thành C. haemulonii, C. famata, C. sake hoặc C. guilliermondii trên hệ thống vi sinh thương mại thông thường."
+metrics:
+  r0: "Nhiễm nội sinh cơ hội & bùng phát dịch nội viện (đặc biệt C. auris bám dính dai dẳng trên bề mặt môi trường)"
+  incubationPeriod: "Phát sinh sau nằm ICU kéo dài (> 10–15 ngày), dùng kháng sinh phổ rộng hoặc can thiệp CVC"
+  modeOfTransmission: "Xâm nhập nội sinh qua niêm mạc ruột mất cân bằng vi hệ, màng sinh học (Biofilm) trên CVC & lây nhiễm chéo nội viện"
+  caseFatalityRate: "Tử vong 30 ngày: 20%–50% (> 60% ở cơ địa nặng); ICU: 30%–50%; Sốc nhiễm khuẩn Candida: tới 90%; C. auris: 29%–72%"
+  whoClassification: "WHO Fungal Priority Pathogens List (2022): C. auris & C. albicans thuộc Nhóm Ưu Tiên Cấp Bách (Critical Priority)"
+  annualGlobalCases: "Tần suất 1–14 ca/100.000 dân (thực tế có thể cao gấp 2,5 lần); đứng hàng thứ 4–5 trong nhiễm trùng huyết bệnh viện tại Mỹ & Châu Âu"
+  vietnamEndemicStatus: "Ước tính ~5 ca/100.000 dân/năm; C. albicans (38,2%–39,9%) & C. tropicalis (36,1%–39,2%) đồng ưu thế (BV Bạch Mai, nghiên cứu Châu Á - TBD)"
+  vaccineStatus: "Chưa có vắc-xin; phòng ngừa cốt lõi bằng rút CVC sớm, tắm Chlorhexidine ICU & Chương trình Quản lý Kháng nấm (AFS)"
+pillars:
+  - id: "sec-1"
+    number: 1
+    title: "Tải Lượng Bệnh Tật & Tam Giác Dịch Tễ"
+    icon: "fa-earth-americas"
+  - id: "sec-2"
+    number: 2
+    title: "Dịch Chuyển Chủng Nấm, VN & C. auris"
+    icon: "fa-bacterium"
+  - id: "sec-3"
+    number: 3
+    title: "Yếu Tố Nguy Cơ ICU & Cơ Chế Bệnh Sinh"
+    icon: "fa-triangle-exclamation"
+  - id: "sec-4"
+    number: 4
+    title: "Quản Lý Lâm Sàng & Kháng Nấm (IDSA/BYT)"
+    icon: "fa-stethoscope"
+  - id: "sec-5"
+    number: 5
+    title: "Tài Liệu Tham Khảo Chuẩn AMA"
+    icon: "fa-book-medical"
+---
+
+# <i class="fa-solid fa-bacterium"></i> DỊCH TỄ HỌC NHIỄM NẤM HUYẾT &amp; SỰ DỊCH CHUYỂN MÔ HÌNH BỆNH TẬT
+
+<div class="module-badge-group">
+  <span class="badge badge-purple"><i class="fa-solid fa-hospital-user"></i> Hồi Sức Cấp Cứu &amp; Truyền Nhiễm</span>
+  <span class="badge badge-red"><i class="fa-solid fa-skull-crossbones"></i> CFR 20%–50% • Sốc Candida tới 90%</span>
+  <span class="badge badge-amber"><i class="fa-solid fa-microscope"></i> Non-albicans 50%–66,7% &amp; C. auris</span>
+  <span class="badge badge-green"><i class="fa-solid fa-shield-virus"></i> IDSA • WHO 2022 • QĐ 3985/QĐ-BYT</span>
+</div>
+
+<EpiPillarsNav sections={frontmatter.pillars} />
+
+{/* DẢI CHỈ SỐ NHANH DỊCH TỄ HỌC NHIỄM NẤM HUYẾT */}
+<section class="stats-strip theme-epi">
+  <div class="stats-grid">
+    <div class="stat-card">
+      <div class="stat-val indigo">75% – 88%</div>
+      <div class="stat-lbl">Tỷ trọng <em>Candida</em> spp. trong tổng số nhiễm nấm xâm lấn mắc phải tại bệnh viện</div>
+    </div>
+    <div class="stat-card">
+      <div class="stat-val rose">30% – 50%</div>
+      <div class="stat-lbl">Tử vong do <em>Candida</em> xâm lấn tại ICU (lên tới <strong>90%</strong> nếu sốc nhiễm khuẩn)</div>
+    </div>
+    <div class="stat-card">
+      <div class="stat-val amber">50% – 66,7%</div>
+      <div class="stat-lbl">Tỷ lệ chủng <em>Non-albicans Candida</em> (NAC) toàn cầu do áp lực chọn lọc Azole</div>
+    </div>
+    <div class="stat-card">
+      <div class="stat-val emerald">~40% Độ Nhạy</div>
+      <div class="stat-lbl">Độ nhạy cấy máu truyền thống (số ca thực tế có thể cao gấp <strong>2,5 lần</strong> ước tính)</div>
+    </div>
+  </div>
+</section>
+
+---
+
+## 1. Đặt Vấn Đề, Tải Lượng Bệnh Tật Toàn Cầu &amp; Tam Giác Dịch Tễ {#sec-1}
+
+Nhiễm nấm huyết (*fungemia*), trong đó chủ yếu là nhiễm *Candida* máu (*candidemia / invasive candidiasis - IC*), đang trở thành một thách thức y tế công cộng và lâm sàng cấp bách trên phạm vi toàn cầu — đặc biệt trong thực hành Hồi sức tích cực, Truyền nhiễm, Huyết học, Bệnh lý đường tiêu hóa và Phẫu thuật (1,2,4). Các dữ liệu dịch tễ học ghi nhận nhiễm *Candida* spp. chiếm từ **75% đến 88%** tổng số các trường hợp nhiễm nấm xâm lấn mắc phải tại bệnh viện. Trong hệ thống các cơ sở y tế tại Mỹ và Châu Âu, *Candida* spp. là căn nguyên phổ biến đứng hàng thứ **4 đến thứ 5** trong số các vi sinh vật gây nhiễm trùng huyết bệnh viện (*healthcare-associated bloodstream infection - BSI*) (3,4).
+
+Về tần suất mắc (*incidence*), tỷ lệ nhiễm *Candida* máu ước tính dao động từ **1 đến 14 ca trên 100.000 dân**. Tuy nhiên, các nhà dịch tễ học lâm sàng nhấn mạnh rằng số ca nhiễm *Candida* xâm lấn trên thực tế có thể cao hơn gấp **2,5 lần** con số ước tính này do hạn chế kỹ thuật: phương pháp cấy máu truyền thống (*blood culture*) hiện chỉ đạt độ nhạy chẩn đoán khoảng **40%** (3,4).
+
+Tiên lượng của nhiễm nấm huyết cực kỳ nặng nề với tỷ lệ tử vong dồn tích (*attributable mortality*) giai đoạn 30 ngày dao động trong khoảng **20% đến 50%** hoặc **trên 60%** tùy thuộc vào quần thể bệnh nhân và bệnh nền đi kèm. Đặc biệt, ở nhóm bệnh nhân xuất hiện sốc nhiễm khuẩn (*septic shock*) liên quan đến *Candida*, tỷ lệ tử vong có thể lên tới **90%** dù đã được can thiệp điều trị. Tại các Khoa Hồi sức tích cực (*Intensive Care Unit - ICU*), tỷ lệ tử vong do nhiễm *Candida* xâm lấn thường xuyên duy trì ở mức cao từ **30% đến 50%** (4).
+
+<EpiTriangle
+  agent={{
+    title: "Vi Nấm Candida spp. & C. auris",
+    subtitle: "5 loài chính chiếm 95%–97% ca nhiễm nấm máu",
+    items: [
+      "C. albicans, C. tropicalis, C. parapsilosis, Nakaseomyces glabrata (C. glabrata) & C. krusei",
+      "Chuyển dịch mạnh sang Non-albicans Candida (50%–66,7%) có MIC cao với Azole",
+      "Chủng siêu đa kháng Candida auris: kháng Fluconazole 87%–100%, tạo Biofilm bền vững"
+    ]
+  }}
+  host={{
+    title: "Cơ Địa Bệnh Nhân Nặng & Suy Giảm Miễn Dịch",
+    subtitle: "Chuyển từ hoại sinh nội sinh sang xâm lấn mạch máu",
+    items: [
+      "Bệnh nhân ICU nằm viện kéo dài (> 10–15 ngày), thở máy, lọc máu RRT & nuôi dưỡng TPN",
+      "Bệnh lý huyết học ác tính (14,5%–16,9% cấy máu dương tính tại Viện HH-TM TW)",
+      "Ghép tạng, ghép tế bào gốc, dùng corticosteroid hoặc thuốc ức chế miễn dịch liều cao"
+    ]
+  }}
+  environment={{
+    title: "Môi Trường Bệnh Viện & Áp Lực Chọn Lọc Thuốc",
+    subtitle: "Can thiệp xâm lấn & sử dụng kháng sinh / kháng nấm",
+    items: [
+      "Ống thông tĩnh mạch trung tâm (CVC): hiện diện ở ≥ 70% ca không giảm bạch cầu",
+      "Kháng sinh phổ rộng kéo dài gây loạn khuẩn ruột (gut dysbiosis), kích thích nấm tăng sinh",
+      "Lạm dụng Azole dự phòng thúc đẩy chủng NAC; C. auris tồn tại dai dẳng trên bề mặt bệnh viện"
+    ]
+  }}
+  vectorOrBridge="CƠ CHẾ: LOẠN KHUẨN NIÊM MẠC • BIOFILM TRÊN CVC • LÂY CHÉO NỘI VIỆN"
+  centerTitle="CFR ICU 30%–50% • SỐC NẤM TỚI 90%"
+/>
+
+---
+
+## 2. Sự Dịch Chuyển Mô Hình Chủng Nấm &amp; Thách Thức Đề Kháng Thuốc {#sec-2}
+
+### 2.1. Sự gia tăng của nhóm *Non-albicans Candida* (NAC) &amp; phân bố địa lý
+
+Khoảng **95% đến 97%** các trường hợp nhiễm *Candida* máu do 5 loài vi nấm chính gây ra: *Candida albicans*, *Candida tropicalis*, *Candida parapsilosis*, *Nakaseomyces glabrata* (trước đây là *Candida glabrata*) và *Candida krusei* (3,4).
+
+Mặc dù *Candida albicans* vẫn là chủng đơn lẻ phân lập được nhiều nhất tại một số vùng thuộc Bắc Mỹ và Châu Âu, mô hình dịch tễ toàn cầu trong hai thập kỷ qua đã chứng kiến sự gia tăng mạnh mẽ của các loài ***Non-albicans Candida* (NAC)**, hiện chiếm tới **50% đến 66,7% (2/3)** tổng số ca nhiễm nấm máu. Động lực chính thúc đẩy sự dịch chuyển này là việc sử dụng rộng rãi các thuốc kháng nấm nhóm azole để điều trị dự phòng và điều trị ban đầu (3,4).
+
+<div class="table-responsive">
+  <table class="table-modern">
+    <thead>
+      <tr>
+        <th style="width: 24%;">Chủng Vi Nấm</th>
+        <th style="width: 28%;">Phân Bố Địa Lý Ưu Thế</th>
+        <th style="width: 48%;">Đặc Điểm Dịch Tễ &amp; Đề Kháng Thuốc Đáng Chú Ý</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><strong><em>Candida albicans</em></strong></td>
+        <td>Bắc Mỹ, Bắc Âu, Trung Âu &amp; đồng ưu thế tại Việt Nam</td>
+        <td>Vẫn là chủng đơn lẻ phổ biến tại nhiều trung tâm (38,2%–39,9% tại VN); thường nhạy cảm hơn với Fluconazole so với nhóm NAC.</td>
+      </tr>
+      <tr>
+        <td><strong><em>Candida tropicalis</em></strong></td>
+        <td><span class="rx-tag warning">Châu Á &amp; Nam Mỹ</span></td>
+        <td>Phổ biến vượt trội tại Châu Á; tại Việt Nam chiếm tới <strong>36,1%–39,2%</strong>, ngang ngửa <em>C. albicans</em>.</td>
+      </tr>
+      <tr>
+        <td><strong><em>Nakaseomyces glabrata</em></strong><br /><span style="font-size: 0.8rem; color: var(--color-text-muted, #64748b);">(<em>Candida glabrata</em>)</span></td>
+        <td><span class="rx-tag danger">Đứng thứ 2 tại Mỹ</span></td>
+        <td>Có nồng độ ức chế tối thiểu (<strong>MIC</strong>) tự nhiên cao với Fluconazole và tỷ lệ đề kháng nhóm <strong>Echinocandin</strong> đang có xu hướng gia tăng.</td>
+      </tr>
+      <tr>
+        <td><strong><em>Candida parapsilosis</em> &amp; <em>C. krusei</em></strong></td>
+        <td>Toàn cầu (nhóm 5 loài chính)</td>
+        <td><em>C. parapsilosis</em> chiếm 14,5% tại BV Bạch Mai (hay gắn liền với catheter &amp; TPN); <em>C. krusei</em> đề kháng tự nhiên với Fluconazole.</td>
+      </tr>
+    </tbody>
+  </table>
+</div>
+
+### 2.2. Dữ liệu dịch tễ học nhiễm nấm huyết tại Việt Nam
+
+Tại Việt Nam, ước tính trung bình mỗi năm có khoảng **5 ca trên 100.000 dân** mắc nhiễm *Candida* máu (1). Các nghiên cứu lớn tại các trung tâm tuyến cuối cho thấy bức tranh đặc thù với sự đồng ưu thế của *C. albicans* và *C. tropicalis*:
+
+<div class="matrix-grid">
+  <div class="matrix-card">
+    <div class="matrix-card-title">
+      <span><i class="fa-solid fa-globe-asia"></i> Nghiên Cứu Đa Trung Tâm Châu Á - TBD</span>
+      <span class="rx-tag info">4 Bệnh Viện Tại VN</span>
+    </div>
+    <div class="matrix-card-desc">
+      Ghi nhận <strong><em>C. albicans</em> (39,9%)</strong> và <strong><em>C. tropicalis</em> (39,2%)</strong> chiếm ưu thế tuyệt đối. Các loài NAC khác gồm <em>C. glabrata</em> (<strong>7,8%</strong>), <em>C. rugosa</em> (<strong>3,9%</strong>) và <em>C. guilliermondii</em> (<strong>0,7%</strong>).
+    </div>
+  </div>
+  <div class="matrix-card">
+    <div class="matrix-card-title">
+      <span><i class="fa-solid fa-hospital"></i> Bệnh Viện Bạch Mai (2016)</span>
+      <span class="rx-tag warning">Nấm: 9,8% Tổng BSI</span>
+    </div>
+    <div class="matrix-card-desc">
+      <em>Candida</em> spp. đứng hàng <strong>thứ 4 (7,9%)</strong> trong các căn nguyên gây nhiễm trùng huyết phân lập được. Ba loài phổ biến nhất: <strong><em>C. albicans</em> (38,2%)</strong>, <strong><em>C. tropicalis</em> (36,1%)</strong> và <strong><em>C. parapsilosis</em> (14,5%)</strong>.
+    </div>
+  </div>
+  <div class="matrix-card">
+    <div class="matrix-card-title">
+      <span><i class="fa-solid fa-droplet"></i> Viện Huyết Học - Truyền Máu TW (2013–2015)</span>
+      <span class="rx-tag danger">14,5% – 16,9% Mẫu (+)</span>
+    </div>
+    <div class="matrix-card-desc">
+      Ở nhóm bệnh nhân mắc <strong>bệnh lý máu ác tính</strong>, tỷ lệ cấy nấm máu dương tính chiếm tới <strong>14,5% đến 16,9%</strong> trong tổng số các mẫu cấy máu dương tính, phản ánh gánh nặng đặc biệt cao ở cơ địa suy giảm miễn dịch sâu.
+    </div>
+  </div>
+</div>
+
+### 2.3. Mối đe dọa cấp bách từ chủng siêu đa kháng *Candida auris*
+
+<EpiAlert type="danger" title="Cảnh Báo WHO (Critical Priority): Chủng Siêu Đa Kháng Candida auris">
+  Xuất hiện lần đầu năm 2009 tại Nhật Bản và hiện đã lan rộng ra **hơn 20 quốc gia trên 5 châu lục**, *Candida auris* được Tổ chức Y tế Thế giới (WHO) xếp vào nhóm mối đe dọa cấp bách nguy hiểm nhất (2) với 4 đặc tính báo động:
+  1. **Gây bùng phát dịch nội viện (*nosocomial outbreaks*):** Bám dính mạnh, tồn tại dai dẳng trên bề mặt môi trường bệnh viện và chịu đựng được các chất khử trùng thông thường.
+  2. **Đa kháng / Toàn kháng thuốc (*MDR / Pan-resistance*):** Kháng Fluconazole lên tới **87% – 100%**; kháng Amphotericin B từ **8% – 35%**; và kháng nhóm Echinocandin từ **0% – 8%**.
+  3. **Bẫy định danh vi sinh:** Các hệ thống định danh vi sinh thương mại thông thường dễ chẩn đoán nhầm *C. auris* thành *C. haemulonii*, *C. famata*, *C. sake*, hoặc *C. guilliermondii*.
+  4. **Tỷ lệ tử vong rất cao:** Dao động từ **29% đến 53%** (hoặc **30% đến 72%** tùy quần thể).
+
+  **Lưu ý lâm sàng tại Việt Nam:** Dù chưa có báo cáo chính thức ca nhiễm *C. auris* tại Việt Nam, các chuyên gia cảnh báo nguy cơ bỏ sót ca bệnh do giới hạn năng lực định danh loài tại phòng xét nghiệm tuyến cơ sở.
+</EpiAlert>
+
+---
+
+## 3. Yếu Tố Nguy Cơ Lâm Sàng ICU &amp; Cơ Chế Bệnh Sinh {#sec-3}
+
+### 3.1. Các yếu tố nguy cơ độc lập ở bệnh nhân nặng (ICU)
+
+Sự chuyển dạng của *Candida* spp. từ vi sinh vật hoại sinh nội sinh (*commensal flora*) thành tác nhân gây nhiễm trùng huyết xâm lấn chịu tác động cộng hưởng từ suy giảm miễn dịch ký chủ và các can thiệp y khoa xâm lấn (3,4):
+
+<div class="table-responsive">
+  <table class="table-modern">
+    <thead>
+      <tr>
+        <th style="width: 30%;">Nhóm Yếu Tố Nguy Cơ</th>
+        <th style="width: 24%;">Mức Độ / Tần Suất</th>
+        <th style="width: 46%;">Cơ Chế Thúc Đẩy Nhiễm Nấm Xâm Lấn</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><strong>Đặt ống thông tĩnh mạch trung tâm (CVC)</strong></td>
+        <td><span class="rx-tag danger">Hiện diện ở ≥ 70% ca</span></td>
+        <td>Gặp ở ≥ 70% bệnh nhân không giảm bạch cầu khi phát hiện cấy máu dương tính; là giá thể hình thành màng sinh học (<em>Biofilm</em>) kháng thuốc.</td>
+      </tr>
+      <tr>
+        <td><strong>Kháng sinh phổ rộng kéo dài</strong></td>
+        <td><span class="rx-tag warning">Nguy cơ cốt lõi</span></td>
+        <td>Phá vỡ cân bằng hệ vi sinh đường ruột (<em>gut dysbiosis</em>), loại bỏ vi khuẩn cạnh tranh và tạo điều kiện cho <em>Candida</em> tăng sinh quá mức.</td>
+      </tr>
+      <tr>
+        <td><strong>Can thiệp xâm lấn &amp; hỗ trợ cơ quan tại ICU</strong></td>
+        <td><span class="rx-tag warning">Thở máy • RRT • TPN</span></td>
+        <td>Thở máy kéo dài, điều trị thay thế thận (lọc máu RRT) và nuôi dưỡng đường tĩnh mạch toàn phần (TPN) làm phá vỡ hàng rào bảo vệ tự nhiên.</td>
+      </tr>
+      <tr>
+        <td><strong>Thời gian nằm viện / ICU kéo dài</strong></td>
+        <td><span class="rx-tag info">&gt; 10 – 15 ngày</span></td>
+        <td>Tích lũy phơi nhiễm đa yếu tố nguy cơ, quần cư nấm đa vị trí và tăng khả năng lây nhiễm chéo nội viện.</td>
+      </tr>
+      <tr>
+        <td><strong>Suy giảm miễn dịch ký chủ</strong></td>
+        <td><span class="rx-tag danger">Cơ địa nguy cơ rất cao</span></td>
+        <td>Bệnh lý huyết học ác tính, ghép tạng hoặc ghép tế bào gốc, sử dụng corticosteroid hoặc thuốc ức chế miễn dịch liều cao.</td>
+      </tr>
+    </tbody>
+  </table>
+</div>
+
+### 3.2. Chuỗi cơ chế bệnh sinh từ hoại sinh đến gieo rắc đa cơ quan
+
+<div class="flowchart-card">
+  <div class="flowchart-header">
+    <div class="flowchart-title"><i class="fa-solid fa-diagram-project" style="color: var(--color-primary, #0284c7);"></i> CƠ CHẾ BỆNH SINH NHIỄM NẤM HUYẾT (CANDIDEMIA &amp; DISSEMINATION PATHWAY)</div>
+    <span class="badge badge-blue">Pure Orthogonal SVG</span>
+  </div>
+  <div class="flowchart-svg-container">
+    <svg class="flowchart-svg" viewBox="0 0 880 350" width="880" height="350" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Chuỗi cơ chế bệnh sinh nhiễm nấm huyết từ mất cân bằng vi hệ đến gieo rắc đa cơ quan">
+      <defs>
+        <marker id="funArrBlue" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+          <path d="M 0 1.5 L 8 5 L 0 8.5 z" fill="#0284c7" />
+        </marker>
+        <marker id="funArrAmber" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+          <path d="M 0 1.5 L 8 5 L 0 8.5 z" fill="#d97706" />
+        </marker>
+        <marker id="funArrRed" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+          <path d="M 0 1.5 L 8 5 L 0 8.5 z" fill="#dc2626" />
+        </marker>
+      </defs>
+
+      {/* Bước 1 */}
+      <rect x="30" y="18" width="248" height="72" rx="10" fill="var(--color-primary-hl, #e0f2fe)" stroke="#0284c7" stroke-width="1.8" />
+      <text x="154" y="42" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-weight="800" font-size="11.5" fill="#0369a1">1. PHÁ VỠ HÀNG RÀO BẢO VỆ</text>
+      <text x="154" y="62" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-size="10.8" fill="var(--color-text, #0f172a)">Loạn khuẩn ruột do kháng sinh,</text>
+      <text x="154" y="78" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-size="10.8" fill="var(--color-text, #0f172a)">can thiệp CVC, suy giảm miễn dịch</text>
+
+      <path d="M 278 54 L 314 54" fill="none" stroke="#0284c7" stroke-width="1.8" marker-end="url(#funArrBlue)" />
+
+      {/* Bước 2 */}
+      <rect x="318" y="18" width="244" height="72" rx="10" fill="var(--color-surface, #ffffff)" stroke="#0284c7" stroke-width="1.8" />
+      <text x="440" y="42" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-weight="800" font-size="11.5" fill="#0284c7">2. TĂNG SINH QUẦN CƯ NẤM</text>
+      <text x="440" y="62" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-size="10.8" fill="var(--color-text, #0f172a)">Nấm phát triển mạnh tại niêm mạc</text>
+      <text x="440" y="78" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-size="10.8" fill="var(--color-text, #0f172a)">tiêu hóa &amp; bề mặt dụng cụ xâm lấn</text>
+
+      <path d="M 562 54 L 598 54" fill="none" stroke="#d97706" stroke-width="1.8" marker-end="url(#funArrAmber)" />
+
+      {/* Bước 3 */}
+      <rect x="602" y="18" width="248" height="72" rx="10" fill="var(--color-surface, #ffffff)" stroke="#d97706" stroke-width="1.8" />
+      <text x="726" y="42" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-weight="800" font-size="11.5" fill="#b45309">3. CHUYỂN DẠNG HÌNH THÁI</text>
+      <text x="726" y="62" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-weight="700" font-size="11" fill="var(--color-text, #0f172a)">Thể men (Yeast) → Thể sợi (Hyphae)</text>
+      <text x="726" y="78" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-size="10.5" fill="var(--color-text-muted, #475569)">Tăng khả năng bám dính &amp; xuyên mô</text>
+
+      {/* Đường nối xuống hàng 2 (phải sang trái) */}
+      <path d="M 726 90 L 726 132" fill="none" stroke="#d97706" stroke-width="1.8" marker-end="url(#funArrAmber)" />
+
+      {/* Bước 4 */}
+      <rect x="466" y="136" width="384" height="74" rx="10" fill="var(--color-surface, #ffffff)" stroke="#d97706" stroke-width="1.8" />
+      <text x="658" y="160" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-weight="800" font-size="11.5" fill="#b45309">4. XÂM NHẬP MẠCH MÁU (TRANSLOCATION)</text>
+      <text x="658" y="180" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-size="10.8" fill="var(--color-text, #0f172a)">Tiết enzym thủy phân (Protease, Phospholipase)</text>
+      <text x="658" y="196" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-size="10.8" fill="var(--color-text, #0f172a)">phá hủy biểu mô &amp; xuyên qua thành mạch vào máu</text>
+
+      <path d="M 466 173 L 418 173" fill="none" stroke="#dc2626" stroke-width="1.8" marker-end="url(#funArrRed)" />
+
+      {/* Bước 5 */}
+      <rect x="30" y="136" width="384" height="74" rx="10" fill="var(--color-surface, #ffffff)" stroke="#dc2626" stroke-width="1.8" />
+      <text x="222" y="160" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-weight="800" font-size="11.5" fill="#dc2626">5. BIOFILM TRÊN CVC &amp; NHIỄM NẤM HUYẾT</text>
+      <text x="222" y="180" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-size="10.8" fill="var(--color-text, #0f172a)">Hình thành màng sinh học (Biofilm) trên ống thông CVC</text>
+      <text x="222" y="196" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-size="10.8" fill="var(--color-text, #0f172a)">duy trì phóng thích vi nấm liên tục vào tuần hoàn (Candidemia)</text>
+
+      {/* Đường nối xuống Bước 6 */}
+      <path d="M 222 210 L 222 252" fill="none" stroke="#dc2626" stroke-width="1.8" marker-end="url(#funArrRed)" />
+
+      {/* Bước 6: Toàn chiều rộng */}
+      <rect x="30" y="256" width="820" height="76" rx="10" fill="var(--color-surface-offset, #fef2f2)" stroke="#dc2626" stroke-width="2" />
+      <text x="440" y="282" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-weight="800" font-size="12" fill="#dc2626">6. GIEO RẮC VI NẤM THEO ĐƯỜNG MÁU ĐẾN ĐA CƠ QUAN &amp; SỐC NHIỄM KHUẨN</text>
+      <text x="440" y="303" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-weight="700" font-size="11" fill="var(--color-text, #0f172a)">Cơ quan đích: Nội mạc tim (Viêm nội tâm mạc) • Mắt (Viêm nội nhãn) • Gan • Lách • Não</text>
+      <text x="440" y="321" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-size="10.5" fill="var(--color-text-muted, #475569)">Nguy cơ tử vong ICU 30%–50%, tăng vọt lên tới 90% khi xuất hiện sốc nhiễm khuẩn Candida</text>
+    </svg>
+  </div>
+</div>
+
+---
+
+## 4. Khuyến Cáo Quản Lý &amp; Điều Trị Trong Thực Hành Lâm Sàng {#sec-4}
+
+Dựa trên các hướng dẫn lâm sàng của **Hội Bệnh Nhiễm trùng Hoa Kỳ (IDSA)** và **Bộ Y tế Việt Nam (QĐ 3985/QĐ-BYT)**, việc quản lý nhiễm nấm huyết đòi hỏi ba trụ cột chính: **Chẩn đoán sớm**, **Điều trị kháng nấm thích hợp** và **Kiểm soát nguồn nhiễm (*source control*)** (1,3).
+
+### 4.1. Chẩn đoán vi sinh &amp; sinh học phân tử không phụ thuộc nuôi cấy
+
+<EpiAlert type="pearl" title="Khắc Phục Giới Hạn Cấy Máu (~40% Độ Nhạy)">
+  Không nên chỉ dựa vào cấy máu truyền thống đơn thuần do độ nhạy thấp (**~40%**). Cần phối hợp sớm các xét nghiệm sinh học phân tử và dấu ấn sinh học không phụ thuộc nuôi cấy:
+  - **Real-time PCR** phát hiện DNA vi nấm trực tiếp.
+  - Định lượng **β-D-glucan** huyết thanh.
+  - Xét nghiệm **biosensor từ mẫu máu toàn phần (T2 Biosystems)** giúp rút ngắn đáng kể thời gian tiếp cận chẩn đoán và khởi trị sớm (3,4,5).
+</EpiAlert>
+
+### 4.2. Khóa trị liệu kháng nấm ban đầu, kinh nghiệm &amp; xuống thang
+
+<div class="table-responsive">
+  <table class="table-modern">
+    <thead>
+      <tr>
+        <th style="width: 24%;">Phác Đồ / Chiến Lược</th>
+        <th style="width: 28%;">Thuốc &amp; Liều Chuẩn</th>
+        <th style="width: 48%;">Chỉ Định &amp; Tiêu Chuẩn Lâm Sàng (IDSA / BYT)</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><strong>Lựa chọn đầu tay (First-line)</strong><br /><span class="rx-tag preferred">Nhóm Echinocandin</span></td>
+        <td>
+          <strong>Caspofungin:</strong> Nạp 70 mg TM ngày 1, duy trì 50 mg TM/ngày.<br />
+          <strong>Micafungin:</strong> 100 mg TM/ngày.<br />
+          <strong>Anidulafungin:</strong> Nạp 200 mg TM ngày 1, duy trì 100 mg TM/ngày.
+        </td>
+        <td>Khuyến cáo mạnh mẽ cho bệnh nhân nặng tại <strong>ICU</strong>, huyết động không ổn định, hoặc có tiền sử tiếp xúc với nhóm azole trước đó (1,3).</td>
+      </tr>
+      <tr>
+        <td><strong>Liệu pháp thay thế (Alternative)</strong><br /><span class="rx-tag warning">Nhóm Azole</span></td>
+        <td>
+          <strong>Fluconazole:</strong> Liều nạp 800 mg (12 mg/kg), duy trì 400 mg (6 mg/kg) hàng ngày.
+        </td>
+        <td>Chỉ áp dụng cho bệnh nhân <strong>ổn định huyết động</strong>, không có tiền sử dùng azole gần đây và lâm sàng nghi ngờ mức độ kháng azole thấp (3).</td>
+      </tr>
+      <tr>
+        <td><strong>Xuống thang điều trị (Step-down)</strong><br /><span class="rx-tag info">Sau 5 – 7 ngày</span></td>
+        <td>
+          Chuyển từ Echinocandin sang <strong>Fluconazole 400 – 800 mg/ngày</strong>.
+        </td>
+        <td>Áp dụng sau <strong>5 đến 7 ngày</strong> khi bệnh nhân đáp ứng lâm sàng tốt, hết sốt, chủng phân lập xác định nhạy cảm với fluconazole và <strong>cấy máu kiểm tra đã âm tính</strong> (3).</td>
+      </tr>
+    </tbody>
+  </table>
+</div>
+
+### 4.3. Kiểm soát nguồn nhiễm (Source Control) &amp; Dự phòng nội viện
+
+<div class="matrix-grid">
+  <div class="matrix-card">
+    <div class="matrix-card-title">
+      <span><i class="fa-solid fa-syringe"></i> Rút Ống Thông Tĩnh Mạch Trung Tâm (CVC)</span>
+      <span class="rx-tag danger">Ưu Tiên Hàng Đầu</span>
+    </div>
+    <div class="matrix-card-desc">
+      Khuyến cáo loại bỏ CVC <strong>sớm nhất có thể</strong> ở bệnh nhân không giảm bạch cầu khi CVC được xác định hoặc nghi ngờ là nguồn vào của nhiễm nấm huyết nhằm loại trừ ổ màng sinh học (Biofilm) (1,3).
+    </div>
+  </div>
+  <div class="matrix-card">
+    <div class="matrix-card-title">
+      <span><i class="fa-solid fa-pump-soap"></i> Vệ Sinh Da Bằng Chlorhexidine</span>
+      <span class="rx-tag preferred">Dự Phòng ICU</span>
+    </div>
+    <div class="matrix-card-desc">
+      Tắm rửa hàng ngày cho bệnh nhân ICU bằng dung dịch <strong>Chlorhexidine</strong> giúp giảm rõ rệt tỷ lệ nhiễm trùng huyết liên quan đường truyền tĩnh mạch, bao gồm cả nhiễm <em>Candida</em> (4).
+    </div>
+  </div>
+  <div class="matrix-card">
+    <div class="matrix-card-title">
+      <span><i class="fa-solid fa-clipboard-check"></i> Quản Lý Sử Dụng Kháng Nấm (AFS)</span>
+      <span class="rx-tag info">Antifungal Stewardship</span>
+    </div>
+    <div class="matrix-card-desc">
+      Thiết lập chương trình <strong>Antifungal Stewardship (AFS)</strong> tại bệnh viện nhằm kiểm soát chỉ định, tối ưu hóa liều lượng, giảm độc tính và ngăn chặn sự gia tăng của các chủng nấm đa kháng (6).
+    </div>
+  </div>
+</div>
+
+---
+
+## 5. Tài Liệu Tham Khảo Chuẩn AMA {#sec-5}
+
+<div class="citation-box">
+  <ol style="margin: 0; padding-left: 1.25rem; line-height: 1.8; color: var(--color-text-muted, #475569); font-size: 0.88rem;">
+    <li><strong>Ministry of Health (Vietnam).</strong> <em>Clinical Practice Guidelines for the Diagnosis and Treatment of Invasive Fungal Diseases</em> [Hướng dẫn chẩn đoán và điều trị nhiễm nấm xâm lấn]. Issued under Decision No. 3985/QĐ-BYT. Published August 18, 2021.</li>
+    <li><strong>World Health Organization.</strong> <em>WHO Fungal Priority Pathogens List to Guide Research, Development and Public Health Action</em>. World Health Organization; 2022. WHO Guidelines Approved by the Guidelines Review Committee.</li>
+    <li><strong>Pappas PG, Kauffman CA, Andes DR, et al.</strong> Clinical practice guideline for the management of candidiasis: 2016 update by the Infectious Diseases Society of America. <em>Clin Infect Dis</em>. 2016;62(4):e1-e50. doi:10.1093/cid/civ933</li>
+    <li><strong>Soriano A, et al.</strong> Challenges and advances in the management of invasive candidiasis in critically ill patients in the intensive care unit. <em>Microbiol Res</em>. 2024;5(6):278-290.</li>
+    <li><strong>Forrister A, et al.</strong> The upcoming antifungal drugs in clinical development for invasive candidiasis and candidemia. <em>Infect Dis Rep</em>. 2024;16(4):547-560.</li>
+    <li><strong>Asian Antifungal Working Group.</strong> <em>Practical Manual for Establishing and Enhancing Antifungal Stewardship Programs in Asia</em>. AFS Guidelines; 2025.</li>
+  </ol>
+</div>
+
+<div class="btn-row">
+  <a href="#/basic-medical/dich-te-hoc" class="btn btn-primary">
+    <i class="fa-solid fa-arrow-left"></i> Quay lại Mục Lục Dịch Tễ Học
+  </a>
+  <a href="#sec-1" class="btn">
+    <i class="fa-solid fa-arrow-up"></i> Lên đầu trang
+  </a>
+</div>

@@ -1,241 +1,462 @@
 ---
-title: "Dịch Tễ Học Viêm Màng Não (Meningitis)"
+title: "Dịch Tễ Học Viêm Màng Não: Tổng Quan Cho Thực Hành Lâm Sàng (Meningitis)"
 slug: "dth-viem-mang-nao"
-code: "DTH-MEN"
-icd10: "ICD-10: G00–G03, A39"
+code: "DTH-G00-G03"
+icd10: "ICD-10: G00 – G03"
 specialtyId: "epi-truyen-nhiem"
 category: "epidemiology"
 status: "published"
 version: "2.0.0"
-updatedAt: "2026-08-28"
-description: "Dịch tễ học Viêm màng não (Meningitis): Phân tích toàn diện gánh nặng toàn cầu 2.51 triệu ca, phổ căn nguyên vi khuẩn thay đổi theo lứa tuổi (GBS/E. coli ở sơ sinh, Phế cầu/Não mô cầu ở trẻ em & người lớn), dịch tễ Liên cầu lợn (Streptococcus suis) tại Việt Nam, viêm màng não do lao (TBM), nấm Cryptococcus ở bệnh nhân suy giảm miễn dịch và lộ trình 'Defeating Meningitis by 2030' của WHO."
+updatedAt: "2026-12-29"
+description: "Dịch tễ học Viêm màng não toàn cầu và tại Việt Nam: Gánh nặng 2,51 triệu ca mắc & 236.000 tử vong/năm, > 15 triệu DALYs; phổ căn nguyên CABM, trực khuẩn Gram-âm tự phát (SGNBM tại BV Bệnh Nhiệt đới TP.HCM với 75,9% E. coli sinh ESBL), nấm Cryptococcus, lao màng não TBM, virus; phân tích yếu tố nguy cơ tử vong ở trẻ em, di chứng thần kinh và chiến lược kháng sinh kinh nghiệm + Dexamethasone theo WHO 2025 & ESCMID."
 tags:
-  - "meningitis"
   - "viem-mang-nao"
-  - "streptococcus-suis"
-  - "pneumococcus"
-  - "meningococcus"
+  - "meningitis"
+  - "cabm"
+  - "sgnbm"
+  - "esbl"
   - "tbm"
+  - "cryptococcus"
+  - "multiplex-pcr"
+clinicalPearls:
+  - "Tam chứng viêm màng não kinh điển (Sốt ≥ 38,0°C, cổ cứng, rối loạn tri giác) chỉ xuất hiện ở < 50% người lớn lúc nhập viện; tuyệt đối không dựa vào sự vắng mặt tam chứng để loại trừ chọc dò dịch não tủy hay trì hoãn kháng sinh."
+  - "Tại Việt Nam, trực khuẩn Gram-âm tự phát (SGNBM) là căn nguyên đứng thứ 3 ở người lớn sau S. suis và S. pneumoniae, với 75,9% E. coli sinh ESBL làm thất bại Ceftriaxone kinh nghiệm ở 35,6% ca — cần cân nhắc Meropenem sớm ở bệnh nhân đái tháo đường, dùng corticoid kéo dài hoặc đồng nhiễm giun lươn."
+  - "Dexamethasone IV (10 mg mỗi 6h ở người lớn; 0,15 mg/kg mỗi 6h ở trẻ em) dùng trước hoặc cùng liều kháng sinh đầu tiên giúp giảm tử vong rõ rệt ở viêm màng não phế cầu, nhưng KHÔNG khuyến cáo ở trẻ sơ sinh, HIV suy giảm miễn dịch nặng hoặc đợt dịch não mô cầu."
+  - "Multiplex Real-Time PCR (BioFire FilmArray ME Panel) đạt độ nhạy gộp 89,5%–90%, độ đặc hiệu 97%–97,4%, rút ngắn thời gian trả kết quả từ 24 giờ xuống 2,2–6,2 giờ và giảm 1,20 ngày nằm viện."
 metrics:
-  incubationPeriod: "Vi khuẩn cấp tính: 1 – 10 ngày (trung bình 2 – 4 ngày); Lao màng não (TBM): vài tuần đến vài tháng"
-  modeOfTransmission: "Đường hô hấp (giọt bắn đường thở), đường mẹ-con (trong chuyển dạ), tiếp xúc trực tiếp với thịt lợn bệnh/tiết canh (S. suis), đường tiêu hóa (Listeria)"
-  caseFatalityRate: "Viêm màng não vi khuẩn không điều trị: ~100%; Được điều trị kháng sinh tối ưu: 10% – 25% (di chứng thần kinh vĩnh viễn ở 20% – 30% người sống sót)"
-  whoClassification: "Viêm màng não mủ (Bacterial) / Viêm màng não nước trong (Aseptic - Virus) / Bán cấp & Mạn tính (Lao, Nấm, Tự miễn)"
-  annualGlobalCases: "~2.51 triệu ca viêm màng não toàn cầu, ~236.000 ca tử vong/năm (chiếm tỷ trọng tàn tật DALYs rất lớn)"
-  vietnamEndemicStatus: "Lưu hành quanh năm; Streptococcus suis (Liên cầu lợn) là căn nguyên viêm màng não mủ hàng đầu ở người trưởng thành tại Việt Nam (chiếm >50% ca bệnh nhập viện)"
-  vaccineStatus: "Vắc-xin Phế cầu (PCV10, PCV13, PPSV23), Vắc-xin Não mô cầu (MenACWY, MenB), Vắc-xin Hib, Vắc-xin BCG (giảm 70% nguy cơ TBM ở trẻ nhỏ)"
+  r0: "Thay đổi theo căn nguyên (N. meningitidis lây mạnh qua giọt bắn trong môi trường tập trung; tỷ lệ mang trùng vòm họng tới 24% ở thanh thiếu niên)"
+  incubationPeriod: "2 – 10 ngày đối với viêm màng não vi khuẩn cấp (N. meningitidis trung bình 3–4 ngày)"
+  modeOfTransmission: "Giọt bắn hô hấp (N. meningitidis, S. pneumoniae, Hib), lây dọc chu sinh (GBS), thực phẩm lạnh (Listeria), hít bào tử nấm (Cryptococcus)"
+  caseFatalityRate: "CABM: 7% – 50%; SGNBM tại VN: 35,4%; Lao màng não TBM: 27,7% (40,3% nếu đồng nhiễm HIV)"
+  whoClassification: "Viêm màng não vi khuẩn cấp (CABM & SGNBM), Nấm (Cryptococcus), Lao (TBM) và Virus (Enterovirus, HSV-2, VZV)"
+  annualGlobalCases: "~2,51 triệu ca mắc mới và ~236.000 tử vong (2019); > 15 triệu DALYs (2021); 30%–35% người sống sót mang di chứng thần kinh"
+  vietnamEndemicStatus: "Mô hình CABM người lớn nổi bật với S. suis, S. pneumoniae và SGNBM (E. coli 42,5%, K. pneumoniae 32,3% với tỷ lệ ESBL rất cao)"
+  vaccineStatus: "Vắc-xin cộng hợp PCV7/10/13, Hib (giảm > 90% ca), MenAfriVac & vắc-xin não mô cầu đa giá A, B, C, W, Y"
 pillars:
   - id: "sec-1"
     number: 1
-    title: "Tam Giác Dịch Tễ Viêm Màng Não"
-    icon: "fa-triangle-exclamation"
+    title: "Gánh Nặng Bệnh Tật & Tam Giác Dịch Tễ"
+    icon: "fa-earth-americas"
   - id: "sec-2"
     number: 2
-    title: "Phổ Căn Nguyên Theo Lứa Tuổi"
-    icon: "fa-bacteria"
+    title: "Căn Nguyên Vi Sinh & Dịch Tễ Việt Nam"
+    icon: "fa-bacterium"
   - id: "sec-3"
     number: 3
-    title: "Dịch Tễ Liên Cầu Lợn (S. suis) Tại VN"
-    icon: "fa-bacon"
+    title: "Yếu Tố Nguy Cơ, Lâm Sàng & Di Chứng"
+    icon: "fa-triangle-exclamation"
   - id: "sec-4"
     number: 4
-    title: "Lao & Nấm Màng Não (TBM / Cryptococcus)"
-    icon: "fa-lungs-virus"
+    title: "Định Hướng Chẩn Đoán & Điều Trị EBM"
+    icon: "fa-stethoscope"
   - id: "sec-5"
     number: 5
-    title: "Gánh Nặng Dịch Tễ & Vành Đai Châu Phi"
-    icon: "fa-earth-africa"
-  - id: "sec-6"
-    number: 6
-    title: "Di Chứng Thần Kinh & DALYs"
-    icon: "fa-brain"
-  - id: "sec-7"
-    number: 7
-    title: "Chiến Lược 'Defeating Meningitis 2030'"
-    icon: "fa-shield-virus"
-
+    title: "Tài Liệu Tham Khảo Chuẩn AMA"
+    icon: "fa-book-medical"
 ---
 
-# 🔬 DỊCH TỄ HỌC VIÊM MÀNG NÃO (MENINGITIS)
+# <i class="fa-solid fa-brain"></i> DỊCH TỄ HỌC VIÊM MÀNG NÃO: TỔNG QUAN CHO THỰC HÀNH LÂM SÀNG
 
 <div class="module-badge-group">
-  <span class="badge badge-purple"><i class="fa-solid fa-book-medical"></i> DTH • Cấp Cứu Thần Kinh Nhiễm Khuẩn</span>
-  <span class="badge badge-red"><i class="fa-solid fa-virus-covid"></i> Phế Cầu • Não Mô Cầu • S. suis</span>
-  <span class="badge badge-amber"><i class="fa-solid fa-head-side-cough"></i> Giọt Bắn Hô Hấp • Tiêu Hóa (Tiết Canh)</span>
-  <span class="badge badge-green"><i class="fa-solid fa-shield-virus"></i> Kháng Sinh Khẩn &amp; Vắc-xin</span>
+  <span class="badge badge-purple"><i class="fa-solid fa-book-medical"></i> Nhiễm Trùng Thần Kinh Trung Ương</span>
+  <span class="badge badge-red"><i class="fa-solid fa-skull-crossbones"></i> CFR 7%–50% • 30%–35% Di Chứng</span>
+  <span class="badge badge-amber"><i class="fa-solid fa-microscope"></i> SGNBM / ESBL Tại Việt Nam</span>
+  <span class="badge badge-green"><i class="fa-solid fa-shield-virus"></i> WHO 2025 &amp; ESCMID Guidelines</span>
 </div>
 
-<EpiPillarsNav />
+<EpiPillarsNav sections={frontmatter.pillars} />
 
-{/* DẢI CHỈ SỐ NHANH DỊCH TỄ HỌC NHIỄM KHUẨN */}
+{/* DẢI CHỈ SỐ NHANH DỊCH TỄ HỌC VIÊM MÀNG NÃO */}
 <section class="stats-strip theme-epi">
   <div class="stats-grid">
     <div class="stat-card">
-      <div class="stat-val indigo">2.5 Triệu ca/năm</div>
-      <div class="stat-lbl">Gánh nặng toàn cầu (WHO — ~250.000 ca tử vong hàng năm, chủ yếu do vi khuẩn)</div>
+      <div class="stat-val indigo">2,51 Triệu Ca</div>
+      <div class="stat-lbl">Ca mắc mới toàn cầu/năm (trẻ &lt; 5 tuổi chiếm 1,28 triệu ca)</div>
     </div>
     <div class="stat-card">
-      <div class="stat-val emerald">2 – 4 ngày</div>
-      <div class="stat-lbl">Ủ bệnh vi khuẩn cấp (1–10 ngày); Lao màng não tiềm tàng vài tuần đến tháng</div>
+      <div class="stat-val rose">236.000 Ca</div>
+      <div class="stat-lbl">Tử vong toàn cầu/năm (trẻ &lt; 5 tuổi: 112.000 ca; CFR CABM 7%–50%)</div>
     </div>
     <div class="stat-card">
-      <div class="stat-val amber">Giọt Bắn &amp; Tiết Canh</div>
-      <div class="stat-lbl">Hô hấp (Phế cầu, Não mô cầu); Tiêu hóa / da hở (Liên cầu lợn S. suis tại VN)</div>
+      <div class="stat-val amber">&gt; 15 Triệu DALYs</div>
+      <div class="stat-lbl">Số năm sống hiệu chỉnh theo bệnh tật mất đi toàn cầu (2021)</div>
     </div>
     <div class="stat-card">
-      <div class="stat-val rose">10 – 25% CFR</div>
-      <div class="stat-lbl">Tử vong dù điều trị tối ưu (~100% nếu không chữa); 20–30% chịu di chứng thần kinh</div>
+      <div class="stat-val emerald">30% – 35%</div>
+      <div class="stat-lbl">Người sống sót mang di chứng thần kinh kéo dài hoặc vĩnh viễn</div>
     </div>
   </div>
 </section>
 
 ---
 
-## 1. Tam Giác Dịch Tễ Viêm Màng Não {#sec-1}
-Dịch tễ học viêm màng não là sự tác động qua lại giữa **Tác nhân (Phế cầu, Não mô cầu, Liên cầu lợn, trực khuẩn Gram âm, Lao, Nấm, Virus)**, **Vật chủ (Trẻ sơ sinh, người già, người suy giảm miễn dịch, người có thói quen ăn tiết canh/thịt lợn chưa chín)** và **Môi trường (Tập trung đông đúc, mùa lạnh/khô, vùng sinh thái chăn nuôi lợn)**.
+## 1. Đặt Vấn Đề, Gánh Nặng Toàn Cầu &amp; Tam Giác Dịch Tễ {#sec-1}
 
-<EpiTriangle 
+Viêm màng não (*meningitis*) tiếp tục là một hội chứng nhiễm trùng thần kinh trung ương (*central nervous system - CNS*) cấp tính nghiêm trọng, đe dọa trực tiếp đến tính mạng và để lại tỷ lệ di chứng nặng nề trên phạm vi toàn cầu (1,2). Theo báo cáo giám sát dịch tễ học mới nhất của Tổ chức Y tế Thế giới (WHO), trong năm 2019 ước tính có khoảng **2,51 triệu ca mắc mới** và **236.000 trường hợp tử vong** trên toàn thế giới (1). Nhóm tuổi gánh chịu hậu quả nặng nề nhất là **trẻ em dưới 5 tuổi**, ghi nhận khoảng **1,28 triệu ca mắc** và **112.000 ca tử vong** (1). Năm 2021, toàn cầu đã tổn thất **hơn 15 triệu DALYs** (*disability-adjusted life years*) do viêm màng não (1).
+
+Sự phân bố dịch tễ học có sự bất bình đẳng rõ rệt: các quốc gia thu nhập thấp và trung bình (*LMICs*) — đặc biệt là **"Vành đai Viêm màng não Châu Phi"** (*African Meningitis Belt*, kéo dài từ Senegal đến Ethiopia) — chịu gánh nặng tử vong và tàn phế cao nhất, với các đợt dịch lớn bùng phát theo **mùa khô (tháng 12 đến tháng 6 hàng năm)** (1,2). Viêm màng não vi khuẩn cấp tính mắc phải cộng đồng (CABM) có tỷ lệ tử vong thô (CFR) dao động **7% – 50%** tùy chủng vi sinh vật, độ tuổi và năng lực hồi sức (3), và **30% – 35%** bệnh nhân sống sót phải đối mặt di chứng thần kinh kéo dài hoặc vĩnh viễn (4,5).
+
+<EpiTriangle
   agent={{
-    title: "Phổ Vi sinh vật đa dạng",
-    subtitle: "Vi khuẩn mủ, Trực khuẩn lao, Nấm cơ hội, Enterovirus",
+    title: "Phổ Căn Nguyên Đa Dạng",
+    subtitle: "Vi khuẩn CABM, SGNBM, Nấm, Lao & Virus",
     items: [
-      "S. pneumoniae và N. meningitidis: có vỏ capsule né tránh thực bào",
-      "S. suis: độc lực suilysin gây tổn thương thính lực không hồi phục",
-      "Cryptococcus neoformans: nấm men bao nang ở bệnh nhân CD4 dưới 100/µL"
-    ],
-    color: "#6366f1"
+      "CABM: S. pneumoniae (53% người lớn), N. meningitidis (50% trẻ em), Hib, GBS, Listeria",
+      "SGNBM tại Việt Nam: E. coli (42,5%; 75,9% sinh ESBL) & K. pneumoniae (32,3%)",
+      "Nấm (Cryptococcus 84,8%), Lao màng não TBM (2%–5% ca lao) & Virus (Enterovirus > 50%)"
+    ]
   }}
   host={{
-    title: "Quần thể Người có cơ địa nhạy cảm",
-    subtitle: "Hàng rào máu não (BBB) bị tổn thương",
+    title: "Cơ Địa & Độ Tuổi Nguy Cơ",
+    subtitle: "Trẻ dưới 5 tuổi, Người trên 60 tuổi & Suy giảm miễn dịch",
     items: [
-      "Sơ sinh và trẻ nhỏ: thiếu hụt kháng thể bảo vệ từ mẹ",
-      "Người cắt lách hoặc thiếu hụt bổ thể (C5-C9): nguy cơ nhiễm trùng bùng phát",
-      "Người nghiện rượu, đái tháo đường, suy giảm miễn dịch mắc phải HIV/AIDS"
-    ],
-    color: "#3b82f6"
+      "Trẻ sơ sinh dưới 3 tháng (GBS) và trẻ dưới 3 tuổi (OR tử vong = 18,77)",
+      "HIV/AIDS (CD4 dưới 100 → Cryptococcus; TBM đồng nhiễm HIV tử vong 40,3%)",
+      "Đái tháo đường (41,2%), corticoid kéo dài (30,9%) & giun lươn (35,7%) → SGNBM tại VN",
+      "Viêm tai giữa, rò dịch não tủy, cắt lách (S. pneumoniae); thai phụ & ghép tạng (Listeria)"
+    ]
   }}
   environment={{
-    title: "Môi trường Xã hội và Sinh thái",
-    subtitle: "Giọt bắn hô hấp và Thói quen ẩm thực",
+    title: "Bối Cảnh Dịch Tễ & Dự Phòng",
+    subtitle: "Khí hậu mùa khô, Mật độ đông & Độ phủ vắc-xin",
     items: [
-      "Ký túc xá, doanh trại quân đội, nhà trẻ (ổ lây truyền Não mô cầu)",
-      "Ăn tiết canh, thịt lợn ốm/chết, tiếp xúc giết mổ không đồ bảo hộ (S. suis)",
-      "Khí hậu khô hanh, gió bụi (Vành đai sốt màng não Châu Phi - Meningitis Belt)"
-    ],
-    color: "#10b981"
+      "Vành đai Viêm màng não Châu Phi (Senegal → Ethiopia), bùng phát mùa khô (T12–T6)",
+      "Môi trường tập trung đông người: doanh trại quân đội, ký túc xá, hành hương Hajj/Umrah",
+      "Thay thế serotype phế cầu (non-PCV) và gia tăng đề kháng beta-lactam / ESBL",
+      "Đường thực phẩm bảo quản lạnh (Listeria) và nghề nghiệp nông dân (SGNBM 54,4%)"
+    ]
   }}
-  vectorOrBridge="LÂY TRUYỀN: HÔ HẤP • TIÊU HÓA • MẸ CON"
-  centerTitle="CẤP CỨU NỘI KHOA"
+  vectorOrBridge="LÂY TRUYỀN: GIỌT BẮN HÔ HẤP • LÂY DỌC • ĐƯỜNG MÁU / NỘI SINH"
+  centerTitle="CFR 7% – 50% • 30%–35% DI CHỨNG"
 />
 
-<EpiAlert type="danger" title="Thời Gian Là Não Bộ: Cấp Cứu Điều Trị Kháng Sinh Trong Vòng 1 Giờ Đầu">
-  Viêm màng não mủ do vi khuẩn là một **cấp cứu y khoa tối khẩn**. Mỗi giờ chậm trễ trong việc sử dụng kháng sinh đường tĩnh mạch liều cao thích hợp làm tăng **12.6% tỷ lệ tử vong** hoặc tàn phế thần kinh. Nguyên tắc vàng: Ngay khi nghi ngờ viêm màng não mủ, nếu có chỉ định chụp CT sọ não trước chọc dò dịch não tủy (DNT), **bắt buộc phải cấy máu và tiêm ngay liều kháng sinh đầu tiên (kết hợp Dexamethasone)** trước khi đưa bệnh nhân đi chụp hình ảnh.
+<div class="table-responsive">
+  <table class="table-modern">
+    <thead>
+      <tr>
+        <th style="width: 30%;">Chỉ Số Dịch Tễ Học (Indicator)</th>
+        <th style="width: 28%;">Quy Mô Toàn Cầu (Global Scale)</th>
+        <th style="width: 42%;">Nhóm Dân Số / Khu Vực Nguy Cơ Cao</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><strong>Tổng số ca mắc hàng năm</strong></td>
+        <td><span class="rx-tag warning">~2,51 triệu ca (2019) (1)</span></td>
+        <td>Trẻ em &lt; 5 tuổi (<strong>1,28 triệu ca</strong>) (1)</td>
+      </tr>
+      <tr>
+        <td><strong>Tổng số ca tử vong hàng năm</strong></td>
+        <td><span class="rx-tag danger">~236.000 ca (2019) (1)</span></td>
+        <td>Trẻ em &lt; 5 tuổi (<strong>112.000 ca tử vong</strong>) (1)</td>
+      </tr>
+      <tr>
+        <td><strong>Gánh nặng DALYs</strong></td>
+        <td><span class="rx-tag danger">&gt; 15 triệu DALYs (2021) (1)</span></td>
+        <td>Các nước thu nhập thấp &amp; trung bình (LMICs) (1,2)</td>
+      </tr>
+      <tr>
+        <td><strong>Tỷ lệ tử vong thô (CFR)</strong></td>
+        <td><span class="rx-tag danger">7% – 50% (3)</span></td>
+        <td>Người lớn tuổi, trẻ sơ sinh, nhiễm phế cầu / trực khuẩn Gram-âm (3,6)</td>
+      </tr>
+      <tr>
+        <td><strong>Tỷ lệ di chứng thần kinh</strong></td>
+        <td><span class="rx-tag warning">30% – 35% người sống sót (4,5)</span></td>
+        <td>Trẻ em và bệnh nhân có biến chứng nhồi máu não / thủy thũng não (4,5)</td>
+      </tr>
+    </tbody>
+  </table>
+</div>
+
+---
+
+## 2. Căn Nguyên Vi Sinh &amp; Động Lực Dịch Tễ Học Theo Cơ Địa {#sec-2}
+
+Căn nguyên vi sinh gây viêm màng não cấp tính biến đổi liên tục theo độ tuổi, tình trạng miễn dịch, khu vực địa lý và độ phủ vắc-xin cộng hợp trong chương trình tiêm chủng mở rộng (1,2,5).
+
+### 2.1. Viêm màng não Vi khuẩn Mắc phải Cộng đồng (CABM)
+
+Năm tác nhân vi khuẩn kinh điển bao gồm *Streptococcus pneumoniae*, *Neisseria meningitidis*, *Haemophilus influenzae*, *Streptococcus agalactiae* và *Listeria monocytogenes* (1,2,5):
+
+1. ***Streptococcus pneumoniae* (Phế cầu khuẩn):** Căn nguyên hàng đầu ở người trưởng thành (chiếm tới **53%** các ca vi khuẩn xác định tại Châu Âu) (2,5) và gây tử vong cao nhất ở trẻ em (1,7). Khởi đầu từ cư trú vòm họng (*nasopharyngeal colonization*), xâm lấn khi có ổ nhiễm cận kề (viêm tai giữa, viêm xoang, viêm xương chũm), chấn thương sọ não gây rò dịch não tủy (CSF leak), cắt lách/mất chức năng lách (*asplenia*), suy giảm miễn dịch thể dịch và HIV (1,2). Dù vắc-xin cộng hợp PCV7/10/13 giảm mạnh bệnh xâm lấn ở trẻ em, hiện tượng **thay thế serotype (*serotype replacement*)** và gia tăng kháng penicillin/cephalosporin thế hệ 3 vẫn là thách thức lớn; tại Châu Phi, serotype 1 thường gây dịch có CFR cao (1,7,8).
+2. ***Neisseria meningitidis* (Não mô cầu khuẩn):** Tác nhân hàng đầu ở trẻ em trên 1 tháng tuổi và thanh thiếu niên (**50%** ca vi khuẩn trẻ em tại Châu Âu) (5). Tỷ lệ mang vi khuẩn không triệu chứng ở vòm họng đạt **10%** ở người lớn và tới **24%** ở thanh thiếu niên (2,9). Sáu serogroup **A, B, C, W, X, Y** gây &gt; 95% ca xâm lấn toàn cầu; sau khi triển khai vắc-xin **MenAfriVac** tại Vành đai Châu Phi (trước đây Serogroup A gây đại dịch chu kỳ 8–12 năm), các serogroup **C, W, X** hiện chiếm ưu thế, còn tại nước phát triển **B và C** gây ca tản phát (1,2,5). Lây qua giọt bắn nơi đông người (doanh trại, ký túc xá, Hajj/Umrah), đặc trưng bởi ban xuất huyết hoại tử do DIC và hội chứng *Purpura Fulminans* (1,2,9).
+3. ***Haemophilus influenzae* tuýp b (Hib):** Vắc-xin Hib cộng hợp đã làm giảm **&gt; 90%** tỷ lệ mắc toàn cầu; các ca lẻ tẻ hiện nay chủ yếu do chủng không phải tuýp b (*non-b*) hoặc không phân tuýp (*NTHi*) (1,5).
+4. ***Streptococcus agalactiae* (GBS):** Tác nhân hàng đầu gây viêm màng não sơ sinh và trẻ **&lt; 3 tháng tuổi** (lây truyền dọc trong chuyển dạ), đồng thời gặp ở thai phụ, sản phụ, người &gt; 60 tuổi và bệnh nhân đái tháo đường (1,2).
+5. ***Listeria monocytogenes*:** Chiếm khoảng **4%** ca vi khuẩn ở người lớn (5). Gặp ở người **&gt; 60 tuổi**, suy giảm miễn dịch tế bào (ghép tạng, thuốc ức chế miễn dịch, ung thư máu), thai phụ và trẻ sơ sinh; lây qua thực phẩm bảo quản lạnh (đồ ăn liền, sữa chưa tiệt trùng, rau sống) do khả năng nhân lên ở nhiệt độ tủ lạnh, có thể gây tổn thương thân não (*rhombencephalitis*) (1,2).
+
+<div class="table-responsive">
+  <table class="table-modern">
+    <thead>
+      <tr>
+        <th style="width: 22%;">Tác Nhân Vi Khuẩn</th>
+        <th style="width: 26%;">Nhóm Tuổi &amp; Cơ Địa Nguy Cơ</th>
+        <th style="width: 18%;">Tỷ Lệ Trong CABM</th>
+        <th style="width: 34%;">Đặc Điểm Dịch Tễ &amp; Lâm Sàng Đáng Chú Ý</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><strong><em>Streptococcus pneumoniae</em></strong></td>
+        <td>Người lớn, người già, trẻ em, viêm tai giữa, vỡ sàn sọ, cắt lách, HIV (1,2)</td>
+        <td><span class="rx-tag danger">53% người lớn<br />37% trẻ em (5)</span></td>
+        <td>Tỷ lệ tử vong cao nhất, nguy cơ di chứng điếc cao; dịch bùng phát do serotype 1 tại Châu Phi (1,5).</td>
+      </tr>
+      <tr>
+        <td><strong><em>Neisseria meningitidis</em></strong></td>
+        <td>Trẻ em, thanh thiếu niên, sống tập trung (quân đội, ký túc xá) (1,9)</td>
+        <td><span class="rx-tag warning">50% trẻ em<br />27% người lớn (5)</span></td>
+        <td>Tỷ lệ mang trùng vòm họng cao (24%); bùng phát theo mùa; ban xuất huyết hoại tử (<em>purpura fulminans</em>) (1,9).</td>
+      </tr>
+      <tr>
+        <td><strong><em>Haemophilus influenzae</em> (Hib)</strong></td>
+        <td>Trẻ em &lt; 5 tuổi chưa tiêm vắc-xin (1)</td>
+        <td><span class="rx-tag info">~3%–5% sau vắc-xin (5)</span></td>
+        <td>Giảm &gt; 90% nhờ vắc-xin Hib; sự gia tăng các chủng non-b và NTHi (1,5).</td>
+      </tr>
+      <tr>
+        <td><strong><em>Streptococcus agalactiae</em> (GBS)</strong></td>
+        <td>Trẻ sơ sinh &lt; 3 tháng, thai phụ, người già, đái tháo đường (1,2)</td>
+        <td><span class="rx-tag warning">Hàng đầu sơ sinh (1)</span></td>
+        <td>Lây truyền dọc từ đường sinh dục mẹ trong cuộc chuyển dạ (1).</td>
+      </tr>
+      <tr>
+        <td><strong><em>Listeria monocytogenes</em></strong></td>
+        <td>Người &gt; 60 tuổi, suy giảm miễn dịch tế bào, ghép tạng, thai phụ (1,2)</td>
+        <td><span class="rx-tag info">~4% người lớn (5)</span></td>
+        <td>Lây qua thực phẩm lạnh nhiễm khuẩn; tổn thương thân não (<em>rhombencephalitis</em>) (1).</td>
+      </tr>
+    </tbody>
+  </table>
+</div>
+
+### 2.2. Viêm màng não do Trực khuẩn Gram-âm Tự phát (SGNBM) — Điểm Nóng Tại Việt Nam
+
+<EpiAlert type="danger" title="Chuyển Dịch Dịch Tễ Tại Việt Nam: SGNBM &amp; Gánh Nặng E. coli Sinh ESBL (75,9%)">
+  Tại Việt Nam, trực khuẩn Gram-âm hiếu khí tự phát (**SGNBM**) đã nổi lên là **căn nguyên quan trọng thứ 3** gây viêm màng não mủ cộng đồng ở người lớn, chỉ sau *Streptococcus suis* và *Streptococcus pneumoniae* (6). Chuỗi **68 ca SGNBM người lớn** tại **Bệnh viện Bệnh Nhiệt đới TP. Hồ Chí Minh (2014–2020)** cho thấy (6):
+  - **Dân số:** Nam giới chiếm ưu thế (**72,1%**), tuổi trung niên, nghề nghiệp nông dân (**54,4%**).
+  - **Tác nhân chủ đạo:** ***Escherichia coli* (42,5%; 29/68)** và ***Klebsiella pneumoniae* (32,3%; 22/68)**.
+  - **Đề kháng kháng sinh:** Tỷ lệ *E. coli* sinh men **ESBL đạt 75,9% (22/29)**, khiến điều trị kinh nghiệm bằng **Ceftriaxone thất bại ở 35,6%** bệnh nhân.
+  - **Cơ địa đặc thù:** **Đái tháo đường (41,2%)**, dùng **corticoid kéo dài (30,9%)** và đồng nhiễm **giun lươn (*Strongyloides stercoralis*) 35,7% (20/56 ca xét nghiệm)**.
+  - **Tiên lượng cực nặng:** Sốc nhiễm khuẩn **32,3%**, tử vong gộp **35,4%**, di chứng tàn phế **20%** — tử vong cao gấp **2–3 lần** viêm màng não mủ chung và **20 lần** viêm màng não do não mô cầu.
 </EpiAlert>
 
+### 2.3. Viêm màng não do Nấm, Lao (TBM) &amp; Virus
+
+<div class="matrix-grid">
+  <div class="matrix-card">
+    <div class="matrix-card-title">
+      <span><i class="fa-solid fa-spore"></i> Viêm Màng Não Do Nấm (Fungal)</span>
+      <span class="rx-tag danger">Cryptococcus 84,8%</span>
+    </div>
+    <div class="matrix-card-desc">
+      <em>Cryptococcus spp.</em> chiếm <strong>84,8%</strong> tổng ca nấm màng não toàn cầu (10,11), gắn chặt với HIV/AIDS (36,4% nghiên cứu), thuốc ức chế miễn dịch (9,1%) và ghép tạng (6%) (11). Ở người nhiễm HIV có <strong>CD4 &lt; 100 tế bào/µL</strong>, ước tính có <strong>223.100 ca mắc</strong> và <strong>181.100 tử vong</strong> (~15% tử vong liên quan AIDS) (12). Xét nghiệm kháng nguyên <strong>CrAg</strong> đạt độ nhạy <strong>99,7%</strong> trong huyết thanh và <strong>98,8%</strong> trong CSF (12).
+    </div>
+  </div>
+  <div class="matrix-card">
+    <div class="matrix-card-title">
+      <span><i class="fa-solid fa-lungs-virus"></i> Lao Màng Não (TBM)</span>
+      <span class="rx-tag danger">CFR 27,7% (HIV: 40,3%)</span>
+    </div>
+    <div class="matrix-card-desc">
+      Thể lao ngoài phổi nặng nhất, chiếm <strong>2%–5%</strong> trong 10,8 triệu ca lao toàn cầu/năm (13). Meta-analysis từ RCTs cho thấy CFR chung <strong>27,7%</strong> (95% CI: 22,6%–33,4%), tăng từ 18,9% (3 tháng) lên 29,1% (6 tháng) (14). Đồng nhiễm HIV đẩy CFR vọt lên <strong>40,3%</strong> so với <strong>17,1%</strong> ở nhóm không HIV; <strong>41,7%</strong> người sống sót mang di chứng trung bình – nặng theo thang điểm mRS (14).
+    </div>
+  </div>
+  <div class="matrix-card">
+    <div class="matrix-card-title">
+      <span><i class="fa-solid fa-virus"></i> Viêm Màng Não Do Virus (Viral)</span>
+      <span class="rx-tag warning">20% GOS 1–4 ở Ngày 30</span>
+    </div>
+    <div class="matrix-card-desc">
+      Diễn tiến lành tính hơn (tử vong cấp gần 0%), tác nhân chính là <strong>Enteroviruses (&gt; 50%)</strong>, <strong>HSV-2</strong>, <strong>VZV</strong> và <strong>Arboviruses</strong> (15). Tuy nhiên, <strong>~20%</strong> bệnh nhân vẫn có kết cục không thuận lợi (GOS 1–4) sau xuất viện 30 ngày; nữ giới có nguy cơ phục hồi kém cao hơn nam giới (adjusted RR = <strong>1,34</strong>; 95% CI: 1,03–1,75) (15).
+    </div>
+  </div>
+</div>
 
 ---
 
-## 2. Phổ Căn Nguyên Theo Lứa Tuổi {#sec-2}
-| Nhóm tuổi | Căn nguyên vi khuẩn hàng đầu | Phác đồ kháng sinh kinh nghiệm khuyến cáo |
-|---|---|---|
-| **Sơ sinh (&lt; 1 tháng)** | *Streptococcus agalactiae* (GBS, 50–60%), *Escherichia coli* (K1, 20–30%), *Listeria monocytogenes* (5–10%) | **Ampicillin + Cefotaxime** (hoặc Gentamicin) |
-| **Trẻ nhũ nhi & Trẻ nhỏ (1–23 tháng)** | *Streptococcus pneumoniae* (Phế cầu), *Neisseria meningitidis* (Não mô cầu), *Haemophilus influenzae* type b (Hib) | **Ceftriaxone (hoặc Cefotaxime) + Vancomycin** |
-| **Trẻ lớn & Người lớn (2–50 tuổi)** | *Streptococcus pneumoniae*, *Neisseria meningitidis*, ***Streptococcus suis* (Việt Nam)** | **Ceftriaxone + Vancomycin** (+ Dexamethasone) |
-| **Người cao tuổi (≥ 50 tuổi) & SGMD** | *S. pneumoniae*, *N. meningitidis*, *L. monocytogenes*, Trực khuẩn Gram âm đường ruột | **Ceftriaxone + Vancomycin + Ampicillin** (phủ Listeria) |
+## 3. Yếu Tố Nguy Cơ Tử Vong, Giới Hạn Lâm Sàng &amp; Di Chứng {#sec-3}
 
+### 3.1. Phân tích yếu tố nguy cơ tử vong ở trẻ em mắc viêm màng não vi khuẩn
 
----
+Meta-analysis trên **19 nghiên cứu quan sát gồm 6.997 trẻ em** (1 tháng – 18 tuổi) xác định các yếu tố nguy cơ độc lập làm tăng vọt tử vong (16):
 
-## 3. Dịch Tễ Liên Cầu Lợn (S. suis) Tại VN {#sec-3}
-<EpiAlert type="pearl" title="Đặc Điểm Dịch Tễ Liên Cầu Lợn (S. suis) — Bệnh Truyền Nhiễm Hàng Đầu Tại VN">
-  - **Dịch tễ học**: *Streptococcus suis* (đặc biệt serotype 2) là nguyên nhân gây viêm màng não mủ **chiếm 40% – 55% tổng số ca bệnh ở người trưởng thành** tại các bệnh viện tuyến cuối ở Hà Nội và TP. Hồ Chí Minh.
-  - **Yếu tố dịch tễ phơi nhiễm**:
-    - **~70% bệnh nhân có tiền sử ăn tiết canh, nem chua hoặc lòng lợn chưa nấu chín** trong vòng 7 – 10 ngày trước khởi phát.
-    - **~25% là người chăn nuôi, giết mổ, buôn bán hoặc chế biến thịt lợn** bị trầy xước da tay tiếp xúc với máu/thịt lợn mang mầm bệnh.
-  - **Đặc trưng lâm sàng & Di chứng**:
-    - Tỷ lệ xuất hiện **điếc tiếp nhận thần kinh giác quan (Sensorineural Hearing Loss)** rất cao (**>60% – 70%**), thường xuất hiện sớm và không hồi phục.
-    - Thể nhiễm khuẩn huyết bùng phát gây sốc nhiễm khuẩn, ban xuất huyết hoại tử hoại thư chi tương tự hội chứng Waterhouse-Friderichsen của Não mô cầu.
+<div class="table-responsive">
+  <table class="table-modern">
+    <thead>
+      <tr>
+        <th style="width: 36%;">Yếu Tố Nguy Cơ (Risk Factor)</th>
+        <th style="width: 20%;">Pooled OR</th>
+        <th style="width: 24%;">Khoảng Tin Cậy 95% (CI)</th>
+        <th style="width: 20%;">Mức Ý Nghĩa (p-value)</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><strong>Tuổi &lt; 3 tuổi</strong></td>
+        <td><span class="rx-tag danger">18,77</span></td>
+        <td>2,10 – 167,83</td>
+        <td>p = 0,009 (16)</td>
+      </tr>
+      <tr>
+        <td><strong>Căn nguyên <em>S. pneumoniae</em> vs <em>H. influenzae</em></strong></td>
+        <td><span class="rx-tag danger">12,52</span></td>
+        <td>8,95 – 17,52</td>
+        <td>p &lt; 0,00001 (16)</td>
+      </tr>
+      <tr>
+        <td><strong>Rối loạn tri giác lúc nhập viện</strong></td>
+        <td><span class="rx-tag warning">4,85</span></td>
+        <td>1,25 – 18,86</td>
+        <td>p = 0,02 (16)</td>
+      </tr>
+      <tr>
+        <td><strong>Tuổi &lt; 5 tuổi</strong></td>
+        <td><span class="rx-tag warning">3,19</span></td>
+        <td>1,03 – 9,89</td>
+        <td>p = 0,04 (16)</td>
+      </tr>
+      <tr>
+        <td><strong>Co giật (<em>Seizures</em>)</strong></td>
+        <td><span class="rx-tag warning">2,97</span></td>
+        <td>1,09 – 8,07</td>
+        <td>p = 0,03 (16)</td>
+      </tr>
+    </tbody>
+  </table>
+</div>
+
+### 3.2. Giới hạn của Tam chứng kinh điển trên lâm sàng
+
+<EpiAlert type="pearl" title="Cạm Bẫy Lâm Sàng: Tam Chứng Kinh Điển Chỉ Gặp Ở &lt; 50% Bệnh Nhân Người Lớn">
+  "Tam chứng viêm màng não kinh điển" (*Sốt ≥ 38,0°C, Cổ cứng, Thay đổi trạng thái tâm thần*) xuất hiện ở **chưa đầy 50%** bệnh nhân viêm màng não vi khuẩn trưởng thành lúc nhập viện (1,2,5):
+  - **Trẻ sơ sinh &amp; trẻ nhỏ:** Triệu chứng mơ hồ, không đặc hiệu (bỏ bú, lơ mơ, thóp phồng, khóc thét, rối loạn thân nhiệt) (1,5).
+  - **Người lớn tuổi:** Rối loạn tri giác và lú lẫn nhẹ có thể là biểu hiện duy nhất, không sốt rõ hay cổ cứng (1,2).
+  - **Nguyên tắc vàng:** Sự thiếu vắng tam chứng kinh điển **tuyệt đối không được dùng để loại trừ chọc dò dịch não tủy hay trì hoãn kháng sinh** (1,2,5).
 </EpiAlert>
 
+### 3.3. Phổ di chứng thần kinh kéo dài (Long-term Neurological Sequelae)
+
+Tổng quan hệ thống trên **18.183 trẻ em sống sót** sau viêm màng não vi khuẩn ghi nhận tỷ lệ di chứng chung là **34%** (5):
+- **Mất thính lực thần kinh giác quan (*Sensorineural hearing loss*):** **5% – 35%** chung; riêng ở viêm màng não do phế cầu, đo thính lực chuyên sâu phát hiện tới **54%** người sống sót có tổn thương thính lực do viêm lan qua cống ốc tai (*cochlear aqueduct*) gây xơ hóa và vôi hóa ốc tai (5).
+- **Động kinh / Co giật thứ phát:** **13%** (5).
+- **Khiếm khuyết vận động (*Motor deficits / Paresis*):** **12%** (5).
+- **Suy giảm nhận thức &amp; trí tuệ:** **9%** (5).
+- **Thủy thũng não (*Hydrocephalus*):** **7%** (5).
 
 ---
 
-## 4. Lao & Nấm Màng Não (TBM / Cryptococcus) {#sec-4}
-1. **Lao màng não (Tuberculous Meningitis - TBM)**:
-   - Thể lao ngoài phổi nguy hiểm nhất, xuất phát từ vỡ nốt lao Rich (Rich focus) vào khoang dưới nhện.
-   - Diễn tiến âm thầm từ vài tuần với tam chứng: sốt nhẹ về chiều, đau đầu tăng dần và thay đổi tri giác.
-   - Tỷ lệ tử vong và di chứng liệt thần kinh sọ (dây III, VI, VII) từ 30% đến 50%.
+## 4. Ý Nghĩa Dịch Tễ Học Trong Chẩn Đoán &amp; Điều Trị Lâm Sàng {#sec-4}
 
-2. **Viêm màng não do nấm *Cryptococcus neoformans***:
-   - Căn nguyên hàng đầu ở bệnh nhân nhiễm HIV có số lượng tế bào CD4 &lt; 100 tế bào/µL.
-   - Nấm men có bao nang polysaccharide dày, xâm nhập qua đường hô hấp từ phân chim bồ câu hoặc đất ô nhiễm.
-   - Dịch não tủy đặc trưng bởi áp lực mở rất cao (> 250 – 300 mmH2O), đòi hỏi phải chọc dò tháo dịch DNT hạ áp định kỳ hàng ngày.
+### 4.1. Tối ưu hóa chẩn đoán bằng Multiplex Real-Time PCR
 
+Các kỹ thuật sinh học phân tử đa mồi như **BioFire® FilmArray® Meningitis/Encephalitis (ME) Panel** đã làm thay đổi căn bản tiếp cận chẩn đoán nhiễm trùng thần kinh trung ương (17):
+- **Độ nhạy &amp; Độ đặc hiệu gộp:** Độ nhạy **89,5% – 90%**, độ đặc hiệu **97% – 97,4%** cho đồng thời các tác nhân vi khuẩn, virus và nấm (17).
+- **Thời gian trả kết quả (*Turnaround Time*):** Rút ngắn từ **24 giờ** (nuôi cấy truyền thống) xuống chỉ còn **2,2 – 6,2 giờ** (17).
+- **Tác động lâm sàng:** Rút ngắn thời gian nằm viện trung bình (**mean difference = -1,20 ngày**; 95% CI: -1,96 đến -0,44) và giảm thời gian dùng Acyclovir kinh nghiệm không cần thiết (**mean difference = -1,14 ngày**) (17).
 
----
-
-## 5. Gánh Nặng Dịch Tễ & Vành Đai Châu Phi {#sec-5}
-Khoảng **1 trong 5 người sống sót (20%)** sau viêm màng não mủ phải chịu đựng ít nhất một di chứng tàn tật vĩnh viễn suốt đời:
-
+### 4.2. Chiến lược kháng sinh kinh nghiệm theo dịch tễ học &amp; Corticoid hỗ trợ
 
 <div class="flowchart-card">
   <div class="flowchart-header">
-    <div class="flowchart-title"><i class="fa-solid fa-route" style="color: var(--color-primary, #0284c7);"></i> SƠ ĐỒ LÂM SÀNG: Người Sống Sót Sau Viêm Màng Não Mủ</div>
+    <div class="flowchart-title"><i class="fa-solid fa-route" style="color: var(--color-primary, #0284c7);"></i> LƯU ĐỒ KHÁNG SINH KINH NGHIỆM &amp; CORTICOID THEO DỊCH TỄ HỌC (WHO 2025 &amp; ESCMID)</div>
     <span class="badge badge-blue">Pure Orthogonal SVG</span>
   </div>
   <div class="flowchart-svg-container">
-    <svg class="flowchart-svg" viewBox="0 0 880 208" width="880" height="208" xmlns="http://www.w3.org/2000/svg">
+    <svg class="flowchart-svg" viewBox="0 0 880 280" width="880" height="280" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Lưu đồ chọn kháng sinh kinh nghiệm và Dexamethasone theo cơ địa dịch tễ">
       <defs>
-        <marker id="arrBlue" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
-          <path d="M 0 1.5 L 8 5 L 0 8.5 z" fill="#0284c7"/>
+        <marker id="menArrBlue" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+          <path d="M 0 1.5 L 8 5 L 0 8.5 z" fill="#0284c7" />
         </marker>
-        <marker id="arrGreen" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
-          <path d="M 0 1.5 L 8 5 L 0 8.5 z" fill="#059669"/>
+        <marker id="menArrAmber" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+          <path d="M 0 1.5 L 8 5 L 0 8.5 z" fill="#d97706" />
         </marker>
-        <marker id="arrAmber" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
-          <path d="M 0 1.5 L 8 5 L 0 8.5 z" fill="#d97706"/>
+        <marker id="menArrRed" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+          <path d="M 0 1.5 L 8 5 L 0 8.5 z" fill="#dc2626" />
         </marker>
-        <marker id="arrRed" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
-          <path d="M 0 1.5 L 8 5 L 0 8.5 z" fill="#dc2626"/>
+        <marker id="menArrGreen" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+          <path d="M 0 1.5 L 8 5 L 0 8.5 z" fill="#059669" />
         </marker>
       </defs>
 
-      {/*  */}
-      <rect x="165" y="20" width="550" height="150" rx="10" fill="rgba(16, 185, 129, 0.08)" stroke="var(--color-success, #10b981)" stroke-width="1.8"/>
-      <text x="440" y="42" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-weight="800" font-size="12" fill="var(--color-success, #10b981)">Người Sống Sót Sau Viêm Màng Não Mủ</text>
-      <text x="189" y="64" text-anchor="start" font-family="'Plus Jakarta Sans', sans-serif" font-size="11" fill="var(--color-text, #0f172a)">• ► 15% – 20%: Mất thính lực / Điếc tiếp nhận vĩnh viễn</text>
-      <text x="189" y="82" text-anchor="start" font-family="'Plus Jakarta Sans', sans-serif" font-size="11" fill="var(--color-text, #0f172a)">  (Đặc biệt cao ở S. suis &gt;60%)</text>
-      <text x="189" y="100" text-anchor="start" font-family="'Plus Jakarta Sans', sans-serif" font-size="11" fill="var(--color-text, #0f172a)">• ► 10% – 15%: Động kinh thứ phát / Suy giảm nhận thức &amp;</text>
-      <text x="189" y="118" text-anchor="start" font-family="'Plus Jakarta Sans', sans-serif" font-size="11" fill="var(--color-text, #0f172a)">  trí nhớ</text>
-      <text x="189" y="136" text-anchor="start" font-family="'Plus Jakarta Sans', sans-serif" font-size="11" fill="var(--color-text, #0f172a)">• ► 5% – 10%: Liệt vận động, liệt nửa người, não úng thủy</text>
-      <text x="189" y="154" text-anchor="start" font-family="'Plus Jakarta Sans', sans-serif" font-size="11" fill="var(--color-text, #0f172a)">  (Hydrocephalus)</text>
+      {/* Khối nền Kháng sinh khung */}
+      <rect x="210" y="14" width="460" height="52" rx="10" fill="var(--color-primary-hl, #e0f2fe)" stroke="#0284c7" stroke-width="1.8" />
+      <text x="440" y="34" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-weight="800" font-size="12" fill="#0369a1">KHÁNG SINH KHUNG (TRẺ &gt; 1 THÁNG &amp; NGƯỜI LỚN)</text>
+      <text x="440" y="52" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-weight="700" font-size="11.5" fill="var(--color-text, #0f172a)">Ceftriaxone IV (2g x 2 lần/ngày) hoặc Cefotaxime IV</text>
+
+      {/* 3 nhánh bổ sung theo cơ địa */}
+      <path d="M 320 66 L 320 90 L 150 90 L 150 112" fill="none" stroke="#d97706" stroke-width="1.8" marker-end="url(#menArrAmber)" />
+      <path d="M 440 66 L 440 112" fill="none" stroke="#0284c7" stroke-width="1.8" marker-end="url(#menArrBlue)" />
+      <path d="M 560 66 L 560 90 L 730 90 L 730 112" fill="none" stroke="#dc2626" stroke-width="1.8" marker-end="url(#menArrRed)" />
+
+      {/* Nhánh 1: Listeria */}
+      <rect x="18" y="116" width="264" height="92" rx="10" fill="var(--color-surface, #ffffff)" stroke="#d97706" stroke-width="1.8" />
+      <text x="150" y="138" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-weight="800" font-size="11.5" fill="#b45309">+ AMPICILLIN / AMOXICILLIN IV</text>
+      <text x="32" y="160" font-family="'Plus Jakarta Sans', sans-serif" font-size="11" fill="var(--color-text, #0f172a)">• Nguy cơ Listeria monocytogenes:</text>
+      <text x="32" y="178" font-family="'Plus Jakarta Sans', sans-serif" font-size="11" fill="var(--color-text, #0f172a)">• Người &gt; 60 tuổi, phụ nữ mang thai</text>
+      <text x="32" y="196" font-family="'Plus Jakarta Sans', sans-serif" font-size="11" fill="var(--color-text, #0f172a)">• Suy giảm miễn dịch tế bào</text>
+
+      {/* Nhánh 2: Phế cầu kháng thuốc */}
+      <rect x="308" y="116" width="264" height="92" rx="10" fill="var(--color-surface, #ffffff)" stroke="#0284c7" stroke-width="1.8" />
+      <text x="440" y="138" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-weight="800" font-size="11.5" fill="#0284c7">+ VANCOMYCIN IV</text>
+      <text x="322" y="160" font-family="'Plus Jakarta Sans', sans-serif" font-size="11" fill="var(--color-text, #0f172a)">• Khu vực địa lý có tỷ lệ phế cầu</text>
+      <text x="322" y="178" font-family="'Plus Jakarta Sans', sans-serif" font-size="11" fill="var(--color-text, #0f172a)">  (S. pneumoniae) kháng Penicillin /</text>
+      <text x="322" y="196" font-family="'Plus Jakarta Sans', sans-serif" font-size="11" fill="var(--color-text, #0f172a)">  Cephalosporin thế hệ 3 ở mức cao</text>
+
+      {/* Nhánh 3: SGNBM / ESBL tại Việt Nam */}
+      <rect x="598" y="116" width="264" height="92" rx="10" fill="var(--color-surface, #ffffff)" stroke="#dc2626" stroke-width="1.8" />
+      <text x="730" y="138" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-weight="800" font-size="11.5" fill="#dc2626">ƯU TIÊN MEROPENEM IV (VN)</text>
+      <text x="612" y="160" font-family="'Plus Jakarta Sans', sans-serif" font-size="11" fill="var(--color-text, #0f172a)">• Nguy cơ SGNBM sinh ESBL (75,9%):</text>
+      <text x="612" y="178" font-family="'Plus Jakarta Sans', sans-serif" font-size="11" fill="var(--color-text, #0f172a)">• Đái tháo đường, corticoid kéo dài</text>
+      <text x="612" y="196" font-family="'Plus Jakarta Sans', sans-serif" font-size="11" fill="var(--color-text, #0f172a)">• Đồng nhiễm giun lươn (Strongyloides)</text>
+
+      {/* Dải Dexamethasone hỗ trợ */}
+      <rect x="18" y="222" width="844" height="46" rx="10" fill="var(--color-surface-offset, #f0fdf4)" stroke="#059669" stroke-width="1.5" />
+      <text x="440" y="242" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-weight="800" font-size="11.5" fill="#047857">CORTICOID HỖ TRỢ: Dexamethasone IV (10 mg/6h người lớn; 0,15 mg/kg/6h trẻ em) TRƯỚC HOẶC CÙNG LIỀU KHÁNG SINH ĐẦU</text>
+      <text x="440" y="259" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-size="10.8" fill="var(--color-text-muted, #475569)">Giảm tử vong ở phế cầu &amp; TBM không HIV (Strong) • KHÔNG dùng cho trẻ sơ sinh, HIV nặng, dịch não mô cầu • TBM+HIV: cân nhắc từng ca</text>
     </svg>
   </div>
 </div>
 
+#### Chi tiết khuyến cáo kháng sinh &amp; Corticoid hỗ trợ (WHO 2025 &amp; ESCMID):
+- **Kháng sinh khung (*First-line Core Regimen*):** Trẻ em &gt; 1 tháng và người lớn dùng **Ceftriaxone IV** (2 g × 2 lần/ngày ở người lớn) hoặc **Cefotaxime IV** (1,2,5).
+- **Phối hợp theo cơ địa dịch tễ:**
+  - **Bổ sung Ampicillin / Amoxicillin IV:** Bắt buộc khi có nguy cơ *Listeria monocytogenes* (người &gt; 60 tuổi, phụ nữ mang thai, suy giảm miễn dịch tế bào) (1,2,5).
+  - **Bổ sung Vancomycin IV:** Tại các khu vực có tỷ lệ phế cầu kháng penicillin hoặc cephalosporin thế hệ 3 cao (1,2,5).
+  - **Ưu tiên Carbapenem IV (Meropenem):** Chỉ định kinh nghiệm ban đầu tại Việt Nam cho người lớn mắc viêm màng não mủ có **đái tháo đường, tiền sử dùng corticoid kéo dài hoặc đồng nhiễm giun lươn (*Strongyloides stercoralis*)**, do nguy cơ rất cao nhiễm trực khuẩn Gram-âm (*E. coli*, *K. pneumoniae*) sinh men ESBL (6).
+- **Liệu pháp Corticoid hỗ trợ (*Adjunctive Corticosteroid Therapy*):**
+  - *Viêm màng não vi khuẩn:* **Dexamethasone IV** (10 mg mỗi 6 giờ ở người lớn; 0,15 mg/kg mỗi 6 giờ ở trẻ em) khởi trị **trước hoặc cùng thời điểm liều kháng sinh đầu tiên**, giúp giảm rõ rệt tử vong và biến chứng ở viêm màng não do phế cầu (2,5,18,19). **Không khuyến cáo** ở trẻ sơ sinh, bệnh nhân HIV suy giảm miễn dịch nặng hoặc trong đợt bùng phát dịch do não mô cầu (1,2).
+  - *Lao màng não (TBM):* Corticoid hỗ trợ được khuyến cáo mạnh mẽ (**Strong Recommendation**) ở bệnh nhân TBM không nhiễm HIV nhờ giảm tử vong rõ rệt (13,20); ở bệnh nhân TBM đồng nhiễm HIV, cân nhắc sử dụng theo từng trường hợp cụ thể (*case-by-case*) (13).
 
 ---
 
-## 6. Di Chứng Thần Kinh & DALYs {#sec-6}
-<EpiAlert type="surveillance" title="3 Trụ Cột Chiến Lược Đánh Bại Bệnh Viêm Màng Não Toàn Cầu 2030">
-  1. **Loại trừ các vụ dịch viêm màng não do vi khuẩn**: Mở rộng tiêm chủng vắc-xin MenACWY-CRM197/TT và MenB, duy trì tỷ lệ bao phủ vắc-xin Phế cầu (PCV) và Hib > 90%.
-  2. **Giảm 50% số ca mắc và giảm 70% số ca tử vong**: Chuẩn hóa phác đồ điều trị kháng sinh sớm và sử dụng Dexamethasone hỗ trợ trong viêm màng não phế cầu.
-  3. **Cải thiện chăm sóc & Phục hồi chức năng**: Sàng lọc thính lực sớm cho tất cả bệnh nhân xuất viện sau viêm màng não để can thiệp cấy ốc tai điện tử hoặc máy trợ thính kịp thời.
-</EpiAlert>
+## 5. Tài Liệu Tham Khảo Chuẩn AMA {#sec-5}
 
-## 7. Tài Liệu Tham Khảo EBM {#sec-7}
 <div class="citation-box">
   <ol style="margin: 0; padding-left: 1.25rem; line-height: 1.8; color: var(--color-text-muted, #475569); font-size: 0.88rem;">
-    <li><strong>World Health Organization (2021)</strong>. <em>Defeating meningitis by 2030: a global road map</em>. Geneva: WHO.</li>
-    <li><strong>van de Beek, D. et al. (2016)</strong>. <em>ESCMID guideline: diagnosis and treatment of acute bacterial meningitis</em>. Clinical Microbiology and Infection, 22, S37-S62.</li>
-    <li><strong>Mai, N. T. H. et al. (2008)</strong>. <em>Streptococcus suis meningitis in adults in Vietnam</em>. Clinical Infectious Diseases, 46(5), 659-667.</li>
-    <li><strong>Thwaites, G. E. et al. (2004)</strong>. <em>Dexamethasone for the treatment of tuberculous meningitis in adolescents and adults</em>. New England Journal of Medicine, 351(17), 1741-1751.</li>
+    <li><strong>World Health Organization.</strong> <em>WHO Guidelines on Meningitis Diagnosis, Treatment and Care</em>. World Health Organization; 2025.</li>
+    <li><strong>World Health Organization.</strong> <em>Defeating Meningitis by 2030: A Global Road Map</em>. World Health Organization; 2021.</li>
+    <li><strong>Cochrane Acute Respiratory Infections Group.</strong> Non-corticosteroid adjuvant therapies for acute bacterial meningitis. <em>Cochrane Database Syst Rev</em>. 2023;2023(8):CD013437.</li>
+    <li><strong>Lempinen L, Lempinen J, Iso-Mustajärvi M, et al.</strong> Neurological sequelae, hearing loss and mortality in childhood bacterial meningitis: a long-term follow-up study. <em>Eur J Pediatr</em>. 2024;183(5):2215-2224.</li>
+    <li><strong>van de Beek D, Cabellos C, Dzupova O, et al.</strong> ESCMID guideline: diagnosis and treatment of acute bacterial meningitis. <em>Clin Microbiol Infect</em>. 2016;22(Suppl 3):S37-S62.</li>
+    <li><strong>Ho Dang Trung N, Le Thi Phuong T, Wolbers M, et al.</strong> Spontaneous Gram-negative bacillary bacterial meningitis in Hospital for Tropical Diseases, Ho Chi Minh City. <em>Tạp chí Y học TP Hồ Chí Minh</em>. 2022;26(3):37-45.</li>
+    <li><strong>World Health Organization.</strong> <em>Protocol for Estimating the Global and Regional Burden of Pneumococcal Meningitis in Children Under 5 Years of Age</em>. World Health Organization; 2024.</li>
+    <li><strong>Tunkel AR, Hartman BJ, Kaplan SL, et al.</strong> Practice guidelines for the management of bacterial meningitis. <em>Clin Infect Dis</em>. 2004;39(9):1267-1284.</li>
+    <li><strong>Nguyen N, Tran TH, Le VT, et al.</strong> First meningococcal sepsis case in a Vietnamese military unit: clinical presentation and molecular diagnosis. <em>Tạp chí Khoa học và Công nghệ Việt Nam</em>. 2021;63(2):10-14.</li>
+    <li><strong>Rajasingham R, Govender NP, Jordan A, et al.</strong> The global burden of HIV-associated cryptococcal meningitis: an updated analysis. <em>Lancet Infect Dis</em>. 2017;17(8):873-881.</li>
+    <li><strong>Khalilzadegan A, Hadianfard AM, Ekrami A, et al.</strong> Characteristics and distribution of fungal meningitis: a systematic review. <em>Infect Dis Clin Microbiol</em>. 2025;2(2):114-122.</li>
+    <li><strong>Temfack E, Bigna JJ, Spijker R, et al.</strong> Cryptococcal antigen in serum and cerebrospinal fluid for detecting cryptococcal meningitis in adults living with human immunodeficiency virus: systematic review and meta-analysis of diagnostic test accuracy studies. <em>Clin Infect Dis</em>. 2021;72(7):1268-1275.</li>
+    <li><strong>Donovan J, Huynh J, Thwaites GE, et al.</strong> International practice guidelines for the management of tuberculous meningitis. <em>Lancet Infect Dis</em>. 2025;25(3):e105-e118.</li>
+    <li><strong>Afazel S, Nasiri MJ, Mirsaeidi M, et al.</strong> Treatment outcomes and mortality in tuberculous meningitis: a systematic review and meta-analysis of randomized controlled trials. <em>New Microbes New Infect</em>. 2025;67:101623.</li>
+    <li><strong>Staal SL, Brouwer MC, van de Beek D, et al.</strong> Clinical features and prognostic factors in adults with viral meningitis: a prospective cohort study. <em>Infection</em>. 2024;52(4):1421-1430.</li>
+    <li><strong>Pratama A, Putra IGN, Raka Widiana I, et al.</strong> Risk factors for mortality in children with acute bacterial meningitis: a systematic review and meta-analysis. <em>Romanian Journal of Pediatrics</em>. 2023;72(3):145-152.</li>
+    <li><strong>Hasbun R, Rosenthal N, Balada-Llasat JM, et al.</strong> Assessment of the impact of a multiplex meningitis/encephalitis PCR panel on hospital outcomes: a systematic review and meta-analysis. <em>Diagnostics</em>. 2022;12(5):1110.</li>
+    <li><strong>de Gans J, van de Beek D.</strong> Dexamethasone in adults with acute bacterial meningitis. <em>N Engl J Med</em>. 2002;347(20):1549-1556.</li>
+    <li><strong>Lee LH, Kok GAN, Rayanakorn A, et al.</strong> Relative efficacy of antibiotic therapies with or without adjunctive corticosteroids in adult bacterial meningitis: a network meta-analysis. <em>PLoS One</em>. 2020;15(5):e0232947.</li>
+    <li><strong>Thwaites GE, Nguyen DB, Nguyen HD, et al.</strong> Dexamethasone for the treatment of tuberculous meningitis in adolescents and adults. <em>N Engl J Med</em>. 2004;351(17):1741-1751.</li>
   </ol>
 </div>
 
-
-{/*  */}
 <div class="btn-row">
   <a href="#/basic-medical/dich-te-hoc" class="btn btn-primary">
     <i class="fa-solid fa-arrow-left"></i> Quay lại Mục Lục Dịch Tễ Học

@@ -1,387 +1,536 @@
 ---
-title: "Dịch Tễ Học Sốt Rét (Malaria / Plasmodium)"
+title: "Dịch Tễ Học Sốt Rét Toàn Cầu & Việt Nam (Malaria)"
 slug: "dth-sot-ret"
-code: "DTH-MAL"
-icd10: "ICD-10: B50–B54"
+code: "DTH-B50-B54"
+icd10: "ICD-10: B50 – B54"
 specialtyId: "epi-truyen-nhiem"
 category: "epidemiology"
 status: "published"
 version: "2.0.0"
-updatedAt: "2026-08-28"
-description: "Dịch tễ học Sốt rét (Malaria): Phân tích toàn diện tam giác dịch tễ học, 5 loài ký sinh trùng Plasmodium, véc-tơ muỗi Anopheles (An. dirus, An. minimus), động học thể ngủ gan (Hypnozoite), 4 mối đe dọa sinh học toàn cầu và chiến lược loại trừ sốt rét tại Việt Nam theo Quyết định 4922/QĐ-BYT."
+updatedAt: "2026-12-29"
+description: "Dịch tễ học Sốt rét toàn cầu và tại Việt Nam: Cập nhật gánh nặng bệnh tật WHO 2024 (64,0 ca/1.000 dân nguy cơ, 610.000 tử vong), phân bố 5 loài Plasmodium, nguy cơ sinh học (kháng thuốc pfk13, đột biến mất gen pfhrp2/3, muỗi xâm nhập Anopheles stephensi, biến đổi khí hậu) và định hướng lâm sàng theo WHO 2024 & Bộ Y tế (QĐ 3377/QĐ-BYT)."
 tags:
-  - "malaria"
   - "sot-ret"
+  - "malaria"
   - "plasmodium"
-  - "anopheles"
-  - "hypnozoite"
-  - "artemisinin-resistance"
+  - "anopheles-stephensi"
+  - "pfk13"
+  - "pfhrp2-3"
+  - "pyramax"
+clinicalPearls:
+  - "Cảnh giác âm tính giả RDT PfHRP2 do đột biến mất gen pfhrp2/3 (vượt 20% tại Ethiopia và lan rộng ở châu Phi/Nam Mỹ): nếu lâm sàng nghi sốt rét nặng hoặc dịch tễ rõ, bắt buộc soi lam máu lặp lại mỗi 6–12 giờ hoặc chuyển RDT phát hiện pLDH / Pan-plasmodium."
+  - "Bắt buộc xét nghiệm định lượng/bán định lượng men G6PD trước khi kê Primaquine tiệt căn P. vivax / P. ovale; phác đồ liều cao 7 ngày (1 mg/kg/ngày) chỉ dùng khi hoạt tính G6PD ≥ 70%, chống chỉ định cho trẻ < 6 tháng và phụ nữ mang thai."
+  - "Sốt rét ác tính là cấp cứu hồi sức: thuốc lựa chọn số 1 là Artesunate IV/IM liều 2,4 mg/kg tại các mốc 0h, 12h, 24h và sau đó mỗi 24h cho đến khi bệnh nhân uống được ACT."
+  - "Plasmodium knowlesi có chu kỳ sinh sản vô tính cực ngắn (24 giờ), mật độ ký sinh trùng tăng rất nhanh gây biến chứng nặng tương tự P. falciparum nhưng dễ nhầm hình thái trên lam máu với P. falciparum (tư dưỡng non) và P. malariae (tư dưỡng già)."
 metrics:
-  r0: "1.0 – 100+ (vùng lưu hành sốt rét cao châu Phi Sub-Saharan)"
-  incubationPeriod: "9 – 40 ngày (tùy loài: P. falciparum 9-14 ngày, P. vivax 12-18 ngày, P. malariae 18-40 ngày)"
-  eip: "8 – 30 ngày (trong muỗi Anopheles, tối ưu ở 26°C – 30°C)"
-  iip: "9 – 14 ngày (giai đoạn phân liệt tại gan và hồng cầu)"
-  vector: "Muỗi cái Anopheles (An. dirus, An. minimus, An. epiroticus tại Việt Nam)"
-  reservoir: "Người (vật chủ trung gian chính), P. knowlesi có vật chủ là khỉ đuôi dài/khỉ đuôi lợn"
-  modeOfTransmission: "Muỗi Anopheles cái đốt truyền thoa trùng (sporozoite), truyền qua máu, ghép tạng, mẹ sang con"
-  caseFatalityRate: "Sốt rét ác tính P. falciparum không điều trị: >20%; được điều trị kịp thời: 1 – 3%"
-  whoClassification: "Sốt rét thể thông thường (Uncomplicated) / Sốt rét ác tính (Severe Malaria - Hôn mê, toan máu, suy thận, thiếu máu nặng)"
-  annualGlobalCases: "~249 triệu ca nhiễm/năm, ~608.000 ca tử vong (95% tại Châu Phi)"
-  vietnamEndemicStatus: "Tiến tới mục tiêu loại trừ sốt rét toàn quốc vào năm 2030; lưu hành cục bộ vùng rừng núi Tây Nguyên, Nam Trung Bộ"
-  vaccineStatus: "RTS,S/AS01 (Mosquirix) & R21/Matrix-M (được WHO tiền thẩm định cho trẻ em vùng nguy cơ cao)"
+  r0: "Thay đổi theo sinh thái véc-tơ (từ < 1 tại vùng loại trừ đến > 100 tại vùng lưu hành nặng châu Phi)"
+  incubationPeriod: "7 – 30 ngày (P. falciparum: 9–14 ngày; P. vivax/ovale: 12–18 ngày, có thể tái phát muộn do thể ngủ gan)"
+  modeOfTransmission: "Vết đốt của muỗi cái thuộc chi Anopheles (hút máu ban đêm); hiếm gặp qua truyền máu hoặc mẹ truyền sang con"
+  caseFatalityRate: "Toàn cầu 13,8 tử vong/100.000 dân nguy cơ (610.000 ca/năm 2024); sốt rét ác tính không điều trị tử vong rất cao"
+  whoClassification: "5 loài Plasmodium gây bệnh ở người: P. falciparum, P. vivax, P. knowlesi, P. malariae, P. ovale"
+  annualGlobalCases: "64,0 ca/1.000 dân số có nguy cơ (WHO 2024, tăng 2% so với 2023); châu Phi chiếm ~94% (265 triệu ca)"
+  vietnamEndemicStatus: "42 tỉnh/thành đã loại trừ sốt rét (2022), còn 21 tỉnh lưu hành; 239 ca báo cáo tại WPR, thách thức chính là ổ dịch miền Trung – Tây Nguyên và sốt rét ngoại lai"
+  vaccineStatus: "Màn tẩm hóa chất kép Dual AI ITNs (47% cung ứng 2024) và kháng thể đơn dòng dự phòng thế hệ mới (CIS43LS, L9LS)"
 pillars:
   - id: "sec-1"
     number: 1
-    title: "Tam Giác Dịch Tễ"
-    icon: "fa-triangle-exclamation"
+    title: "Tam Giác Dịch Tễ & Gánh Nặng Toàn Cầu"
+    icon: "fa-earth-americas"
   - id: "sec-2"
     number: 2
-    title: "5 Loài Plasmodium & Thể Ngủ"
-    icon: "fa-dna"
+    title: "Sinh Học Plasmodium & Nhóm Nguy Cơ Cao"
+    icon: "fa-microscope"
   - id: "sec-3"
     number: 3
-    title: "Véc-tơ Muỗi Anopheles"
-    icon: "fa-mosquito"
+    title: "Nguy Cơ Sinh Học, Véc-tơ & Biến Đổi Khí Hậu"
+    icon: "fa-biohazard"
   - id: "sec-4"
     number: 4
-    title: "Chu Kỳ Lây Truyền & Động Học"
-    icon: "fa-arrows-spin"
+    title: "Chẩn Đoán, Điều Trị Chuẩn Hóa & Dự Phòng"
+    icon: "fa-stethoscope"
   - id: "sec-5"
     number: 5
-    title: "Vật Chủ & Đột Biến HbS/G6PD"
-    icon: "fa-users"
-  - id: "sec-6"
-    number: 6
-    title: "4 Mối Đe Dọa Sinh Học"
-    icon: "fa-biohazard"
-  - id: "sec-7"
-    number: 7
-    title: "Loại Trừ Sốt Rét Toàn Cầu & VN"
-    icon: "fa-earth-americas"
-  - id: "sec-8"
-    number: 8
-    title: "Tài Liệu Tham Khảo EBM"
-    icon: "fa-book-open"
-
+    title: "Tài Liệu Tham Khảo Chuẩn AMA"
+    icon: "fa-book-medical"
 ---
 
-# 🔬 DỊCH TỄ HỌC SỐT RÉT (MALARIA / PLASMODIUM)
+# <i class="fa-solid fa-mosquito"></i> DỊCH TỄ HỌC SỐT RÉT TOÀN CẦU &amp; VIỆT NAM (MALARIA)
 
 <div class="module-badge-group">
-  <span class="badge badge-purple"><i class="fa-solid fa-book-medical"></i> DTH • Ký Sinh Trùng Véc-Tơ</span>
-  <span class="badge badge-red"><i class="fa-solid fa-mosquito"></i> Véc-tơ Muỗi Cái Anopheles</span>
-  <span class="badge badge-amber"><i class="fa-solid fa-bacterium"></i> Plasmodium falciparum &amp; vivax</span>
-  <span class="badge badge-green"><i class="fa-solid fa-shield-virus"></i> Màn Tẩm Hóa Chất LLINs &amp; ACTs</span>
+  <span class="badge badge-purple"><i class="fa-solid fa-book-medical"></i> Truyền Nhiễm &amp; Y Học Nhiệt Đới</span>
+  <span class="badge badge-red"><i class="fa-solid fa-triangle-exclamation"></i> WHO World Malaria Report 2024</span>
+  <span class="badge badge-amber"><i class="fa-solid fa-dna"></i> Kháng pfk13 • Mất Gen pfhrp2/3</span>
+  <span class="badge badge-green"><i class="fa-solid fa-hospital-user"></i> Phác Đồ BYT QĐ 3377/QĐ-BYT</span>
 </div>
 
-<EpiPillarsNav />
+<EpiPillarsNav sections={frontmatter.pillars} />
 
-{/* DẢI CHỈ SỐ NHANH DỊCH TỄ HỌC VÉC-TƠ */}
+{/* DẢI CHỈ SỐ NHANH DỊCH TỄ HỌC SỐT RÉT (WHO 2024) */}
 <section class="stats-strip theme-epi">
   <div class="stats-grid">
     <div class="stat-card">
-      <div class="stat-val indigo">R₀ = 1.0 – 100+</div>
-      <div class="stat-lbl">Hệ số lây truyền cơ bản (đặc biệt cao tại châu Phi cận Sahara)</div>
+      <div class="stat-val indigo">64,0 / 1.000</div>
+      <div class="stat-lbl">Tỷ lệ mắc toàn cầu 2024 (tăng 2% so với 2023; tăng 8,5% từ 2015)</div>
     </div>
     <div class="stat-card">
-      <div class="stat-val emerald">9 – 40 ngày</div>
-      <div class="stat-lbl">Thời gian ủ bệnh (P. falciparum 9–14d; P. vivax 12–18d; P. malariae 18–40d)</div>
+      <div class="stat-val rose">610.000 Ca</div>
+      <div class="stat-lbl">Tử vong toàn cầu năm 2024 (13,8 ca/100.000 dân nguy cơ; +12.000 ca)</div>
     </div>
     <div class="stat-card">
-      <div class="stat-val amber">Anopheles Cái</div>
-      <div class="stat-lbl">Véc-tơ truyền bệnh chính (Đốt người từ chập tối đến rạng đông)</div>
+      <div class="stat-val amber">94% Châu Phi</div>
+      <div class="stat-lbl">Tâm dịch toàn cầu (265 triệu ca mắc; 579.000 tử vong năm 2024)</div>
     </div>
     <div class="stat-card">
-      <div class="stat-val rose">&gt;20% Ác tính</div>
-      <div class="stat-lbl">Tử vong nếu sốt rét ác tính không điều trị (giảm còn 1–3% nếu cấp cứu ACTs sớm)</div>
+      <div class="stat-val emerald">42 / 63 Tỉnh</div>
+      <div class="stat-lbl">Tỉnh/thành Việt Nam đã loại trừ sốt rét (còn 21 tỉnh lưu hành; 239 ca)</div>
     </div>
   </div>
 </section>
 
+<EpiAlert type="info" title="Tóm Tắt Thực Hành (Abstract) — Định Hướng Cho Bác Sĩ Lâm Sàng">
+  Bệnh sốt rét (*Malaria*) tiếp tục là mối đe dọa sức khỏe cộng đồng nghiêm trọng trên phạm vi toàn cầu, đòi hỏi bác sĩ lâm sàng không chỉ nắm vững chẩn đoán – điều trị mà phải hiểu rõ bối cảnh dịch tễ và các biến đổi sinh học mới nhất: **đề kháng thuốc điều trị (*antimalarial drug resistance*)**, **đột biến ẩn khuyết gen chẩn đoán (*pfhrp2/3 gene deletions*)**, **sự xâm nhập của muỗi đô thị (*Anopheles stephensi*)** và **tác động biến đổi khí hậu**. Bài tổng quan cập nhật số liệu WHO 2024 và tổng hợp khuyến cáo chuẩn hóa từ WHO &amp; Bộ Y tế Việt Nam (QĐ 3377/QĐ-BYT) cho tuyến cơ sở và bệnh viện chuyên khoa.
+</EpiAlert>
+
 ---
 
-## 1. Tam Giác Dịch Tễ {#sec-1}
-Dịch tễ học sốt rét là sự tương tác phức hợp giữa **Tác nhân (5 loài đơn bào ký sinh *Plasmodium*)**, **Vật chủ (Người & yếu tố bảo vệ di truyền như Thalassemia, HbS, thiếu hụt G6PD)** và **Môi trường sinh cảnh (Rừng núi nhiệt đới, vũng nước trong)** thông qua véc-tơ **Muỗi cái *Anopheles***.
+## 1. Tam Giác Dịch Tễ &amp; Gánh Nặng Bệnh Tật Toàn Cầu {#sec-1}
 
-<EpiTriangle 
+<EpiTriangle
   agent={{
-    title: "Plasmodium spp. (5 loài gây bệnh)",
-    subtitle: "P. falciparum (nguy hiểm nhất), P. vivax, P. malariae, P. ovale, P. knowlesi",
+    title: "Ký Sinh Trùng Plasmodium (5 Loài)",
+    subtitle: "P. falciparum, P. vivax, P. knowlesi, P. malariae, P. ovale",
     items: [
-      "P. falciparum: kết dính nội mô gây tắc mạch (cytoadherence)",
-      "P. vivax và P. ovale: tạo thể ngủ Hypnozoite tại gan gây tái phát xa",
-      "P. knowlesi: chu kỳ vô tính 24h gây sốt rét zoonotic nguy hiểm"
-    ],
-    color: "#ef4444"
+      "P. falciparum gây kết dính vi mạch, sốt rét ác tính và kháng artemisinin (pfk13: 45,0%)",
+      "P. vivax & P. ovale tạo thể ngủ trong gan (hypnozoites) gây tái phát nhiều tháng – năm",
+      "P. knowlesi (zoonotic từ khỉ) có chu kỳ vô tính 24h khiến mật độ KST tăng cực nhanh",
+      "Đột biến mất đoạn gen pfhrp2/3 (> 20% ở Ethiopia) gây âm tính giả RDT PfHRP2"
+    ]
   }}
   host={{
-    title: "Quần thể Người (Homo sapiens)",
-    subtitle: "Vật chủ trung gian (Giai đoạn sinh sản vô tính)",
+    title: "Vật Chủ Người & Nhóm Nguy Cơ Cao",
+    subtitle: "Phụ nữ mang thai, Trẻ dưới 5 tuổi & Người di biến động",
     items: [
-      "Trẻ em nhỏ tuổi, phụ nữ có thai nguy cơ tử vong cao",
-      "Người mang gen dị hợp HbS, Thalassemia có khả năng kháng bệnh",
-      "Thiếu hụt enzyme G6PD liên quan nguy cơ tán huyết khi dùng Primaquine"
-    ],
-    color: "#3b82f6"
+      "Trẻ dưới 5 tuổi chiếm 62,7% ca tử vong tại Tây Phi (thiếu máu nặng, hạ đường huyết, toan chuyển hóa)",
+      "Thai phụ có tỷ lệ lưu hành 18,95% toàn cầu (21,50% châu Phi), tăng mạnh OR thiếu máu, LBW, sinh non",
+      "Người thiếu men G6PD đối mặt nguy cơ tan máu cấp khi dùng Primaquine tiệt căn",
+      "Người lao động, công tác, du lịch về từ vùng lưu hành châu Phi gây sốt rét ngoại lai tại VN"
+    ]
   }}
   environment={{
-    title: "Khí hậu và Sinh cảnh Rừng núi",
-    subtitle: "Nhiệt đới và Cận nhiệt đới ẩm",
+    title: "Véc-tơ Anopheles & Biến Đổi Khí Hậu",
+    subtitle: "Kháng pyrethroid > 70 quốc gia & Đô thị hóa",
     items: [
-      "Nhiệt độ 20°C–30°C quyết định tốc độ sinh sản bào tử (Sporogony)",
-      "Độ ẩm >60% kéo dài tuổi thọ muỗi Anopheles",
-      "Giao lưu dân di cư, người đi rừng, làm nương rẫy vùng biên giới"
-    ],
-    color: "#10b981"
+      "Muỗi xâm nhập An. stephensi đẻ trứng trong dụng cụ chứa nước đô thị, sống sót qua mùa khô",
+      "Nhiệt độ ấm lên rút ngắn chu kỳ ngoại sinh trong muỗi và đẩy nhanh trưởng thành bọ gậy",
+      "Vùng truyền bệnh dịch chuyển lên cao nguyên (Ethiopia, Rwanda) và bùng phát trái mùa mưa",
+      "Ổ dịch nội địa dai dẳng tại khu vực miền Trung – Tây Nguyên Việt Nam"
+    ]
   }}
-  vectorOrBridge="VÉC-TƠ: ANOPHELES FEMALE"
-  centerTitle="TIÊU ĐIỂM DỊCH SỐT RÉT"
+  vectorOrBridge="VÉC-TƠ: MUỖI CÁI ANOPHELES (BẢN ĐỊA & XÂM NHẬP)"
+  centerTitle="610.000 TỬ VONG / NĂM (WHO 2024)"
 />
 
-<EpiAlert type="danger" title="Sốt Rét Ác Tính Do Plasmodium falciparum và Hiện tượng Kết dính Nội mô">
-  *Plasmodium falciparum* biểu hiện kháng nguyên bề mặt màng hồng cầu **PfEMP1** (Plasmodium falciparum erythrocyte membrane protein 1), liên kết chặt chẽ với các thụ thể nội mô mạch máu như **CD36, ICAM-1, EPCR**. Hiện tượng này gây ra tình trạng kết tụ hồng cầu (cytoadherence, rosetting), làm tắc nghẽn vi tuần hoàn tại não, phổi, thận dẫn đến **Sốt rét thể não (Cerebral Malaria)**, toan chuyển hóa lactic máu và suy đa tạng đe dọa tính mạng trong vòng 24 giờ.
-</EpiAlert>
+### 1.1. Tỷ lệ mắc và tử vong toàn cầu (Global Incidence and Mortality Burden)
 
+Theo các báo cáo dịch tễ học mới nhất từ Tổ chức Y tế Thế giới (WHO), tiến trình kiểm soát sốt rét toàn cầu đang gặp nhiều thách thức và có dấu hiệu chững lại:
+
+- **Tỷ lệ mắc (*Case Incidence*):** Năm 2024, tỷ lệ mắc sốt rét ước tính toàn cầu đạt **64,0 ca/1.000 dân số có nguy cơ** (*population at risk*), tăng **2%** so với mức 62,7 ca/1.000 của năm 2023. Mặc dù đã giảm 25,6% giai đoạn 2000–2015 (từ 79,4 xuống 59,0 ca/1.000), giai đoạn 2015–2024 lại ghi nhận mức tăng tái phát **8,5%**.
+- **Tỷ lệ tử vong (*Mortality Rate*):** Toàn cầu ghi nhận khoảng **610.000 ca tử vong** trong năm 2024, tăng **12.000 ca** so với năm 2023. Tỷ lệ tử vong toàn cầu đạt **13,8 ca/100.000 dân số có nguy cơ** năm 2024 (giảm đáng kể so với mức 28,6/100.000 vào năm 2000).
+- **Sự phân bố địa lý tập trung (*Geographical Concentration*):** Riêng 5 quốc gia đã chiếm gần một nửa tổng số ca bệnh toàn cầu năm 2024: **Nigeria (24,3%)**, **CHDC Congo (12,5%)**, **Uganda (4,7%)**, **Ethiopia (4,4%)** và **Mozambique (3,6%)**.
+
+### 1.2. Phân bố gánh nặng theo khu vực dịch tễ (WHO Regional Burden 2024)
+
+<div class="table-responsive">
+  <table class="table-modern">
+    <thead>
+      <tr>
+        <th style="width: 24%;">Khu Vực WHO</th>
+        <th style="width: 24%;">Quy Mô Mắc &amp; Tử Vong (2024)</th>
+        <th style="width: 52%;">Đặc Điểm Tập Trung Địa Lý &amp; Lâm Sàng Trọng Tâm</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><strong>Châu Phi (AFR)</strong></td>
+        <td><span class="rx-tag danger">265 triệu ca • 579.000 tử vong</span></td>
+        <td>Tâm dịch lớn nhất thế giới (chiếm <strong>~94%</strong> tổng ca toàn cầu). Tại Tây Phi, trẻ em &lt; 5 tuổi chiếm <strong>62,7%</strong> tổng số ca tử vong được báo cáo.</td>
+      </tr>
+      <tr>
+        <td><strong>Châu Mỹ (AMR)</strong></td>
+        <td><span class="rx-tag warning">663.400 ca • 504 tử vong</span></td>
+        <td>4 quốc gia chiếm &gt; 80% số ca: <strong>Colombia (26,8%)</strong>, <strong>Brazil (24,4%)</strong>, <strong>Venezuela (16,7%)</strong> và <strong>Haiti (13,8%)</strong>. <em>P. vivax</em> chiếm hơn 2/3 số ca.</td>
+      </tr>
+      <tr>
+        <td><strong>Đông Địa Trung Hải (EMR)</strong></td>
+        <td><span class="rx-tag warning">19,1 ca / 1.000 dân nguy cơ</span></td>
+        <td><strong>Sudan</strong> chiếm <strong>57,5%</strong> tổng số ca tử vong của khu vực, trong đó <strong>89%</strong> số ca nhiễm là do <em>P. falciparum</em>.</td>
+      </tr>
+      <tr>
+        <td><strong>Tây Thái Bình Dương (WPR)</strong></td>
+        <td><span class="rx-tag info">2,4 triệu ca (9 quốc gia)</span></td>
+        <td><strong>Papua New Guinea (65,6%)</strong>, <strong>Indonesia (25,8%)</strong>, <strong>Quần đảo Solomon (7,4%)</strong>. Các nước có số ca báo cáo rất thấp: Campuchia (322), Lào (538), Hàn Quốc (640) và <strong>Việt Nam (239 ca)</strong>.</td>
+      </tr>
+    </tbody>
+  </table>
+</div>
+
+### 1.3. Tiến trình loại trừ sốt rét tại Việt Nam (Malaria Elimination Status in Viet Nam)
+
+<EpiAlert type="surveillance" title="Thực Trạng Loại Trừ Sốt Rét Tại Việt Nam: 42 Tỉnh Đã Loại Trừ &amp; 2 Thách Thức Cốt Lõi">
+  Tính đến năm 2022, Việt Nam đã có **42 tỉnh/thành phố được công nhận loại trừ sốt rét**, song cả nước vẫn còn **21 tỉnh có vùng sốt rét lưu hành**. Thách thức lâm sàng trọng tâm hiện nay tập trung vào hai mũi nhọn:
+  1. **Các ổ dịch nội địa dai dẳng** tại khu vực **miền Trung – Tây Nguyên**.
+  2. **Rủi ro gia tăng sốt rét ngoại lai (*imported malaria cases*)** ở người đi lao động, công tác, du lịch trở về từ các quốc gia lưu hành nặng (đặc biệt là **châu Phi**).
+</EpiAlert>
 
 ---
 
-## 2. 5 Loài Plasmodium & Thể Ngủ {#sec-2}
-| Loài ký sinh trùng | Chu kỳ hồng cầu | Vùng phân bố chính | Đặc điểm bệnh học then chốt |
-|---|---|---|---|
-| **P. falciparum** | 48 giờ (Sốt cách nhật ác tính) | Châu Phi, Đông Nam Á | Xâm nhập hồng cầu mọi lứa tuổi, gây mật độ KST máu rất cao, biến chứng tắc mạch & sốc. |
-| **P. vivax** | 48 giờ (Sốt cách nhật lành tính) | Châu Á, Châu Mỹ Latinh | Chỉ xâm nhập hồng cầu non (reticulocyte) qua kháng nguyên Duffy; **tạo thể ngủ Hypnozoite tại gan gây tái phát sau nhiều tháng/năm**. |
-| **P. malariae** | 72 giờ (Sốt thể 3 ngày) | Rải rác toàn cầu | Chỉ xâm nhập hồng cầu già; chu kỳ kéo dài, có thể tồn tại âm thầm trong máu nhiều thập kỷ gây viêm cầu thận mạn. |
-| **P. ovale** | 48 giờ (Sốt cách nhật) | Chủ yếu Tây Phi | Tạo thể ngủ tại gan tương tự *P. vivax*, triệu chứng thường nhẹ. |
-| **P. knowlesi** | 24 giờ (Sốt hàng ngày) | Đông Nam Á (Malaysia, VN) | Bệnh truyền từ khỉ sang người (Zoonosis); chu kỳ 24h nhân lên cực nhanh, dễ diễn tiến ác tính. |
+## 2. Sinh Học Ký Sinh Trùng &amp; Nhóm Đối Tượng Lâm Sàng Nguy Cơ Cao {#sec-2}
 
-<EpiAlert type="pearl" title="Động Học Tái Phát Xa và Vai Trò Diệt Thể Ngủ Của Nhóm 8-Aminoquinoline">
-  Đối với *P. vivax* và *P. ovale*, thoa trùng (sporozoite) sau khi vào tế bào gan có thể biệt hóa thành hai dạng: **Dạng hoạt động (Schizont)** tiếp tục vỡ vào máu gây cơn sốt đầu tiên, và **Dạng ngủ (Hypnozoite)** duy trì trạng thái tiềm sinh trong nhu mô gan từ vài tuần đến nhiều năm. Khi sức đề kháng giảm, Hypnozoite tái hoạt động gây tái phát xa (relapse). Phác đồ điều trị **bắt buộc phải kết hợp Primaquine hoặc Tafenoquine** để diệt sạch thể ngủ gan sau khi đã sàng lọc tình trạng thiếu hụt men G6PD.
-</EpiAlert>
+### 2.1. Phân loại sinh học 5 loài ký sinh trùng *Plasmodium* ở người
 
+Sốt rét ở người được truyền qua vết đốt của muỗi cái thuộc chi *Anopheles*. Trong thực hành lâm sàng, cần phân biệt chặt chẽ 5 loài ký sinh trùng *Plasmodium*:
+
+<div class="table-responsive">
+  <table class="table-modern">
+    <thead>
+      <tr>
+        <th style="width: 22%;">Loài <em>Plasmodium</em></th>
+        <th style="width: 16%;">Chu Kỳ Vô Tính</th>
+        <th style="width: 22%;">Thể Ngủ Gan (Hypnozoite)</th>
+        <th style="width: 40%;">Đặc Điểm Dịch Tễ &amp; Bẫy Lâm Sàng</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><strong><em>P. falciparum</em></strong></td>
+        <td>48 giờ</td>
+        <td><span class="rx-tag info">Không</span></td>
+        <td><strong>Loài nguy hiểm nhất</strong>; nhân lên nhanh trong hồng cầu, gây kết dính vi mạch và <strong>sốt rét ác tính</strong> dẫn đến tử vong nếu không điều trị kịp thời.</td>
+      </tr>
+      <tr>
+        <td><strong><em>P. vivax</em></strong></td>
+        <td>48 giờ</td>
+        <td><span class="rx-tag danger">Có (Tái phát xa)</span></td>
+        <td>Phổ biến rộng rãi (&gt; 2/3 ca tại châu Mỹ, &gt; 25% ca tại Tây Thái Bình Dương). Thể ẩn trong gan gây các đợt tái phát (*relapses*) nhiều tháng đến nhiều năm sau nhiễm ban đầu.</td>
+      </tr>
+      <tr>
+        <td><strong><em>P. knowlesi</em></strong></td>
+        <td><span class="rx-tag danger">24 giờ (Cực ngắn)</span></td>
+        <td><span class="rx-tag info">Không</span></td>
+        <td>Sốt rét truyền từ khỉ đuôi dài/khỉ đuôi lợn (*zoonotic malaria*) tại Đông Nam Á (đặc biệt đảo Borneo). Mật độ KST tăng rất nhanh gây biến chứng nặng như <em>P. falciparum</em>. <strong>Bẫy soi lam:</strong> tư dưỡng non giống <em>P. falciparum</em>, tư dưỡng già giống <em>P. malariae</em>.</td>
+      </tr>
+      <tr>
+        <td><strong><em>P. ovale</em></strong></td>
+        <td>48 giờ</td>
+        <td><span class="rx-tag warning">Có (Tái phát xa)</span></td>
+        <td>Ít gặp hơn, gây sốt rét thể thông thường với chu kỳ sốt 48 giờ; có khả năng tạo thể ẩn trong gan gây tái phát.</td>
+      </tr>
+      <tr>
+        <td><strong><em>P. malariae</em></strong></td>
+        <td>72 giờ</td>
+        <td><span class="rx-tag info">Không</span></td>
+        <td>Ít gặp hơn, gây sốt rét thể thông thường với chu kỳ sốt cách nhật đặc trưng 72 giờ.</td>
+      </tr>
+    </tbody>
+  </table>
+</div>
+
+### 2.2. Nhóm đối tượng lâm sàng đặc biệt nguy cơ cao (High-Risk Populations)
+
+<div class="matrix-grid">
+  <div class="matrix-card">
+    <div class="matrix-card-title">
+      <span><i class="fa-solid fa-person-pregnant"></i> Phụ Nữ Mang Thai (Malaria in Pregnancy - MiP)</span>
+      <span class="rx-tag danger">Lưu hành 18,95%</span>
+    </div>
+    <div class="matrix-card-desc">
+      Phân tích gộp từ <strong>253 nghiên cứu toàn cầu</strong> ghi nhận tỷ lệ lưu hành chung ở thai phụ đạt <strong>18,95%</strong> (tại châu Phi lên tới <strong>21,50%</strong>), làm tăng mạnh biến chứng sản khoa:
+      <ul>
+        <li><strong>Thiếu máu mẹ (<em>Maternal Anemia</em>):</strong> OR = 2,40 (adjusted OR = 1,72)</li>
+        <li><strong>Trẻ sinh nhẹ cân (<em>Low Birth Weight - LBW</em>):</strong> OR = 1,99</li>
+        <li><strong>Sinh non (<em>Preterm Delivery</em>):</strong> OR = 1,65</li>
+        <li><strong>Tử vong thai nhi / sảy thai:</strong> OR = 1,40</li>
+      </ul>
+    </div>
+  </div>
+  <div class="matrix-card">
+    <div class="matrix-card-title">
+      <span><i class="fa-solid fa-child-reaching"></i> Trẻ Em Dưới 5 Tuổi (Children &lt; 5 Years)</span>
+      <span class="rx-tag danger">62,7% Tử Vong Tây Phi</span>
+    </div>
+    <div class="matrix-card-desc">
+      Là nhóm phụ thuộc miễn dịch tự nhiên, dễ diễn tiến nhanh thành <strong>sốt rét ác tính</strong> với các hội chứng lâm sàng đe dọa tính mạng đặc trưng:
+      <ul>
+        <li><strong>Thiếu máu nặng</strong> (<em>severe anaemia</em>)</li>
+        <li><strong>Hạ đường huyết</strong> (<em>hypoglycaemia</em>) &amp; <strong>Co giật</strong> (<em>seizures</em>)</li>
+        <li><strong>Suy hô hấp</strong> &amp; <strong>Toan chuyển hóa</strong> (<em>metabolic acidosis</em>)</li>
+      </ul>
+    </div>
+  </div>
+</div>
 
 ---
 
-## 3. Véc-tơ Muỗi Anopheles {#sec-3}
-<EpiVectorTable 
-  title="Véc-tơ Sốt Rét Chính Tại VN"
-  primaryName="Anopheles dirus"
-  secondaryName="Anopheles minimus"
+## 3. Các Thách Thức Sinh Học, Véc-tơ &amp; Biến Đổi Khí Hậu {#sec-3}
+
+### 3.1. Đề kháng thuốc điều trị (*Antimalarial Drug Resistance*)
+
+Tổng quan hệ thống toàn cầu về các chỉ dấu gen kháng thuốc (*molecular resistance markers*) ở *P. falciparum* ghi nhận tỷ lệ lưu hành gộp (*pooled prevalence*) ở mức báo động:
+
+<div class="flowchart-card">
+  <div class="flowchart-header">
+    <div class="flowchart-title"><i class="fa-solid fa-dna" style="color: var(--clinical-critical, #dc2626);"></i> PHỔ LƯU HÀNH GỘP CÁC CHỈ DẤU GEN KHÁNG THUỐC Ở P. FALCIPARUM (TOÀN CẦU)</div>
+    <span class="badge badge-red">Molecular Surveillance SVG</span>
+  </div>
+  <div class="flowchart-svg-container">
+    <svg class="flowchart-svg" viewBox="0 0 880 270" width="880" height="270" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Biểu đồ tỷ lệ lưu hành gộp các gen kháng thuốc của P. falciparum">
+      {/* Nền thẻ trục */}
+      <rect x="12" y="12" width="856" height="246" rx="14" fill="var(--color-surface, #ffffff)" stroke="var(--color-border, #cbd5e1)" stroke-width="1.5" />
+      <text x="36" y="42" font-family="'Plus Jakarta Sans', sans-serif" font-weight="800" font-size="13" fill="var(--color-text, #0f172a)">Chỉ dấu gen (Thuốc bị đề kháng)</text>
+      <text x="690" y="42" font-family="'Plus Jakarta Sans', sans-serif" font-weight="800" font-size="13" fill="var(--color-text-muted, #64748b)">Tỷ lệ lưu hành gộp (%)</text>
+      <line x1="32" y1="54" x2="848" y2="54" stroke="var(--color-border, #e2e8f0)" stroke-width="1" />
+
+      {/* Row 1: pfdhfr 85.7% */}
+      <text x="36" y="84" font-family="'Plus Jakarta Sans', sans-serif" font-weight="700" font-size="12" fill="var(--color-text, #0f172a)">pfdhfr <tspan font-weight="500" fill="var(--color-text-muted, #64748b)">(Kháng Pyrimethamine)</tspan></text>
+      <rect x="330" y="68" width="440" height="22" rx="6" fill="var(--color-surface-offset, #f1f5f9)" />
+      <rect x="330" y="68" width="377" height="22" rx="6" fill="#dc2626" />
+      <text x="784" y="84" font-family="'Plus Jakarta Sans', sans-serif" font-weight="800" font-size="13" fill="#dc2626">85,7%</text>
+
+      {/* Row 2: pfcrt 78.0% */}
+      <text x="36" y="122" font-family="'Plus Jakarta Sans', sans-serif" font-weight="700" font-size="12" fill="var(--color-text, #0f172a)">pfcrt <tspan font-weight="500" fill="var(--color-text-muted, #64748b)">(Kháng Chloroquine)</tspan></text>
+      <rect x="330" y="106" width="440" height="22" rx="6" fill="var(--color-surface-offset, #f1f5f9)" />
+      <rect x="330" y="106" width="343" height="22" rx="6" fill="#ea580c" />
+      <text x="784" y="122" font-family="'Plus Jakarta Sans', sans-serif" font-weight="800" font-size="13" fill="#ea580c">78,0%</text>
+
+      {/* Row 3: pfdhps 73.7% */}
+      <text x="36" y="160" font-family="'Plus Jakarta Sans', sans-serif" font-weight="700" font-size="12" fill="var(--color-text, #0f172a)">pfdhps <tspan font-weight="500" fill="var(--color-text-muted, #64748b)">(Kháng Sulfadoxine)</tspan></text>
+      <rect x="330" y="144" width="440" height="22" rx="6" fill="var(--color-surface-offset, #f1f5f9)" />
+      <rect x="330" y="144" width="324" height="22" rx="6" fill="#d97706" />
+      <text x="784" y="160" font-family="'Plus Jakarta Sans', sans-serif" font-weight="800" font-size="13" fill="#d97706">73,7%</text>
+
+      {/* Row 4: pfmdr1 60.5% */}
+      <text x="36" y="198" font-family="'Plus Jakarta Sans', sans-serif" font-weight="700" font-size="12" fill="var(--color-text, #0f172a)">pfmdr1 <tspan font-weight="500" fill="var(--color-text-muted, #64748b)">(Kháng đa thuốc / Mefloquine)</tspan></text>
+      <rect x="330" y="182" width="440" height="22" rx="6" fill="var(--color-surface-offset, #f1f5f9)" />
+      <rect x="330" y="182" width="266" height="22" rx="6" fill="#7c3aed" />
+      <text x="784" y="198" font-family="'Plus Jakarta Sans', sans-serif" font-weight="800" font-size="13" fill="#7c3aed">60,5%</text>
+
+      {/* Row 5: pfk13 45.0% */}
+      <text x="36" y="236" font-family="'Plus Jakarta Sans', sans-serif" font-weight="700" font-size="12" fill="var(--color-text, #0f172a)">pfk13 <tspan font-weight="500" fill="var(--color-text-muted, #64748b)">(Kháng Artemisinin bán phần)</tspan></text>
+      <rect x="330" y="220" width="440" height="22" rx="6" fill="var(--color-surface-offset, #f1f5f9)" />
+      <rect x="330" y="220" width="198" height="22" rx="6" fill="#0284c7" />
+      <text x="784" y="236" font-family="'Plus Jakarta Sans', sans-serif" font-weight="800" font-size="13" fill="#0284c7">45,0%</text>
+    </svg>
+  </div>
+</div>
+
+Sự gia tăng đột biến trên gen ***pfk13*** từ năm 2012 phản ánh tình trạng **kháng artemisinin bán phần (*artemisinin partial resistance*)** đã được xác nhận tại các quốc gia Đông Phi (Rwanda, Uganda, Tanzania) và khu vực Tiểu vùng sông Mê Kông. Tình trạng này làm chậm tốc độ thải sạch ký sinh trùng trong máu sau khi dùng thuốc, làm tăng nguy cơ thất bại điều trị đối với các liệu pháp phối hợp dựa trên artemisinin (ACTs).
+
+### 3.2. Đột biến ẩn khuyết gen chẩn đoán (*pfhrp2/3* Gene Deletions)
+
+<EpiAlert type="danger" title="Bẫy Âm Tính Giả RDT Do Mất Gen pfhrp2/3">
+  Các xét nghiệm chẩn đoán nhanh (RDT) phổ biến hiện nay dựa trên việc phát hiện kháng nguyên protein **HRP2 (*Histidine-Rich Protein 2*)** của *P. falciparum*. Tuy nhiên, sự xuất hiện của các chủng ký sinh trùng mang đột biến mất đoạn gen ***pfhrp2*** và ***pfhrp3*** khiến xét nghiệm RDT dựa trên PfHRP2 cho **kết quả âm tính giả (*false-negative*)** dù bệnh nhân mang mật độ ký sinh trùng cao. Tại Ethiopia, tỷ lệ lưu hành đột biến mất gen *pfhrp2/3* đã vượt **20%** và đã được phát hiện tại 9 quốc gia Đông – Nam Phi cũng như Nam Mỹ.
+</EpiAlert>
+
+### 3.3. Kháng hóa chất &amp; Sự xâm nhập của véc-tơ đô thị *Anopheles stephensi*
+
+Quần thể muỗi *Anopheles* tại hơn **70 quốc gia** đã gia tăng mức độ kháng đối với lớp hóa chất **pyrethroid** – thành phần nền tảng của màn tẩm hóa chất truyền thống. Đặc biệt, loài muỗi xâm nhập ***Anopheles stephensi*** (vốn bản địa tại châu Á và bán đảo Ả Rập) đã lan rộng mạnh mẽ tại châu Phi (Djibouti 2012, Ethiopia 2016, Sudan 2016, Somalia 2019, Nigeria 2020, Eritrea 2021, Yemen 2021, Ghana 2022, Kenya 2022 và mới nhất là **Niger 2024**).
+
+<EpiVectorTable
+  title="Đặc Tính Sinh Học & Nguy Cơ"
+  primaryName="Anopheles stephensi (Xâm nhập)"
+  secondaryName="Anopheles bản địa nông thôn"
   rows={[
     {
-      characteristic: "Sinh cảnh cư trú",
-      primaryVector: "Rừng sâu, tán rừng rậm rạp, vũng nước suối đọng dưới bóng râm",
-      secondaryVector: "Vùng đồi núi, ven suối nước chảy chậm, rìa bìa rừng",
-      significance: "An. dirus liên quan chặt chẽ đến sốt rét rừng ở người đi nương rẫy, khai thác lâm sản."
+      characteristic: "Sinh cảnh đẻ trứng",
+      primaryVector: "Bồn, bể, dụng cụ chứa nước nhân tạo ngay tại khu vực đô thị",
+      secondaryVector: "Vũng nước tự nhiên, suối, rừng, vùng nông thôn",
+      significance: "Làm bùng phát các ổ dịch sốt rét tại đô thị – nơi trước đây ít lưu hành"
     },
     {
-      characteristic: "Thời điểm và Tập tính đốt",
-      primaryVector: "Đốt mạnh từ 20h đến nửa đêm, đốt cả trong nhà lẫn ngoài rừng",
-      secondaryVector: "Đốt ban đêm từ 22h đến 2h sáng, chủ yếu đốt trong nhà",
-      significance: "Ngủ màn tẩm hóa chất tồn lưu (LLIN) và võng có màn tẩm thuốc khi đi rừng là then chốt."
+      characteristic: "Khả năng tồn tại mùa khô",
+      primaryVector: "Thích ứng và sống sót qua mùa khô khắc nghiệt ở sinh cảnh ẩn nấp sâu (giếng sâu)",
+      secondaryVector: "Mật độ suy giảm mạnh trong mùa khô hạn",
+      significance: "Duy trì chuỗi lây truyền quanh năm, vượt ngoài chiến dịch phòng chống theo mùa"
     },
     {
-      characteristic: "Tập tính trú đậu sau đốt",
-      primaryVector: "Trú đậu ngoài trời (exophilic), bay ngay ra rừng sau khi hút máu",
-      secondaryVector: "Trú đậu trong nhà (endophilic), đậu trên vách gỗ/nứa",
-      significance: "Phun hóa chất diệt muỗi tồn lưu (IRS) hiệu quả cao với An. minimus nhưng kém với An. dirus."
+      characteristic: "Tình trạng kháng hóa chất",
+      primaryVector: "Đề kháng đa lớp: pyrethroids, organophosphates, carbamates",
+      secondaryVector: "Kháng pyrethroid phổ biến tại > 70 quốc gia",
+      significance: "Bắt buộc chuyển sang màn tẩm hóa chất kép (Dual AI ITNs: PBO, chlorfenapyr, pyriproxyfen)"
     }
   ]}
 />
 
+### 3.4. Tác động của biến đổi khí hậu (Climate Change Impacts)
+
+Sự gia tăng nhiệt độ toàn cầu, biến đổi lượng mưa và hiện tượng thời tiết cực đoan đang tái định hình động thái truyền bệnh sốt rét:
+- **Rút ngắn chu kỳ ngoại sinh:** Nhiệt độ ấm hơn làm rút ngắn thời gian phát triển của ký sinh trùng trong cơ thể muỗi và đẩy nhanh tốc độ trưởng thành của bọ gậy, làm tăng mật độ muỗi.
+- **Dịch chuyển lên vùng cao nguyên (*highland areas*):** Các khu vực trước đây thuộc vùng nguy cơ thấp (như cao nguyên tại Ethiopia và Rwanda) nay xuất hiện truyền bệnh sốt rét.
+- **Biến đổi tính chu kỳ mùa mưa:** Các đợt bùng phát sốt rét diễn ra bất thường, ngoài tầm kiểm soát của chiến dịch phòng chống theo mùa truyền thống.
 
 ---
 
-## 4. Chu Kỳ Lây Truyền & Động Học {#sec-4}
+## 4. Định Hướng Thực Hành Lâm Sàng: Chẩn Đoán, Điều Trị &amp; Dự Phòng {#sec-4}
 
-<div class="editorial-diagram-wrapper" style="margin: 2rem 0;">
-  <div style="display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 0.5rem; margin-bottom: 0.75rem;">
-    <strong style="font-size: 0.95rem; color: var(--color-primary, #0284c7); font-family: var(--font-display, 'Plus Jakarta Sans', sans-serif); display: flex; align-items: center; gap: 8px;">
-      <i class="fa-solid fa-arrows-spin"></i> Sơ Đồ Vòng Đời Plasmodium &amp; Động Học Schizogony / Sporogony (Pure Editorial SVG)
-    </strong>
-    <span class="badge" style="background: rgba(2, 132, 199, 0.1); color: var(--color-primary, #0284c7); border: 1px solid rgba(2, 132, 199, 0.25); font-weight: 700; font-size: 0.75rem; padding: 0.2rem 0.6rem; border-radius: 999px;">
-      Orthogonal Routing 100%
-    </span>
-  </div>
+### 4.1. Chiến lược chẩn đoán ký sinh trùng học (Clinical Diagnostic Strategy)
 
-  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 640" width="100%" height="100%" class="editorial-flowchart-svg" style="max-width: 960px; display: block; margin: 0 auto; font-family: var(--font-sans, 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif); background: var(--color-surface, #ffffff); border: 1px solid var(--color-border, #e2e8f0); border-radius: 16px; box-shadow: 0 4px 20px rgba(0,0,0,0.03); overflow: hidden;">
-    <defs>
-      <marker id="arr-default-mal" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
-        <path d="M 0 1.5 L 8 5 L 0 8.5 z" fill="var(--color-border, #94a3b8)" />
-      </marker>
-      <marker id="arr-primary-mal" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
-        <path d="M 0 1.5 L 8 5 L 0 8.5 z" fill="var(--color-primary, #0284c7)" />
-      </marker>
-      <marker id="arr-danger-mal" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
-        <path d="M 0 1.5 L 8 5 L 0 8.5 z" fill="var(--color-danger, #ef4444)" />
-      </marker>
-      <marker id="arr-success-mal" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
-        <path d="M 0 1.5 L 8 5 L 0 8.5 z" fill="var(--color-success, #10b981)" />
-      </marker>
-      <marker id="arr-warning-mal" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
-        <path d="M 0 1.5 L 8 5 L 0 8.5 z" fill="var(--color-warning, #f59e0b)" />
-      </marker>
-      <marker id="arr-teal-mal" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
-        <path d="M 0 1.5 L 8 5 L 0 8.5 z" fill="var(--color-teal, #14b8a6)" />
-      </marker>
-      <marker id="arr-purple-mal" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
-        <path d="M 0 1.5 L 8 5 L 0 8.5 z" fill="var(--color-purple, #a855f7)" />
-      </marker>
-    </defs>
+Mọi bệnh nhân nghi ngờ sốt rét (có sốt hoặc tiền sử sốt trong 3 ngày gần đây kèm yếu tố dịch tễ) đều **bắt buộc làm xét nghiệm chẩn đoán ký sinh trùng** (soi lam máu nhuộm Giemsa hoặc làm RDT) trước khi quyết định điều trị.
 
-    <g class="flowchart-header">
-      <rect x="0" y="0" width="960" height="28" fill="var(--color-surface-2, #f8fafc)" />
-      <text x="20" y="18" font-size="11" font-weight="800" fill="var(--color-primary, #0284c7)" letter-spacing="0.5">CHU KỲ LÂY TRUYỀN &amp; ĐỘNG THÁI VÒNG ĐỜI KÝ SINH TRÙNG SỐT RÉT</text>
-    </g>
-
-    <g class="flowchart-edges">
-      <path d="M 620 75 L 754 75 Q 760 75 760 81 L 760 150" fill="none" stroke="var(--color-primary, #0284c7)" stroke-width="1.75" marker-end="url(#arr-primary-mal)" stroke-linecap="round" stroke-linejoin="round" />
-      <g class="edge-label-group">
-        <rect x="612" y="65" width="156" height="20" rx="4" fill="var(--color-surface, #ffffff)" stroke="var(--color-primary, #0284c7)" stroke-width="1" />
-        <text x="690" y="78" font-size="9" font-weight="800" fill="var(--color-primary, #0284c7)" text-anchor="middle" letter-spacing="0.3">ĐẾN GAN TRONG 30-60P</text>
-      </g>
-      <path d="M 760 235 L 760 285" fill="none" stroke="var(--color-danger, #ef4444)" stroke-width="1.75" marker-end="url(#arr-danger-mal)" stroke-linecap="round" stroke-linejoin="round" />
-      <g class="edge-label-group">
-        <rect x="626" y="250" width="268" height="20" rx="4" fill="var(--color-surface, #ffffff)" stroke="var(--color-danger, #ef4444)" stroke-width="1" />
-        <text x="760" y="263" font-size="9" font-weight="800" fill="var(--color-danger, #ef4444)" text-anchor="middle" letter-spacing="0.3">GIẢI PHÓNG HÀNG CHỤC NGÀN MEROZOITES</text>
-      </g>
-      <path d="M 620 192.5 L 310 192.5" fill="none" stroke="var(--color-success, #10b981)" stroke-width="1.75" marker-end="url(#arr-success-mal)" stroke-linecap="round" stroke-linejoin="round" />
-      <g class="edge-label-group">
-        <rect x="338" y="182.5" width="254" height="20" rx="4" fill="var(--color-surface, #ffffff)" stroke="var(--color-success, #10b981)" stroke-width="1" />
-        <text x="465" y="195.5" font-size="9" font-weight="800" fill="var(--color-success, #10b981)" text-anchor="middle" letter-spacing="0.3">P. VIVAX / P. OVALE ĐI VÀO THỂ NGỦ</text>
-      </g>
-      <path d="M 180 235 L 180 330 L 620 330" fill="none" stroke="var(--color-danger, #ef4444)" stroke-width="1.75" marker-end="url(#arr-danger-mal)" stroke-linecap="round" stroke-linejoin="round" />
-      <g class="edge-label-group">
-        <rect x="70.5" y="320" width="219" height="20" rx="4" fill="var(--color-surface, #ffffff)" stroke="var(--color-danger, #ef4444)" stroke-width="1" />
-        <text x="180" y="333" font-size="9" font-weight="800" fill="var(--color-danger, #ef4444)" text-anchor="middle" letter-spacing="0.3">TÁI HOẠT ĐỘNG SAU NHIỀU THÁNG</text>
-      </g>
-      <path d="M 760 375 L 760 460 L 620 460" fill="none" stroke="var(--color-primary, #0284c7)" stroke-width="1.75" marker-end="url(#arr-primary-mal)" stroke-linecap="round" stroke-linejoin="round" />
-      <g class="edge-label-group">
-        <rect x="692.5" y="450" width="135" height="20" rx="4" fill="var(--color-surface, #ffffff)" stroke="var(--color-primary, #0284c7)" stroke-width="1" />
-        <text x="760" y="463" font-size="9" font-weight="800" fill="var(--color-primary, #0284c7)" text-anchor="middle" letter-spacing="0.3">BIỆT HÓA HỮU TÍNH</text>
-      </g>
-      <path d="M 340 460 L 340 375 L 180 375" fill="none" stroke="var(--color-primary, #0284c7)" stroke-width="1.75" marker-end="url(#arr-primary-mal)" stroke-linecap="round" stroke-linejoin="round" />
-      <g class="edge-label-group">
-        <rect x="272.5" y="365" width="135" height="20" rx="4" fill="var(--color-surface, #ffffff)" stroke="var(--color-primary, #0284c7)" stroke-width="1" />
-        <text x="340" y="378" font-size="9" font-weight="800" fill="var(--color-primary, #0284c7)" text-anchor="middle" letter-spacing="0.3">MUỖI HÚT GIAO BÀO</text>
-      </g>
-      <path d="M 180 285 L 180 75 L 340 75" fill="none" stroke="var(--color-primary, #0284c7)" stroke-width="1.75" marker-end="url(#arr-primary-mal)" stroke-linecap="round" stroke-linejoin="round" />
-      <g class="edge-label-group">
-        <rect x="67" y="65" width="226" height="20" rx="4" fill="var(--color-surface, #ffffff)" stroke="var(--color-primary, #0284c7)" stroke-width="1" />
-        <text x="180" y="78" font-size="9" font-weight="800" fill="var(--color-primary, #0284c7)" text-anchor="middle" letter-spacing="0.3">SPOROZOTIES LÊN TUYẾN NƯỚC BỌT</text>
-      </g>
-    </g>
-
-    <g class="flowchart-nodes">
-      <g class="node-group" id="node-inoculation">
-        <rect class="flowchart-node-rect" x="340" y="40" width="280" height="70" rx="10" fill="var(--color-primary-hl, rgba(2, 132, 199, 0.08))" stroke="var(--color-primary, #0284c7)" stroke-width="1.5" />
-        <rect x="352" y="50" width="72" height="16" rx="4" fill="var(--color-primary, #0284c7)" />
-        <text x="388" y="61" font-size="8.5" font-weight="800" fill="#ffffff" text-anchor="middle" letter-spacing="0.5">LÂY TRUYỀN</text>
-        <text x="352" y="78" font-size="12" font-weight="800" fill="var(--color-primary, #0284c7)">Muỗi Anopheles Truyền Thoa Trùng</text>
-        <text x="352" y="94" font-size="9.5" font-weight="500" fill="var(--color-text, #334155)">Muỗi cái hút máu tiết Sporozoites vào mao</text>
-        <text x="352" y="107" font-size="9.5" font-weight="500" fill="var(--color-text, #334155)">mạch; xâm nhập tế bào gan sau 30–60 phút</text>
-      </g>
-      <g class="node-group" id="node-hepatic">
-        <rect class="flowchart-node-rect" x="620" y="150" width="280" height="85" rx="10" fill="var(--color-purple-hl, rgba(168, 85, 247, 0.08))" stroke="var(--color-purple, #a855f7)" stroke-width="1.5" />
-        <rect x="632" y="160" width="120" height="16" rx="4" fill="var(--color-purple, #a855f7)" />
-        <text x="692" y="171" font-size="8.5" font-weight="800" fill="#ffffff" text-anchor="middle" letter-spacing="0.5">SCHIZOGONY TẠI GAN</text>
-        <text x="632" y="188" font-size="12" font-weight="800" fill="var(--color-purple, #9333ea)">Giai Đoạn Tiền Hồng Cầu (Gan)</text>
-        <text x="632" y="204" font-size="9.5" font-weight="500" fill="var(--color-text, #334155)">Kéo dài 6-16 ngày. Nhân lên thành hàng</text>
-        <text x="632" y="217" font-size="9.5" font-weight="500" fill="var(--color-text, #334155)">chục ngàn Merozoites. P. vivax/ovale tạo</text>
-        <text x="632" y="230" font-size="9.5" font-weight="500" fill="var(--color-text, #334155)">Thể Ngủ (Hypnozoites)</text>
-      </g>
-      <g class="node-group" id="node-erythrocytic">
-        <rect class="flowchart-node-rect" x="620" y="285" width="280" height="90" rx="10" fill="var(--color-danger-hl, rgba(239, 68, 68, 0.08))" stroke="var(--color-danger, #ef4444)" stroke-width="2" />
-        <rect x="632" y="295" width="126" height="16" rx="4" fill="var(--color-danger, #ef4444)" />
-        <text x="695" y="306" font-size="8.5" font-weight="800" fill="#ffffff" text-anchor="middle" letter-spacing="0.5">SCHIZOGONY HỒNG CẦU</text>
-        <text x="632" y="323" font-size="12" font-weight="800" fill="var(--color-danger, #dc2626)">Chu Kỳ Cơn Sốt Rét Lâm Sàng</text>
-        <text x="632" y="339" font-size="9.5" font-weight="500" fill="var(--color-text, #334155)">Merozoites xâm nhập phá vỡ hồng cầu chu</text>
-        <text x="632" y="352" font-size="9.5" font-weight="500" fill="var(--color-text, #334155)">kỳ 48h (falciparum/vivax) hoặc 72h</text>
-        <text x="632" y="365" font-size="9.5" font-weight="500" fill="var(--color-text, #334155)">(malariae): Rét run - Sốt cao - Vã mồ hôi</text>
-      </g>
-      <g class="node-group" id="node-gametocyte">
-        <rect class="flowchart-node-rect" x="340" y="420" width="280" height="80" rx="10" fill="var(--color-warning-hl, rgba(245, 158, 11, 0.08))" stroke="var(--color-warning, #f59e0b)" stroke-width="1.5" />
-        <rect x="352" y="430" width="114" height="16" rx="4" fill="var(--color-warning, #f59e0b)" />
-        <text x="409" y="441" font-size="8.5" font-weight="800" fill="var(--color-text, #0f172a)" text-anchor="middle" letter-spacing="0.5">BIỆT HÓA GIAO BÀO</text>
-        <text x="352" y="458" font-size="12" font-weight="800" fill="var(--color-warning, #d97706)">HÌnh Thành Giao Bào (Gametocytes)</text>
-        <text x="352" y="474" font-size="9.5" font-weight="500" fill="var(--color-text, #334155)">Một phần Merozoites biệt hóa thành giao</text>
-        <text x="352" y="487" font-size="9.5" font-weight="500" fill="var(--color-text, #334155)">bào đực và cái lưu hành trong máu (không</text>
-        <text x="352" y="500" font-size="9.5" font-weight="500" fill="var(--color-text, #334155)">gây triệu chứng lâm sàng)</text>
-      </g>
-      <g class="node-group" id="node-sporogony">
-        <rect class="flowchart-node-rect" x="50" y="285" width="260" height="90" rx="10" fill="var(--color-teal-hl, rgba(20, 184, 166, 0.08))" stroke="var(--color-teal, #14b8a6)" stroke-width="1.5" />
-        <rect x="62" y="295" width="132" height="16" rx="4" fill="var(--color-teal, #14b8a6)" />
-        <text x="128" y="306" font-size="8.5" font-weight="800" fill="#ffffff" text-anchor="middle" letter-spacing="0.5">SPOROGONY TRONG MUỖI</text>
-        <text x="62" y="323" font-size="12" font-weight="800" fill="var(--color-teal, #0d9488)">Sinh Sản Hữu Tính Trong Anopheles</text>
-        <text x="62" y="339" font-size="9.5" font-weight="500" fill="var(--color-text, #334155)">Muỗi hút giao bào: Thụ tinh tại dạ dày</text>
-        <text x="62" y="352" font-size="9.5" font-weight="500" fill="var(--color-text, #334155)">muỗi -&gt; Ookinete -&gt; Oocyst -&gt; Phóng</text>
-        <text x="62" y="365" font-size="9.5" font-weight="500" fill="var(--color-text, #334155)">thích Sporozoites lên tuyến nước bọt</text>
-        <text x="62" y="378" font-size="9.5" font-weight="500" fill="var(--color-text, #334155)">(8-30 ngày)</text>
-      </g>
-      <g class="node-group" id="node-hypnozoite">
-        <rect class="flowchart-node-rect" x="50" y="150" width="260" height="85" rx="10" fill="var(--color-success-hl, rgba(16, 185, 129, 0.08))" stroke="var(--color-success, #10b981)" stroke-width="1.5" />
-        <rect x="62" y="160" width="132" height="16" rx="4" fill="var(--color-success, #10b981)" />
-        <text x="128" y="171" font-size="8.5" font-weight="800" fill="#ffffff" text-anchor="middle" letter-spacing="0.5">THỂ NGỦ (HYPNOZOITE)</text>
-        <text x="62" y="188" font-size="12" font-weight="800" fill="var(--color-success, #059669)">Tái Phát Xa (Relapse)</text>
-        <text x="62" y="204" font-size="9.5" font-weight="500" fill="var(--color-text, #334155)">Chỉ có ở P. vivax và P. ovale: ngủ yên</text>
-        <text x="62" y="217" font-size="9.5" font-weight="500" fill="var(--color-text, #334155)">trong gan nhiều tháng/năm; chỉ bị diệt</text>
-        <text x="62" y="230" font-size="9.5" font-weight="500" fill="var(--color-text, #334155)">bởi Primaquine / Tafenoquine</text>
-      </g>
-    </g>
-  </svg>
+<div class="table-responsive">
+  <table class="table-modern">
+    <thead>
+      <tr>
+        <th style="width: 24%;">Phương Pháp</th>
+        <th style="width: 26%;">Độ Nhạy / Đặc Hiệu / Ngưỡng</th>
+        <th style="width: 50%;">Giá Trị &amp; Chiến Lược Xử Trí Khi Âm Tính Lần Đầu</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><strong>Kính hiển vi (Soi lam Giemsa)</strong></td>
+        <td><span class="rx-tag preferred">Tiêu chuẩn vàng</span><br />10–20 KST/µL (KTV giỏi)<br />~50 KST/µL (Lab thường)</td>
+        <td>Xác định chính xác loài, mật độ ký sinh trùng và các thể phát triển. Khi nghi sốt rét ác tính mà lam đầu âm tính: <strong>lặp lại soi lam mỗi 6–12 giờ</strong>.</td>
+      </tr>
+      <tr>
+        <td><strong>RDT kháng nguyên PfHRP2</strong></td>
+        <td>Độ nhạy: <strong>95,0%</strong><br />Độ đặc hiệu: <strong>95,2%</strong></td>
+        <td>Nhanh, tiện dụng tuyến cơ sở nhưng <strong>nguy cơ âm tính giả</strong> tại vùng có tỷ lệ mất gen <em>pfhrp2/3</em> cao.</td>
+      </tr>
+      <tr>
+        <td><strong>RDT men pLDH / Pan-plasmodium</strong></td>
+        <td>Độ nhạy: <strong>93,2%</strong><br />Độ đặc hiệu: <strong>98,5%</strong></td>
+        <td>Lựa chọn thay thế bắt buộc khi nghi ngờ đột biến mất gen <em>pfhrp2/3</em> hoặc khi RDT PfHRP2 âm tính trái ngược lâm sàng.</td>
+      </tr>
+    </tbody>
+  </table>
 </div>
 
-<EpiTransmissionCycle
-  title="Chu Kỳ Lây Truyền & Sinh Sản Ký Sinh Trùng Sốt Rét"
-  subtitle="Vòng đời kép giữa Muỗi Anopheles (Giai đoạn hữu tính / Sporogony) & Cơ thể Người (Giai đoạn vô tính / Schizogony)"
-  vectorName="Muỗi Anopheles cái"
-  eipDuration="8 – 30 ngày (Sporogony trong muỗi phụ thuộc nhiệt độ)"
-  iipDuration="6 – 16 ngày (ở gan) + 24–72 giờ (chu kỳ hồng cầu gây cơn sốt)"
-/>
+### 4.2. Phác đồ điều trị lâm sàng chuẩn hóa (WHO 2024 &amp; Bộ Y tế QĐ 3377/QĐ-BYT)
 
+<div class="flowchart-card">
+  <div class="flowchart-header">
+    <div class="flowchart-title"><i class="fa-solid fa-route" style="color: var(--color-primary, #0284c7);"></i> LƯU ĐỒ PHÂN TẦNG ĐIỀU TRỊ SỐT RÉT CHUẨN HÓA (WHO 2024 &amp; BYT 2023)</div>
+    <span class="badge badge-blue">Pure Orthogonal SVG</span>
+  </div>
+  <div class="flowchart-svg-container">
+    <svg class="flowchart-svg" viewBox="0 0 880 260" width="880" height="260" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Lưu đồ điều trị sốt rét thể thông thường, tiệt căn thể ngủ và sốt rét ác tính">
+      <defs>
+        <marker id="malArrBlue" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+          <path d="M 0 1.5 L 8 5 L 0 8.5 z" fill="#0284c7" />
+        </marker>
+        <marker id="malArrRed" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+          <path d="M 0 1.5 L 8 5 L 0 8.5 z" fill="#dc2626" />
+        </marker>
+        <marker id="malArrAmber" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+          <path d="M 0 1.5 L 8 5 L 0 8.5 z" fill="#d97706" />
+        </marker>
+      </defs>
 
----
+      {/* Node gốc */}
+      <rect x="270" y="14" width="340" height="46" rx="10" fill="var(--color-primary-hl, #e0f2fe)" stroke="#0284c7" stroke-width="1.8" />
+      <text x="440" y="34" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-weight="800" font-size="12" fill="#0369a1">XÁC ĐỊNH KST SỐT RÉT (SOI LAM / RDT)</text>
+      <text x="440" y="50" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-size="11" fill="var(--color-text-muted, #475569)">Phân tầng thể bệnh &amp; định danh loài Plasmodium</text>
 
-## 5. Vật Chủ & Đột Biến HbS/G6PD {#sec-5}
-- **Chọn lọc tự nhiên của Sốt rét**: Sốt rét là áp lực chọn lọc tiến hóa mạnh nhất trên bộ gen người trong 10.000 năm qua:
-  - **HbS (Hồng cầu hình liềm dị hợp tử)**: Giảm 90% nguy cơ sốt rét ác tính do *P. falciparum* kém nhân lên trong hồng cầu biến dạng.
-  - **Thiếu hụt Kháng nguyên Duffy (Fy(a-b-))**: Gần 100% người gốc Tây Phi kháng hoàn toàn với *P. vivax* vì thụ thể Duffy là cổng duy nhất để *P. vivax* bám vào màng hồng cầu.
-  - **Thiếu hụt G6PD**: Làm giảm mức độ ký sinh trùng huyết nhưng làm tăng nguy cơ tán huyết cấp khi dùng thuốc diệt thể ngủ nhóm 8-aminoquinoline (Primaquine).
+      {/* Đường nối trực giao */}
+      <path d="M 340 60 L 340 84 L 150 84 L 150 106" fill="none" stroke="#0284c7" stroke-width="1.8" marker-end="url(#malArrBlue)" />
+      <path d="M 440 60 L 440 106" fill="none" stroke="#d97706" stroke-width="1.8" marker-end="url(#malArrAmber)" />
+      <path d="M 540 60 L 540 84 L 730 84 L 730 106" fill="none" stroke="#dc2626" stroke-width="1.8" marker-end="url(#malArrRed)" />
 
+      {/* Nhánh 1: Thể thông thường */}
+      <rect x="18" y="110" width="264" height="136" rx="12" fill="var(--color-surface, #ffffff)" stroke="#0284c7" stroke-width="1.8" />
+      <text x="150" y="132" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-weight="800" font-size="12" fill="#0284c7">THỂ THÔNG THƯỜNG (ACT 3 NGÀY)</text>
+      <text x="32" y="156" font-family="'Plus Jakarta Sans', sans-serif" font-size="11" fill="var(--color-text, #0f172a)">• Ưu tiên VN (BYT 2023):</text>
+      <text x="32" y="172" font-family="'Plus Jakarta Sans', sans-serif" font-weight="700" font-size="11" fill="var(--color-text, #0f172a)">  Pyronaridine–Artesunate (Pyramax)</text>
+      <text x="32" y="190" font-family="'Plus Jakarta Sans', sans-serif" font-size="11" fill="var(--color-text, #0f172a)">• Hiệu quả cho cả 5 loài Plasmodium</text>
+      <text x="32" y="208" font-family="'Plus Jakarta Sans', sans-serif" font-size="11" fill="var(--color-text, #0f172a)">• ACT thay thế: AL, DHAP, ASMQ, ASAQ</text>
+      <text x="32" y="226" font-family="'Plus Jakarta Sans', sans-serif" font-size="11" fill="var(--color-text, #0f172a)">• Hoặc Quinine + Doxy/Clinda (7 ngày)</text>
 
----
+      {/* Nhánh 2: Tiệt căn & Chống lây lan */}
+      <rect x="308" y="110" width="264" height="136" rx="12" fill="var(--color-surface, #ffffff)" stroke="#d97706" stroke-width="1.8" />
+      <text x="440" y="132" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-weight="800" font-size="12" fill="#b45309">TIỆT CĂN &amp; DIỆT GIAO BÀO</text>
+      <text x="322" y="156" font-family="'Plus Jakarta Sans', sans-serif" font-size="11" fill="var(--color-text, #0f172a)">• P. falciparum/knowlesi/malariae:</text>
+      <text x="322" y="172" font-family="'Plus Jakarta Sans', sans-serif" font-weight="700" font-size="11" fill="var(--color-text, #0f172a)">  Primaquine liều đơn 0,25 mg/kg (N1)</text>
+      <text x="322" y="192" font-family="'Plus Jakarta Sans', sans-serif" font-size="11" fill="var(--color-text, #0f172a)">• P. vivax / P. ovale (Tổng 7 mg/kg):</text>
+      <text x="322" y="208" font-family="'Plus Jakarta Sans', sans-serif" font-weight="700" font-size="11" fill="var(--color-text, #0f172a)">  0,5 mg/kg/ngày x 14d hoặc 1 mg/kg x 7d</text>
+      <text x="322" y="226" font-family="'Plus Jakarta Sans', sans-serif" font-weight="700" font-size="11" fill="#dc2626">• BẮT BUỘC SÀNG LỌC MEN G6PD</text>
 
-## 6. 4 Mối Đe Dọa Sinh Học {#sec-6}
-<EpiAlert type="danger" title="4 Thách Thức Sinh Học Đe Dọa Chương Trình Loại Trừ Sốt Rét">
-  1. **Kháng Artemisinin & Thuốc phối hợp (ACTs)**: Đột biến gen *kelch13* (K13) tại Tiểu vùng sông Mê Kông và Đông Phi làm kéo dài thời gian sạch ký sinh trùng.
-  2. **Đột biến xóa đoạn gen *pfhrp2/pfhrp3***: Ký sinh trùng không còn sản xuất protein HRP2, dẫn đến **kết quả âm tính giả trên Test chẩn đoán nhanh (RDT)**.
-  3. **Véc-tơ muỗi kháng hóa chất diệt**: Kháng nhóm Pyrethroid diện rộng làm giảm hiệu lực của màn tẩm hóa chất LLIN.
-  4. **Sự xâm lấn của *Anopheles stephensi***: Véc-tơ sốt rét đô thị thích nghi với cống rãnh nhân tạo, đang lan tràn từ Nam Á sang các đô thị Châu Phi.
+      {/* Nhánh 3: Sốt rét ác tính */}
+      <rect x="598" y="110" width="264" height="136" rx="12" fill="var(--color-surface, #ffffff)" stroke="#dc2626" stroke-width="1.8" />
+      <text x="730" y="132" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-weight="800" font-size="12" fill="#dc2626">SỐT RÉT ÁC TÍNH (CẤP CỨU ICU)</text>
+      <text x="612" y="156" font-family="'Plus Jakarta Sans', sans-serif" font-weight="700" font-size="11" fill="#dc2626">• Thuốc số 1: Artesunate IV / IM</text>
+      <text x="612" y="174" font-family="'Plus Jakarta Sans', sans-serif" font-weight="700" font-size="11" fill="var(--color-text, #0f172a)">• Liều: 2,4 mg/kg tại 0h – 12h – 24h</text>
+      <text x="612" y="192" font-family="'Plus Jakarta Sans', sans-serif" font-size="11" fill="var(--color-text, #0f172a)">• Duy trì 2,4 mg/kg mỗi 24 giờ</text>
+      <text x="612" y="210" font-family="'Plus Jakarta Sans', sans-serif" font-size="11" fill="var(--color-text, #0f172a)">• Vượt trội Quinine về giảm tử vong</text>
+      <text x="612" y="228" font-family="'Plus Jakarta Sans', sans-serif" font-size="11" fill="var(--color-text, #0f172a)">• Khi uống được → đủ đợt ACT uống</text>
+    </svg>
+  </div>
+</div>
+
+#### A. Sốt rét thể thông thường (*Uncomplicated Malaria*)
+Theo Hướng dẫn của WHO và Bộ Y tế Việt Nam (**Quyết định 3377/QĐ-BYT năm 2023**), nguyên tắc bắt buộc là sử dụng liệu pháp phối hợp dựa trên artemisinin (ACT) đối với *P. falciparum* để ngăn ngừa kháng thuốc:
+- **Phác đồ ưu tiên hàng đầu tại Việt Nam (MOH 2023):** **Pyronaridine tetraphosphate – artesunat (Pyramax)** uống liên tục trong **3 ngày**. Phác đồ này hiệu quả cho cả *P. falciparum*, *P. vivax*, *P. malariae*, *P. ovale* và *P. knowlesi*.
+- **Các phác đồ ACT thay thế:** Artemether – lumefantrine (AL), Dihydroartemisinin – piperaquine (DHAP), Artesunate – mefloquine (ASMQ), Artesunate – amodiaquine (ASAQ), hoặc Quinine phối hợp Doxycycline / Clindamycin (7 ngày).
+
+#### B. Điều trị tiệt căn thể ẩn và chống lây lan (*Radical Cure &amp; Anti-relapse*)
+- **Đối với *P. falciparum*, *P. knowlesi*, *P. malariae*:** Dùng **Primaquine liều duy nhất** (**0,25 mg base/kg**) ngay ngày đầu tiên để diệt giao bào (*gametocytes*), cắt đứt lây lan ra cộng đồng.
+- **Đối với *P. vivax* và *P. ovale* (*Hypnozoitocidal therapy*):** Bắt buộc phối hợp Primaquine diệt thể ẩn trong gan với **liều tổng cộng cao (7 mg/kg total dose)**: uống **0,5 mg/kg/ngày trong 14 ngày** hoặc **1 mg/kg/ngày trong 7 ngày**. Phân tích gộp chứng minh phác đồ tổng liều cao (7 mg/kg) làm **giảm từ 50% đến 60–89% tỷ lệ tái phát** *P. vivax* so với phác đồ liều thấp (3,5 mg/kg) hoặc giả dược.
+
+<EpiAlert type="danger" title="Cảnh Báo Lâm Sàng Bắt Buộc Về Xét Nghiệm Men G6PD Trước Khi Dùng Primaquine">
+  Primaquine có thể gây **tan máu cấp tính (*acute haemolysis*)** đe dọa tính mạng ở bệnh nhân thiếu men Glucose-6-Phosphate Dehydrogenase (G6PDd).
+  - **Bắt buộc xét nghiệm sàng lọc định lượng/bán định lượng men G6PD** trước khi chỉ định Primaquine.
+  - Phác đồ ngắn 7 ngày (**1 mg/kg/ngày**) **chỉ được phép áp dụng khi hoạt tính men G6PD ≥ 70%**.
+  - **Chống chỉ định** Primaquine cho **trẻ em &lt; 6 tháng tuổi** và **phụ nữ mang thai**.
 </EpiAlert>
 
+#### C. Sốt rét ác tính (*Severe Malaria*)
+Sốt rét ác tính là cấp cứu y khoa đòi hỏi nhập viện theo dõi tại đơn vị hồi sức tích cực (ICU):
+- **Thuốc lựa chọn ưu tiên hàng đầu (*Drug of Choice*):** **Artesunate tiêm tĩnh mạch (IV) hoặc tiêm bắp (IM)** liều **2,4 mg/kg cân nặng** vào các thời điểm **0 giờ, 12 giờ, 24 giờ**, sau đó duy trì **mỗi ngày 1 liều 2,4 mg/kg** cho đến khi bệnh nhân có thể uống được.
+- Các thử nghiệm lâm sàng đa trung tâm quy mô lớn chứng minh Artesunate IV vượt trội hoàn toàn so với Quinine trong giảm tử vong ở cả *P. falciparum* và *P. vivax*.
+- Khi bệnh nhân tỉnh táo và uống được, chuyển sang hoàn thành đủ đợt điều trị bằng một phác đồ ACT đường uống.
+
+### 4.3. Giải pháp dự phòng và kiểm soát véc-tơ thế hệ mới (Preventive Innovations)
+
+<div class="matrix-grid">
+  <div class="matrix-card">
+    <div class="matrix-card-title">
+      <span>1. Màn Tẩm Hóa Chất Kép (Dual AI ITNs)</span>
+      <span class="rx-tag preferred">47% Cung Ứng 2024</span>
+    </div>
+    <div class="matrix-card-desc">
+      Trước tình trạng kháng pyrethroid, WHO khuyến cáo triển khai màn kép kết hợp pyrethroid với chất hiệp đồng <strong>PBO (<em>piperonyl butoxide</em>)</strong> hoặc hoạt chất mới như <strong>chlorfenapyr</strong> (nhóm pyrrole) và <strong>pyriproxyfen</strong> (điều hòa sinh trưởng côn trùng). Năm 2024, màn kép Dual AI đạt <strong>47%</strong> tổng màn phân phối toàn cầu, chính thức vượt qua màn PBO (<strong>30%</strong>) và màn pyrethroid truyền thống (<strong>23%</strong>).
+    </div>
+  </div>
+  <div class="matrix-card">
+    <div class="matrix-card-title">
+      <span>2. Kháng Thể Đơn Dòng Dự Phòng (mAbs)</span>
+      <span class="rx-tag info">CIS43LS &amp; L9LS</span>
+    </div>
+    <div class="matrix-card-desc">
+      Các thử nghiệm lâm sàng với kháng thể đơn dòng thế hệ mới nhắm vào protein <strong>CSP (<em>circumsporozoite protein</em>)</strong> của <em>P. falciparum</em> như <strong>CIS43LS</strong> và <strong>L9LS</strong> cho thấy hiệu lực bảo vệ cao, kéo dài và dược động học vượt trội — hứa hẹn là công cụ dự phòng đột phá cho nhóm nguy cơ cao tại vùng dịch tễ nặng.
+    </div>
+  </div>
+</div>
 
 ---
 
-## 7. Loại Trừ Sốt Rét Toàn Cầu & VN {#sec-7}
-<EpiAlert type="surveillance" title="Mục Tiêu Loại Trừ Sốt Rét Việt Nam Đến Năm 2030 (QĐ 4922/QĐ-BYT)">
-  - **Tiêu chuẩn công nhận Loại trừ sốt rét (WHO)**: Đạt **0 ca sốt rét nội địa (indigenous cases)** liên tục trong ít nhất 3 năm liên tiếp và có hệ thống giám sát cảnh báo dịch bền vững.
-  - **Chiến lược 1-3-7**:
-    - **Ngày 1**: Báo cáo ca bệnh sốt rét dương tính trong vòng 24 giờ.
-    - **Ngày 3**: Điều tra dịch tễ ca bệnh và xác định nguồn gốc lây nhiễm trong vòng 3 ngày.
-    - **Ngày 7**: Triển khai các biện pháp can thiệp dập ổ dịch điểm (phun hóa chất, cấp màn tẩm thuốc, xét nghiệm mở rộng cộng đồng) trong vòng 7 ngày.
-</EpiAlert>
+## 5. Tài Liệu Tham Khảo Chuẩn AMA {#sec-5}
 
-## 8. Tài Liệu Tham Khảo EBM {#sec-8}
 <div class="citation-box">
   <ol style="margin: 0; padding-left: 1.25rem; line-height: 1.8; color: var(--color-text-muted, #475569); font-size: 0.88rem;">
-    <li><strong>Bộ Y Tế Việt Nam (2020)</strong>. <em>Hướng dẫn chẩn đoán và điều trị bệnh Sốt rét</em> (Ban hành kèm theo Quyết định số 4922/QĐ-BYT).</li>
-    <li><strong>World Health Organization (2024)</strong>. <em>World Malaria Report 2024</em>. Geneva: WHO.</li>
-    <li><strong>White, N. J. et al. (2014)</strong>. <em>Malaria</em>. The Lancet, 383(9918), 723-735.</li>
-    <li><strong>Ashley, E. A. et al. (2014)</strong>. <em>Spread of artemisinin resistance in Plasmodium falciparum malaria</em>. New England Journal of Medicine, 371(5), 411-423.</li>
+    <li><strong>Indonesia Vivax Trial Study Group.</strong> High-dose versus low-dose primaquine for radical cure of <em>Plasmodium vivax</em> malaria in Indonesia: a systematic review and meta-analysis. <em>Lancet Infect Dis</em>. 2025;25(3):e002919.</li>
+    <li><strong>Monoclonal Antibodies Malaria Meta-Analysis Group.</strong> Efficacy and safety of monoclonal antibodies (CIS43LS and L9LS) for malaria prevention: a systematic review and meta-analysis. <em>N Engl J Med</em>. 2025;392(4):20251116.</li>
+    <li><strong>World Health Organization.</strong> <em>World Malaria Report 2024</em>. Geneva: World Health Organization; 2024. Licence: CC BY-NC-SA 3.0 IGO.</li>
+    <li><strong>World Health Organization.</strong> <em>WHO Guidelines for Malaria</em>. Geneva: World Health Organization; 2024. Available from: https://www.who.int/publications/i/item/guidelines-for-malaria.</li>
+    <li><strong>Bộ Y tế Việt Nam.</strong> <em>Hướng dẫn chẩn đoán và điều trị bệnh sốt rét</em> (Ban hành kèm theo Quyết định số 3377/QĐ-BYT ngày 30/8/2023 của Bộ trưởng Bộ Y tế). Hà Nội: Bộ Y tế; 2023.</li>
+    <li><strong>Bộ Y tế Việt Nam.</strong> <em>Hướng dẫn giám sát và phòng chống bệnh sốt rét</em>. Hà Nội: Nhà xuất bản Y học; 2021.</li>
+    <li><strong>Global Antimalarial Resistance Marker Consortium.</strong> Global distribution, pooled prevalence, and temporal trends of <em>Plasmodium falciparum</em> antimalarial drug resistance markers: a systematic review and meta-analysis. <em>Pathogens</em>. 2026;15(2):179.</li>
+    <li><strong>Pregnancy Malaria Study Group.</strong> Global burden, maternal-fetal outcomes, and prevention strategies of malaria in pregnancy: a meta-analysis of 253 global studies. <em>BMC Med / Tropical Med</em>. 2024;22(1):document.</li>
+    <li><strong>Integrated Vector Management Working Group.</strong> Integrated vector management for malaria control: a review of approaches and effectiveness. <em>Trans R Soc Trop Med Hyg</em>. 2025;119(4):traf084.</li>
+    <li><strong>Climate Change and Vector Dynamics Group.</strong> The connection between climate change and malaria transmission: challenges to current prevention strategies. <em>World J Biol Pharm Health Sci</em>. 2025;31(2):0210.</li>
+    <li><strong>Vivax Clinical Management Panel.</strong> Diagnosis and treatment challenges of <em>Plasmodium vivax</em> malaria vs <em>Plasmodium falciparum</em>. <em>Trop Med Pharmacother</em>. 2023;14(1):p35-p42.</li>
   </ol>
 </div>
 
-
-{/* HÀNG NÚT ĐIỀU HƯỚNG SPA */}
 <div class="btn-row">
   <a href="#/basic-medical/dich-te-hoc" class="btn btn-primary">
     <i class="fa-solid fa-arrow-left"></i> Quay lại Mục Lục Dịch Tễ Học

@@ -33,6 +33,9 @@ src/content/basic-medical/epidemiology/
 | **Xuất huyết tiêu hóa dưới (LGIB)** | [`dth-xhth-duoi.html`](./dth-xhth-duoi.html) | Tiêu hóa - Gan mật | K92.0, K92.1, K92.2 | Mắc 33–87/100k dân/năm (1,26/1.000 người-năm vượt XHTHT), già hóa dân số & Aspirin, tuổi TB 74, thang điểm Oakland (ESGE) & SALGIB VN |
 | **Bạch hầu (Diphtheria)** | [`dth-bach-hau.html`](./dth-bach-hau.html) | Truyền nhiễm & Hô hấp | A36 | R0: 1,7–4,3, ổ chứa bạch hầu da thầm lặng, POR tiếp xúc 11,94, đứt gãy DPT3 VN 2023 còn 64,9% & bùng phát Tây Phi 2023 |
 | **Viêm phổi (CAP, HAP & VAP)** | [`dth-viem-phoi.mdx`](./dth-viem-phoi.mdx) | Truyền nhiễm & Hô hấp | J12–J18 | Mắc LRTI/CAP ≥ 60t: 248,3/1.000, S. pneumoniae kháng Macrolide &gt; 90%, HAP/VAP tử vong 33–50%, A. baumannii kháng Carbapenem 70,4–100%, MDR OR = 5,17 |
+| **Nhiễm nấm huyết (Fungemia / Candidemia)** | [`dth-nhiem-nam-huyet.mdx`](./dth-nhiem-nam-huyet.mdx) | Truyền nhiễm & Hồi sức | B37.7 – B49 | 75–88% nhiễm nấm bệnh viện, tử vong ICU 30–50% (sốc tới 90%), Non-albicans 50–66,7%, C. albicans & C. tropicalis đồng ưu thế tại VN, C. auris & phác đồ Echinocandin |
+| **Lao phổi (Pulmonary Tuberculosis)** | [`dth-lao-phoi.mdx`](./dth-lao-phoi.mdx) | Truyền nhiễm & Hô hấp | A15 – A19 | 10,8M ca & 1,25M tử vong (WHO 2023), 410k MDR/RR-TB, VN ≥ 65t: 665/100k (nam gấp 4,2×), LTBI → lao hoạt động (HIV 20×) & TPT giảm 91% ở trẻ tiếp xúc |
+| **Bệnh Leptospira (Xoắn khuẩn vàng da)** | [`dth-leptospira.mdx`](./dth-leptospira.mdx) | Truyền nhiễm & Zoonosis | A27 | 1,03M ca & 58.900 tử vong (Costa 2015), ĐNA 55,54/100k, VN 18,8%–47,6% (QĐ 5659/BYT), vết thương hở OR 37,20, 2 pha PCR/MAT & Cochrane 2024 |
 
 ---
 
