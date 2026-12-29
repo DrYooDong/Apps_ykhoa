@@ -187,6 +187,24 @@ export const EPIDEMIOLOGY_SPECIALTY_SECTIONS: ClinicalSpecialtySection[] = [
         pearlPreview: 'Bạch hầu da là ổ chứa thầm lặng duy trì mầm bệnh trong cộng đồng; tỷ lệ tiêm DPT3 sụt giảm xuống 64,9% tại Việt Nam tạo ra khoảng trống miễn dịch đáng báo động.',
         highYieldStats: ['R0: 1,7–4,3', 'Ổ chứa bạch hầu da', 'Bao phủ DPT3 VN 64,9%', 'Kháng độc tố DAT', 'Meta-analysis 29 NC'],
         tags: ['Bạch hầu', 'Diphtheria', 'DTP3', 'DAT', 'C. diphtheriae', 'R0']
+      },
+      {
+        id: 'dth-viem-phoi',
+        code: 'DTH-PNE',
+        icd: 'ICD-10: J12–J18',
+        specialtyId: 'epi-truyen-nhiem',
+        title: 'Dịch Tễ Học Lâm Sàng Viêm Phổi (CAP, HAP & VAP)',
+        slug: 'dth-viem-phoi',
+        hasFullArticle: true,
+        keyMetric: 'Mắc ≥ 60t: 248,3/1.000 • S. pneumoniae kháng Macrolide > 90% • Tử vong HAP/VAP: 33–50%',
+        vectorOrCause: 'S. pneumoniae, H. influenzae, CA-MRSA (PVL), A. baumannii, P. aeruginosa & K. pneumoniae CRE',
+        icon: 'fa-lungs-virus',
+        color: '#dc2626',
+        bgColor: 'rgba(220, 38, 38, 0.12)',
+        overview: 'Gánh nặng tỷ lệ mắc LRTI/CAP theo nhóm tuổi (375,1/1.000 ở ≥ 75 tuổi), biến chuyển căn nguyên vi sinh kỷ nguyên PCV/PCR, thực trạng S. pneumoniae kháng Macrolide > 90% và A. baumannii kháng Carbapenem 70,4–100% tại ICU Việt Nam, cùng mô hình tiên lượng tử vong 30 ngày (PSI & Cox).',
+        pearlPreview: 'Tiền sử kháng sinh tĩnh mạch trong 90 ngày là yếu tố nguy cơ độc lập mạnh nhất nhiễm MDR (OR = 5,17); tại ICU Việt Nam, A. baumannii chiếm 18,5–66,2% và chỉ còn nhạy cao với Colistin (83,7–100%).',
+        highYieldStats: ['Macrolide-R > 90%', 'HAP/VAP tử vong 33–50%', 'A. baumannii CRGNB', 'MDR OR = 5,17', 'PSI IV–V: 31% tử vong'],
+        tags: ['Viêm phổi', 'Pneumonia', 'CAP', 'HAP', 'VAP', 'MDR', 'A. baumannii', 'S. pneumoniae']
       }
     ]
   },

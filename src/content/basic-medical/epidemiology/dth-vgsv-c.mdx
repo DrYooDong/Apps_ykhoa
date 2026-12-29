@@ -6,235 +6,664 @@ icd10: "ICD-10: B17.1, B18.2"
 specialtyId: "epi-tieu-hoa"
 category: "epidemiology"
 status: "published"
-version: "2.0.0"
-updatedAt: "2026-08-28"
-description: "Dịch tễ học Viêm gan siêu vi C (HCV): Gánh nặng toàn cầu 50 triệu ca mạn tính, 242.000 ca tử vong/năm, dịch tễ Việt Nam hơn 900.000 ca nhiễm (QĐ 2855/QĐ-BYT 2024), tỷ lệ chuyển mạn tính 70-85%, kỷ nguyên thuốc kháng virus tác động trực tiếp (DAAs) với tỷ lệ chữa khỏi >95% và thách thức tái nhiễm ở nhóm nguy cơ cao."
+version: "2.1.0"
+updatedAt: "2026-12-29"
+description: "Dịch tễ học Viêm gan siêu vi C (HCV) từ gánh nặng toàn cầu đến thực hành lâm sàng tại Việt Nam: 47 triệu người nhiễm mạn hoạt thái, 0,9 triệu ca mới/năm, 240.000 tử vong/năm (WHO 2024), Việt Nam lưu hành ~1% với > 900.000 người nhiễm & ~5.000 tử vong/năm (QĐ 2855/QĐ-BYT 2024), kiểu gen 1 & 6 ưu thế, đồng nhiễm HBV/HCV tăng tử vong gan 32,9 lần, kỷ nguyên DAA đạt SVR12 > 95% và lưu đồ chẩn đoán."
 tags:
   - "hcv"
   - "viem-gan-c"
   - "hepatitis-c"
   - "daas"
   - "svr12"
-  - "harm-reduction"
+  - "pwid"
+  - "hcc"
+  - "byt-2024"
+clinicalPearls:
+  - "Sau phơi nhiễm HCV, 55%–85% người nhiễm tiến triển thành mạn tính và 15%–30% số ca mạn tính sẽ tiến triển thành xơ gan trong vòng 20 năm."
+  - "Dùng chung kim tiêm ở người tiêm chích ma túy (PWID) là đường lây trọng yếu, chiếm tới 44% tổng số ca nhiễm HCV mới trên toàn thế giới."
+  - "Đồng nhiễm HBV/HCV làm tăng nguy cơ tử vong liên quan đến bệnh gan gấp 32,9 lần và nguy cơ ung thư biểu mô tế bào gan (HCC) cao hơn 32 lần."
+  - "Phác đồ DAA toàn kiểu gen (SOF/VEL hoặc GLE/PIB trong 12 tuần) đạt tỷ lệ chữa khỏi SVR12 > 95%, nhưng bệnh nhân xơ hóa nặng (F3) hoặc xơ gan (F4) vẫn bắt buộc duy trì tầm soát HCC mỗi 6 tháng bằng siêu âm bụng + AFP."
 metrics:
   incubationPeriod: "14 – 180 ngày (trung bình 45 – 60 ngày)"
-  modeOfTransmission: "Chủ yếu qua đường máu (tiêm chích ma túy, truyền máu trước 1992, thủ thuật y tế không an toàn); tình dục & mẹ-con ít gặp hơn HBV"
-  caseFatalityRate: "Viêm gan C mạn tính tiến triển Xơ gan / HCC: 15–30% sau 20–30 năm"
-  whoClassification: "Vùng lưu hành cao (> 3.5%), Trung bình (1.5–3.5%), Thấp (< 1.5%)"
-  annualGlobalCases: "~50 triệu người nhiễm mạn tính, ~1 triệu ca nhiễm mới/năm, ~242.000 ca tử vong/năm"
-  vietnamEndemicStatus: "Tỷ lệ lưu hành anti-HCV trong dân số chung khoảng 1% – 1.5% (khoảng 900.000 – 1.2 triệu người nhiễm mạn tính); tỷ lệ rất cao ở nhóm tiêm chích ma túy (40% – 60%)"
-  vaccineStatus: "Hiện CHƯA CÓ VẮC-XIN dự phòng do tính đột biến kháng nguyên phong phú của virus HCV (quasispecies)"
+  modeOfTransmission: "Chủ yếu qua đường máu: tiêm truyền không an toàn, truyền máu chưa sàng lọc, dùng chung kim tiêm PWID (44% ca mới toàn cầu); tình dục & MTCT thấp hơn HBV"
+  caseFatalityRate: "240.000 ca tử vong/năm toàn cầu (giảm 12% từ 2015–2024); ~5.000 ca tử vong/năm tại Việt Nam do xơ gan & HCC"
+  whoClassification: "6 kiểu gen chính (Genotype 1–6); tại Việt Nam ưu thế Genotype 1 và Genotype 6 (QĐ 2855/QĐ-BYT 2024)"
+  annualGlobalCases: "47 triệu người nhiễm mạn hoạt thái (95% UI: 31–71 triệu), 0,9 triệu ca mới/năm, 240.000 tử vong/năm (WHO 2024)"
+  vietnamEndemicStatus: "Việt Nam xếp thứ 4 Tây Thái Bình Dương về gánh nặng bệnh gan; lưu hành Anti-HCV ~1% dân số chung (> 900.000 ca mạn, ~5.000 tử vong/năm)"
+  vaccineStatus: "Chưa có vắc-xin dự phòng; điều trị tiệt trừ bằng thuốc DAA toàn kiểu gen (SOF/VEL, GLE/PIB 12 tuần) đạt SVR12 > 95%"
 pillars:
   - id: "sec-1"
     number: 1
-    title: "Tam Giác Dịch Tễ HCV"
-    icon: "fa-triangle-exclamation"
+    title: "Sinh Học Vi Rút & Diễn Tiến Tự Nhiên"
+    icon: "fa-dna"
   - id: "sec-2"
     number: 2
-    title: "Cấu Trúc RNA, Genotypes & Quasispecies"
-    icon: "fa-dna"
+    title: "Gánh Nặng Toàn Cầu & Lây Truyền"
+    icon: "fa-earth-americas"
   - id: "sec-3"
     number: 3
-    title: "Đường Lây Đường Máu & Quần Thể Nguy Cơ"
-    icon: "fa-syringe"
+    title: "Dịch Tễ & Kiểu Gen Tại Việt Nam"
+    icon: "fa-map-location-dot"
   - id: "sec-4"
     number: 4
-    title: "Diễn Tiến Tự Nhiên (70-85% Mạn Tính)"
-    icon: "fa-timeline"
+    title: "Nguy Cơ Đồng Nhiễm (HBV & HIV)"
+    icon: "fa-virus"
   - id: "sec-5"
     number: 5
-    title: "Gánh Nặng Dịch Tễ Toàn Cầu & VN"
-    icon: "fa-earth-americas"
+    title: "Tháp Quản Lý & Mục Tiêu 2030"
+    icon: "fa-chart-column"
   - id: "sec-6"
     number: 6
-    title: "Kỷ Nguyên DAAs & Đáp Ứng SVR12"
-    icon: "fa-pills"
+    title: "Khuyến Nghị Thực Hành Lâm Sàng"
+    icon: "fa-stethoscope"
   - id: "sec-7"
     number: 7
-    title: "Chiến Lược Giảm Hại & Loại Trừ 2030"
-    icon: "fa-shield-virus"
-
+    title: "Tài Liệu Tham Khảo (AMA)"
+    icon: "fa-book-medical"
 ---
 
-# 🔬 DỊCH TỄ HỌC VIÊM GAN SIÊU VI C (HCV)
+# 🔬 DỊCH TỄ HỌC VIÊM GAN SIÊU VI C: TỪ GÁNH NẶNG BỆNH TẬT TOÀN CẦU ĐẾN THỰC HÀNH LÂM SÀNG TẠI VIỆT NAM
 
 <div class="module-badge-group">
-  <span class="badge badge-purple"><i class="fa-solid fa-book-medical"></i> DTH • Bệnh Truyền Nhiễm Siêu Vi</span>
-  <span class="badge badge-red"><i class="fa-solid fa-virus"></i> Virus Viêm Gan C (HCV)</span>
-  <span class="badge badge-amber"><i class="fa-solid fa-syringe"></i> Lây Truyền Qua Đường Máu</span>
-  <span class="badge badge-green"><i class="fa-solid fa-pills"></i> DAAs Điều Trị Khỏi &gt;95%</span>
+  <span class="badge badge-purple"><i class="fa-solid fa-book-medical"></i> DTH • Bệnh Gan Mật &amp; Truyền Nhiễm</span>
+  <span class="badge badge-red"><i class="fa-solid fa-virus"></i> HCV • Flaviviridae (RNA • 6 Genotypes)</span>
+  <span class="badge badge-amber"><i class="fa-solid fa-map-pin"></i> VN: &gt; 900.000 Ca (QĐ 2855/BYT 2024)</span>
+  <span class="badge badge-green"><i class="fa-solid fa-pills"></i> DAA 12 Tuần • SVR12 &gt; 95%</span>
 </div>
 
 <EpiPillarsNav />
 
-{/* DẢI CHỈ SỐ NHANH DỊCH TỄ HỌC TRUYỀN NHIỄM */}
+<div class="infobox info">
+  <i class="fa-solid fa-user-doctor infobox-icon"></i>
+  <div class="infobox-body">
+    <strong class="infobox-title">Thông Tin Biên Soạn &amp; Tóm Tắt Chuyên Khảo</strong>
+    <p style="margin: 0 0 0.45rem 0;"><strong>Tác giả:</strong> Phó Giáo sư, Tiến sĩ Y khoa &nbsp;|&nbsp; <strong>Đối tượng hướng tới:</strong> Bác sĩ thực hành lâm sàng (Clinical Practitioners)</p>
+    <p style="margin: 0;"><em>Viêm gan siêu vi C (hepatitis C virus - HCV) là một trong những nguyên nhân hàng đầu gây nên các bệnh lý gan mạn tính, xơ gan (cirrhosis) và ung thư biểu mô tế bào gan (HCC) trên phạm vi toàn cầu. Với sự ra đời của các thuốc kháng vi rút tác động trực tiếp (direct-acting antivirals - DAAs) đạt tỷ lệ khỏi bệnh trên 95%, bối cảnh dịch tễ học HCV đã có những bước chuyển dịch quan trọng. Tuy nhiên, khoảng trống trong chẩn đoán và quản lý bệnh vẫn là rào cản lớn. Bài báo này phân tích chuyên sâu dịch tễ học viêm gan C từ các số liệu mới nhất của WHO và Hướng dẫn Chẩn đoán, Điều trị Viêm gan Vi rút C của Bộ Y tế Việt Nam năm 2024 (Quyết định 2855/QĐ-BYT).</em></p>
+  </div>
+</div>
+
+{/* DẢI CHỈ SỐ NHANH DỊCH TỄ HỌC HCV */}
 <section class="stats-strip theme-epi">
   <div class="stats-grid">
     <div class="stat-card">
-      <div class="stat-val indigo">58 Triệu người</div>
-      <div class="stat-lbl">Số người nhiễm HCV mạn tính toàn cầu (khoảng 1–1.5 triệu ca tại Việt Nam)</div>
+      <div class="stat-val indigo">47 Triệu Người</div>
+      <div class="stat-lbl">Nhiễm HCV mạn hoạt thái toàn cầu (95% UI: 31–71M, WHO 2024)</div>
     </div>
     <div class="stat-card">
-      <div class="stat-val emerald">14 – 180 ngày</div>
-      <div class="stat-lbl">Thời gian ủ bệnh (trung bình 45–60 ngày, 80% không có triệu chứng cấp)</div>
+      <div class="stat-val amber">&gt; 900.000 Ca VN</div>
+      <div class="stat-lbl">Lưu hành ~1% dân số chung • ~5.000 ca tử vong/năm</div>
     </div>
     <div class="stat-card">
-      <div class="stat-val amber">Qua Đường Máu</div>
-      <div class="stat-lbl">Tiêm chích ma túy, truyền máu/chế phẩm máu xưa, thủ thuật y tế không an toàn</div>
+      <div class="stat-val rose">55% – 85%</div>
+      <div class="stat-lbl">Tiến triển mạn tính sau phơi nhiễm (15–30% xơ gan sau 20 năm)</div>
     </div>
     <div class="stat-card">
-      <div class="stat-val rose">70 – 85% Mạn tính</div>
-      <div class="stat-lbl">Tỷ lệ chuyển thành mạn tính rất cao; 15–30% tiến triển thành Xơ gan/HCC sau 20–30 năm</div>
+      <div class="stat-val emerald">&gt; 95% SVR12</div>
+      <div class="stat-lbl">Tỷ lệ chữa khỏi với phác đồ DAA uống 12 tuần (SOF/VEL, GLE/PIB)</div>
     </div>
   </div>
 </section>
 
 ---
 
-## 1. Tam Giác Dịch Tễ HCV {#sec-1}
-Dịch tễ học HCV được đặc trưng bởi **Tác nhân (RNA virus có tốc độ đột biến cao tạo loài tựa quasispecies né tránh miễn dịch)**, **Vật chủ (70%–85% người lớn nhiễm không thể tự đào thải virus và chuyển thành nhiễm mạn tính thầm lặng)** và **Môi trường lây nhiễm qua đường máu (Tiêm chích ma túy, lọc máu chu kỳ, can thiệp y tế không đảm bảo vô khuẩn)**.
+## 1. Sinh Học Vi Rút &amp; Động Học Tiến Triển Bệnh (Virology &amp; Natural History) {#sec-1}
 
-<EpiTriangle 
+Vi rút viêm gan C (HCV) thuộc họ *Flaviviridae*, sở hữu cấu trúc di truyền là **sợi đơn RNA**. Vi rút được chia thành **6 kiểu gen chính (genotypes 1 đến 6)** với nhiều phân nhóm khác nhau.
+
+<EpiTriangle
   agent={{
     title: "Hepatitis C Virus (HCV)",
-    subtitle: "Họ Flaviviridae • Chi Hepacivirus • RNA (+) sợi đơn",
+    subtitle: "Họ Flaviviridae • Sợi đơn RNA • 6 Kiểu gen (Genotype 1–6)",
     items: [
-      "Không có enzym sửa sai (RNA polymerase) tạo hàng triệu biến chủng quasispecies",
-      "6 Genotypes chính (1 đến 6); tại Việt Nam ưu thế Genotype 1 và 6 (Genotype 6 chiếm 40-50%)",
-      "Sao chép hoàn toàn trong bào tương, không tích hợp vào nhân DNA"
+      "Tỷ lệ chuyển mạn tính cao (55%–85%) do lẩn tránh đáp ứng miễn dịch hiệu quả",
+      "Tại Việt Nam ưu thế Genotype 1 và Genotype 6 (Genotype 2 & 3 ít gặp hơn)",
+      "Có thể tiệt trừ hoàn toàn trong 12 tuần bằng thuốc DAA toàn kiểu gen (SVR12 > 95%)"
     ],
-    color: "#059669"
+    color: "#dc2626"
   }}
   host={{
-    title: "Quần thể Người (Vật chủ duy nhất)",
-    subtitle: "Kẻ hủy diệt thầm lặng (Silent Killer)",
+    title: "Vật Chủ Người & Nhóm Nguy Cơ",
+    subtitle: "Diễn tiến thầm lặng qua nhiều thập kỷ",
     items: [
-      "70%–85% diễn tiến mạn tính không triệu chứng trong 20–30 năm",
-      "20%–30% tiến triển thành Xơ gan (Cirrhosis) sau 20 năm",
-      "Bệnh nhân xơ gan có nguy cơ xuất hiện HCC từ 2%–4% mỗi năm"
+      "Chỉ 15%–45% tự thanh thải vi rút; 55%–85% nhiễm mạn tính và 15%–30% xơ gan trong 20 năm",
+      "Quần thể nguy cơ cao: PWID, lọc máu chu kỳ, người nhiễm HIV, tiền sử truyền máu trước kiểm soát",
+      "Đồng nhiễm HBV/HCV tăng nguy cơ tử vong gan 32,9 lần & HCC > 32 lần"
     ],
-    color: "#3b82f6"
+    color: "#0284c7"
   }}
   environment={{
-    title: "Môi trường Xã hội và Đường Máu",
-    subtitle: "Tập trung tại các quần thể nguy cơ cao",
+    title: "Môi Trường Phơi Nhiễm Đường Máu",
+    subtitle: "Can thiệp y tế & Hành vi tiêm chích",
     items: [
-      "Nhóm người tiêm chích ma túy (PWID) tỷ lệ lưu hành 40% – 60%",
-      "Nhóm nam quan hệ tình dục đồng giới (MSM) nhiễm HIV",
-      "Người từng truyền máu trước năm 1992 hoặc chạy thận nhân tạo"
+      "Dùng chung kim tiêm ở người tiêm chích ma túy (PWID) chiếm 44% ca nhiễm mới toàn cầu",
+      "Tiêm truyền y tế không an toàn, dụng cụ can thiệp chưa tiệt trùng chuẩn và truyền máu chưa sàng lọc",
+      "Khoảng trống điều trị: còn 11 triệu người đã chẩn đoán trên toàn cầu chưa được tiếp cận DAA"
     ],
-    color: "#10b981"
+    color: "#0d9488"
   }}
-  vectorOrBridge="LÂY TRUYỀN: TIÊM CHÍCH • TRUYỀN MÁU"
-  centerTitle="LƯU HÀNH 50 TRIỆU CA"
+  vectorOrBridge="LÂY TRUYỀN CHỦ YẾU: ĐƯỜNG MÁU (BLOODBORNE)"
+  centerTitle="XƠ GAN & HCC (240.000 TỬ VONG/NĂM)"
 />
-
-<EpiAlert type="danger" title="Tính Đột Biến Quasispecies và Thách Thức Chưa Thể Phát Triển Vắc-xin">
-  Enzym *RNA-dependent RNA polymerase (NS5B)* của HCV thiếu hoạt tính sửa sai (proofreading), dẫn đến tỷ lệ đột biến cực cao (khoảng $10^{-3}$ base substitutions/site/year). Trong cơ thể của một bệnh nhân nhiễm HCV, virus tồn tại dưới dạng một quần thể hỗn hợp các biến thể di truyền liên quan chặt chẽ gọi là **quasispecies**. Quasispecies liên tục thay đổi cấu trúc kháng nguyên bề mặt E1/E2, giúp virus dễ dàng né tránh sự nhận diện của kháng thể trung hòa và tế bào T gây độc (CD8+ CTL), là lý do chính khiến **thế giới đến nay vẫn chưa thể sản xuất thành công vắc-xin phòng viêm gan C**.
-</EpiAlert>
-
-
----
-
-## 2. Cấu Trúc RNA, Genotypes & Quasispecies {#sec-2}
-| Genotype | Tỷ lệ tại Việt Nam | Vùng phân bố toàn cầu | Đặc điểm đáp ứng thuốc DAAs |
-|---|---|---|---|
-| **Genotype 1** (1a, 1b) | **~35% – 40%** | Phổ biến nhất ở Bắc Mỹ, Châu Âu, Đông Á | Trước đây rất khó điều trị với Interferon, hiện đáp ứng >95% với phác đồ DAAs toàn bộ genotype (Pan-genotypic). |
-| **Genotype 6** (6a-6v) | **~45% – 50%** | **Đặc hữu tại Đông Nam Á (Việt Nam, Lào, Campuchia)** | Đa dạng di truyền phong phú nhất; đáp ứng rất tốt với Sofosbuvir/Velpatasvir hoặc Sofosbuvir/Daclatasvir. |
-| **Genotype 2 & 3** | ~10% – 15% | Genotype 3 phổ biến ở Nam Á và người tiêm chích | Genotype 3 có tốc độ xơ hóa gan nhanh hơn và nguy cơ kháng thuốc cao hơn. |
-
-
----
-
-## 3. Đường Lây Đường Máu & Quần Thể Nguy Cơ {#sec-3}
-1. **Người tiêm chích ma túy (People Who Inject Drugs - PWID)**:
-   - Là nguồn lây nhiễm mới hàng đầu hiện nay (>70% ca mới tại các nước phát triển và đang phát triển).
-   - Tỷ lệ nhiễm anti-HCV trong nhóm PWID tại Việt Nam dao động từ **40% đến 60%** do dùng chung bơm kim tiêm và dụng cụ pha chế ma túy.
-
-2. **Người can thiệp y tế & Lọc máu chu kỳ**:
-   - Bệnh nhân nhận máu hoặc chế phẩm máu trước năm 1992 (thời điểm bắt đầu sàng lọc bắt buộc anti-HCV trong ngân hàng máu).
-   - Bệnh nhân lọc máu chu kỳ dài ngày tại các trung tâm chạy thận có kiểm soát nhiễm khuẩn không nghiêm ngặt.
-
-3. **Lây truyền qua đường tình dục & Mẹ sang con**:
-   - Tình dục khác giới thông thường có nguy cơ lây truyền HCV rất thấp (&lt;% mỗi năm).
-   - Tuy nhiên, nguy cơ tăng cao ở nhóm **nam quan hệ đồng giới (MSM) nhiễm HIV** do quan hệ thô bạo gây tổn thương niêm mạc trực tràng.
-   - Tỷ lệ lây truyền mẹ sang con (MTCT) chỉ khoảng **4% – 8%** (tăng lên 15% nếu mẹ đồng nhiễm HIV).
-
-
----
-
-## 4. Diễn Tiến Tự Nhiên (70-85% Mạn Tính) {#sec-4}
-Khác với viêm gan B (người lớn nhiễm 95% tự khỏi), **nhiễm HCV ở người lớn có 70% – 85% tiến triển thành viêm gan mạn tính**:
-
 
 <div class="flowchart-card">
   <div class="flowchart-header">
-    <div class="flowchart-title"><i class="fa-solid fa-route" style="color: var(--color-primary, #0284c7);"></i> SƠ ĐỒ LÂM SÀNG: Nhiễm HCV Cấp Tính</div>
-    <span class="badge badge-blue">Pure Orthogonal SVG</span>
+    <div class="flowchart-title"><i class="fa-solid fa-route" style="color: var(--color-primary, #0284c7);"></i> Động Học Tiến Triển Tự Nhiên Của Nhiễm Vi Rút Viêm Gan C (HCV)</div>
+    <span class="mdx-diagram-badge">Pure Editorial SVG</span>
   </div>
   <div class="flowchart-svg-container">
-    <svg class="flowchart-svg" viewBox="0 0 880 154" width="880" height="154" xmlns="http://www.w3.org/2000/svg">
+    <svg class="flowchart-svg" viewBox="0 0 880 390" width="880" height="390" xmlns="http://www.w3.org/2000/svg">
       <defs>
-        <marker id="arrBlue" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
-          <path d="M 0 1.5 L 8 5 L 0 8.5 z" fill="#0284c7"/>
+        <marker id="arr-hcv-green" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+          <path d="M 0 1.5 L 8 5 L 0 8.5 z" fill="#059669" />
         </marker>
-        <marker id="arrGreen" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
-          <path d="M 0 1.5 L 8 5 L 0 8.5 z" fill="#059669"/>
+        <marker id="arr-hcv-amber" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+          <path d="M 0 1.5 L 8 5 L 0 8.5 z" fill="#d97706" />
         </marker>
-        <marker id="arrAmber" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
-          <path d="M 0 1.5 L 8 5 L 0 8.5 z" fill="#d97706"/>
-        </marker>
-        <marker id="arrRed" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
-          <path d="M 0 1.5 L 8 5 L 0 8.5 z" fill="#dc2626"/>
+        <marker id="arr-hcv-red" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+          <path d="M 0 1.5 L 8 5 L 0 8.5 z" fill="#dc2626" />
         </marker>
       </defs>
 
-      {/*  */}
-      <rect x="182" y="20" width="516" height="96" rx="10" fill="rgba(16, 185, 129, 0.08)" stroke="var(--color-success, #10b981)" stroke-width="1.8"/>
-      <text x="440" y="42" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-weight="800" font-size="12" fill="var(--color-success, #10b981)">Nhiễm HCV Cấp Tính</text>
-      <text x="206" y="64" text-anchor="start" font-family="'Plus Jakarta Sans', sans-serif" font-size="11" fill="var(--color-text, #0f172a)">• ► 15% – 30%: Tự đào thải virus và hồi phục tự nhiên</text>
-      <text x="206" y="82" text-anchor="start" font-family="'Plus Jakarta Sans', sans-serif" font-size="11" fill="var(--color-text, #0f172a)">  (anti-HCV (+), HCV RNA (-))</text>
-      <text x="206" y="100" text-anchor="start" font-family="'Plus Jakarta Sans', sans-serif" font-size="11" fill="var(--color-text, #0f172a)">• ► 2% – 4%/năm: Ung thư gan nguyên phát (HCC)</text>
+      {/* Root: Exposure */}
+      <rect x="270" y="16" width="340" height="62" rx="12" fill="var(--color-primary-hl, rgba(2, 132, 199, 0.08))" stroke="#0284c7" stroke-width="2" />
+      <text x="440" y="42" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-size="13.5" font-weight="800" fill="#0284c7">PHƠI NHIỄM HCV (HCV Exposure)</text>
+      <text x="440" y="62" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-size="10.5" fill="var(--color-text-muted, #475569)">Xâm nhập qua đường máu / tiêm chích / thủ thuật không an toàn</text>
+
+      {/* Split Connectors */}
+      <path d="M 440 78 L 440 104 L 210 104 L 210 132" fill="none" stroke="#059669" stroke-width="2" marker-end="url(#arr-hcv-green)" />
+      <path d="M 440 78 L 440 104 L 645 104 L 645 132" fill="none" stroke="#d97706" stroke-width="2" marker-end="url(#arr-hcv-amber)" />
+
+      {/* Left: Spontaneous Clearance */}
+      <rect x="55" y="138" width="310" height="86" rx="12" fill="var(--color-success-hl, rgba(16, 185, 129, 0.08))" stroke="#059669" stroke-width="1.8" />
+      <rect x="70" y="150" width="118" height="18" rx="6" fill="#059669" />
+      <text x="129" y="162.5" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-size="9" font-weight="800" fill="#ffffff">TỰ THANH THẢI</text>
+      <text x="70" y="188" font-family="'Plus Jakarta Sans', sans-serif" font-size="14" font-weight="900" fill="#059669">15% – 45% Khỏi Tự Nhiên</text>
+      <text x="70" y="208" font-family="'Plus Jakarta Sans', sans-serif" font-size="10.5" fill="var(--color-text-muted, #475569)">Spontaneous clearance nhờ đáp ứng miễn dịch tự nhiên</text>
+
+      {/* Right: Chronic HCV */}
+      <rect x="460" y="138" width="370" height="86" rx="12" fill="var(--color-warning-hl, rgba(245, 158, 11, 0.08))" stroke="#d97706" stroke-width="1.8" />
+      <rect x="475" y="150" width="146" height="18" rx="6" fill="#d97706" />
+      <text x="548" y="162.5" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-size="9" font-weight="800" fill="#ffffff">TIẾN TRIỂN MẠN TÍNH</text>
+      <text x="475" y="188" font-family="'Plus Jakarta Sans', sans-serif" font-size="14" font-weight="900" fill="#d97706">55% – 85% Nhiễm HCV Mạn Tính</text>
+      <text x="475" y="208" font-family="'Plus Jakarta Sans', sans-serif" font-size="10.5" fill="var(--color-text-muted, #475569)">Diễn tiến thầm lặng qua nhiều thập kỷ • Chữa khỏi &gt;95% bằng DAA</text>
+
+      {/* Down arrow to Cirrhosis */}
+      <line x1="645" y1="224" x2="645" y2="256" stroke="#dc2626" stroke-width="2" marker-end="url(#arr-hcv-red)" />
+
+      {/* Cirrhosis */}
+      <rect x="460" y="262" width="370" height="50" rx="10" fill="var(--color-danger-hl, rgba(239, 68, 68, 0.08))" stroke="#dc2626" stroke-width="1.8" />
+      <text x="645" y="284" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-size="12.5" font-weight="800" fill="#dc2626">XƠ GAN (Cirrhosis): 15% – 30% trong 20 năm</text>
+      <text x="645" y="302" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-size="10" fill="var(--color-text-muted, #475569)">Nguy cơ cao suy gan mất bù &amp; tăng áp lực tĩnh mạch cửa</text>
+
+      {/* Down arrow to HCC */}
+      <line x1="645" y1="312" x2="645" y2="334" stroke="#dc2626" stroke-width="2" marker-end="url(#arr-hcv-red)" />
+
+      {/* HCC */}
+      <rect x="460" y="340" width="370" height="38" rx="10" fill="#dc2626" />
+      <text x="645" y="363" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-size="12" font-weight="800" fill="#ffffff">SUY GAN MẤT BÙ &amp; UNG THƯ TẾ BÀO GAN (HCC)</text>
+
+      {/* DAA Rescue Note on Left Bottom */}
+      <rect x="55" y="262" width="310" height="116" rx="12" fill="var(--color-surface-2, #f8fafc)" stroke="#0284c7" stroke-width="1.5" stroke-dasharray="5 4" />
+      <text x="72" y="286" font-family="'Plus Jakarta Sans', sans-serif" font-size="11.5" font-weight="800" fill="#0284c7">Can Thiệp Đảo Ngược Bằng DAA</text>
+      <text x="72" y="307" font-family="'Plus Jakarta Sans', sans-serif" font-size="10.2" fill="var(--color-text, #0f172a)">• Điều trị sớm chặn tiến triển xơ gan &amp; HCC</text>
+      <text x="72" y="326" font-family="'Plus Jakarta Sans', sans-serif" font-size="10.2" fill="var(--color-text, #0f172a)">• Phác đồ uống 12 tuần đạt SVR12 &gt; 95%</text>
+      <text x="72" y="345" font-family="'Plus Jakarta Sans', sans-serif" font-size="10.2" fill="#dc2626" font-weight="700">• Nếu đã F3/F4: vẫn phải tầm soát HCC</text>
+      <text x="72" y="363" font-family="'Plus Jakarta Sans', sans-serif" font-size="10.2" fill="#dc2626" font-weight="700">  định kỳ mỗi 6 tháng sau khi khỏi HCV</text>
     </svg>
   </div>
 </div>
 
+Về mặt động học miễn dịch, sau khi xâm nhập, khoảng **15% – 45% người nhiễm HCV có khả năng tự thanh thải vi rút** nhờ đáp ứng miễn dịch tự nhiên. Tuy nhiên, phần lớn còn lại — từ **55% đến 85%** — sẽ tiến triển thành **nhiễm HCV mạn tính (chronic HCV infection)**. Nhiễm HCV mạn tính diễn tiến thầm lặng qua nhiều thập kỷ; ước tính khoảng **15% đến 30% số người nhiễm HCV mạn tính sẽ tiến triển thành xơ gan trong vòng 20 năm**. Khi đã xuất hiện xơ gan, bệnh nhân phải đối mặt với nguy cơ cao bị suy gan mất bù và biến chứng ung thư biểu mô tế bào gan (HCC).
 
 ---
 
-## 5. Gánh Nặng Dịch Tễ Toàn Cầu & VN {#sec-5}
-<EpiAlert type="pearl" title="Cách Mạng DAAs: Chữa Khỏi Hoàn Toàn Viêm Gan C Với Tỷ Lệ &gt; 95%">
-  Sự ra đời của các thuốc DAAs (Direct-Acting Antivirals) đường uống từ năm 2014 đã thay đổi hoàn toàn cục diện điều trị:
-  - **Cơ chế tác động**: Ức chế chọn lọc 3 enzym sống còn của virus:
-    1. *Ức chế Protease NS3/4A*: Glecaprevir, Grazoprevir, Voxilaprevir.
-    2. *Ức chế Phức hợp sao chép NS5A*: Velpatasvir, Daclatasvir, Ledipasvir, Pibrentasvir.
-    3. *Ức chế Polymerase NS5B*: Sofosbuvir (Nucleotide analogue).
-  - **Hiệu quả điều trị**: Phác đồ uống 1 viên/ngày trong **12 tuần** giúp đạt **SVR12 (Sustained Virologic Response - sạch virus sau 12 tuần ngưng thuốc) > 95% – 98%**, dung nạp tuyệt vời và hầu như không có tác dụng phụ nghiêm trọng.
-</EpiAlert>
+## 2. Gánh Nặng Dịch Tễ Học HCV Toàn Cầu &amp; Các Đường Lây Truyền {#sec-2}
 
+Theo báo cáo cập nhật của Tổ chức Y tế Thế giới (WHO), **viêm gan B và C đóng góp tới hơn 95% tổng số ca tử vong do viêm gan vi rút toàn cầu**.
+
+<div class="table-card">
+  <div class="table-header">
+    <div class="table-title"><i class="fa-solid fa-globe"></i> Gánh Nặng Dịch Tễ HCV Toàn Cầu (WHO 2024)</div>
+    <span class="table-badge">Global Hepatitis Report 2024</span>
+  </div>
+  <div class="table-responsive">
+    <table class="table-modern comparison-table">
+      <thead>
+        <tr>
+          <th style="width: 38%;">Chỉ Số Dịch Tễ Học</th>
+          <th style="width: 28%;">Số Liệu Toàn Cầu (2024)</th>
+          <th style="width: 34%;">Khoảng Tin Cậy &amp; Diễn Biến So Với 2015</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Số người nhiễm HCV mạn hoạt thái (Viremic)</td>
+          <td class="cell-info">47 triệu người</td>
+          <td>95% UI: 31–71 triệu — <span class="rx-tag success">Giảm 20%</span> (từ 59 triệu năm 2015)</td>
+        </tr>
+        <tr>
+          <td>Số ca nhiễm mới hàng năm (Incidence)</td>
+          <td class="cell-warning">0,9 triệu ca/năm</td>
+          <td>95% UI: 0,6–1,4 triệu — <span class="rx-tag warn">Chỉ giảm 8,1%</span> (đích 2030: giảm 80%)</td>
+        </tr>
+        <tr>
+          <td>Số ca tử vong hàng năm (Mortality)</td>
+          <td class="cell-danger">240.000 ca/năm</td>
+          <td>95% UI: 160.000–370.000 — <span class="rx-tag success">Giảm 12%</span> (2015–2024)</td>
+        </tr>
+        <tr>
+          <td>Tỷ lệ chữa khỏi với phác đồ DAA (SVR12)</td>
+          <td class="cell-success">&gt; 95% (trong 12 tuần)</td>
+          <td>Liệu pháp đường uống toàn kiểu gen, tạo bước ngoặt giảm tử vong</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+</div>
+
+### A. Tỷ Lệ Lưu Hành, Mắc Mới &amp; Tử Vong (Prevalence, Incidence &amp; Mortality)
+
+- **Tỷ lệ lưu hành mạn tính (Viremic HCV Prevalence):** Tính đến năm 2024, toàn cầu có **47 triệu người** (95% UI: 31–71 triệu) sống chung với nhiễm HCV có hoạt thái vi rút, **giảm 20%** so với mốc 59 triệu người vào năm 2015 nhờ mở rộng tiếp cận các liệu pháp DAA ngắn hạn.
+- **Tỷ lệ mắc mới (Incidence):** Năm 2024 ghi nhận khoảng **0,9 triệu ca nhiễm HCV mới** (95% UI: 0,6–1,4 triệu). Tỷ lệ mắc mới toàn cầu **chỉ giảm 8,1% so với năm 2015** — tốc độ giảm còn rất chậm so với mục tiêu cắt giảm 80% vào năm 2030 của WHO.
+- **Tỷ lệ tử vong (Mortality):** Năm 2024 ghi nhận khoảng **240.000 người tử vong** do các biến chứng xơ gan và HCC liên quan đến HCV (95% UI: 160.000–370.000), **giảm 12% trong giai đoạn 2015–2024** nhờ tác động tích cực của thuốc điều trị DAA.
+
+### B. Phương Thức Lây Truyền Dịch Tễ (Transmission Routes)
+
+HCV lây truyền chủ yếu qua **đường máu (bloodborne transmission)**:
+
+<div class="matrix-grid">
+  <div class="matrix-card card-red">
+    <div class="matrix-card-hdr">
+      <div class="matrix-card-title"><i class="fa-solid fa-syringe"></i> 1. Dùng Chung Kim Tiêm (PWID)</div>
+      <span class="rx-tag danger">44% Ca Mới Toàn Cầu</span>
+    </div>
+    <div class="matrix-card-desc">
+      Dùng chung kim tiêm ở người tiêm chích ma túy (<em>people who inject drugs - PWID</em>) là nguồn lây mới lớn nhất, chiếm tới <strong>44% tổng số ca nhiễm HCV mới trên toàn thế giới</strong>.
+    </div>
+  </div>
+  <div class="matrix-card card-orange">
+    <div class="matrix-card-hdr">
+      <div class="matrix-card-title"><i class="fa-solid fa-kit-medical"></i> 2. Tiêm Truyền &amp; Thủ Thuật Không An Toàn</div>
+      <span class="rx-tag warn">Y Tế / Can Thiệp</span>
+    </div>
+    <div class="matrix-card-desc">
+      Sử dụng lại dụng cụ y tế hoặc kim tiêm chưa qua tiệt trùng đúng quy chuẩn trong tiêm truyền, thủ thuật can thiệp xâm lấn và lọc máu.
+    </div>
+  </div>
+  <div class="matrix-card card-purple">
+    <div class="matrix-card-hdr">
+      <div class="matrix-card-title"><i class="fa-solid fa-droplet"></i> 3. Truyền Máu Chưa Qua Sàng Lọc</div>
+      <span class="rx-tag alternative">Nguyên Nhân Lịch Sử</span>
+    </div>
+    <div class="matrix-card-desc">
+      Là nguyên nhân lịch sử trước kỷ nguyên sàng lọc máu chặt chẽ, nhưng vẫn còn tồn tại ở một số quốc gia thu nhập thấp có hệ thống an toàn truyền máu hạn chế.
+    </div>
+  </div>
+  <div class="matrix-card card-teal">
+    <div class="matrix-card-hdr">
+      <div class="matrix-card-title"><i class="fa-solid fa-person-pregnant"></i> 4. Tình Dục &amp; Mẹ Sang Con (MTCT)</div>
+      <span class="rx-tag preferred">Thấp Hơn HBV</span>
+    </div>
+    <div class="matrix-card-desc">
+      Lây truyền qua đường tình dục và từ mẹ sang con (<em>mother-to-child transmission - MTCT</em>) đều có <strong>tỷ lệ lây truyền thấp hơn đáng kể so với HBV</strong>.
+    </div>
+  </div>
+</div>
 
 ---
 
-## 6. Kỷ Nguyên DAAs & Đáp Ứng SVR12 {#sec-6}
-<EpiAlert type="surveillance" title="Chiến Lược 'Find - Test - Treat' và Chương Trình Giảm Hại (Harm Reduction)">
-  1. **Chương trình Giảm hại (Harm Reduction)**: Cung cấp bơm kim tiêm sạch miễn phí (NSP) và điều trị thay thế nghiện các chất dạng thuốc phiện bằng Methadone/Buprenorphine (OST) cho nhóm PWID để cắt đứt chuỗi lây truyền.
-  2. **Micro-elimination (Loại trừ vi mô)**: Tập trung xét nghiệm và điều trị triệt để cho các quần thể tập trung: trại giam, trung tâm cai nghiện, bệnh nhân chạy thận nhân tạo, bệnh nhân đồng nhiễm HIV/HCV.
-  3. **Cảnh báo Tái nhiễm (Reinfection)**: Điều trị khỏi bằng DAAs **không tạo miễn dịch bảo vệ lâu dài**. Bệnh nhân có hành vi nguy cơ tiếp diễn (tiếp tục tiêm chích chung) có tỷ lệ tái nhiễm từ 2% đến 6% mỗi năm, đòi hỏi phải lặp lại xét nghiệm HCV RNA định kỳ hàng năm.
+## 3. Dịch Tễ Học Viêm Gan C Tại Việt Nam: Số Liệu &amp; Phân Bố Kiểu Gen {#sec-3}
+
+Việt Nam hiện xếp **thứ 4 trong khu vực Tây Thái Bình Dương về gánh nặng bệnh gan**.
+
+<div class="flowchart-card">
+  <div class="flowchart-header">
+    <div class="flowchart-title"><i class="fa-solid fa-map-location-dot" style="color: var(--color-primary, #0284c7);"></i> Tổng Quan Dịch Tễ Học Viêm Gan C Tại Việt Nam (QĐ 2855/QĐ-BYT 2024)</div>
+    <span class="mdx-diagram-badge">BYT • WHO • US CDC</span>
+  </div>
+  <div class="flowchart-svg-container">
+    <svg class="flowchart-svg" viewBox="0 0 880 295" width="880" height="295" xmlns="http://www.w3.org/2000/svg">
+      <defs>
+        <marker id="arr-hcv-vn-blue" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+          <path d="M 0 1.5 L 8 5 L 0 8.5 z" fill="#0284c7" />
+        </marker>
+        <marker id="arr-hcv-vn-red" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+          <path d="M 0 1.5 L 8 5 L 0 8.5 z" fill="#dc2626" />
+        </marker>
+        <marker id="arr-hcv-vn-teal" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+          <path d="M 0 1.5 L 8 5 L 0 8.5 z" fill="#0d9488" />
+        </marker>
+      </defs>
+
+      {/* Root */}
+      <rect x="250" y="16" width="380" height="82" rx="14" fill="var(--color-warning-hl, rgba(245, 158, 11, 0.08))" stroke="#d97706" stroke-width="2" />
+      <rect x="315" y="26" width="250" height="18" rx="9" fill="#d97706" />
+      <text x="440" y="38.5" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-size="9.2" font-weight="800" fill="#ffffff">XẾP THỨ 4 TÂY THÁI BÌNH DƯƠNG VỀ BỆNH GAN</text>
+      <text x="440" y="66" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-size="21" font-weight="900" fill="#b45309">Anti-HCV Dân Số Chung: ~1,0%</text>
+      <text x="440" y="86" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-size="10.2" font-weight="600" fill="var(--color-text-muted, #475569)">Điều tra giám sát huyết thanh học 2018 • Tăng vọt ở PWID &amp; HIV</text>
+
+      {/* Connectors */}
+      <path d="M 440 98 L 440 128 L 155 128 L 155 158" fill="none" stroke="#0284c7" stroke-width="2" marker-end="url(#arr-hcv-vn-blue)" />
+      <path d="M 440 98 L 440 158" fill="none" stroke="#dc2626" stroke-width="2" marker-end="url(#arr-hcv-vn-red)" />
+      <path d="M 440 98 L 440 128 L 725 128 L 725 158" fill="none" stroke="#0d9488" stroke-width="2" marker-end="url(#arr-hcv-vn-teal)" />
+
+      {/* Left: Chronic Pool */}
+      <rect x="25" y="164" width="260" height="108" rx="12" fill="var(--color-surface-2, #f8fafc)" stroke="#0284c7" stroke-width="1.8" />
+      <rect x="39" y="176" width="136" height="18" rx="6" fill="#0284c7" />
+      <text x="107" y="188.5" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-size="9" font-weight="800" fill="#ffffff">QUY MÔ NHIỄM MẠN</text>
+      <text x="39" y="216" font-family="'Plus Jakarta Sans', sans-serif" font-size="15" font-weight="900" fill="#0284c7">&gt; 900.000 Người</text>
+      <text x="39" y="236" font-family="'Plus Jakarta Sans', sans-serif" font-size="10.2" fill="var(--color-text-muted, #475569)">• Ước tính BYT, WHO &amp; US CDC (2021)</text>
+      <text x="39" y="254" font-family="'Plus Jakarta Sans', sans-serif" font-size="10.2" fill="var(--color-text-muted, #475569)">• Tập trung cao ở PWID &amp; người nhiễm HIV</text>
+
+      {/* Center: Mortality */}
+      <rect x="310" y="164" width="260" height="108" rx="12" fill="var(--color-surface-2, #f8fafc)" stroke="#dc2626" stroke-width="1.8" />
+      <rect x="324" y="176" width="132" height="18" rx="6" fill="#dc2626" />
+      <text x="390" y="188.5" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-size="9" font-weight="800" fill="#ffffff">TỬ VONG HÀNG NĂM</text>
+      <text x="324" y="216" font-family="'Plus Jakarta Sans', sans-serif" font-size="15" font-weight="900" fill="#dc2626">~5.000 Ca / Năm</text>
+      <text x="324" y="236" font-family="'Plus Jakarta Sans', sans-serif" font-size="10.2" fill="var(--color-text-muted, #475569)">• Chủ yếu do Xơ gan mất bù &amp; HCC</text>
+      <text x="324" y="254" font-family="'Plus Jakarta Sans', sans-serif" font-size="10.2" fill="var(--color-text-muted, #475569)">• Có thể ngăn ngừa nếu điều trị DAA sớm</text>
+
+      {/* Right: Genotypes */}
+      <rect x="595" y="164" width="260" height="108" rx="12" fill="var(--color-surface-2, #f8fafc)" stroke="#0d9488" stroke-width="1.8" />
+      <rect x="609" y="176" width="144" height="18" rx="6" fill="#0d9488" />
+      <text x="681" y="188.5" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-size="9" font-weight="800" fill="#ffffff">KIỂU GEN PHỔ BIẾN VN</text>
+      <text x="609" y="216" font-family="'Plus Jakarta Sans', sans-serif" font-size="15" font-weight="900" fill="#0d9488">Genotype 1 &amp; 6</text>
+      <text x="609" y="236" font-family="'Plus Jakarta Sans', sans-serif" font-size="10.2" fill="var(--color-text-muted, #475569)">• Phổ biến nhất theo QĐ 2855/QĐ-BYT</text>
+      <text x="609" y="254" font-family="'Plus Jakarta Sans', sans-serif" font-size="10.2" fill="var(--color-text-muted, #475569)">• Genotype 2 &amp; 3 ít gặp hơn (TP.HCM: 2a)</text>
+    </svg>
+  </div>
+</div>
+
+### A. Tỷ Lệ Lưu Hành Quốc Gia &amp; Khảo Sát Nội Địa
+
+<div class="matrix-grid">
+  <div class="matrix-card card-orange">
+    <div class="matrix-card-hdr">
+      <div class="matrix-card-title"><i class="fa-solid fa-chart-line"></i> Giám Sát Quốc Gia (BYT • WHO • US CDC)</div>
+      <span class="rx-tag warn">~1% • &gt; 900.000 Ca</span>
+    </div>
+    <div class="matrix-card-desc">
+      Theo điều tra giám sát huyết thanh học năm 2018, <strong>tỷ lệ nhiễm HCV mạn tính trong cộng đồng dân cư chung tại Việt Nam khoảng 1%</strong>, nhưng <strong>tăng vọt ở nhóm nguy cơ cao</strong> (PWID và người sống chung với HIV). Theo ước tính gánh nặng bệnh tật năm 2021 (Bộ Y tế, WHO, US CDC), Việt Nam có <strong>hơn 900.000 người nhiễm HCV mạn tính</strong> với khoảng <strong>5.000 trường hợp tử vong mỗi năm</strong> do bệnh gan liên quan đến HCV.
+    </div>
+  </div>
+  <div class="matrix-card card-teal">
+    <div class="matrix-card-hdr">
+      <div class="matrix-card-title"><i class="fa-solid fa-dna"></i> Phân Bố Kiểu Gen &amp; Khảo Sát Trung Tâm</div>
+      <span class="rx-tag preferred">Genotype 1 &amp; 6</span>
+    </div>
+    <div class="matrix-card-desc">
+      Theo <strong>Quyết định 2855/QĐ-BYT</strong>, hai kiểu gen phổ biến nhất tại nước ta là <strong>kiểu gen 1 và kiểu gen 6</strong> (kiểu gen 2 và 3 ít gặp hơn). Phân tích dịch tễ phân tử tại <strong>TP. Hồ Chí Minh</strong> (Tran và cs.) trên bệnh nhân bệnh gan ghi nhận tỷ lệ HCV <strong>19,2%</strong>, trong đó <strong>kiểu gen 2a chiếm 33,3%</strong> số ca phân lập. Tại <strong>Nha Trang</strong> (Buchy và cs.), bệnh nhân tăng men gan có tỷ lệ dương tính với anti-HCV là <strong>9%</strong>.
+    </div>
+  </div>
+</div>
+
+---
+
+## 4. Nguy Cơ Đồng Nhiễm &amp; Nhận Thức Lâm Sàng Về Biến Chứng {#sec-4}
+
+Trong thực hành lâm sàng, bệnh nhân nhiễm HCV không tồn tại đơn lẻ mà thường đối mặt với các tình trạng đồng nhiễm phức tạp do chia sẻ chung đường lây truyền qua máu:
+
+<div class="matrix-grid">
+  <div class="matrix-card card-red">
+    <div class="matrix-card-hdr">
+      <div class="matrix-card-title"><i class="fa-solid fa-skull-crossbones"></i> A. Đồng Nhiễm HBV / HCV</div>
+      <span class="rx-tag danger">Tử Vong ×32,9 • HCC &gt; ×32</span>
+    </div>
+    <div class="matrix-card-desc">
+      Đồng nhiễm vi rút viêm gan B và C gia tăng nghiêm trọng mức độ tổn thương tế bào gan và tốc độ xơ hóa. Phân tích gộp và các nghiên cứu hệ thống ghi nhận bệnh nhân đồng nhiễm HBV/HCV có <strong>nguy cơ tử vong liên quan đến bệnh gan tăng gấp 32,9 lần</strong> so với người không nhiễm, và <strong>nguy cơ phát triển HCC tăng cao hơn 32 lần</strong> (vượt trội so với nguy cơ độc lập của đơn nhiễm HBV hay HCV).
+    </div>
+  </div>
+  <div class="matrix-card card-purple">
+    <div class="matrix-card-hdr">
+      <div class="matrix-card-title"><i class="fa-solid fa-shield-virus"></i> B. Đồng Nhiễm HIV / HCV</div>
+      <span class="rx-tag alternative">Xơ Gan Nhanh</span>
+    </div>
+    <div class="matrix-card-desc">
+      Quần thể đồng nhiễm <strong>HIV/HCV</strong> có tỷ lệ tiến triển xơ gan nhanh hơn rõ rệt và nguy cơ tử vong do biến chứng gan gia tăng đáng kể nếu không được khởi trị phác đồ DAA kịp thời.
+    </div>
+  </div>
+</div>
+
+<EpiAlert type="danger" title="Cảnh Báo Lâm Sàng: Sàng Lọc Đồng Nhiễm Trước Khi Khởi Trị DAA">
+  Tại quốc gia có tỷ lệ lưu hành HBsAg cao như Việt Nam (9,4%), mọi bệnh nhân được chẩn đoán viêm gan C đều cần đánh giá đồng thời tình trạng nhiễm **HBV** và **HIV** để quản lý toàn diện nguy cơ tiến triển xơ gan/HCC vượt trội và phòng ngừa tái hoạt HBV trong quá trình điều trị DAA.
 </EpiAlert>
 
-## 7. Tài Liệu Tham Khảo EBM {#sec-7}
-<div class="citation-box">
-  <ol style="margin: 0; padding-left: 1.25rem; line-height: 1.8; color: var(--color-text-muted, #475569); font-size: 0.88rem;">
-    <li><strong>Bộ Y Tế Việt Nam (2024)</strong>. <em>Hướng dẫn chẩn đoán và điều trị bệnh Viêm gan vi rút C</em> (Ban hành kèm theo Quyết định số 2855/QĐ-BYT).</li>
-    <li><strong>World Health Organization (2024)</strong>. <em>Updated guidelines on the management of chronic hepatitis C</em>. Geneva: WHO.</li>
-    <li><strong>European Association for the Study of the Liver (EASL 2020)</strong>. <em>Clinical Practice Guidelines on treatment of hepatitis C</em>. Journal of Hepatology, 73(5), 1170-1218.</li>
-    <li><strong>Manns, M. P. et al. (2017)</strong>. <em>Hepatitis C virus infection</em>. Nature Reviews Disease Primers, 3, 17006.</li>
+---
+
+## 5. Tháp Quản Lý Bệnh &amp; Mục Tiêu Loại Trừ Năm 2030 (Cascade of Care &amp; Elimination Targets) {#sec-5}
+
+Sự ra đời của **thuốc kháng vi rút tác động trực tiếp (DAAs)** đường uống với liệu trình ngắn **12 tuần** đã tạo nên cuộc cách mạng trong điều trị HCV, đạt **tỷ lệ đáp ứng vi rút bền vững (sustained virological response - SVR / tỷ lệ chữa khỏi) &gt; 95%**. Tuy nhiên, khoảng trống tiếp cận điều trị toàn cầu vẫn rất lớn.
+
+<div class="flowchart-card">
+  <div class="flowchart-header">
+    <div class="flowchart-title"><i class="fa-solid fa-chart-column" style="color: var(--color-primary, #0284c7);"></i> Khoảng Trống Quản Lý HCV Toàn Cầu &amp; Tiến Độ Hướng Tới WHO 2030</div>
+    <span class="mdx-diagram-badge">WHO Global Hepatitis Report 2024 (Box 1.2)</span>
+  </div>
+  <div class="flowchart-svg-container">
+    <svg class="flowchart-svg" viewBox="0 0 880 265" width="880" height="265" xmlns="http://www.w3.org/2000/svg">
+      {/* Left Panel: Care Gap */}
+      <rect x="20" y="18" width="415" height="228" rx="14" fill="var(--color-surface-2, #f8fafc)" stroke="var(--color-border, #cbd5e1)" stroke-width="1.5" />
+      <text x="40" y="45" font-family="'Plus Jakarta Sans', sans-serif" font-size="12" font-weight="800" fill="var(--color-text, #0f172a)">KHOẢNG TRỐNG TIẾP CẬN DAA TOÀN CẦU</text>
+
+      <text x="40" y="76" font-family="'Plus Jakarta Sans', sans-serif" font-size="10.5" font-weight="700" fill="var(--color-text-muted, #475569)">Đủ tiêu chuẩn điều trị DAA từ 2015 (Box 1.2)</text>
+      <rect x="40" y="84" width="375" height="32" rx="7" fill="#0284c7" opacity="0.9" />
+      <text x="227" y="104.5" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-size="12" font-weight="800" fill="#ffffff">68 Triệu người đủ chuẩn điều trị</text>
+
+      <text x="40" y="144" font-family="'Plus Jakarta Sans', sans-serif" font-size="10.5" font-weight="700" fill="#dc2626">ĐÃ CHẨN ĐOÁN nhưng CHƯA ĐƯỢC ĐIỀU TRỊ DAA</text>
+      <rect x="40" y="152" width="128" height="32" rx="7" fill="#dc2626" opacity="0.92" />
+      <text x="104" y="172.5" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-size="12" font-weight="800" fill="#ffffff">11 Triệu người</text>
+      <text x="180" y="172" font-family="'Plus Jakarta Sans', sans-serif" font-size="10.2" font-weight="700" fill="#dc2626">Chưa tiếp cận thuốc dù đã chẩn đoán!</text>
+
+      <rect x="40" y="198" width="375" height="34" rx="8" fill="var(--color-success-hl, rgba(16, 185, 129, 0.1))" stroke="#059669" stroke-width="1" />
+      <text x="227" y="219" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-size="10.8" font-weight="800" fill="#059669">Hiệu quả DAA 12 tuần: Chữa khỏi SVR12 &gt; 95%</text>
+
+      {/* Right Panel: Progress vs 2030 Target */}
+      <rect x="455" y="18" width="405" height="228" rx="14" fill="var(--color-surface-2, #f8fafc)" stroke="var(--color-border, #cbd5e1)" stroke-width="1.5" />
+      <text x="475" y="45" font-family="'Plus Jakarta Sans', sans-serif" font-size="12" font-weight="800" fill="var(--color-text, #0f172a)">TIẾN ĐỘ 2015–2024 vs. MỤC TIÊU WHO 2030</text>
+
+      {/* Incidence reduction bar */}
+      <text x="475" y="76" font-family="'Plus Jakarta Sans', sans-serif" font-size="10.5" font-weight="700" fill="var(--color-text, #0f172a)">Giảm ca nhiễm mới (Mục tiêu 2030: -80%)</text>
+      <rect x="475" y="84" width="365" height="24" rx="6" fill="var(--color-border, #e2e8f0)" opacity="0.45" />
+      <rect x="475" y="84" width="38" height="24" rx="6" fill="#d97706" />
+      <text x="522" y="100" font-family="'Plus Jakarta Sans', sans-serif" font-size="10.8" font-weight="800" fill="#d97706">Mới đạt -8,1% (còn cách rất xa -80%)</text>
+
+      {/* Mortality reduction bar */}
+      <text x="475" y="136" font-family="'Plus Jakarta Sans', sans-serif" font-size="10.5" font-weight="700" fill="var(--color-text, #0f172a)">Giảm ca tử vong HCV (Mục tiêu 2030: -65%)</text>
+      <rect x="475" y="144" width="365" height="24" rx="6" fill="var(--color-border, #e2e8f0)" opacity="0.45" />
+      <rect x="475" y="144" width="68" height="24" rx="6" fill="#0d9488" />
+      <text x="552" y="160" font-family="'Plus Jakarta Sans', sans-serif" font-size="10.8" font-weight="800" fill="#0d9488">Mới đạt -12% (cần tăng tốc mạnh mẽ)</text>
+
+      {/* Coverage goals */}
+      <rect x="475" y="184" width="176" height="48" rx="8" fill="var(--color-primary-hl, rgba(2, 132, 199, 0.1))" stroke="#0284c7" stroke-width="1.2" />
+      <text x="563" y="205" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-size="15" font-weight="900" fill="#0284c7">90%</text>
+      <text x="563" y="222" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-size="9.5" font-weight="700" fill="var(--color-text-muted, #475569)">Đích Chẩn Đoán 2030</text>
+
+      <rect x="664" y="184" width="176" height="48" rx="8" fill="var(--color-success-hl, rgba(16, 185, 129, 0.1))" stroke="#059669" stroke-width="1.2" />
+      <text x="752" y="205" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-size="15" font-weight="900" fill="#059669">80%</text>
+      <text x="752" y="222" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-size="9.5" font-weight="700" fill="var(--color-text-muted, #475569)">Đích Điều Trị 2030</text>
+    </svg>
+  </div>
+</div>
+
+### Mục Tiêu Loại Trừ Của WHO Đến Năm 2030 (WHO 2030 Targets)
+
+<div class="table-card">
+  <div class="table-header">
+    <div class="table-title"><i class="fa-solid fa-bullseye"></i> Đối Chiếu Tiến Độ Toàn Cầu Với 4 Mục Tiêu Loại Trừ HCV Năm 2030</div>
+    <span class="table-badge">GHSS 2022–2030</span>
+  </div>
+  <div class="table-responsive">
+    <table class="table-modern comparison-table">
+      <thead>
+        <tr>
+          <th style="width: 12%;" class="cell-center">STT</th>
+          <th style="width: 40%;">Mục Tiêu Cốt Lõi WHO 2030</th>
+          <th style="width: 24%;">Ngưỡng Đích 2030</th>
+          <th style="width: 24%;">Thực Trạng Hiện Tại</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td class="cell-center"><span class="score-badge score-blue">01</span></td>
+          <td>Giảm số ca nhiễm HCV mới (so với baseline 2015)</td>
+          <td class="cell-success">Giảm 80%</td>
+          <td class="cell-danger">Mới giảm 8,1%</td>
+        </tr>
+        <tr>
+          <td class="cell-center"><span class="score-badge score-blue">02</span></td>
+          <td>Giảm số ca tử vong do HCV</td>
+          <td class="cell-success">Giảm 65%</td>
+          <td class="cell-warning">Mới giảm 12%</td>
+        </tr>
+        <tr>
+          <td class="cell-center"><span class="score-badge score-blue">03</span></td>
+          <td>Tỷ lệ chẩn đoán người nhiễm HCV mạn</td>
+          <td class="cell-info">≥ 90%</td>
+          <td class="cell-warning">Còn khoảng trống lớn</td>
+        </tr>
+        <tr>
+          <td class="cell-center"><span class="score-badge score-blue">04</span></td>
+          <td>Tỷ lệ điều trị bệnh nhân đủ tiêu chuẩn chỉ định</td>
+          <td class="cell-info">≥ 80%</td>
+          <td class="cell-danger">11 triệu ca đã chẩn đoán chưa được điều trị</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+</div>
+
+---
+
+## 6. Khuyến Nghị Thực Hành Lâm Sàng Cho Bác Sĩ (Clinical Practice Recommendations) {#sec-6}
+
+Dựa trên *Hướng dẫn Chẩn đoán và Điều trị Viêm gan Vi rút C* của Bộ Y tế Việt Nam năm 2024 (**Quyết định 2855/QĐ-BYT**) và các khuyến cáo quốc tế:
+
+### Quy Trình Chẩn Đoán Lâm Sàng HCV (BYT 2024)
+
+<div class="flowchart-card">
+  <div class="flowchart-header">
+    <div class="flowchart-title"><i class="fa-solid fa-diagram-next" style="color: var(--color-primary, #0284c7);"></i> Lưu Đồ Khẳng Định Nhiễm HCV Mạn Tính (QĐ 2855/QĐ-BYT 2024)</div>
+    <span class="mdx-diagram-badge">2-Step Diagnostic Algorithm</span>
+  </div>
+  <div class="flowchart-svg-container">
+    <svg class="flowchart-svg" viewBox="0 0 880 390" width="880" height="390" xmlns="http://www.w3.org/2000/svg">
+      <defs>
+        <marker id="arr-diag-blue" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+          <path d="M 0 1.5 L 8 5 L 0 8.5 z" fill="#0284c7" />
+        </marker>
+        <marker id="arr-diag-green" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+          <path d="M 0 1.5 L 8 5 L 0 8.5 z" fill="#059669" />
+        </marker>
+        <marker id="arr-diag-red" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+          <path d="M 0 1.5 L 8 5 L 0 8.5 z" fill="#dc2626" />
+        </marker>
+      </defs>
+
+      {/* Step 1: Anti-HCV */}
+      <rect x="290" y="16" width="300" height="58" rx="12" fill="var(--color-primary-hl, rgba(2, 132, 199, 0.08))" stroke="#0284c7" stroke-width="2" />
+      <text x="440" y="41" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-size="13.5" font-weight="800" fill="#0284c7">Bước 1: Xét Nghiệm Sàng Lọc Anti-HCV</text>
+      <text x="440" y="60" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-size="10.2" fill="var(--color-text-muted, #475569)">Kháng thể kháng vi rút viêm gan C</text>
+
+      {/* Branch 1 */}
+      <path d="M 440 74 L 440 102 L 195 102 L 195 138" fill="none" stroke="#059669" stroke-width="2" marker-end="url(#arr-diag-green)" />
+      <rect x="242" y="92" width="84" height="20" rx="6" fill="var(--color-surface, #ffffff)" stroke="#059669" stroke-width="1.2" />
+      <text x="284" y="105.5" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-size="9.5" font-weight="800" fill="#059669">ÂM TÍNH</text>
+
+      <path d="M 440 74 L 440 102 L 620 102 L 620 138" fill="none" stroke="#dc2626" stroke-width="2" marker-end="url(#arr-diag-red)" />
+      <rect x="492" y="92" width="96" height="20" rx="6" fill="var(--color-surface, #ffffff)" stroke="#dc2626" stroke-width="1.2" />
+      <text x="540" y="105.5" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-size="9.5" font-weight="800" fill="#dc2626">DƯƠNG TÍNH</text>
+
+      {/* Left Outcome: Negative */}
+      <rect x="55" y="144" width="280" height="74" rx="12" fill="var(--color-success-hl, rgba(16, 185, 129, 0.08))" stroke="#059669" stroke-width="1.8" />
+      <text x="195" y="174" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-size="13" font-weight="800" fill="#059669">Không Nhiễm HCV</text>
+      <text x="195" y="196" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-size="10.2" fill="var(--color-text-muted, #475569)">(Hoặc đang trong giai đoạn cửa sổ)</text>
+
+      {/* Right Step 2: HCV RNA / HCVcAg */}
+      <rect x="445" y="144" width="350" height="74" rx="12" fill="var(--color-warning-hl, rgba(245, 158, 11, 0.08))" stroke="#d97706" stroke-width="1.8" />
+      <text x="620" y="173" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-size="13" font-weight="800" fill="#b45309">Bước 2: Xét Nghiệm HCV RNA hoặc HCVcAg</text>
+      <text x="620" y="195" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-size="10.2" fill="var(--color-text-muted, #475569)">Định tính/định lượng HCV RNA hoặc kháng nguyên lõi HCV</text>
+
+      {/* Branch 2 */}
+      <path d="M 620 218 L 620 246 L 435 246 L 435 282" fill="none" stroke="#0284c7" stroke-width="2" marker-end="url(#arr-diag-blue)" />
+      <rect x="476" y="236" width="84" height="20" rx="6" fill="var(--color-surface, #ffffff)" stroke="#0284c7" stroke-width="1.2" />
+      <text x="518" y="249.5" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-size="9.5" font-weight="800" fill="#0284c7">ÂM TÍNH</text>
+
+      <path d="M 620 218 L 620 246 L 735 246 L 735 282" fill="none" stroke="#dc2626" stroke-width="2" marker-end="url(#arr-diag-red)" />
+      <rect x="652" y="236" width="96" height="20" rx="6" fill="var(--color-surface, #ffffff)" stroke="#dc2626" stroke-width="1.2" />
+      <text x="700" y="249.5" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-size="9.5" font-weight="800" fill="#dc2626">DƯƠNG TÍNH</text>
+
+      {/* Bottom Left: Resolved */}
+      <rect x="300" y="288" width="270" height="82" rx="12" fill="var(--color-surface-2, #f8fafc)" stroke="#0284c7" stroke-width="1.6" />
+      <text x="435" y="318" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-size="12.5" font-weight="800" fill="#0284c7">Đã Khỏi Bệnh HCV</text>
+      <text x="435" y="338" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-size="10.2" fill="var(--color-text-muted, #475569)">hoặc Anti-HCV dương tính giả</text>
+      <text x="435" y="356" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-size="9.8" fill="var(--color-text-muted, #475569)">(Không có vi rút đang nhân lên)</text>
+
+      {/* Bottom Right: Active Infection */}
+      <rect x="595" y="288" width="265" height="82" rx="12" fill="#dc2626" />
+      <text x="727.5" y="316" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-size="12.5" font-weight="900" fill="#ffffff">VIÊM GAN C HIỆN NHIỄM</text>
+      <text x="727.5" y="336" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-size="10.5" font-weight="700" fill="#fee2e2">Chỉ định điều trị DAA (12 tuần)</text>
+      <text x="727.5" y="356" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-size="9.8" fill="#ffffff">Mạn tính: nhiễm &gt; 6 tháng + RNA/cAg(+)</text>
+    </svg>
+  </div>
+</div>
+
+### Ba Trụ Cột Thực Hành Lâm Sàng
+
+<div class="timeline-container">
+  <div class="timeline-step-card">
+    <div class="timeline-badge step-1">A</div>
+    <div class="timeline-content">
+      <h4>Chiến Lược Sàng Lọc &amp; Khẳng Định Chẩn Đoán <span class="rx-tag preferred">Anti-HCV ➔ HCV RNA / HCVcAg</span></h4>
+      <p><strong>Chỉ định sàng lọc chủ động Anti-HCV:</strong> người tiêm chích ma túy (PWID), bệnh nhân lọc máu chu kỳ, người nhiễm HIV, bệnh nhân nhận máu/chế phẩm máu trước thời kỳ kiểm soát chặt chẽ, và người có men gan AST/ALT tăng không rõ nguyên nhân.</p>
+      <p><strong>Tiêu chuẩn chẩn đoán Viêm gan C mạn tính:</strong> Thời gian nhiễm <strong>&gt; 6 tháng</strong>, <strong>Anti-HCV dương tính KÈM THEO HCV RNA dương tính (định tính/định lượng) hoặc kháng nguyên lõi HCV (HCVcAg) dương tính</strong>.</p>
+    </div>
+  </div>
+
+  <div class="timeline-step-card">
+    <div class="timeline-badge step-2">B</div>
+    <div class="timeline-content">
+      <h4>Khởi Động Điều Trị Bằng Phác Đồ DAA Toàn Kiểu Gen <span class="rx-tag success">SVR12 &gt; 95%</span></h4>
+      <p><strong>Chỉ định:</strong> Tất cả người bệnh được xác định viêm gan C mạn tính (HCV RNA(+) hoặc HCVcAg(+)) đều có chỉ định điều trị bằng thuốc DAA để loại trừ vi rút, ngăn ngừa xơ gan và ung thư gan.</p>
+      <p><strong>Lựa chọn ưu tiên (pan-genotypic):</strong> <strong>Sofosbuvir/Velpatasvir (SOF/VEL)</strong> hoặc <strong>Glecaprevir/Pibrentasvir (GLE/PIB)</strong> trong thời gian <strong>12 tuần</strong> — bao phủ hiệu quả cả 6 kiểu gen (bao gồm kiểu gen 1 và 6 phổ biến tại Việt Nam).</p>
+    </div>
+  </div>
+
+  <div class="timeline-step-card">
+    <div class="timeline-badge step-3">C</div>
+    <div class="timeline-content">
+      <h4>Đánh Giá SVR12 &amp; Tầm Soát Ung Thư Gan (HCC) Sau Điều Trị <span class="rx-tag danger">Bắt Buộc Ở F3 / F4</span></h4>
+      <p><strong>Đánh giá SVR12:</strong> Kiểm tra <strong>HCV RNA ở tuần thứ 12 sau khi hoàn thành đợt điều trị DAA</strong> để xác định đáp ứng vi rút bền vững (chữa khỏi hoàn toàn).</p>
+      <p><strong>Theo dõi bệnh nhân xơ gan/xơ hóa nặng:</strong> Duy trì <strong>tầm soát HCC định kỳ 6 tháng/lần</strong> bằng <strong>siêu âm bụng phối hợp với chỉ dấu sinh học AFP</strong> ở mọi bệnh nhân đã có xơ gan (F4) hoặc xơ hóa nặng (F3) trước điều trị.</p>
+    </div>
+  </div>
+</div>
+
+<EpiAlert type="pearl" title="Điểm Ngọc Lâm Sàng: Khỏi Vi Rút (SVR12) Không Xóa Bỏ Nguy Cơ HCC Ở Bệnh Nhân F3–F4">
+  Đối với bệnh nhân đã có **xơ gan (F4)** hoặc **xơ hóa nặng (F3)** trước khi khởi trị DAA, **ngay cả khi đã đạt SVR12 (chữa khỏi hoàn toàn HCV), nguy cơ phát triển ung thư biểu mô tế bào gan (HCC) vẫn còn tồn tại**. Bác sĩ lâm sàng tuyệt đối không ngừng chương trình **tầm soát HCC định kỳ mỗi 6 tháng** (siêu âm bụng + AFP) cho nhóm bệnh nhân này.
+</EpiAlert>
+
+---
+
+## 7. Tài Liệu Tham Khảo (Theo Chuẩn AMA) {#sec-7}
+
+<div class="citation-box" style="margin-top: 1.5rem; padding: 1.25rem 1.5rem; background: var(--color-surface, #ffffff); border: 1px solid var(--color-border, #cbd5e1); border-left: 4px solid var(--color-primary, #0284c7); border-radius: 12px; font-size: 0.88rem; line-height: 1.8; color: var(--color-text-muted, #475569);">
+  <strong style="color: var(--color-text, #0f172a); font-size: 0.95rem;"><i class="fa-solid fa-book-medical"></i> Trích Dẫn Y Văn &amp; Tài Liệu Tham Khảo Chuẩn AMA:</strong>
+  <ol style="margin: 0.65rem 0 0 0; padding-left: 1.25rem;">
+    <li>World Health Organization. <em>Global Health Sector Strategies on HIV, Viral Hepatitis and Sexually Transmitted Infections 2022–2030</em>. Geneva: World Health Organization; 2022.</li>
+    <li>Bộ Y tế Việt Nam. <em>Hướng dẫn Chẩn đoán và Điều trị Bệnh Viêm gan Vi rút C</em> (Ban hành kèm theo Quyết định số 2855/QĐ-BYT ngày 25 tháng 9 năm 2024). Hà Nội: Bộ Y tế; 2024.</li>
+    <li>World Health Organization. <em>Global Hepatitis Report 2024: Status of Progress Towards Elimination Targets</em>. Geneva: World Health Organization; 2024. (WHO Guidelines Document 9789240122383-eng).</li>
+    <li>European Association for the Study of the Liver (EASL). EASL Clinical Practice Guidelines on the management of hepatitis B virus infection. <em>J Hepatol</em>. 2025;82(5):1-82.</li>
+    <li>Terrault NA, Lok ASF, McMahon BJ, et al. Update on prevention, diagnosis, and treatment of chronic hepatitis B: AASLD 2018 hepatitis B guidance. <em>Hepatology</em>. 2018;67(4):1560-1599.</li>
+    <li>Ministry of Health of Vietnam. <em>National Guidelines for the Prevention and Management of Viral Hepatitis B and C</em>. Hanoi: Ministry of Health; 2015.</li>
+    <li>Tran HT, Corwin AL, Partida-Rodriguez O, et al. Prevalence of hepatitis virus types B through E and genotypic distribution of HBV and HCV in Ho Chi Minh City, Vietnam. <em>Hepatol Res</em>. 2003;26(4):275-280.</li>
+    <li>Buchy P, Vo SO, Foidart JB, et al. Prevalence of hepatitis A, B, C and E virus markers among patients with elevated levels of alanine aminotransferase and aspartate aminotransferase in Phnom Penh (Cambodia) and Nha Trang (Central Vietnam). <em>Bull Soc Pathol Exot</em>. 2004;97(3):165-171.</li>
+    <li>Jakobsen JC, Nielsen EE, Feinberg J, et al. Direct-acting antivirals for chronic hepatitis C. <em>Cochrane Database Syst Rev</em>. 2017;6(6):CD012143.</li>
+    <li>Polaris Observatory HCV Collaborators. Global change in hepatitis C virus prevalence during the DAA era (2015-2021): a modelling study. <em>Lancet Gastroenterol Hepatol</em>. 2022;7(5):406-417.</li>
   </ol>
 </div>
 
-
-{/*  */}
-<div class="btn-row">
+{/* HÀNG NÚT ĐIỀU HƯỚNG SPA */}
+<div class="btn-row" style="display: flex; gap: 1rem; margin-top: 2rem; flex-wrap: wrap;">
   <a href="#/basic-medical/dich-te-hoc" class="btn btn-primary">
     <i class="fa-solid fa-arrow-left"></i> Quay lại Mục Lục Dịch Tễ Học
   </a>

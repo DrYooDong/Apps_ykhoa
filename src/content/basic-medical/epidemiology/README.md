@@ -32,6 +32,7 @@ src/content/basic-medical/epidemiology/
 | **Xuất huyết tiêu hóa trên (UGIB)** | [`dth-xhth-tren.html`](./dth-xhth-tren.html) | Tiêu hóa - Gan mật | K92.0, K92.1, K92.2 | Mắc 48–160/100k dân/năm, tử vong giảm còn ~2%, NVUGIB vs Vỡ giãn TMTQ xơ gan (tử vong 15–20%), Nam 3:1 & phân tầng GBS &le; 1 (99% an toàn) |
 | **Xuất huyết tiêu hóa dưới (LGIB)** | [`dth-xhth-duoi.html`](./dth-xhth-duoi.html) | Tiêu hóa - Gan mật | K92.0, K92.1, K92.2 | Mắc 33–87/100k dân/năm (1,26/1.000 người-năm vượt XHTHT), già hóa dân số & Aspirin, tuổi TB 74, thang điểm Oakland (ESGE) & SALGIB VN |
 | **Bạch hầu (Diphtheria)** | [`dth-bach-hau.html`](./dth-bach-hau.html) | Truyền nhiễm & Hô hấp | A36 | R0: 1,7–4,3, ổ chứa bạch hầu da thầm lặng, POR tiếp xúc 11,94, đứt gãy DPT3 VN 2023 còn 64,9% & bùng phát Tây Phi 2023 |
+| **Viêm phổi (CAP, HAP & VAP)** | [`dth-viem-phoi.mdx`](./dth-viem-phoi.mdx) | Truyền nhiễm & Hô hấp | J12–J18 | Mắc LRTI/CAP ≥ 60t: 248,3/1.000, S. pneumoniae kháng Macrolide &gt; 90%, HAP/VAP tử vong 33–50%, A. baumannii kháng Carbapenem 70,4–100%, MDR OR = 5,17 |
 
 ---
 

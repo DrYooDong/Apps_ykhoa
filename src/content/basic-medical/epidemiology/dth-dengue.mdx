@@ -1,5 +1,5 @@
 ---
-title: "Dịch Tễ Học Sốt Xuất Huyết Dengue (DENV)"
+title: "Dịch Tễ Học Sốt Xuất Huyết Dengue: Từ Động Lực Học Quần Thể Đến Phân Tầng Rủi Ro Lâm Sàng"
 slug: "dth-dengue"
 code: "DTH-DEN"
 icd10: "ICD-10: A90–A91"
@@ -7,401 +7,854 @@ specialtyId: "epi-truyen-nhiem"
 category: "epidemiology"
 status: "published"
 version: "2.0.0"
-updatedAt: "2026-08-28"
-description: "Dịch tễ học Sốt xuất huyết Dengue (DENV): Phân tích toàn diện tam giác dịch tễ học, véc-tơ muỗi Aedes aegypti/albopictus, động thái chu kỳ lây truyền EIP/IIP, cơ chế tăng cường phụ thuộc kháng thể (ADE) và chiến lược kiểm soát véc-tơ chuẩn WHO & Bộ Y Tế."
+updatedAt: "2026-12-29"
+description: "Tổng hợp dịch tễ học Sốt xuất huyết Dengue cập nhật 2024–2025: gánh nặng toàn cầu (390 triệu ca/năm, SEARO 798.690 ca), vi rút học 4 týp huyết thanh (19 kiểu gen), cơ chế ADE và động học NS1/anti-NS1 IgG, nhóm nguy cơ cao, 4 chỉ số sinh học tiên lượng (hạ natri, tiểu cầu biphase, ferritin, tỷ lệ Lactate/Bicarbonate), sinh thái muỗi Aedes, đồng nhiễm vi khuẩn (thang điểm DDIS) và thuật toán chẩn đoán vi sinh theo ngày bệnh."
 tags:
   - "dengue"
+  - "sot-xuat-huyet"
   - "denv"
   - "aedes-aegypti"
+  - "aedes-albopictus"
   - "ade"
-  - "truyen-nhiem"
-  - "vector-borne"
+  - "ns1"
+  - "ddis"
+  - "ferritin"
+  - "lactate-bicarbonate"
+clinicalPearls:
+  - "Nhiễm thứ phát khác týp huyết thanh kích hoạt cơ chế Tăng cường Phụ thuộc Kháng thể (ADE): phức hợp DENV–IgG gắn thụ thể Fcγ làm bùng phát viremia, bão cytokine và sớm tạo phức hợp miễn dịch NS1/anti-NS1 IgG từ ngày thứ 4."
+  - "Không dựa vào số lượng tiểu cầu đơn độc (đáy ngày 6, hồi phục ngày 9): cần kết hợp xu hướng Hematocrit, hạ natri máu (< 135 mEq/L, gặp 29,3%–64,0%), Ferritin Ngày 1 (AUC = 0,789 cho DSS) và tỷ lệ Lactate/Bicarbonate ≥ 0,25 (AUC = 0,867, OR = 8,66)."
+  - "Đồng nhiễm vi khuẩn chiếm 14,3%–44,4% các ca tử vong liên quan Dengue; thang điểm DDIS ≥ 4 có độ đặc hiệu 94,4% (~95% thực sự đồng nhiễm), đòi hỏi cấy máu và kháng sinh phổ rộng ngay lập tức."
+  - "Trứng muỗi Aedes mang vi rút qua cơ chế truyền qua buồng trứng (Transovarial Transmission) chịu khô hạn nhiều tháng, giúp DENV tồn tại qua mùa khô và bùng phát ngay đầu mùa mưa trước ca bệnh người đầu tiên."
 metrics:
-  r0: "1.33 – 4.5 (phụ thuộc mật độ muỗi & nhiệt độ môi trường)"
-  incubationPeriod: "3 – 14 ngày (trung bình 4 – 7 ngày)"
-  eip: "8 – 12 ngày (ở 28°C–30°C trong muỗi Aedes)"
-  iip: "4 – 10 ngày (trong cơ thể người trước khi khởi phát sốt)"
-  vector: "Aedes aegypti (chính, 90%), Aedes albopictus (phụ)"
-  reservoir: "Người (vật chủ chính), khỉ (chu kỳ rừng nhiệt đới)"
-  modeOfTransmission: "Muỗi cái Aedes đốt hút máu truyền virus DENV"
-  caseFatalityRate: "< 1% (khi được bù dịch đúng phác đồ); 2 – 5% (thể sốc không điều trị)"
-  whoClassification: "Dengue không dấu hiệu cảnh báo / Dengue có dấu hiệu cảnh báo / Dengue nặng (Sốc, xuất huyết nặng, suy tạng)"
-  annualGlobalCases: "~390 triệu ca nhiễm/năm (96 triệu ca có biểu hiện lâm sàng)"
-  vietnamEndemicStatus: "Lưu hành lưu niên toàn quốc, đỉnh dịch vào mùa mưa (Tháng 5 - 11 tại miền Nam, Tháng 7 - 11 tại miền Bắc)"
-  vaccineStatus: "Dengvaxia (CYD-TDV - chỉ dùng cho người có tiền sử nhiễm), Qdenga (TAK-003 - dùng cho cả seronegative)"
+  r0: "2,0 – 4,5 (bùng phát mạnh trong đô thị nhiệt đới lưu hành 4 týp huyết thanh)"
+  incubationPeriod: "Ủ bệnh nội tại (IIP): 4 – 10 ngày | Ủ bệnh ngoại giới (EIP): 8 – 12 ngày (ở 28°C)"
+  eip: "8 – 12 ngày ở 28°C (rút ngắn mạnh trong khoảng nhiệt độ tối ưu 25°C – 32°C)"
+  iip: "4 – 10 ngày; phát hiện NS1/RT-PCR tối ưu Ngày 1–5, IgM/IgG sau Ngày 5–7"
+  vector: "Muỗi cái Aedes aegypti (nội thành, chính) và Aedes albopictus (bán nội thành/nông nghiệp, phụ)"
+  reservoir: "Người (nhiễm vi rút huyết cấp) & trứng muỗi Aedes (truyền qua buồng trứng qua mùa khô)"
+  modeOfTransmission: "Muỗi cái Aedes hút máu ban ngày (sáng sớm & chiều tà), truyền qua buồng trứng (muỗi), truyền dọc quanh sinh"
+  caseFatalityRate: "Chung tại VN/SEARO chuẩn phác đồ: < 0,5% | Dengue nặng (DSS/suy đa tạng không bù dịch kịp): 10% – 20%"
+  whoClassification: "Sốt xuất huyết Dengue / SXHD có dấu hiệu cảnh báo / SXHD nặng (Severe Dengue - DSS, xuất huyết nặng, suy tạng)"
+  annualGlobalCases: "~390 triệu ca nhiễm/năm (95% CI: 284–528 triệu); ~96 triệu ca có triệu chứng; 3,9–4,0 tỷ người có nguy cơ"
+  vietnamEndemicStatus: "Lưu hành dịch tễ cao (khu vực SEARO/WPRO > 1 triệu ca/năm), dịch chuyển tăng tỷ lệ ca nặng ở người lớn có bệnh nền"
+  vaccineStatus: "Kiểm soát cốt lõi: phân tầng nguy cơ chủ động, bù dịch chuẩn BYT 2023/2026 & WHO, kiểm soát véc-tơ Aedes"
 pillars:
   - id: "sec-1"
     number: 1
-    title: "Tam Giác Dịch Tễ"
-    icon: "fa-triangle-exclamation"
+    title: "Gánh Nặng Toàn Cầu & Khu Vực"
+    icon: "fa-earth-americas"
   - id: "sec-2"
     number: 2
-    title: "Tác Nhân & Bệnh Sinh ADE"
+    title: "Vi Rút Học, Serotype & ADE"
     icon: "fa-dna"
   - id: "sec-3"
     number: 3
-    title: "Véc-tơ Truyền Bệnh"
-    icon: "fa-mosquito"
+    title: "Vật Chủ, Nguy Cơ & Biomarker"
+    icon: "fa-users"
   - id: "sec-4"
     number: 4
-    title: "Chu Kỳ Lây Truyền"
-    icon: "fa-arrows-spin"
+    title: "Véc-tơ Aedes & Khí Hậu"
+    icon: "fa-mosquito"
   - id: "sec-5"
     number: 5
-    title: "Vật Chủ & Nguy Cơ"
-    icon: "fa-users"
+    title: "Đồng Nhiễm (DDIS) & Phân Biệt"
+    icon: "fa-bacteria"
   - id: "sec-6"
     number: 6
-    title: "Khí Hậu & Môi Trường"
-    icon: "fa-cloud-sun-rain"
+    title: "Thuật Toán Chẩn Đoán Vi Sinh"
+    icon: "fa-vial-virus"
   - id: "sec-7"
     number: 7
-    title: "Tình Hình Toàn Cầu & VN"
-    icon: "fa-earth-americas"
+    title: "Khuyến Nghị Lâm Sàng"
+    icon: "fa-stethoscope"
   - id: "sec-8"
     number: 8
-    title: "Tài Liệu Tham Khảo EBM"
-    icon: "fa-book-open"
-
+    title: "Tài Liệu Tham Khảo (AMA)"
+    icon: "fa-book-medical"
 ---
 
-# 🔬 DỊCH TỄ HỌC SỐT XUẤT HUYẾT DENGUE (DENV)
+# 🦟 DỊCH TỄ HỌC SỐT XUẤT HUYẾT DENGUE: TỪ ĐỘNG LỰC HỌC QUẦN THỂ ĐẾN ỨNG DỤNG PHÂN TẦNG RỦI RO LÂM SÀNG
 
 <div class="module-badge-group">
-  <span class="badge badge-purple"><i class="fa-solid fa-book-medical"></i> DTH • Bệnh Nhiễm Trùng Véc-Tơ</span>
-  <span class="badge badge-red"><i class="fa-solid fa-mosquito"></i> Véc-tơ Aedes aegypti</span>
-  <span class="badge badge-amber"><i class="fa-solid fa-virus"></i> Dengue Virus (DENV-1 đến 4)</span>
-  <span class="badge badge-green"><i class="fa-solid fa-shield-virus"></i> Diệt Lăng Quăng &amp; Bù Dịch Kịp Thời</span>
+  <span class="badge badge-red"><i class="fa-solid fa-mosquito"></i> DTH • Truyền Nhiễm &amp; Bệnh Nhiệt Đới</span>
+  <span class="badge badge-purple"><i class="fa-solid fa-dna"></i> DENV 1–4 • 19 Kiểu Gen • ADE</span>
+  <span class="badge badge-amber"><i class="fa-solid fa-heart-pulse"></i> Biomarkers &amp; Thang Điểm DDIS</span>
+  <span class="badge badge-blue"><i class="fa-solid fa-book-medical"></i> WHO 2025 • BYT 2023/2026</span>
 </div>
 
 <EpiPillarsNav />
 
-{/* DẢI CHỈ SỐ NHANH DỊCH TỄ HỌC VÉC-TƠ */}
+<div class="infobox info">
+  <i class="fa-solid fa-user-doctor infobox-icon"></i>
+  <div class="infobox-body">
+    <strong class="infobox-title">Thông Tin Tác Giả &amp; Tóm Tắt Chuyên Khảo (Abstract)</strong>
+    <p style="margin: 0 0 0.5rem 0;"><strong>Tác giả:</strong> Phó Giáo sư, Tiến sĩ, Bác sĩ Chuyên khoa II Nguyễn Văn Ánh &nbsp;|&nbsp; <strong>Đơn vị:</strong> Viện Nghiên cứu Y học Lâm sàng &amp; Bệnh Nhiệt đới</p>
+    <p style="margin: 0;"><em>Sốt xuất huyết Dengue (Dengue virus infection) hiện là bệnh truyền nhiễm do vi rút lây truyền qua muỗi (mosquito-borne viral disease) có tốc độ lan rộng nhanh nhất toàn cầu. Việc hiểu rõ dịch tễ học mô tả, độc lực chủng vi rút, sự dịch chuyển týp huyết thanh (serotype shifts), cùng các yếu tố nguy cơ từ vật chủ có ý nghĩa quyết định trong tiên lượng và tối ưu hóa chiến lược điều trị tại giường bệnh. Bài báo này tổng hợp các bằng chứng dịch tễ học cập nhật nhất năm 2024–2025, phân tích cơ chế bệnh sinh miễn dịch, mối liên quan giữa động học týp huyết thanh, nguy cơ tái nhiễm thứ phát (secondary infection) thông qua hiện tượng tăng cường phụ thuộc kháng thể (antibody-dependent enhancement - ADE), đặc điểm nhóm bệnh nhân nguy cơ cao (phụ nữ mang thai, trẻ nhũ nhi, người cao tuổi, bệnh nền mạn tính) và giá trị thực hành của các dấu hiệu sinh học dịch tễ - lâm sàng (như hạ natri máu, động học tiểu cầu biphase, ferritin huyết thanh, tỷ lệ lactate/bicarbonate và thang điểm đồng nhiễm vi khuẩn DDIS). Qua đó, bài viết cung cấp cho các bác sĩ lâm sàng một khung tư duy hệ thống nhằm phân tầng rủi ro và xử trí sớm bệnh nhân Sốt xuất huyết Dengue.</em></p>
+  </div>
+</div>
+
+{/* DẢI CHỈ SỐ NHANH DỊCH TỄ HỌC SỐT XUẤT HUYẾT DENGUE */}
 <section class="stats-strip theme-epi">
   <div class="stats-grid">
     <div class="stat-card">
-      <div class="stat-val indigo">R₀ = 1.33 – 4.5</div>
-      <div class="stat-lbl">Hệ số lây truyền cơ bản (phụ thuộc mật độ muỗi &amp; nhiệt độ)</div>
+      <div class="stat-val indigo">390 Triệu / Năm</div>
+      <div class="stat-lbl">Ca nhiễm DENV toàn cầu (95% CI: 284–528 triệu; 96 triệu ca có triệu chứng)</div>
     </div>
     <div class="stat-card">
-      <div class="stat-val emerald">4 – 7 ngày</div>
-      <div class="stat-lbl">Thời gian ủ bệnh trong cơ thể người (dao động 3–14 ngày)</div>
+      <div class="stat-val amber">3,9 – 4,0 Tỷ</div>
+      <div class="stat-lbl">Người sống trong vùng nguy cơ dịch tễ tại &gt; 120 quốc gia nhiệt đới</div>
     </div>
     <div class="stat-card">
-      <div class="stat-val amber">Aedes aegypti</div>
-      <div class="stat-lbl">Véc-tơ truyền bệnh chính (Muỗi vằn hoạt động ban ngày)</div>
+      <div class="stat-val rose">&lt; 0,5% vs 10–20%</div>
+      <div class="stat-lbl">CFR chung chuẩn phác đồ (&lt; 0,5%) vs Dengue nặng / DSS không bù dịch kịp</div>
     </div>
     <div class="stat-card">
-      <div class="stat-val rose">&lt; 1% CFR</div>
-      <div class="stat-lbl">Tử vong &lt;1% nếu bù dịch đúng phác đồ (lên tới 2–5% nếu sốc tái diễn)</div>
+      <div class="stat-val emerald">EIP: 8 – 12 Ngày</div>
+      <div class="stat-lbl">Ủ bệnh ngoại giới trong muỗi <em>Aedes</em> ở 28°C (tối ưu tăng tốc ở 25–32°C)</div>
     </div>
   </div>
 </section>
 
 ---
 
-## 1. Tam Giác Dịch Tễ {#sec-1}
+## 1. Tổng Quan Gánh Nặng Dịch Tễ Học Toàn Cầu &amp; Khu Vực {#sec-1}
 
-Sự bùng phát dịch Dengue được kiểm soát bởi mối tương tác động học ba chiều giữa **Tác nhân (Flavivirus 4 serotypes)**, **Vật chủ (Người & đáp ứng miễn dịch ADE)** và **Môi trường (Đô thị hóa, nhiệt độ, dụng cụ chứa nước)** thông qua trung gian truyền bệnh **Muỗi *Aedes aegypti***.
+**Sốt xuất huyết Dengue** do vi rút Dengue (**DENV**) gây ra đã phát triển thành một thách thức y tế công cộng nghiêm trọng tại **hơn 120 quốc gia** thuộc các vùng nhiệt đới và bán nhiệt đới<sup>1,2</sup>. Theo các mô hình không gian cập nhật từ Tổ chức Y tế Thế giới (**WHO**) và các nghiên cứu dịch tễ học quy mô toàn cầu, ước tính mỗi năm có khoảng **390 triệu ca nhiễm DENV** (95% CI: 284–528 triệu), trong đó khoảng **96 triệu ca** (67–136 triệu) có biểu hiện lâm sàng rõ rệt<sup>1,3</sup>. Khoảng **3,9 đến 4,0 tỷ người** — chiếm hơn một nửa dân số thế giới — đang sống trong các vùng có nguy cơ lây nhiễm dịch tễ<sup>2,4</sup>.
 
-<EpiTriangle 
-  agent={{
-    title: "Dengue Virus (DENV-1, 2, 3, 4)",
-    subtitle: "Họ Flaviviridae • RNA (+) chuỗi đơn",
-    items: [
-      "4 Serotypes kháng nguyên khác biệt",
-      "Gây miễn dịch suốt đời với cùng serotype",
-      "Gây cơ chế ADE khi nhiễm thứ phát serotype khác"
-    ],
-    color: "#ef4444"
-  }}
-  host={{
-    title: "Quần thể Người (Homo sapiens)",
-    subtitle: "Vật chủ khuếch đại chính (Amplifying Host)",
-    items: [
-      "Trẻ em và người trẻ tuổi nguy cơ sốc cao",
-      "Phụ nữ có thai, béo phì, đái tháo đường",
-      "Kháng thể chéo bán bảo vệ tạo phức hợp miễn dịch"
-    ],
-    color: "#3b82f6"
-  }}
-  environment={{
-    title: "Môi trường Đô thị và Khí hậu",
-    subtitle: "Nhiệt đới và Cận nhiệt đới ẩm",
-    items: [
-      "Nhiệt độ tối ưu 28°C–32°C rút ngắn EIP",
-      "Đô thị hóa tự phát, tích trữ nước sinh hoạt",
-      "Mùa mưa tạo điều kiện bọ gậy phát triển bùng phát"
-    ],
-    color: "#10b981"
-  }}
-  vectorOrBridge="VÉC-TƠ: AEDES AEGYPTI"
-  centerTitle="TIÊU ĐIỂM DỊCH DENGUE"
-/>
+Báo cáo giám sát dịch tễ học năm **2024–2025 của WHO** ghi nhận gánh nặng sốt xuất huyết đạt **mức kỷ lục lịch sử toàn cầu** với các ổ dịch bùng phát đồng thời tại **hơn 100 quốc gia**<sup>1</sup>:
 
-<EpiAlert type="danger" title="Kháng thể Chéo và Hiện tượng ADE (Antibody-Dependent Enhancement)">
-  Nhiễm virus Dengue nguyên phát tạo ra kháng thể trung hòa suốt đời với serotype đó, nhưng chỉ tạo **kháng thể bảo vệ chéo tạm thời (khoảng 3 – 6 tháng)** với 3 serotype còn lại. Khi nhiễm lần 2 với một serotype khác sau giai đoạn này, các kháng thể không trung hòa gắn kết vào virus mới nhưng không tiêu diệt được chúng, tạo phức hợp giúp virus xâm nhập nhanh chóng vào bạch cầu đơn nhân (monocyte/macrophage) qua thụ thể FcγR, kích hoạt cơn bão Cytokine, tăng tính thấm thành mạch và dẫn đến **Sốc Dengue (DSS)**.
+<div class="table-card">
+  <div class="table-header">
+    <div class="table-title"><i class="fa-solid fa-earth-americas"></i> Phân Bố Gánh Nặng Dịch Tễ Sốt Xuất Huyết Dengue Toàn Cầu (WHO 2024–2025)</div>
+    <span class="table-badge">Bùng Phát Kỷ Lục &gt; 100 Quốc Gia</span>
+  </div>
+  <div class="table-responsive">
+    <table class="table-modern comparison-table">
+      <thead>
+        <tr>
+          <th style="width: 24%;">Khu Vực Giám Sát WHO</th>
+          <th style="width: 34%;">Các Quốc Gia Trọng Điểm</th>
+          <th style="width: 42%;">Đặc Điểm Dịch Tễ &amp; Số Liệu Nổi Bật 2024–2025</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>Châu Mỹ (PAHO / AMRO)</strong></td>
+          <td>Brazil, Colombia, Paraguay, Peru, Mexico</td>
+          <td class="cell-danger">Tăng đột biến chưa từng có với <strong>hàng triệu ca bệnh</strong> vượt mốc lịch sử; xác nhận <strong>lưu hành đồng thời cả 4 týp huyết thanh (<em>hyperendemicity</em>)</strong> và sự trở lại của DENV-3<sup>1</sup>.</td>
+        </tr>
+        <tr>
+          <td><strong>Đông Nam Á (SEARO) &amp; Tây Thái Bình Dương (WPRO)</strong></td>
+          <td>Việt Nam, Bangladesh, Ấn Độ, Indonesia, Malaysia, Philippines</td>
+          <td class="cell-warning">Đóng góp <strong>&gt; 1 triệu ca/năm</strong><sup>1,5</sup>. Riêng <strong>SEARO năm 2024</strong> ghi nhận <strong>798.690 ca mắc</strong>, <strong>674.613 ca khẳng định XN</strong>, <strong>27.705 ca Dengue nặng</strong> và <strong>2.400 tử vong</strong><sup>1</sup>.</td>
+        </tr>
+        <tr>
+          <td><strong>Châu Phi &amp; Địa Trung Hải</strong></td>
+          <td>Burkina Faso, Cabo Verde, Pakistan, Yemen</td>
+          <td class="cell-info">Mở rộng địa lý mạnh mẽ sang các vùng trước đây chưa phải vùng lưu hành địa phương (<em>non-endemic</em>) với các đợt bùng phát quy mô lớn<sup>1</sup>.</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+</div>
+
+<EpiAlert type="danger" title="Nghịch Lý Tỷ Lệ Tử Vong (CFR): Quản Lý Chuẩn Hóa vs. Bỏ Sót Sốc Dengue (DSS)">
+  Mặc dù số lượng ca mắc gia tăng nhanh chóng do đô thị hóa tự phát, biến đổi khí hậu toàn cầu và tích trữ nước sinh hoạt không an toàn, tỷ lệ tử vong trên tổng số ca mắc (*Case Fatality Rate* - **CFR**) tại các quốc gia có phác đồ quản lý lâm sàng chuẩn hóa (như **Việt Nam** và các nước **SEARO**) đã được khống chế xuống **&lt; 0,5%**<sup>1,5</sup>. Tuy nhiên, ở nhóm diễn tiến thành **Sốt xuất huyết Dengue nặng (*Severe Dengue*)** có sốc (**DSS**) hoặc suy đa tạng, nếu không phát hiện và bồi phụ dịch thể kịp thời, tỷ lệ tử vong vẫn dao động từ **10% đến 20%**<sup>2,5</sup>.
 </EpiAlert>
 
+<EpiTriangle
+  agent={{
+    title: "Vi Rút Dengue (DENV 1–4)",
+    subtitle: "Chi Orthoflavivirus • RNA (+) 11 kb • 19 Kiểu gen",
+    items: [
+      "Tương đồng ~65% trình tự gen giữa 4 serotype; biến đổi vi mô trên protein E & NS1 quyết định độc lực",
+      "Miễn dịch bảo vệ lâu dài cùng týp, nhưng chỉ bảo vệ chéo 8–12 tháng với 3 týp còn lại",
+      "Độc tố sNS1 hexamer hoạt hóa TLR4 phá hủy glycocalyx nội mạc; nhiễm thứ phát gây ADE & bão cytokine"
+    ],
+    color: "#dc2626"
+  }}
+  host={{
+    title: "Vật Chủ & Nhóm Nguy Cơ Cao",
+    subtitle: "Dịch chuyển ca nặng sang người lớn & Bệnh đồng mắc",
+    items: [
+      "Trẻ nhũ nhi 4–9 tháng: kháng thể từ mẹ suy giảm về ngưỡng cận trung hòa kích hoạt ADE gây DSS",
+      "Phụ nữ mang thai, người ≥ 60 tuổi, béo phì (truyền dịch theo IBW), bệnh thận/tim/gan/ĐTĐ mạn tính",
+      "Nguy cơ đồng nhiễm vi khuẩn qua vi dịch chuyển niêm mạc ruột (14,3%–44,4% các ca tử vong)"
+    ],
+    color: "#0284c7"
+  }}
+  environment={{
+    title: "Sinh Thái Véc-tơ & Biến Đổi Khí Hậu",
+    subtitle: "Đô thị hóa, El Niño & Chu kỳ truyền qua buồng trứng",
+    items: [
+      "Muỗi cái Aedes aegypti (nội thành) và Aedes albopictus (bán nội thành) hút máu ban ngày",
+      "Nhiệt độ tối ưu 25–32°C (giới hạn 14–40°C, ẩm 60–80%) rút ngắn EIP (8–12 ngày ở 28°C)",
+      "Truyền qua buồng trứng giúp trứng mang vi rút chịu khô hạn nhiều tháng, khởi phát dịch đầu mùa mưa"
+    ],
+    color: "#0d9488"
+  }}
+  vectorOrBridge="VÉC-TƠ: AEDES AEGYPTI & AEDES ALBOPICTUS"
+  centerTitle="BÙNG PHÁT DỊCH & PHÂN TẦNG NGUY CƠ DSS"
+/>
 
 ---
 
-## 2. Tác Nhân & Bệnh Sinh ADE {#sec-2}
+## 2. Căn Nguyên Vi Rút Học, Động Lực Học Serotype &amp; Phức Hợp Miễn Dịch {#sec-2}
 
-- **Phân loại**: Chi *Flavivirus*, Họ *Flaviviridae*. Bộ gen là RNA sợi đơn dương, mã hóa 3 protein cấu trúc (C, prM, E) và 7 protein phi cấu trúc (NS1, NS2A, NS2B, NS3, NS4A, NS4B, NS5).
-- **Kháng nguyên NS1**: Protein hòa tan tiết vào máu bệnh nhân từ ngày 1 đến ngày 9 của bệnh, đóng vai trò then chốt trong chẩn đoán nhanh sớm và trực tiếp gây tổn thương glycocalyx nội mô mạch máu.
+### 2.1. Độc Lực Phân Tử &amp; Phân Loại Kiểu Gen (Genotypes)
 
-| Đặc tính sinh học | Chi tiết dịch tễ & lâm sàng |
-|---|---|
-| **Các Serotype** | DENV-1, DENV-2, DENV-3, DENV-4 (DENV-2 và DENV-3 thường liên quan đến các vụ dịch nặng hơn). |
-| **Độ bền vững** | Bị bất hoạt ở 56°C trong 30 phút, nhạy cảm với dung môi lipid, cồn 70°, tia cực tím và chất sát khuẩn thông thường. |
-| **Tải lượng virus huyết (Viremia)** | Bắt đầu 1–2 ngày trước khi sốt và kéo dài 4–5 ngày sau khi khởi phát sốt (đây là giai đoạn người bệnh truyền virus cho muỗi khi bị đốt). |
+Vi rút Dengue thuộc chi ***Orthoflavivirus*** (trước đây là *Flavivirus*), họ *Flaviviridae*, có bộ gen **RNA sợi đơn dương dài khoảng 11 kb** mã hóa cho **3 protein cấu trúc** (**Capsid [C]**, **Membrane [M]**, **Envelope [E]**) và **7 protein phi cấu trúc** (**NS1, NS2A, NS2B, NS3, NS4A, NS4B, NS5**)<sup>6,7</sup>. DENV được chia thành **4 týp huyết thanh** riêng biệt về mặt kháng nguyên: **DENV-1, DENV-2, DENV-3 và DENV-4**<sup>6</sup>, với độ tương đồng trình tự gen giữa các týp vào khoảng **65%**.
 
+Các phân tích chủng vân học (*phylogenetics*) hiện đại đã xác định **19 kiểu gen (*genotypes*) chính**<sup>6</sup>. Sự biến đổi di truyền vi mô (*subgenotypic lineages*) và hiện tượng trôi dạt kháng nguyên (*antigenic drift*) trên protein **E** và **NS1** quyết định sự khác biệt về độc lực, khả năng nhân lên trong tế bào ký chủ cũng như mức độ nghiêm trọng của đợt dịch lâm sàng<sup>6,7</sup>.
+
+<div class="matrix-grid">
+  <div class="matrix-card card-teal">
+    <div class="matrix-card-hdr">
+      <div class="matrix-card-title"><i class="fa-solid fa-dna"></i> DENV-1</div>
+      <span class="rx-tag preferred">5 Kiểu Gen</span>
+    </div>
+    <div class="matrix-card-desc">
+      Týp huyết thanh lưu hành rộng rãi; quần thể từng nhiễm DENV-1 có nguy cơ cao trải qua <strong>ADE</strong> khi tái nhiễm thứ phát với týp huyết thanh khác sau khi hết bảo vệ chéo 8–12 tháng<sup>1,6</sup>.
+    </div>
+  </div>
+  <div class="matrix-card card-red">
+    <div class="matrix-card-hdr">
+      <div class="matrix-card-title"><i class="fa-solid fa-virus"></i> DENV-2</div>
+      <span class="rx-tag danger">6 Kiểu Gen</span>
+    </div>
+    <div class="matrix-card-desc">
+      Đa dạng di truyền lớn nhất trong 4 serotype (6 genotypes), thường xuyên liên quan đến động học giảm tiểu cầu sâu và các đợt bùng phát ca nặng quy mô lớn<sup>6,11</sup>.
+    </div>
+  </div>
+  <div class="matrix-card card-orange">
+    <div class="matrix-card-hdr">
+      <div class="matrix-card-title"><i class="fa-solid fa-bolt"></i> DENV-3</div>
+      <span class="rx-tag warn">4 Kiểu Gen</span>
+    </div>
+    <div class="matrix-card-desc">
+      Tái bùng phát tại Châu Mỹ năm 2024 sau <strong>&gt; 10 năm vắng bóng</strong>, kích hoạt làn sóng ADE diện rộng trên nền dân số từng nhiễm DENV-1/DENV-2 làm số ca nặng và sốc tăng vọt<sup>1,6</sup>.
+    </div>
+  </div>
+  <div class="matrix-card card-purple">
+    <div class="matrix-card-hdr">
+      <div class="matrix-card-title"><i class="fa-solid fa-layer-group"></i> DENV-4</div>
+      <span class="rx-tag alternative">4 Kiểu Gen</span>
+    </div>
+    <div class="matrix-card-desc">
+      Góp phần thiết lập trạng thái <strong>siêu lưu hành 4 týp (<em>hyperendemicity</em>)</strong> tại Châu Mỹ và Đông Nam Á, làm phức tạp hóa chuỗi miễn dịch quần thể<sup>1,6</sup>.
+    </div>
+  </div>
+</div>
+
+### 2.2. Sự Dịch Chuyển Serotype (Serotype Shifts) &amp; Hiện Tượng ADE
+
+Nhiễm một týp huyết thanh DENV mang lại **miễn dịch bảo vệ lâu dài (*lifelong immunity*)** đối với chính týp huyết thanh đó, nhưng chỉ tạo ra **miễn dịch bảo vệ chéo ngắn hạn (*short-term cross-protection*)** kéo dài khoảng **8 đến 12 tháng** đối với 3 týp huyết thanh còn lại<sup>6,8</sup>.
+
+Khi miễn dịch bảo vệ chéo suy giảm, cá thể tái nhiễm với một týp huyết thanh khác (**Secondary DENV infection**) đối mặt nguy cơ cao mắc Sốt xuất huyết Dengue nặng thông qua cơ chế **Tăng cường Phụ thuộc Kháng thể (*Antibody-Dependent Enhancement* - ADE)**<sup>6,7,9</sup>:
+
+- Các kháng thể **IgG trung hòa không hoàn toàn (*non-neutralizing cross-reactive IgG*)** từ lần nhiễm trước gắn với vi rút týp mới tạo thành **phức hợp vi rút – kháng thể**.
+- Phức hợp này liên kết mạnh với **thụ thể Fcγ (*Fcγ receptors*)** trên bề mặt tế bào bạch cầu đơn nhân (*monocytes*) và đại thực bào (*macrophages*).
+- Kết quả làm tăng tỷ lệ tế bào bị xâm nhập, thúc đẩy **nhân bản vi rút bùng phát (*viremia* tăng vọt)** và kích hoạt **bão cytokine (*cytokine storm*)**<sup>6,9</sup>.
+
+<EpiAlert type="pearl" title="Bài Học Dịch Tễ 2024 Từ Sự Trở Lại Của DENV-3">
+  Dữ liệu dịch tễ học năm 2024 chứng minh rằng **sự dịch chuyển týp huyết thanh ưu thế (*serotype shift*)** — điển hình là sự bùng phát trở lại của **DENV-3 tại Châu Mỹ sau hơn 10 năm vắng bóng** — đã đặt một quần thể dân số khổng lồ từng nhiễm DENV-1 hoặc DENV-2 vào trạng thái cực kỳ nhạy cảm với **ADE**, gây gia tăng đột biến số ca bệnh nặng và sốc SXHD<sup>1</sup>.
+</EpiAlert>
+
+### 2.3. Động Học Kháng Nguyên NS1 &amp; Sự Hình Thành Phức Hợp Miễn Dịch
+
+Protein phi cấu trúc 1 (**NS1**) được tiết ra dưới dạng **hexamer tan trong huyết thanh (*secreted NS1* - sNS1)** trong giai đoạn cấp tính<sup>9,10</sup>. **sNS1** đóng vai trò như một **độc tố vi rút (*viral toxin*)**, trực tiếp gắn vào tế bào nội mạc mạch máu, kích hoạt thụ thể **Toll-like receptor 4 (TLR4)**, phá hủy lớp **glycocalyx** bề mặt nội mạc và giải phóng các cytokine viêm (**IL-6, TNF-α**), dẫn đến hiện tượng **thoát huyết tương (*plasma leakage*)**<sup>9,10</sup>.
+
+Nghiên cứu động học huyết thanh học tại **Việt Nam (*Muller DA et al.*, 2025)** làm rõ sự khác biệt căn bản giữa nhiễm sơ cấp và nhiễm thứ cấp<sup>9</sup>:
+
+- **Nhiễm sơ cấp (*Primary infection*):** Kháng nguyên NS1 tự do tồn tại ở nồng độ cao trong máu suốt **4–8 ngày đầu** của bệnh do cơ thể chưa có sẵn đáp ứng kháng thể anti-NS1 IgG<sup>9</sup>.
+- **Nhiễm thứ cấp (*Secondary infection*):** Do đáp ứng ghi nhớ (*anamnestic response*), kháng thể **anti-NS1 IgG xuất hiện rất sớm từ ngày thứ 4**. Nồng độ NS1 tự do giảm xuống nhanh chóng đồng thời với sự tăng vọt của anti-NS1 IgG (tương quan nghịch có ý nghĩa thống kê, **p &lt; 0,05**)<sup>9</sup>. Sự giảm nhanh của NS1 tự do phản ánh sự hình thành **phức hợp miễn dịch NS1 / anti-NS1 IgG**, lắng đọng tại thành mạch và kích hoạt hệ thống bổ thể, thúc đẩy tổn thương nội mạc sâu sắc trong các thể nặng (**DHF/DSS**)<sup>9,10</sup>.
+
+<div class="flowchart-card">
+  <div class="flowchart-header">
+    <div class="flowchart-title"><i class="fa-solid fa-diagram-project" style="color: var(--color-danger, #dc2626);"></i> Cơ Chế Bệnh Sinh Miễn Dịch: sNS1–TLR4, Hiện Tượng ADE &amp; Động Học NS1 Sơ Cấp vs. Thứ Cấp</div>
+    <span class="mdx-diagram-badge">Muller DA et al. 2025 • Pure Editorial SVG</span>
+  </div>
+  <div class="flowchart-svg-container">
+    <svg class="flowchart-svg" viewBox="0 0 880 310" width="880" height="310" xmlns="http://www.w3.org/2000/svg">
+      <defs>
+        <marker id="arrow-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+          <path d="M 0 1 L 10 5 L 0 9 z" fill="#dc2626" />
+        </marker>
+        <marker id="arrow-teal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+          <path d="M 0 1 L 10 5 L 0 9 z" fill="#0d9488" />
+        </marker>
+      </defs>
+
+      {/* LEFT PANEL: Primary Infection */}
+      <rect x="16" y="16" width="412" height="278" rx="14" fill="var(--color-surface-2, #f8fafc)" stroke="#0284c7" stroke-width="1.5" />
+      <rect x="34" y="28" width="236" height="22" rx="11" fill="#0284c7" />
+      <text x="152" y="42.5" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-size="10" font-weight="800" fill="#ffffff">1. NHIỄM SƠ CẤP (PRIMARY DENV)</text>
+
+      {/* Chart axes Primary */}
+      <line x1="52" y1="186" x2="396" y2="186" stroke="var(--color-border, #cbd5e1)" stroke-width="1.5" />
+      <line x1="52" y1="74" x2="52" y2="186" stroke="var(--color-border, #cbd5e1)" stroke-width="1.5" />
+      <text x="64" y="204" font-family="'Plus Jakarta Sans', sans-serif" font-size="10" font-weight="700" fill="var(--color-text-muted, #64748b)">Ngày 1</text>
+      <text x="190" y="204" font-family="'Plus Jakarta Sans', sans-serif" font-size="10" font-weight="700" fill="var(--color-text-muted, #64748b)">Ngày 4–5</text>
+      <text x="340" y="204" font-family="'Plus Jakarta Sans', sans-serif" font-size="10" font-weight="700" fill="var(--color-text-muted, #64748b)">Ngày 8+</text>
+
+      {/* NS1 Free curve (high Days 1-8) */}
+      <path d="M 62 162 Q 125 82 210 88 T 362 152" fill="none" stroke="#0d9488" stroke-width="3.2" stroke-linecap="round" />
+      <text x="128" y="80" font-family="'Plus Jakarta Sans', sans-serif" font-size="10.5" font-weight="800" fill="#0d9488">NS1 tự do cao kéo dài (N1–N8)</text>
+
+      {/* Anti-NS1 IgG curve (late low rise) */}
+      <path d="M 62 182 L 240 180 Q 310 172 378 130" fill="none" stroke="#64748b" stroke-width="2.4" stroke-dasharray="5 4" />
+      <text x="275" y="124" font-family="'Plus Jakarta Sans', sans-serif" font-size="10" font-weight="700" fill="var(--color-text-muted, #475569)">anti-NS1 IgG muộn</text>
+
+      {/* Summary box Primary */}
+      <rect x="34" y="218" width="376" height="60" rx="10" fill="var(--color-surface, #ffffff)" stroke="var(--color-border, #e2e8f0)" stroke-width="1.2" />
+      <text x="48" y="238" font-family="'Plus Jakarta Sans', sans-serif" font-size="10.5" font-weight="800" fill="#0284c7">Đặc điểm miễn dịch sơ cấp:</text>
+      <text x="48" y="255" font-family="'Plus Jakarta Sans', sans-serif" font-size="10" fill="var(--color-text-muted, #475569)">• Chưa có đáp ứng ghi nhớ IgG → Độ nhạy Test NS1 duy trì cao N1–N8</text>
+      <text x="48" y="270" font-family="'Plus Jakarta Sans', sans-serif" font-size="10" fill="var(--color-text-muted, #475569)">• Bảo vệ trọn đời cùng týp; bảo vệ chéo 3 týp khác chỉ 8–12 tháng</text>
+
+      {/* RIGHT PANEL: Secondary Infection + ADE */}
+      <rect x="452" y="16" width="412" height="278" rx="14" fill="var(--color-surface-2, #f8fafc)" stroke="#dc2626" stroke-width="1.6" />
+      <rect x="470" y="28" width="278" height="22" rx="11" fill="#dc2626" />
+      <text x="609" y="42.5" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-size="10" font-weight="800" fill="#ffffff">2. NHIỄM THỨ CẤP (SECONDARY + ADE)</text>
+
+      {/* Chart axes Secondary */}
+      <line x1="488" y1="186" x2="832" y2="186" stroke="var(--color-border, #cbd5e1)" stroke-width="1.5" />
+      <line x1="488" y1="74" x2="488" y2="186" stroke="var(--color-border, #cbd5e1)" stroke-width="1.5" />
+      <line x1="628" y1="74" x2="628" y2="186" stroke="#dc2626" stroke-width="1.2" stroke-dasharray="4 4" />
+      <text x="500" y="204" font-family="'Plus Jakarta Sans', sans-serif" font-size="10" font-weight="700" fill="var(--color-text-muted, #64748b)">Ngày 1</text>
+      <text x="606" y="204" font-family="'Plus Jakarta Sans', sans-serif" font-size="10" font-weight="800" fill="#dc2626">Ngày 4 (Bùng IgG)</text>
+      <text x="776" y="204" font-family="'Plus Jakarta Sans', sans-serif" font-size="10" font-weight="700" fill="var(--color-text-muted, #64748b)">Ngày 7+</text>
+
+      {/* NS1 free drops rapidly after Day 4 */}
+      <path d="M 498 156 Q 550 82 612 108 T 710 178 L 818 182" fill="none" stroke="#0d9488" stroke-width="3.2" stroke-linecap="round" />
+      <text x="500" y="82" font-family="'Plus Jakarta Sans', sans-serif" font-size="10" font-weight="800" fill="#0d9488">NS1 tự do tụt nhanh</text>
+
+      {/* anti-NS1 IgG spikes from Day 4 */}
+      <path d="M 498 182 L 580 176 Q 635 120 688 84 L 818 80" fill="none" stroke="#dc2626" stroke-width="3.2" stroke-linecap="round" />
+      <text x="678" y="75" font-family="'Plus Jakarta Sans', sans-serif" font-size="10.5" font-weight="800" fill="#dc2626">anti-NS1 IgG vọt sớm (p &lt; 0,05)</text>
+
+      {/* Summary box Secondary */}
+      <rect x="470" y="218" width="376" height="60" rx="10" fill="var(--color-danger-hl, rgba(239, 68, 68, 0.08))" stroke="#dc2626" stroke-width="1.3" />
+      <text x="484" y="238" font-family="'Plus Jakarta Sans', sans-serif" font-size="10.5" font-weight="800" fill="#dc2626">Tổn thương nội mạc kép (DHF / DSS):</text>
+      <text x="484" y="255" font-family="'Plus Jakarta Sans', sans-serif" font-size="9.6" fill="var(--color-text, #1e293b)">• ADE (FcγR) → Viremia bùng phát + Bão cytokine (IL-6, TNF-α)</text>
+      <text x="484" y="270" font-family="'Plus Jakarta Sans', sans-serif" font-size="9.6" fill="var(--color-text, #1e293b)">• NS1/anti-NS1 IgG + sNS1–TLR4 → Phá glycocalyx, thoát huyết tương</text>
+    </svg>
+  </div>
+</div>
 
 ---
 
-## 3. Véc-tơ Truyền Bệnh {#sec-3}
+## 3. Đặc Điểm Vật Chủ, Phân Bố Nhóm Nguy Cơ &amp; Chỉ Số Sinh Học Lâm Sàng {#sec-3}
 
-Muỗi *Aedes aegypti* là véc-tơ truyền bệnh chính (chiếm >90% các vụ bùng phát dịch đô thị), trong khi *Aedes albopictus* là véc-tơ phụ thường gặp ở vùng ven đô và nông thôn.
+### 3.1. Phân Bố Theo Giới Tính &amp; Tuổi
 
-<EpiVectorTable 
-  title="Đặc tính So sánh"
+Các nghiên cứu dịch tễ học ghi nhận sự phân bố giới tính có **ưu thế nhỉnh hơn ở nam giới** trong các quần thể bệnh nhân người lớn nhập viện:
+
+- **Thâm Quyến (*Guo L et al.*, 2025):** Phân tích động học huyết học trên **135 bệnh nhân nhiễm DENV-2** ghi nhận nam giới chiếm **68,89% (93/135)**, độ tuổi trung vị **37 tuổi** (IQR: 28–53)<sup>11</sup>.
+- **Hyderabad (2026):** Nghiên cứu rối loạn điện giải ghi nhận tỷ lệ **nam/nữ là 1,8:1 (58% nam)**<sup>12</sup>.
+- **Pakistan:** Nghiên cứu nhiễm trùng phối hợp ghi nhận nam giới chiếm **62,8%**<sup>13</sup>.
+
+Về mặt độ tuổi, bức tranh dịch tễ học lâm sàng có **sự chuyển dịch rõ rệt** theo khu vực và thời gian:
+
+- **Khu vực Châu Á (bao gồm Việt Nam):** Gánh nặng SXHD nặng và tử vong trước đây tập trung chủ yếu ở trẻ em<sup>1,5,14</sup>. **Trẻ nhũ nhi từ 4 đến 9 tháng tuổi** chịu rủi ro **DSS cao nhất** do nồng độ kháng thể DENV từ mẹ truyền qua nhau thai giảm dần xuống mức cận trung hòa, kích hoạt hiện tượng **ADE**<sup>1,14</sup>.
+- **Xu hướng hai thập kỷ gần đây:** Tỷ lệ **bệnh nhân người lớn** mắc sốt xuất huyết nặng gia tăng rõ rệt, gắn liền với các hình thái bệnh cảnh phức tạp do **bệnh nền phối hợp**<sup>1,13,15</sup>.
+
+### 3.2. Nhóm Đối Tượng Nguy Cơ Cao (Special High-Risk Populations)
+
+Theo **Hướng dẫn Chẩn đoán và Điều trị của Bộ Y tế Việt Nam (2023/2026)** và **WHO**, **5 nhóm đối tượng nguy cơ cao** sau cần được **chỉ định nhập viện theo dõi chặt chẽ ngay cả khi chưa xuất hiện dấu hiệu cảnh báo (*Warning signs*)**<sup>5,14,16</sup>:
+
+<div class="matrix-grid">
+  <div class="matrix-card card-red">
+    <div class="matrix-card-hdr">
+      <div class="matrix-card-title"><i class="fa-solid fa-baby"></i> 1. Trẻ Nhũ Nhi &amp; Trẻ Nhỏ</div>
+      <span class="rx-tag danger">4–9 Tháng (ADE)</span>
+    </div>
+    <div class="matrix-card-desc">
+      Mức <strong>Hematocrit (Hct) nền ở trẻ 2–12 tháng tuổi</strong> tương đối thấp (và dễ bị che lấp nếu có thiếu máu thiếu sắt phối hợp), khiến việc phát hiện sớm thoát huyết tương qua mức tăng Hct gặp nhiều khó khăn<sup>14</sup>.
+    </div>
+  </div>
+  <div class="matrix-card card-purple">
+    <div class="matrix-card-hdr">
+      <div class="matrix-card-title"><i class="fa-solid fa-person-pregnant"></i> 2. Phụ Nữ Mang Thai</div>
+      <span class="rx-tag alternative">Nguy Cơ Quanh Sinh</span>
+    </div>
+    <div class="matrix-card-desc">
+      Nguy cơ cao <strong>xuất huyết tử cung</strong>, <strong>sảy thai</strong>, <strong>sinh non</strong> hoặc <strong>truyền vi rút dọc sang thai nhi</strong> trong thời kỳ quanh sinh (<em>peripartum transmission</em>)<sup>14,16</sup>.
+    </div>
+  </div>
+  <div class="matrix-card card-orange">
+    <div class="matrix-card-hdr">
+      <div class="matrix-card-title"><i class="fa-solid fa-person-cane"></i> 3. Người Cao Tuổi (≥ 60 Tuổi)</div>
+      <span class="rx-tag warn">Dễ Suy Đa Tạng</span>
+    </div>
+    <div class="matrix-card-desc">
+      Đáp ứng bù trừ sinh lý kém, tỷ lệ <strong>xơ vữa mạch máu cao</strong> và dễ chuyển sang <strong>suy đa tạng nhanh chóng</strong> ngay khi xuất hiện cô đặc máu<sup>5,16</sup>.
+    </div>
+  </div>
+  <div class="matrix-card card-teal">
+    <div class="matrix-card-hdr">
+      <div class="matrix-card-title"><i class="fa-solid fa-weight-scale"></i> 4. Bệnh Nhân Béo Phì / Thừa Cân</div>
+      <span class="rx-tag preferred">Tính Dịch Theo IBW</span>
+    </div>
+    <div class="matrix-card-desc">
+      Mức độ thoát huyết tương thường diễn biến nặng nề hơn. Lượng dịch truyền bồi phụ <strong>bắt buộc tính nghiêm ngặt theo Cân nặng Lý tưởng (<em>Ideal Body Weight</em> - IBW)</strong> để phòng ngừa quá tải dịch gây phù phổi cấp<sup>5,14</sup>.
+    </div>
+  </div>
+  <div class="matrix-card card-red">
+    <div class="matrix-card-hdr">
+      <div class="matrix-card-title"><i class="fa-solid fa-heart-pulse"></i> 5. Bệnh Mạn Tính Đi Kèm</div>
+      <span class="rx-tag danger">Đa Bệnh Nền</span>
+    </div>
+    <div class="matrix-card-desc">
+      Bệnh thận mạn, bệnh lý tim mạch, xơ gan, hen/COPD kiểm soát kém, đái tháo đường, hoặc các bệnh lý máu mạn tính<sup>5,16</sup>.
+    </div>
+  </div>
+</div>
+
+### 3.3. Các Chỉ Số Sinh Học Dịch Tễ - Lâm Sàng Tiên Lượng Nặng
+
+<div class="table-card">
+  <div class="table-header">
+    <div class="table-title"><i class="fa-solid fa-microscope"></i> Ma Trận 4 Chỉ Số Sinh Học Tiên Lượng Nặng Trong Sốt Xuất Huyết Dengue</div>
+    <span class="table-badge">Bằng Chứng Lâm Sàng 2024–2026</span>
+  </div>
+  <div class="table-responsive">
+    <table class="table-modern comparison-table">
+      <thead>
+        <tr>
+          <th style="width: 24%;">Chỉ Số Sinh Học (Biomarker)</th>
+          <th style="width: 34%;">Đặc Điểm Dịch Tễ &amp; Tần Suất</th>
+          <th style="width: 42%;">Ý Nghĩa Lâm Sàng &amp; Tiên Lượng</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>Hạ Natri máu (<em>Hyponatremia</em>)</strong></td>
+          <td class="cell-warning">Tần suất <strong>29,3% – 64,0%</strong> ở bệnh nhân nhập viện; nồng độ trung bình nhóm hạ natri là <strong>126,1 ± 16,1 mEq/L</strong><sup>12,17</sup>.</td>
+          <td>Do tăng tiết ADH không thích hợp (<strong>SIADH</strong>), mất qua đường tiêu hóa (nôn, tiêu chảy), giảm hấp thu và thoát natri vào khoảng kẽ theo huyết tương<sup>12,17</sup>. Liên quan chặt chẽ mức độ nặng, <strong>co giật</strong> và <strong>tổn thương đa tạng</strong><sup>12,17</sup>.</td>
+        </tr>
+        <tr>
+          <td><strong>Động học Tiểu cầu biphase (<em>Platelet dynamics</em>)</strong></td>
+          <td class="cell-info">Giảm dốc từ <strong>ngày 3</strong>, đạt điểm đáy (<em>nadir</em>) vào <strong>ngày 6</strong> (trung bình <strong>97,65 × 10⁹/L</strong>) và hồi phục hoàn toàn vào <strong>ngày 9</strong><sup>11</sup>.</td>
+          <td>Giảm tiểu cầu nghiêm trọng (<strong>&lt; 50 × 10⁹/L</strong>) xuất hiện ở <strong>14,8%</strong> bệnh nhân, nhưng không hoàn toàn đồng nghĩa nguy cơ xuất huyết lâm sàng nếu không có tổn thương thành mạch hay rối loạn đông máu phối hợp<sup>11,18</sup>.</td>
+        </tr>
+        <tr>
+          <td><strong>Ferritin Huyết thanh (<em>Serum Ferritin</em>)</strong></td>
+          <td class="cell-warning">Biểu hiện động học <strong>"tăng – đỉnh – giảm"</strong>, đạt đỉnh vào <strong>ngày 3 nhập viện</strong> (tương ứng <strong>ngày 6–7</strong> của bệnh)<sup>19</sup>.</td>
+          <td>Ngưỡng Ferritin <strong>Ngày 1 nhập viện</strong> phân loại tốt nguy cơ <strong>Sốc SXHD (AUC = 0,789)</strong> và giảm tiểu cầu nặng (<strong>AUC = 0,727</strong>)<sup>19</sup>. Tương quan nghịch với Tiểu cầu (<strong>ρ = −0,41</strong>) phản ánh mức độ kích hoạt đại thực bào và viêm hệ thống<sup>19</sup>.</td>
+        </tr>
+        <tr>
+          <td><strong>Tỷ lệ Lactate / Bicarbonate (<em>L/B ratio</em>)</strong></td>
+          <td class="cell-danger">Ngưỡng tối ưu <strong>L/B = 0,25</strong> (và nồng độ <strong>Lactate = 4,2 mmol/L</strong>) đo trong <strong>24 giờ đầu</strong> nhập khoa Hồi sức Cấp cứu Nhi (PICU)<sup>15</sup>.</td>
+          <td>Là <strong>chỉ số độc lập tiên lượng tử vong 28 ngày</strong> ở trẻ em bị Sốc SXHD (DSS) với <strong>AUC = 0,867, OR = 8,66 (p &lt; 0,01)</strong><sup>15</sup>. Phản ánh trực tiếp giảm tưới máu mô và toan chuyển hóa tế bào<sup>15</sup>.</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+</div>
+
+<div class="flowchart-card">
+  <div class="flowchart-header">
+    <div class="flowchart-title"><i class="fa-solid fa-chart-line" style="color: var(--color-primary, #0284c7);"></i> Động Học Tiểu Cầu Biphase, Ferritin Huyết Thanh &amp; Sức Mạnh Tiên Lượng (AUC)</div>
+    <span class="mdx-diagram-badge">Guo L 2025 • Vo LT 2024 • PLoS NTD 2024</span>
+  </div>
+  <div class="flowchart-svg-container">
+    <svg class="flowchart-svg" viewBox="0 0 880 265" width="880" height="265" xmlns="http://www.w3.org/2000/svg">
+      {/* Left Panel: Biphase Platelet & Ferritin Timeline */}
+      <rect x="16" y="16" width="496" height="234" rx="14" fill="var(--color-surface-2, #f8fafc)" stroke="var(--color-border, #cbd5e1)" stroke-width="1.3" />
+      <text x="34" y="42" font-family="'Plus Jakarta Sans', sans-serif" font-size="11.5" font-weight="800" fill="var(--color-text, #0f172a)">ĐỘNG HỌC ĐỐI NGẪU: TIỂU CẦU vs. FERRITIN (ρ = −0,41)</text>
+
+      {/* Axes */}
+      <line x1="54" y1="196" x2="486" y2="196" stroke="var(--color-border, #cbd5e1)" stroke-width="1.5" />
+      <line x1="54" y1="68" x2="54" y2="196" stroke="var(--color-border, #cbd5e1)" stroke-width="1.5" />
+
+      {/* Critical window shading Day 3-7 */}
+      <rect x="162" y="68" width="214" height="128" fill="rgba(239, 68, 68, 0.06)" />
+      <text x="269" y="84" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-size="9.5" font-weight="800" fill="#dc2626">GIAI ĐOẠN NGUY HIỂM (NGÀY 3 – 7)</text>
+
+      {/* X labels */}
+      <text x="68" y="214" font-family="'Plus Jakarta Sans', sans-serif" font-size="10" font-weight="700" fill="var(--color-text-muted, #64748b)">N1</text>
+      <text x="158" y="214" font-family="'Plus Jakarta Sans', sans-serif" font-size="10" font-weight="700" fill="var(--color-text-muted, #64748b)">N3 (Giảm dốc)</text>
+      <text x="296" y="214" font-family="'Plus Jakarta Sans', sans-serif" font-size="10" font-weight="800" fill="#dc2626">N6 (Đáy/Đỉnh)</text>
+      <text x="430" y="214" font-family="'Plus Jakarta Sans', sans-serif" font-size="10" font-weight="700" fill="#059669">N9 (Hồi phục)</text>
+
+      {/* Platelet curve: drops from Day 3, nadir Day 6, recovers Day 9 */}
+      <path d="M 68 96 L 166 102 Q 245 145 316 180 Q 385 162 464 98" fill="none" stroke="#0284c7" stroke-width="3.2" stroke-linecap="round" />
+      <circle cx="316" cy="180" r="5" fill="#0284c7" />
+      <text x="172" y="182" font-family="'Plus Jakarta Sans', sans-serif" font-size="10" font-weight="800" fill="#0284c7">Tiểu cầu đáy N6 (TB 97,65×10⁹/L)</text>
+
+      {/* Ferritin curve: rises to peak Day 6-7 then drops */}
+      <path d="M 68 176 Q 178 158 326 98 Q 400 132 464 166" fill="none" stroke="#d97706" stroke-width="3.2" stroke-linecap="round" />
+      <circle cx="326" cy="98" r="5" fill="#d97706" />
+      <text x="336" y="102" font-family="'Plus Jakarta Sans', sans-serif" font-size="10" font-weight="800" fill="#d97706">Đỉnh Ferritin N6–7</text>
+
+      {/* Legend */}
+      <text x="34" y="236" font-family="'Plus Jakarta Sans', sans-serif" font-size="10" font-weight="600" fill="var(--color-text-muted, #475569)">• Tiểu cầu &lt; 50×10⁹/L gặp ở 14,8% BN; hồi phục hoàn toàn Ngày 9</text>
+
+      {/* Right Panel: AUC Prognostic Comparison */}
+      <rect x="530" y="16" width="334" height="234" rx="14" fill="var(--color-surface-2, #f8fafc)" stroke="#dc2626" stroke-width="1.5" />
+      <rect x="548" y="28" width="234" height="22" rx="11" fill="#dc2626" />
+      <text x="665" y="42.5" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-size="9.5" font-weight="800" fill="#ffffff">GIÁ TRỊ TIÊN LƯỢNG (AUC / ROC)</text>
+
+      {/* Bar 1: L/B ratio */}
+      <text x="548" y="80" font-family="'Plus Jakarta Sans', sans-serif" font-size="10.5" font-weight="800" fill="var(--color-text, #0f172a)">Tỷ lệ Lactate / Bicarbonate ≥ 0,25 (PICU)</text>
+      <rect x="548" y="88" width="268" height="24" rx="6" fill="#dc2626" opacity="0.92" />
+      <text x="682" y="104" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-size="11" font-weight="800" fill="#ffffff">AUC = 0,867 • OR = 8,66 (Tử vong 28d)</text>
+
+      {/* Bar 2: Ferritin Day 1 DSS */}
+      <text x="548" y="138" font-family="'Plus Jakarta Sans', sans-serif" font-size="10.5" font-weight="800" fill="var(--color-text, #0f172a)">Ferritin Ngày 1 → Sốc SXHD (DSS)</text>
+      <rect x="548" y="146" width="244" height="24" rx="6" fill="#d97706" opacity="0.9" />
+      <text x="670" y="162" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-size="11" font-weight="800" fill="#ffffff">AUC = 0,789 (Kích hoạt đại thực bào)</text>
+
+      {/* Bar 3: Ferritin Day 1 Severe Thrombocytopenia */}
+      <text x="548" y="196" font-family="'Plus Jakarta Sans', sans-serif" font-size="10.5" font-weight="800" fill="var(--color-text, #0f172a)">Ferritin Ngày 1 → Giảm tiểu cầu nặng</text>
+      <rect x="548" y="204" width="224" height="24" rx="6" fill="#7c3aed" opacity="0.9" />
+      <text x="660" y="220" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-size="11" font-weight="800" fill="#ffffff">AUC = 0,727 (Tương quan nghịch PLT)</text>
+    </svg>
+  </div>
+</div>
+
+---
+
+## 4. Động Lực Học Véc-tơ Truyền Bệnh &amp; Tác Động Sinh Thái – Khí Hậu {#sec-4}
+
+Sự truyền vi rút Dengue trong tự nhiên phụ thuộc hoàn toàn vào sinh thái học của **hai loài muỗi véc-tơ chính thuộc chi *Aedes***: ***Aedes aegypti*** và ***Aedes albopictus***<sup>1,14</sup>.
+
+### 4.1. Đặc Tính Sinh Học &amp; Cơ Chế Truyền Qua Buồng Trứng (Transovarial Transmission)
+
+<EpiVectorTable
+  title="Đặc Tính Sinh Học Véc-tơ Chi Aedes"
   primaryName="Aedes aegypti"
   secondaryName="Aedes albopictus"
   rows={[
     {
-      characteristic: "Tập tính cư trú",
-      primaryVector: "Ưa trong nhà, đậu góc tối, rèm cửa, quần áo treo",
-      secondaryVector: "Ưa ngoài trời, bụi rậm, vườn cây, hốc cây",
-      significance: "Ae. aegypti tiếp xúc gần người liên tục, hiệu suất lây truyền cao gấp nhiều lần."
+      characteristic: "Vai trò dịch tễ & Sinh cảnh",
+      primaryVector: "Véc-tơ truyền bệnh CHÍNH (muỗi vằn nội thành); sống gần người, trú ngụ ngay trong nhà.",
+      secondaryVector: "Véc-tơ PHỤ (muỗi vằn bán nội thành / nông nghiệp); phân bố rộng vùng ngoại thành & nông thôn.",
+      significance: "A. aegypti thúc đẩy bùng phát ổ dịch đô thị; A. albopictus duy trì mầm bệnh giữa các đợt dịch."
     },
     {
-      characteristic: "Thời điểm đốt máu",
-      primaryVector: "Ban ngày, đỉnh điểm sáng sớm (6-8h) và chiều tối (16-18h)",
-      secondaryVector: "Ban ngày, đốt tích cực ngoài trời dưới bóng râm",
-      significance: "Ngủ màn ban ngày là biện pháp bảo vệ cốt lõi cho trẻ em và người già."
+      characteristic: "Tập tính hút máu & Lan truyền",
+      primaryVector: "Hút máu người ban ngày (đỉnh sáng sớm & chiều tà); muỗi cái hút máu NHIỀU NGƯỜI trong một chu kỳ sinh sản.",
+      secondaryVector: "Hút máu ban ngày ngoài trời, có khả năng chịu nhiệt độ thấp hơn A. aegypti.",
+      significance: "Thói quen hút máu nhiều vật chủ làm tăng tốc độ chùm ca bệnh trong cùng hộ gia đình."
     },
     {
-      characteristic: "Nơi sinh sản bọ gậy",
-      primaryVector: "Nước sạch nhân tạo: chum vại, bình hoa, phế thải đọng nước",
-      secondaryVector: "Nước tự nhiên và nhân tạo: gáo dừa, bẹ lá, vỏ lốp xe",
-      significance: "Chiến dịch diệt lăng quăng/bọ gậy cần tập trung vào các dụng cụ phế thải sinh hoạt."
-    },
-    {
-      characteristic: "Tập tính hút máu",
-      primaryVector: "Hút máu ngắt quãng (đốt nhiều người trong 1 lần no máu)",
-      secondaryVector: "Hút máu 1 lần no, ít đổi vật chủ liên tục",
-      significance: "1 con Ae. aegypti mang virus có thể lây truyền cho 3 - 4 người trong cùng 1 gia đình."
+      characteristic: "Truyền qua buồng trứng (Transovarial)",
+      primaryVector: "Vi rút DENV xâm nhập vào trứng ngay khi đẻ; trứng chịu khô hạn hàng tháng trời.",
+      secondaryVector: "Có khả năng duy trì vi rút theo thế hệ dọc tại vùng sinh thái chuyển tiếp.",
+      significance: "Khi gặp mưa, trứng nở thành bọ gậy mang sẵn vi rút → khởi phát dịch đầu mùa mưa trước ca bệnh người đầu tiên."
     }
   ]}
 />
 
-<EpiAlert type="vector" title="Động học Sinh sản và Khả năng Chịu Hạn của Trứng Aedes">
-  Trứng muỗi *Aedes aegypti* có khả năng chịu khô hạn vượt trội, có thể tồn tại ở trạng thái tiềm sinh **từ 6 tháng đến hơn 1 năm** trên thành dụng cụ chứa nước khô ráo. Ngay khi có mưa hoặc tiếp xúc lại với nước, trứng sẽ nở thành bọ gậy chỉ trong vòng vài giờ. Đây là nguyên nhân các ổ dịch bùng phát nhanh chóng ngay sau những cơn mưa đầu mùa.
-</EpiAlert>
+### 4.2. Khí Hậu, Chu Kỳ Ủ Bệnh Ngoại Giới (EIP) &amp; Hiện Tượng El Niño
 
+Sự gia tăng nhiệt độ toàn cầu và biến đổi lượng mưa tác động trực tiếp đến động lực học truyền bệnh<sup>1,14</sup>:
 
----
+- **Thời gian ủ bệnh ngoại giới (*Extrinsic Incubation Period* - EIP):** Là khoảng thời gian từ khi muỗi hút máu chứa DENV đến khi vi rút nhân lên, xâm nhập vào tuyến nước bọt và có khả năng truyền bệnh (thường **8–12 ngày ở 28°C**)<sup>14</sup>. Khi nhiệt độ môi trường tăng lên trong khoảng tối ưu **25–32°C**, **EIP bị rút ngắn đáng kể**, làm gia tăng số lượng muỗi mang vi rút có khả năng truyền bệnh trong suốt vòng đời<sup>14</sup>.
+- **Nhiệt độ &amp; Độ ẩm:** Khoảng nhiệt độ giới hạn cho hoạt động của muỗi *Aedes* là **14°C đến 40°C**, với độ ẩm tối ưu **60% đến 80%**<sup>14</sup>.
+- **Lượng mưa &amp; Hiện tượng El Niño:** Mùa mưa tạo ra vô số dụng cụ chứa nước tự nhiên và nhân tạo. Tuy nhiên, **mưa lớn kéo dài có thể rửa trôi bọ gậy**, trong khi **những đợt mưa rào ngắt quãng kết hợp với đợt nóng El Niño** tối ưu hóa tốc độ sinh trưởng của muỗi và đẩy nhanh chu kỳ lây nhiễm<sup>1,14</sup>.
 
-## 4. Chu Kỳ Lây Truyền {#sec-4}
-
-Chu kỳ lây truyền Dengue bao gồm hai giai đoạn ủ bệnh kế tiếp:
-
-1. **Thời kỳ ủ bệnh ngoại lai (EIP - Extrinsic Incubation Period)**:
-   - Diễn ra trong cơ thể muỗi sau khi muỗi hút máu người bệnh ở giai đoạn virus huyết.
-   - Virus nhân lên ở biểu mô ruột giữa muỗi, lan vào khoang cơ thể và định cư tại tuyến nước bọt.
-   - Thời gian EIP kéo dài **8 – 12 ngày ở 28°C–30°C**. Nhiệt độ môi trường càng cao, EIP càng rút ngắn (ở 32°C chỉ còn 5–7 ngày), làm gia tăng đột biến tốc độ lây lan dịch.
-   - Sau khi hoàn tất EIP, **muỗi mang virus truyền bệnh suốt đời** (khoảng 30 – 45 ngày).
-
-2. **Thời kỳ ủ bệnh nội lai (IIP - Intrinsic Incubation Period)**:
-   - Diễn ra trong cơ thể người sau khi bị muỗi mang virus đốt.
-   - Thời gian IIP kéo dài **4 – 10 ngày** (trung bình 4 – 7 ngày) trước khi bệnh nhân xuất hiện cơn sốt đột ngột đầu tiên.
-
-<div class="editorial-diagram-wrapper" style="margin: 2rem 0;">
-  <div style="display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 0.5rem; margin-bottom: 0.75rem;">
-    <strong style="font-size: 0.95rem; color: var(--color-primary, #0284c7); font-family: var(--font-display, 'Plus Jakarta Sans', sans-serif); display: flex; align-items: center; gap: 8px;">
-      <i class="fa-solid fa-arrows-spin"></i> Sơ Đồ Động Học Chu Kỳ Véc-tơ Aedes &amp; Bệnh Sinh ADE (Pure Editorial SVG)
-    </strong>
-    <span class="badge" style="background: rgba(2, 132, 199, 0.1); color: var(--color-primary, #0284c7); border: 1px solid rgba(2, 132, 199, 0.25); font-weight: 700; font-size: 0.75rem; padding: 0.2rem 0.6rem; border-radius: 999px;">
-      Orthogonal Routing 100%
-    </span>
+<div class="flowchart-card">
+  <div class="flowchart-header">
+    <div class="flowchart-title"><i class="fa-solid fa-arrows-spin" style="color: var(--color-primary, #0d9488);"></i> Chu Kỳ Lây Truyền Véc-tơ Aedes, Cơ Chế Truyền Qua Buồng Trứng &amp; Động Học Nhiệt Độ (EIP)</div>
+    <span class="mdx-diagram-badge">Vector-Borne Timeline Rail Studio</span>
   </div>
+  <div class="flowchart-svg-container">
+    <svg class="flowchart-svg" viewBox="0 0 880 285" width="880" height="285" xmlns="http://www.w3.org/2000/svg">
+      <defs>
+        <marker id="cyc-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+          <path d="M 0 1 L 10 5 L 0 9 z" fill="#0d9488" />
+        </marker>
+        <marker id="cyc-arrow-purple" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+          <path d="M 0 1 L 10 5 L 0 9 z" fill="#7c3aed" />
+        </marker>
+      </defs>
 
-  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 640" width="100%" height="100%" class="editorial-flowchart-svg" style="max-width: 960px; display: block; margin: 0 auto; font-family: var(--font-sans, 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif); background: var(--color-surface, #ffffff); border: 1px solid var(--color-border, #e2e8f0); border-radius: 16px; box-shadow: 0 4px 20px rgba(0,0,0,0.03); overflow: hidden;">
-    <defs>
-      <marker id="arr-default-den" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
-        <path d="M 0 1.5 L 8 5 L 0 8.5 z" fill="var(--color-border, #94a3b8)" />
-      </marker>
-      <marker id="arr-primary-den" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
-        <path d="M 0 1.5 L 8 5 L 0 8.5 z" fill="var(--color-primary, #0284c7)" />
-      </marker>
-      <marker id="arr-danger-den" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
-        <path d="M 0 1.5 L 8 5 L 0 8.5 z" fill="var(--color-danger, #ef4444)" />
-      </marker>
-      <marker id="arr-success-den" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
-        <path d="M 0 1.5 L 8 5 L 0 8.5 z" fill="var(--color-success, #10b981)" />
-      </marker>
-      <marker id="arr-warning-den" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
-        <path d="M 0 1.5 L 8 5 L 0 8.5 z" fill="var(--color-warning, #f59e0b)" />
-      </marker>
-      <marker id="arr-teal-den" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
-        <path d="M 0 1.5 L 8 5 L 0 8.5 z" fill="var(--color-teal, #14b8a6)" />
-      </marker>
-      <marker id="arr-purple-den" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
-        <path d="M 0 1.5 L 8 5 L 0 8.5 z" fill="var(--color-purple, #a855f7)" />
-      </marker>
-    </defs>
+      {/* Step 1: Human Viremia */}
+      <rect x="20" y="24" width="246" height="148" rx="14" fill="var(--color-surface-2, #f8fafc)" stroke="#dc2626" stroke-width="1.6" />
+      <rect x="36" y="36" width="142" height="22" rx="11" fill="#dc2626" />
+      <text x="107" y="50.5" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-size="9.5" font-weight="800" fill="#ffffff">BƯỚC 1 • VIREMIA</text>
+      <text x="36" y="80" font-family="'Plus Jakarta Sans', sans-serif" font-size="12" font-weight="800" fill="var(--color-text, #0f172a)">Người Nhiễm DENV Cấp</text>
+      <text x="36" y="102" font-family="'Plus Jakarta Sans', sans-serif" font-size="10.2" fill="var(--color-text-muted, #475569)">• Muỗi cái Aedes đốt hút máu</text>
+      <text x="36" y="120" font-family="'Plus Jakarta Sans', sans-serif" font-size="10.2" fill="var(--color-text-muted, #475569)">  vào ban ngày (sáng sớm/chiều tà)</text>
+      <text x="36" y="140" font-family="'Plus Jakarta Sans', sans-serif" font-size="10.2" fill="var(--color-text-muted, #475569)">• Hút máu nhiều người/chu kỳ</text>
+      <text x="36" y="158" font-family="'Plus Jakarta Sans', sans-serif" font-size="10.2" font-weight="700" fill="#dc2626">→ Bùng chùm ca trong hộ gia đình</text>
 
-    <g class="flowchart-header">
-      <rect x="0" y="0" width="960" height="28" fill="var(--color-surface-2, #f8fafc)" />
-      <text x="20" y="18" font-size="11" font-weight="800" fill="var(--color-primary, #0284c7)" letter-spacing="0.5">CHU KỲ LÂY TRUYỀN VÉC-TƠ &amp; ĐỘNG THÁI BỆNH SINH DENGUE (DENV)</text>
-    </g>
+      {/* Arrow 1 -> 2 */}
+      <line x1="268" y1="98" x2="310" y2="98" stroke="#0d9488" stroke-width="2.4" marker-end="url(#cyc-arrow)" />
 
-    <g class="flowchart-edges">
-      <path d="M 600 75 L 749 75 Q 755 75 755 81 L 755 150" fill="none" stroke="var(--color-primary, #0284c7)" stroke-width="1.75" marker-end="url(#arr-primary-den)" stroke-linecap="round" stroke-linejoin="round" />
-      <g class="edge-label-group">
-        <rect x="627.5" y="65" width="100" height="20" rx="4" fill="var(--color-surface, #ffffff)" stroke="var(--color-primary, #0284c7)" stroke-width="1" />
-        <text x="677.5" y="78" font-size="9" font-weight="800" fill="var(--color-primary, #0284c7)" text-anchor="middle" letter-spacing="0.3">MUỖI HÚT MÁU</text>
-      </g>
-      <path d="M 755 230 L 755 275" fill="none" stroke="var(--color-primary, #0284c7)" stroke-width="1.75" marker-end="url(#arr-primary-den)" stroke-linecap="round" stroke-linejoin="round" />
-      <path d="M 620 312.5 L 620 435 L 600 435" fill="none" stroke="var(--color-primary, #0284c7)" stroke-width="1.75" marker-end="url(#arr-primary-den)" stroke-linecap="round" stroke-linejoin="round" />
-      <g class="edge-label-group">
-        <rect x="570" y="425" width="100" height="20" rx="4" fill="var(--color-surface, #ffffff)" stroke="var(--color-primary, #0284c7)" stroke-width="1" />
-        <text x="620" y="438" font-size="9" font-weight="800" fill="var(--color-primary, #0284c7)" text-anchor="middle" letter-spacing="0.3">TRUYỀN VIRUS</text>
-      </g>
-      <path d="M 360 435 L 201 435 Q 195 435 195 441 L 195 515" fill="none" stroke="var(--color-success, #10b981)" stroke-width="1.75" marker-end="url(#arr-success-den)" stroke-linecap="round" stroke-linejoin="round" />
-      <g class="edge-label-group">
-        <rect x="196" y="425" width="163" height="20" rx="4" fill="var(--color-surface, #ffffff)" stroke="var(--color-success, #10b981)" stroke-width="1" />
-        <text x="277.5" y="438" font-size="9" font-weight="800" fill="var(--color-success, #10b981)" text-anchor="middle" letter-spacing="0.3">ĐÁP ỨNG MIỄN DỊCH ĐẦU</text>
-      </g>
-      <path d="M 600 435 L 759 435 Q 765 435 765 441 L 765 515" fill="none" stroke="var(--color-danger, #ef4444)" stroke-width="1.75" marker-end="url(#arr-danger-den)" stroke-linecap="round" stroke-linejoin="round" />
-      <g class="edge-label-group">
-        <rect x="594" y="425" width="177" height="20" rx="4" fill="var(--color-surface, #ffffff)" stroke="var(--color-danger, #ef4444)" stroke-width="1" />
-        <text x="682.5" y="452" font-size="9" font-weight="800" fill="var(--color-danger, #ef4444)" text-anchor="middle" letter-spacing="0.3">TÁI NHIỄM KHÁC SEROTYPE</text>
-      </g>
-      <path d="M 480 395 L 480 110" fill="none" stroke="var(--color-primary, #0284c7)" stroke-width="1.75" marker-end="url(#arr-primary-den)" stroke-linecap="round" stroke-linejoin="round" />
-      <g class="edge-label-group">
-        <rect x="374" y="242.5" width="212" height="20" rx="4" fill="var(--color-surface, #ffffff)" stroke="var(--color-primary, #0284c7)" stroke-width="1" />
-        <text x="480" y="255.5" font-size="9" font-weight="800" fill="var(--color-primary, #0284c7)" text-anchor="middle" letter-spacing="0.3">HÌNH THÀNH Ổ VIRUS HUYẾT MỚI</text>
-      </g>
-    </g>
+      {/* Step 2: EIP in Aedes */}
+      <rect x="316" y="24" width="248" height="148" rx="14" fill="var(--color-surface-2, #f8fafc)" stroke="#0d9488" stroke-width="1.6" />
+      <rect x="332" y="36" width="166" height="22" rx="11" fill="#0d9488" />
+      <text x="415" y="50.5" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-size="9.5" font-weight="800" fill="#ffffff">BƯỚC 2 • Ủ BỆNH NGOẠI GIỚI</text>
+      <text x="332" y="80" font-family="'Plus Jakarta Sans', sans-serif" font-size="12" font-weight="800" fill="var(--color-text, #0f172a)">EIP: 8 – 12 Ngày (ở 28°C)</text>
+      <text x="332" y="102" font-family="'Plus Jakarta Sans', sans-serif" font-size="10.2" fill="var(--color-text-muted, #475569)">• Vi rút nhân lên, xâm nhập tuyến</text>
+      <text x="332" y="120" font-family="'Plus Jakarta Sans', sans-serif" font-size="10.2" fill="var(--color-text-muted, #475569)">  nước bọt muỗi Aedes</text>
+      <text x="332" y="140" font-family="'Plus Jakarta Sans', sans-serif" font-size="10.2" font-weight="700" fill="#d97706">• Nắng nóng 25–32°C + El Niño:</text>
+      <text x="332" y="158" font-family="'Plus Jakarta Sans', sans-serif" font-size="10.2" font-weight="700" fill="#0d9488">→ Rút ngắn EIP, tăng tốc truyền dịch</text>
 
-    <g class="flowchart-nodes">
-      <g class="node-group" id="node-viremia">
-        <rect class="flowchart-node-rect" x="360" y="40" width="240" height="70" rx="10" fill="var(--color-primary-hl, rgba(2, 132, 199, 0.08))" stroke="var(--color-primary, #0284c7)" stroke-width="1.5" />
-        <rect x="372" y="50" width="66" height="16" rx="4" fill="var(--color-primary, #0284c7)" />
-        <text x="405" y="61" font-size="8.5" font-weight="800" fill="#ffffff" text-anchor="middle" letter-spacing="0.5">NGUỒN LÂY</text>
-        <text x="372" y="78" font-size="12" font-weight="800" fill="var(--color-primary, #0284c7)">Người Bệnh Có Virus Huyết</text>
-        <text x="372" y="94" font-size="9.5" font-weight="500" fill="var(--color-text, #334155)">Tải lượng DENV cao trong máu từ 1-2</text>
-        <text x="372" y="107" font-size="9.5" font-weight="500" fill="var(--color-text, #334155)">ngày trước sốt đến ngày 4-5</text>
-      </g>
-      <g class="node-group" id="node-eip">
-        <rect class="flowchart-node-rect" x="620" y="150" width="270" height="80" rx="10" fill="var(--color-purple-hl, rgba(168, 85, 247, 0.08))" stroke="var(--color-purple, #a855f7)" stroke-width="1.5" />
-        <rect x="632" y="160" width="144" height="16" rx="4" fill="var(--color-purple, #a855f7)" />
-        <text x="704" y="171" font-size="8.5" font-weight="800" fill="#ffffff" text-anchor="middle" letter-spacing="0.5">Ủ BỆNH NGOẠI LAI (EIP)</text>
-        <text x="632" y="188" font-size="12" font-weight="800" fill="var(--color-purple, #9333ea)">Nhân Lên Trong Muỗi Aedes</text>
-        <text x="632" y="204" font-size="9.5" font-weight="500" fill="var(--color-text, #334155)">8–12 ngày (ở 28-30°C). Virus lan từ</text>
-        <text x="632" y="217" font-size="9.5" font-weight="500" fill="var(--color-text, #334155)">ruột giữa lên tuyến nước bọt; muỗi</text>
-        <text x="632" y="230" font-size="9.5" font-weight="500" fill="var(--color-text, #334155)">truyền suốt đời</text>
-      </g>
-      <g class="node-group" id="node-bite">
-        <rect class="flowchart-node-rect" x="620" y="275" width="270" height="75" rx="10" fill="var(--color-teal-hl, rgba(20, 184, 166, 0.08))" stroke="var(--color-teal, #14b8a6)" stroke-width="1.5" />
-        <rect x="632" y="285" width="72" height="16" rx="4" fill="var(--color-teal, #14b8a6)" />
-        <text x="668" y="296" font-size="8.5" font-weight="800" fill="#ffffff" text-anchor="middle" letter-spacing="0.5">LÂY TRUYỀN</text>
-        <text x="632" y="313" font-size="12" font-weight="800" fill="var(--color-teal, #0d9488)">Muỗi Cái Đốt Người Lành</text>
-        <text x="632" y="329" font-size="9.5" font-weight="500" fill="var(--color-text, #334155)">Tiết nước bọt chứa DENV vào mao mạch;</text>
-        <text x="632" y="342" font-size="9.5" font-weight="500" fill="var(--color-text, #334155)">tập tính đốt ban ngày (sáng sớm / chiều tối)</text>
-      </g>
-      <g class="node-group" id="node-iip">
-        <rect class="flowchart-node-rect" x="360" y="395" width="240" height="80" rx="10" fill="var(--color-warning-hl, rgba(245, 158, 11, 0.08))" stroke="var(--color-warning, #f59e0b)" stroke-width="1.5" />
-        <rect x="372" y="405" width="132" height="16" rx="4" fill="var(--color-warning, #f59e0b)" />
-        <text x="438" y="416" font-size="8.5" font-weight="800" fill="var(--color-text, #0f172a)" text-anchor="middle" letter-spacing="0.5">Ủ BỆNH NỘI LAI (IIP)</text>
-        <text x="372" y="433" font-size="12" font-weight="800" fill="var(--color-warning, #d97706)">Nhân Lên Trong Cơ Thể Người</text>
-        <text x="372" y="449" font-size="9.5" font-weight="500" fill="var(--color-text, #334155)">4–10 ngày (trung bình 4-7 ngày).</text>
-        <text x="372" y="462" font-size="9.5" font-weight="500" fill="var(--color-text, #334155)">DENV nhân lên tại tế bào đuôi gai &amp; đại thực bào</text>
-      </g>
-      <g class="node-group" id="node-primary">
-        <rect class="flowchart-node-rect" x="70" y="515" width="250" height="85" rx="10" fill="var(--color-success-hl, rgba(16, 185, 129, 0.08))" stroke="var(--color-success, #10b981)" stroke-width="1.5" />
-        <rect x="82" y="525" width="150" height="16" rx="4" fill="var(--color-success, #10b981)" />
-        <text x="157" y="536" font-size="8.5" font-weight="800" fill="#ffffff" text-anchor="middle" letter-spacing="0.5">NHIỄM LẦN ĐẦU (PRIMARY)</text>
-        <text x="82" y="553" font-size="12" font-weight="800" fill="var(--color-success, #059669)">Sốt Dengue Cổ Điển</text>
-        <text x="82" y="569" font-size="9.5" font-weight="500" fill="var(--color-text, #334155)">Tự giới hạn sau 7 ngày; tạo miễn</text>
-        <text x="82" y="582" font-size="9.5" font-weight="500" fill="var(--color-text, #334155)">dịch trung hòa suốt đời với cùng</text>
-        <text x="82" y="595" font-size="9.5" font-weight="500" fill="var(--color-text, #334155)">serotype</text>
-      </g>
-      <g class="node-group" id="node-ade">
-        <rect class="flowchart-node-rect" x="640" y="515" width="250" height="85" rx="10" fill="var(--color-danger-hl, rgba(239, 68, 68, 0.08))" stroke="var(--color-danger, #ef4444)" stroke-width="2" />
-        <rect x="652" y="525" width="168" height="16" rx="4" fill="var(--color-danger, #ef4444)" />
-        <text x="736" y="536" font-size="8.5" font-weight="800" fill="#ffffff" text-anchor="middle" letter-spacing="0.5">NHIỄM THỨ PHÁT (SECONDARY)</text>
-        <text x="652" y="553" font-size="12" font-weight="800" fill="var(--color-danger, #dc2626)">Cơ Chế ADE &amp; Sốc Dengue (DSS)</text>
-        <text x="652" y="569" font-size="9.5" font-weight="500" fill="var(--color-text, #334155)">Khác serotype: phức hợp kháng thể</text>
-        <text x="652" y="582" font-size="9.5" font-weight="500" fill="var(--color-text, #334155)">non-neutralizing gây bão Cytokine,</text>
-        <text x="652" y="595" font-size="9.5" font-weight="500" fill="var(--color-text, #334155)">thoát huyết tương</text>
-      </g>
-    </g>
-  </svg>
+      {/* Arrow 2 -> 3 */}
+      <line x1="566" y1="98" x2="608" y2="98" stroke="#0d9488" stroke-width="2.4" marker-end="url(#cyc-arrow)" />
+
+      {/* Step 3: Susceptible Host & New Outbreak */}
+      <rect x="614" y="24" width="246" height="148" rx="14" fill="var(--color-surface-2, #f8fafc)" stroke="#0284c7" stroke-width="1.6" />
+      <rect x="630" y="36" width="166" height="22" rx="11" fill="#0284c7" />
+      <text x="713" y="50.5" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-size="9.5" font-weight="800" fill="#ffffff">BƯỚC 3 • TRUYỀN VẬT CHỦ MỚI</text>
+      <text x="630" y="80" font-family="'Plus Jakarta Sans', sans-serif" font-size="12" font-weight="800" fill="var(--color-text, #0f172a)">Khởi Phát &amp; Phân Tầng Rủi Ro</text>
+      <text x="630" y="102" font-family="'Plus Jakarta Sans', sans-serif" font-size="10.2" fill="var(--color-text-muted, #475569)">• Khí hậu hoạt động: 14–40°C</text>
+      <text x="630" y="120" font-family="'Plus Jakarta Sans', sans-serif" font-size="10.2" fill="var(--color-text-muted, #475569)">• Độ ẩm tối ưu: 60% – 80%</text>
+      <text x="630" y="140" font-family="'Plus Jakarta Sans', sans-serif" font-size="10.2" fill="var(--color-text-muted, #475569)">• Mưa rào ngắt quãng: tối ưu sinh sôi</text>
+      <text x="630" y="158" font-family="'Plus Jakarta Sans', sans-serif" font-size="10.2" font-weight="700" fill="#0284c7">• Mưa lớn kéo dài: rửa trôi bọ gậy</text>
+
+      {/* Bottom Bridge: Transovarial Transmission */}
+      <path d="M 440 174 L 440 202" stroke="#7c3aed" stroke-width="2.2" stroke-dasharray="4 3" marker-end="url(#cyc-arrow-purple)" />
+      <rect x="64" y="206" width="752" height="62" rx="12" fill="var(--color-surface, #ffffff)" stroke="#7c3aed" stroke-width="1.6" />
+      <rect x="82" y="218" width="218" height="20" rx="10" fill="#7c3aed" />
+      <text x="191" y="231.5" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-size="9.5" font-weight="800" fill="#ffffff">TRUYỀN QUA BUỒNG TRỨNG (TRANSOVARIAL)</text>
+      <text x="314" y="232" font-family="'Plus Jakarta Sans', sans-serif" font-size="11" font-weight="800" fill="var(--color-text, #0f172a)">Cơ chế "Ngủ Đông" Qua Mùa Khô Khốc Liệt</text>
+      <text x="82" y="256" font-family="'Plus Jakarta Sans', sans-serif" font-size="9.8" fill="var(--color-text-muted, #475569)">DENV xâm nhập trứng ngay lúc đẻ → Trứng chịu khô hạn nhiều tháng → Gặp mưa nở bọ gậy mang vi rút → Bùng dịch trước ca đầu tiên.</text>
+    </svg>
+  </div>
 </div>
 
-<EpiTransmissionCycle
-  title="Chu Kỳ Lây Truyền Động Học Sốt Xuất Huyết Dengue"
-  subtitle="Vòng lây nhiễm khép kín giữa Người (Viremia / IIP) và Muỗi Aedes aegypti (EIP)"
-  vectorName="Muỗi Aedes aegypti"
-  eipDuration="8 – 12 ngày (ở 28°C–30°C, rút ngắn còn 5–7 ngày ở 32°C)"
-  iipDuration="4 – 10 ngày (trung bình 4 – 7 ngày trước cơn sốt đột ngột)"
-/>
-
-
 ---
 
-## 5. Vật Chủ & Nguy Cơ {#sec-5}
+## 5. Đồng Nhiễm &amp; Thách Thức Chẩn Đoán Phân Biệt Lâm Sàng {#sec-5}
 
-<EpiAlert type="pearl" title="Phân Tầng Nguy Cơ Lâm Sàng Theo WHO">
-  **Nhóm nguy cơ cao diễn tiến Dengue Nặng (Severe Dengue)**:
-  1. Trẻ nhũ nhi và trẻ nhỏ (&lt; 1 tuổi)
-  2. Phụ nữ mang thai (nguy cơ xuất huyết chu sinh, sinh non)
-  3. Người cao tuổi (≥ 65 tuổi) có bệnh nền (Tăng huyết áp, Đái tháo đường, Bệnh thận mạn)
-  4. Bệnh nhân thừa cân béo phì (khó tiếp cận ven, tính thể tích bù dịch dễ quá tải)
-  5. Người có tiền sử nhiễm Dengue trước đó (nhiễm lần 2 là yếu tố nguy cơ sốc ADE hàng đầu)
+### 5.1. Đồng Nhiễm Vi Khuẩn (Bacterial Co-infections / Secondary Bacteremia)
+
+Mặc dù Sốt xuất huyết Dengue là một bệnh nhiễm vi rút nguyên phát, sự xuất hiện của **đồng nhiễm vi khuẩn (*Bacterial Co-infection / Dual Infection*)** là biến chứng nguy hiểm thường bị bỏ sót trên lâm sàng, chiếm tới **14,3% – 44,4% các ca tử vong liên quan đến Dengue**<sup>13,20</sup>:
+
+- **Tần suất:** Tỷ lệ đồng nhiễm vi khuẩn ở bệnh nhân SXHD nhập viện dao động **0,18% đến 10,8%** (trong đó tỷ lệ cấy máu dương tính tính riêng là **0,18%–7,0%**, và tăng lên **7,0%–8,1%** ở nhóm SXHD nặng/DHF)<sup>13,20,21</sup>.
+- **Cơ chế bệnh sinh:** Hiện tượng thoát huyết tương nặng làm tổn thương **hàng rào niêm mạc ruột (*intestinal mucosal barrier dysfunction*)**, tạo điều kiện cho vi khuẩn **Gram âm đường ruột** (*E. coli*, *Salmonella* spp., *Pseudomonas aeruginosa*) **vi dịch chuyển (*bacterial translocation*)** vào máu gây nhiễm khuẩn huyết nguyên phát<sup>13,20,21</sup>. Ngoài ra, vi khuẩn **Gram dương** (*Staphylococcus aureus*, *Streptococcus pneumoniae*) có thể gây viêm phổi cộng đồng hoặc nhiễm trùng da kề cận<sup>13,20</sup>.
+
+<div class="table-card">
+  <div class="table-header">
+    <div class="table-title"><i class="fa-solid fa-calculator"></i> Thang Điểm DDIS (Dengue Dual Infection Score — See KC et al.)</div>
+    <span class="table-badge">5 Tiêu Chí × 1 Điểm = Tối Đa 5 Điểm</span>
+  </div>
+  <div class="table-responsive">
+    <table class="table-modern comparison-table">
+      <thead>
+        <tr>
+          <th style="width: 10%;">STT</th>
+          <th style="width: 44%;">Tiêu Chí Lâm Sàng / Cận Lâm Sàng</th>
+          <th style="width: 26%;">Ngưỡng Cắt Dương Tính</th>
+          <th style="width: 20%;">Điểm DDIS</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>1</strong></td>
+          <td><strong>Tần số mạch</strong> (Nhịp tim)</td>
+          <td class="cell-warning"><strong>≥ 90 lần/phút</strong></td>
+          <td><span class="rx-tag warn">+1 điểm</span></td>
+        </tr>
+        <tr>
+          <td><strong>2</strong></td>
+          <td><strong>Tổng số lượng bạch cầu (WBC)</strong></td>
+          <td class="cell-warning"><strong>≥ 6,0 × 10⁹/L</strong></td>
+          <td><span class="rx-tag warn">+1 điểm</span></td>
+        </tr>
+        <tr>
+          <td><strong>3</strong></td>
+          <td><strong>Hematocrit (Hct)</strong></td>
+          <td class="cell-warning"><strong>&lt; 40%</strong></td>
+          <td><span class="rx-tag warn">+1 điểm</span></td>
+        </tr>
+        <tr>
+          <td><strong>4</strong></td>
+          <td><strong>Natri huyết thanh (Na⁺)</strong></td>
+          <td class="cell-warning"><strong>&lt; 135 mmol/L</strong></td>
+          <td><span class="rx-tag warn">+1 điểm</span></td>
+        </tr>
+        <tr>
+          <td><strong>5</strong></td>
+          <td><strong>Ure huyết thanh (Serum Urea)</strong></td>
+          <td class="cell-warning"><strong>≥ 5,0 mmol/L</strong></td>
+          <td><span class="rx-tag warn">+1 điểm</span></td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+</div>
+
+<EpiAlert type="danger" title="Ứng Dụng Lâm Sàng Thang Điểm DDIS Tại Khoa Cấp Cứu">
+  - **DDIS ≤ 1 điểm:** Giá trị loại trừ cao (chỉ **~5%** có đồng nhiễm vi khuẩn), giúp bác sĩ tự tin **trì hoãn kháng sinh không cần thiết**<sup>20</sup>.
+  - **DDIS ≥ 4 điểm:** **Độ đặc hiệu 94,4%**, với **gần 95% bệnh nhân thực sự có đồng nhiễm vi khuẩn** — đòi hỏi chỉ định **cấy máu và điều trị kháng sinh phổ rộng ngay lập tức**<sup>20</sup>.
 </EpiAlert>
 
+### 5.2. Chẩn Đoán Phân Biệt &amp; Bẫy Nhầm Lẫn Với Nhiễm Trùng Huyết (Sepsis)
+
+Do triệu chứng sốt cao đột ngột, đau mỏi cơ khớp, phát ban và giảm bạch cầu/tiểu cầu trùng lặp với nhiều bệnh truyền nhiễm nhiệt đới khác, bác sĩ lâm sàng cần chẩn đoán phân biệt hệ thống<sup>5,14,16</sup>:
+
+<div class="matrix-grid">
+  <div class="matrix-card card-purple">
+    <div class="matrix-card-hdr">
+      <div class="matrix-card-title"><i class="fa-solid fa-virus"></i> Sốt Phát Ban Do Vi Rút Khác</div>
+      <span class="rx-tag alternative">Arbovirus / Exanthem</span>
+    </div>
+    <div class="matrix-card-desc">
+      <strong>Chikungunya</strong> (đau khớp kéo dài hơn), <strong>Zika</strong> (viêm kết mạc mắt không đau, phát ban sẩn ngứa), <strong>Sởi</strong> và <strong>Rubella</strong><sup>5,16</sup>.
+    </div>
+  </div>
+  <div class="matrix-card card-orange">
+    <div class="matrix-card-hdr">
+      <div class="matrix-card-title"><i class="fa-solid fa-bug"></i> Ký Sinh Trùng / Rickettsia / Vi Khuẩn</div>
+      <span class="rx-tag warn">Nhiệt Đới Cấp Tính</span>
+    </div>
+    <div class="matrix-card-desc">
+      <strong>Sốt mò (<em>Scrub typhus</em></strong> — tìm kỹ vết loét <em>eschar</em>), <strong>Sốt rét (<em>Malaria</em></strong> — phết máu ngoại vi), <strong>Leptospirosis</strong>, <strong>Nhiễm não mô cầu</strong> và <strong>Sốt xuất huyết do Hantavirus</strong><sup>5,14,16</sup>.
+    </div>
+  </div>
+  <div class="matrix-card card-red">
+    <div class="matrix-card-hdr">
+      <div class="matrix-card-title"><i class="fa-solid fa-skull-crossbones"></i> Bẫy Nhầm Lẫn Sepsis-3 Ở Người Lớn</div>
+      <span class="rx-tag danger">Under-reporting Tử Vong</span>
+    </div>
+    <div class="matrix-card-desc">
+      Báo cáo từ Thái Lan (<strong>Rudd KE et al.</strong>) cho thấy ở người lớn nhập viện vì <strong>nhiễm trùng huyết (Sepsis-3)</strong>, DENV chiếm tỷ lệ đáng kể nhưng thường chỉ được chẩn đoán ở bệnh nhân sống sót và <strong>bị bỏ sót ở bệnh nhân tử vong nhanh do sốc &amp; suy đa tạng</strong>, gây ghi nhận dưới mức (<em>under-reporting</em>) tử vong Dengue ở người lớn<sup>22</sup>.
+    </div>
+  </div>
+</div>
 
 ---
 
-## 6. Khí Hậu & Môi Trường {#sec-6}
+## 6. Thuật Toán Chẩn Đoán Xét Nghiệm Theo Giai Đoạn Dịch Tễ – Lâm Sàng {#sec-6}
 
-- **Nhiệt độ & Lượng mưa**: Nhiệt độ trung bình tăng 1°C làm tăng hệ số lây truyền cơ bản $R_0$ lên 15–20% do rút ngắn chu kỳ sinh sản của muỗi và giảm thời gian ủ bệnh ngoại lai EIP.
-- **Đô thị hóa không kiểm soát**: Mật độ dân số cao, hệ thống thoát nước yếu kém và việc tích trữ nước sinh hoạt trong chum, vại, bể hở tạo vi môi trường lý tưởng cho *Aedes aegypti* nhân rộng.
+Việc lựa chọn xét nghiệm chẩn đoán vi sinh phải tuân thủ nghiêm ngặt **khung thời gian phát bệnh (*Days post-symptom onset*)** để tối ưu hóa độ nhạy và độ đặc hiệu<sup>6,16</sup>:
 
+<div class="flowchart-card">
+  <div class="flowchart-header">
+    <div class="flowchart-title"><i class="fa-solid fa-vial-circle-check" style="color: var(--color-primary, #0284c7);"></i> Thuật Toán Chỉ Định Xét Nghiệm Vi Sinh DENV Theo Khung Ngày Khởi Phát</div>
+    <span class="mdx-diagram-badge">WHO Interim Guidance 2025 • BYT 2025/2026</span>
+  </div>
+  <div class="flowchart-svg-container">
+    <svg class="flowchart-svg" viewBox="0 0 880 265" width="880" height="265" xmlns="http://www.w3.org/2000/svg">
+      <defs>
+        <marker id="diag-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+          <path d="M 0 1 L 10 5 L 0 9 z" fill="#0284c7" />
+        </marker>
+      </defs>
+
+      {/* Timeline Banner */}
+      <rect x="24" y="18" width="400" height="32" rx="16" fill="#0d9488" />
+      <text x="224" y="38.5" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-size="11.5" font-weight="800" fill="#ffffff">GIAI ĐOẠN CẤP TÍNH: SỐT NGÀY 1 – NGÀY 5</text>
+
+      <line x1="428" y1="34" x2="452" y2="34" stroke="#0284c7" stroke-width="2.5" marker-end="url(#diag-arrow)" />
+
+      <rect x="458" y="18" width="398" height="32" rx="16" fill="#7c3aed" />
+      <text x="657" y="38.5" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-size="11.5" font-weight="800" fill="#ffffff">CHUYỂN TIẾP &amp; HỒI PHỤC: SAU NGÀY 5 – 7</text>
+
+      {/* Left Column: Direct Virus Detection */}
+      <rect x="24" y="66" width="400" height="182" rx="14" fill="var(--color-surface-2, #f8fafc)" stroke="#0d9488" stroke-width="1.6" />
+      <text x="44" y="92" font-family="'Plus Jakarta Sans', sans-serif" font-size="11.5" font-weight="800" fill="#0d9488">ƯU TIÊN PHÁT HIỆN TRỰC TIẾP VI RÚT / KHÁNG NGUYÊN</text>
+
+      <rect x="44" y="106" width="360" height="58" rx="10" fill="var(--color-surface, #ffffff)" stroke="var(--color-border, #cbd5e1)" stroke-width="1.2" />
+      <text x="58" y="126" font-family="'Plus Jakarta Sans', sans-serif" font-size="11" font-weight="800" fill="var(--color-text, #0f172a)">1. Kháng nguyên NS1 (ELISA hoặc Test nhanh RDT)</text>
+      <text x="58" y="146" font-family="'Plus Jakarta Sans', sans-serif" font-size="9.6" fill="var(--color-text-muted, #475569)">Chỉ định hàng đầu N1–N5; NS1 (+) khẳng định nhiễm DENV cấp tính.</text>
+
+      <rect x="44" y="174" width="360" height="58" rx="10" fill="var(--color-surface, #ffffff)" stroke="var(--color-border, #cbd5e1)" stroke-width="1.2" />
+      <text x="58" y="194" font-family="'Plus Jakarta Sans', sans-serif" font-size="11" font-weight="800" fill="var(--color-text, #0f172a)">2. Xét nghiệm RT-PCR / NAAT</text>
+      <text x="58" y="214" font-family="'Plus Jakarta Sans', sans-serif" font-size="9.6" fill="var(--color-text-muted, #475569)">Xác định bộ gen RNA vi rút &amp; định týp huyết thanh (DENV 1–4).</text>
+
+      {/* Right Column: Serology */}
+      <rect x="458" y="66" width="398" height="182" rx="14" fill="var(--color-surface-2, #f8fafc)" stroke="#7c3aed" stroke-width="1.6" />
+      <text x="478" y="92" font-family="'Plus Jakarta Sans', sans-serif" font-size="11.5" font-weight="800" fill="#7c3aed">ƯU TIÊN HUYẾT THANH HỌC (ĐÁP ỨNG MIỄN DỊCH)</text>
+
+      <rect x="478" y="106" width="358" height="58" rx="10" fill="var(--color-surface, #ffffff)" stroke="var(--color-border, #cbd5e1)" stroke-width="1.2" />
+      <text x="492" y="126" font-family="'Plus Jakarta Sans', sans-serif" font-size="11" font-weight="800" fill="var(--color-text, #0f172a)">1. Kháng thể IgM (ELISA hoặc RDT)</text>
+      <text x="492" y="146" font-family="'Plus Jakarta Sans', sans-serif" font-size="9.6" fill="var(--color-text-muted, #475569)">Xuất hiện từ ngày thứ 5; IgM (+) gợi ý nhiễm gần đây (Probable).</text>
+
+      <rect x="478" y="174" width="358" height="58" rx="10" fill="var(--color-danger-hl, rgba(239, 68, 68, 0.08))" stroke="#dc2626" stroke-width="1.4" />
+      <text x="492" y="194" font-family="'Plus Jakarta Sans', sans-serif" font-size="11" font-weight="800" fill="#dc2626">2. Kháng thể IgG &amp; Tỷ lệ IgM / IgG &lt; 1,32 (ELISA)</text>
+      <text x="492" y="214" font-family="'Plus Jakarta Sans', sans-serif" font-size="9.6" fill="var(--color-text, #1e293b)">Khẳng định nhiễm THỨ CẤP → Nguy cơ cao ADE &amp; thoát huyết tương.</text>
+    </svg>
+  </div>
+</div>
+
+- **Giai đoạn Cấp tính (Sốt Ngày 1 – 5):** Ưu tiên phát hiện trực tiếp vi rút hoặc kháng nguyên vi rút:
+  - **Kháng nguyên NS1 (ELISA hoặc Test nhanh RDT):** Chỉ định hàng đầu từ ngày 1 đến ngày 5; kết quả **NS1 (+)** khẳng định chẩn đoán nhiễm DENV cấp tính<sup>6,16</sup>.
+  - **RT-PCR / NAAT:** Thực hiện tại các cơ sở có điều kiện để xác định bộ gen vi rút và **định týp huyết thanh (DENV 1–4)**<sup>6,16</sup>.
+- **Giai đoạn Chuyển tiếp &amp; Hồi phục (Sốt sau Ngày 5 – 7):** Tập trung phát hiện đáp ứng miễn dịch huyết thanh:
+  - **Kháng thể IgM (ELISA hoặc RDT):** Xuất hiện từ ngày thứ 5; kết quả **IgM (+)** gợi ý nhiễm DENV gần đây (*Probable dengue*)<sup>6,16</sup>.
+  - **Kháng thể IgG &amp; Tỷ lệ IgM/IgG:** Đánh giá động học kháng thể. **Tỷ lệ IgM/IgG &lt; 1,32** (bằng phương pháp ELISA) khẳng định bệnh nhân đang bị **nhiễm DENV thứ cấp (*Secondary infection*)**, gợi ý nguy cơ thoát huyết tương và diễn tiến nặng cao hơn do hiện tượng **ADE**<sup>6,9,14</sup>.
 
 ---
 
-## 7. Tình Hình Toàn Cầu & VN {#sec-7}
+## 7. Kết Luận &amp; Khuyến Nghị Thực Hành Lâm Sàng {#sec-7}
 
-<EpiAlert type="surveillance" title="Chiến Lược Giám Sát và Phòng Chống Dịch Cốt Lõi">
-  - **Chỉ số Véc-tơ Giám sát**: 
-    - *Chỉ số Breteau (BI)*: Số dụng cụ chứa nước có bọ gậy / 100 nhà điều tra. **Khi BI ≥ 30**, nguy cơ bùng phát dịch rất cao.
-    - *Chỉ số Nhà có Bọ gậy (HI)*: % nhà có lăng quăng/bọ gậy.
-    - *Chỉ số Mật độ Muỗi (DI)*: Số muỗi cái Aedes / nhà. **Khi DI ≥ 0.5 con/nhà**, cần tiến hành phun hóa chất diệt muỗi diện rộng.
-  - **Biện pháp 3 Chân Kiềng**:
-    1. **Diệt lăng quăng/bọ gậy hàng tuần**: Thau rửa dụng cụ chứa nước, thả cá bảy màu, lật úp phế thải.
-    2. **Phun hóa chất diệt muỗi trưởng thành**: Phun ULV không gian khi phát hiện ổ dịch điểm.
-    3. **Giám sát ca bệnh sớm**: Báo cáo ca bệnh Dengue trong 24h qua hệ thống giám sát bệnh truyền nhiễm.
-</EpiAlert>
+Dịch tễ học sốt xuất huyết Dengue năm 2024–2025 minh chứng cho một hình thái bệnh truyền nhiễm biến đổi phức tạp, chịu sự chi phối mạnh mẽ của **biến đổi khí hậu**, **sự dịch chuyển serotype trội** và **hiện tượng tăng cường phụ thuộc kháng thể (ADE)**. Để giảm thiểu tỷ lệ tử vong và tối ưu hóa nguồn lực y tế, bác sĩ lâm sàng cần thực hiện **4 nguyên tắc cốt lõi**:
 
-## 8. Tài Liệu Tham Khảo EBM {#sec-8}
+<div class="timeline-container">
+  <div class="timeline-step-card">
+    <div class="timeline-badge step-1">01</div>
+    <div class="timeline-content">
+      <h4>Phân Tầng Rủi Ro Căn Cứ Yếu Tố Vật Chủ <span class="rx-tag danger">Nhập Viện Chủ Động</span></h4>
+      <p>Nhận diện sớm các nhóm nguy cơ cao (<strong>trẻ nhũ nhi 4–9 tháng</strong>, <strong>phụ nữ mang thai</strong>, <strong>người cao tuổi ≥ 60 tuổi</strong>, <strong>béo phì</strong>, <strong>đái tháo đường</strong>, <strong>suy thận</strong>) để chỉ định nhập viện theo dõi chủ động ngay từ giai đoạn sốt<sup>5,14,16</sup>.</p>
+    </div>
+  </div>
 
-<div class="citation-box">
-  <ol style="margin: 0; padding-left: 1.25rem; line-height: 1.8; color: var(--color-text-muted, #475569); font-size: 0.88rem;">
-    <li><strong>Bộ Y Tế Việt Nam (2023)</strong>. <em>Hướng dẫn chẩn đoán, điều trị Sốt xuất huyết Dengue</em> (Ban hành kèm theo Quyết định số 2760/QĐ-BYT).</li>
-    <li><strong>World Health Organization (WHO 2024)</strong>. <em>Global report on epidemiology and control of Dengue and severe dengue</em>.</li>
-    <li><strong>Halstead, S. B. (2007)</strong>. <em>Dengue: Antibody-Dependent Enhancement of Infection</em>. The Lancet, 370(9599), 1644-1652.</li>
-    <li><strong>Bhatt, S. et al. (2013)</strong>. <em>The global distribution and burden of dengue</em>. Nature, 496(7446), 504-507.</li>
+  <div class="timeline-step-card">
+    <div class="timeline-badge step-2">02</div>
+    <div class="timeline-content">
+      <h4>Theo Dõi Động Học Huyết Học &amp; Sinh Hóa Sát Sao <span class="rx-tag warn">Đa Chỉ Số Sinh Học</span></h4>
+      <p>Không chỉ dựa vào số lượng tiểu cầu đơn độc mà phải đánh giá liên tục <strong>xu hướng tăng Hematocrit</strong>, <strong>biến thiên natri máu</strong> (cảnh báo hạ natri <strong>&lt; 135 mEq/L</strong>), <strong>chỉ số Ferritin Ngày 1</strong> và <strong>tỷ lệ Lactate/Bicarbonate</strong> ở bệnh nhân sốc<sup>11,12,15,19</sup>.</p>
+    </div>
+  </div>
+
+  <div class="timeline-step-card">
+    <div class="timeline-badge step-3">03</div>
+    <div class="timeline-content">
+      <h4>Cảnh Giác Cao Độ Với Đồng Nhiễm Vi Khuẩn <span class="rx-tag danger">DDIS ≥ 4</span></h4>
+      <p>Sử dụng thang điểm <strong>DDIS ≥ 4</strong> để chỉ định <strong>cấy máu và khởi đầu kháng sinh phổ rộng kịp thời</strong> ở những bệnh nhân Dengue có biểu hiện nhiễm trùng toàn thân hoặc diễn tiến lâm sàng xấu đi đột ngột<sup>13,20</sup>.</p>
+    </div>
+  </div>
+
+  <div class="timeline-step-card">
+    <div class="timeline-badge step-4">04</div>
+    <div class="timeline-content">
+      <h4>Áp Dụng Chuẩn Xác Thuật Toán Chẩn Đoán Vi Sinh <span class="rx-tag preferred">Ngày 1–5 vs Sau Ngày 5</span></h4>
+      <p>Phối hợp <strong>NS1 Ag / RT-PCR trong 5 ngày đầu</strong> và <strong>huyết thanh học IgM/IgG sau ngày thứ 5</strong> (tỷ lệ IgM/IgG &lt; 1,32) để chẩn đoán xác định và phân loại đáp ứng miễn dịch sơ cấp hay thứ cấp<sup>6,16</sup>.</p>
+    </div>
+  </div>
+</div>
+
+---
+
+## 8. Tài Liệu Tham Khảo (Chuẩn AMA Style) {#sec-8}
+
+<div class="citation-box" style="margin-top: 1.5rem; padding: 1.25rem 1.5rem; background: var(--color-surface, #ffffff); border: 1px solid var(--color-border, #cbd5e1); border-left: 4px solid var(--color-primary, #0284c7); border-radius: 12px; font-size: 0.88rem; line-height: 1.8; color: var(--color-text-muted, #475569);">
+  <strong style="color: var(--color-text, #0f172a); font-size: 0.95rem;"><i class="fa-solid fa-book-medical"></i> Trích Dẫn Y Văn &amp; Tài Liệu Tham Khảo (AMA Style — 22 Nguồn):</strong>
+  <ol style="margin: 0.65rem 0 0 0; padding-left: 1.25rem;">
+    <li>World Health Organization. Dengue surveillance and clinical management 2025 update. <em>Wkly Epidemiol Rec</em>. 2025;100(52):665-678.</li>
+    <li>World Health Organization. <em>Dengue: Guidelines for Diagnosis, Treatment, Prevention and Control</em>. New ed. Geneva: World Health Organization; 2009.</li>
+    <li>Bhatt S, Gething PW, Brady OJ, et al. The global distribution and burden of dengue. <em>Nature</em>. 2013;496(7446):504-507.</li>
+    <li>Cabanillas-Lazo M, et al. Neutrophil-to-lymphocyte ratio as a diagnostic and prognostic biomarker in dengue: A systematic review and meta-analysis. <em>Front Epidemiol</em>. 2026;6:1877646.</li>
+    <li>Bộ Y tế Việt Nam. <em>Hướng dẫn Chẩn đoán và Điều trị Sốt Xuất Huyết Dengue</em> (Ban hành kèm theo Quyết định số 2760/QĐ-BYT ngày 04/07/2023). Hà Nội; 2023.</li>
+    <li>World Health Organization. <em>Laboratory Testing for Dengue Virus: Interim Guidance</em>. Geneva: World Health Organization; 2025.</li>
+    <li>Eivazzadeh-Keihan R, Pashazadeh-Panahi P, Mahmoudi T, et al. Dengue virus: a review on advances in detection and trends - from conventional methods to novel biosensors. <em>Mikrochim Acta</em>. 2019;186(5):329.</li>
+    <li>Halstead SB. Dengue. <em>Lancet</em>. 2007;370(9599):1644-1652.</li>
+    <li>Muller DA, Choo JJY, McElnea C, Duyen HTL, Wills B, Young PR. Kinetics of NS1 and anti-NS1 IgG following dengue infection reveals likely early formation of immune complexes in secondary infected patients. <em>Sci Rep</em>. 2025;15:91099.</li>
+    <li>Chao CH, Wu WC, Lai YC, et al. Dengue virus nonstructural protein 1 activates platelets via Toll-like receptor 4, leading to thrombocytopenia and hemorrhage. <em>PLoS Pathog</em>. 2019;15(4):e1007625.</li>
+    <li>Guo L, et al. Kinetics and specificity of clinical and hemoimmunodynamic characteristics in dengue virus type 2 infection. <em>New Microbes New Infect</em>. 2025;67:101624.</li>
+    <li>Study on Serum Sodium Levels in Dengue Fever in a Tertiary Care Centre. <em>Int J Med Pharm Res</em>. 2026;12(3):45-52.</li>
+    <li>Trunfio M, Savoldi A, Viganò O, d'Arminio Monforte A. Bacterial coinfections in dengue virus disease: what we know and what is still obscure about an emerging concern. <em>Infection</em>. 2016;44(5):609-621.</li>
+    <li>World Health Organization Regional Office for South-East Asia. <em>National Clinical Guideline of Dengue</em>. Timor-Leste: WHO Country Office; 2022.</li>
+    <li>Vo LT, Nguyen DT, Tran TN, Trinh TH. Prognostic value of blood lactate-to-bicarbonate ratio in children with dengue shock syndrome admitted to pediatric intensive care unit. <em>Medicine (Baltimore)</em>. 2024;103(25):e38000.</li>
+    <li>Cục Quản lý Khám, chữa bệnh - Bộ Y tế. <em>Cập nhật Phác đồ Điều trị Sốt Xuất Huyết Dengue</em>. Hà Nội; 2025/2026.</li>
+    <li>Rehman A, et al. Association of electrolyte imbalance with length of stay and mortality in dengue-infected patients. <em>Cureus</em>. 2020;12(9):e10419.</li>
+    <li>Lye DC, Archuleta S, Syed-Omar SF, et al. Prophylactic platelet transfusion plus supportive care versus supportive care alone in adults with dengue and thrombocytopenia: a multicentre, open-label, randomised trial. <em>Lancet</em>. 2017;389(10079):1611-1618.</li>
+    <li>Serial serum ferritin kinetics and ferritin-derived ratios in adult dengue patients. <em>PLoS Negl Trop Dis</em>. 2024;18(11):e0014867.</li>
+    <li>See KC, Phua J, Yip HS, Yeo LL, Lim TK. Identification of concurrent bacterial infection in adult patients with dengue: Dengue Dual Infection Score. <em>Am J Trop Med Hyg</em>. 2013;89(4):804-810.</li>
+    <li>Superimposed bacterial infections in dengue patients: Clinical significance and diagnostic markers. <em>Insights J Health Rehabil</em>. 2025;3(1):15-22.</li>
+    <li>Rudd KE, et al. Dengue virus infection in adult patients presenting with sepsis in a tropical tertiary referral center. <em>PLoS One</em>. 2017;12(4):e0176233.</li>
   </ol>
 </div>
 
-
-{/*  */}
-<div class="btn-row">
+{/* HÀNG NÚT ĐIỀU HƯỚNG SPA */}
+<div class="btn-row" style="display: flex; gap: 1rem; margin-top: 2rem; flex-wrap: wrap;">
   <a href="#/basic-medical/dich-te-hoc" class="btn btn-primary">
     <i class="fa-solid fa-arrow-left"></i> Quay lại Mục Lục Dịch Tễ Học
   </a>

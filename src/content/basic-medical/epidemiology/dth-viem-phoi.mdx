@@ -1,0 +1,684 @@
+---
+title: "Dịch Tễ Học Lâm Sàng Viêm Phổi (CAP, HAP & VAP)"
+slug: "dth-viem-phoi"
+code: "DTH-PNE"
+icd10: "ICD-10: J12–J18"
+specialtyId: "epi-truyen-nhiem"
+category: "epidemiology"
+status: "published"
+version: "2.0.0"
+updatedAt: "2026-12-29"
+description: "Phân tích dịch tễ học lâm sàng của Viêm phổi (CAP, HAP, VAP): gánh nặng tỷ lệ mắc theo tuổi (248,3/1.000 người-năm ở ≥ 60 tuổi), sự biến chuyển căn nguyên vi sinh từ nuôi cấy sang sinh học phân tử, thực trạng S. pneumoniae kháng Macrolide > 90% và Acinetobacter baumannii kháng Carbapenem 70,4–100% tại ICU Việt Nam, cùng mô hình tiên lượng tử vong 30 ngày."
+tags:
+  - "viem-phoi"
+  - "pneumonia"
+  - "cap"
+  - "hap"
+  - "vap"
+  - "khang-khang-sinh"
+  - "mdr"
+  - "acinetobacter-baumannii"
+  - "streptococcus-pneumoniae"
+clinicalPearls:
+  - "Tại Việt Nam, tỷ lệ Streptococcus pneumoniae đề kháng nhóm Macrolide (Azithromycin, Clarithromycin) vượt mức > 90%, nhưng vẫn còn nhạy cảm cao với Penicillin đường tiêm (86,9% – 92%); không nên dùng Macrolide đơn trị theo kinh nghiệm cho CAP."
+  - "Dù tỷ lệ phân lập S. pneumoniae qua nuôi cấy đờm giảm xuống 5% – 15%, vi khuẩn này vẫn chiếm 58% – 81% các ca CAP có nhiễm trùng huyết; cứ 1 ca cấy máu dương tính tương ứng ít nhất 3 ca CAP do phế cầu không kèm nhiễm trùng huyết."
+  - "Tiền sử điều trị kháng sinh đường tĩnh mạch trong vòng 90 ngày trước đó là yếu tố nguy cơ độc lập mạnh nhất dẫn đến nhiễm vi khuẩn đa kháng (MDR) ở HAP/VAP với OR = 5,17 (95% CI: 2,11–12,67)."
+  - "Tại các ICU Việt Nam, Acinetobacter baumannii chiếm ưu thế tuyệt đối trong HAP/VAP (18,5% – 66,2%) với tỷ lệ kháng Carbapenem từ 70,4% đến 100%, chỉ còn Colistin duy trì độ nhạy cao (83,7% – 100%)."
+metrics:
+  incubationPeriod: "CAP: 1 – 3 ngày (tùy tác nhân) | HAP: ≥ 48 giờ sau nhập viện | VAP: ≥ 48 giờ sau đặt nội khí quản"
+  modeOfTransmission: "Vi hít (microaspiration) dịch hầu họng, giọt bắn hô hấp và lây nhiễm chéo dụng cụ/bề mặt tại ICU"
+  caseFatalityRate: "CAP ngoại trú 30 ngày: ~3,5% | CAP cao tuổi nhập viện: 12% – 14% | HAP/VAP tại Việt Nam: 33% – 50%"
+  whoClassification: "Nhiễm trùng hô hấp dưới cấp tính (LRTI) — Nguyên nhân tử vong hàng đầu do bệnh truyền nhiễm toàn cầu"
+  annualGlobalCases: "Tỷ lệ mắc LRTI/CAP ở người ≥ 60 tuổi tại Châu Á: 248,3 / 1.000 người-năm (≥ 75 tuổi: 375,1 / 1.000)"
+  vietnamEndemicStatus: "CAP: S. pneumoniae kháng Macrolide > 90%; HAP/VAP: A. baumannii, P. aeruginosa, K. pneumoniae ESBL/CRE báo động đỏ"
+  vaccineStatus: "Vắc-xin phế cầu cộng hợp (PCV), vắc-xin cúm mùa và vắc-xin RSV làm thay đổi sâu sắc mô hình căn nguyên CAP"
+pillars:
+  - id: "sec-1"
+    number: 1
+    title: "Dẫn Nhập & Tam Giác Dịch Tễ"
+    icon: "fa-triangle-exclamation"
+  - id: "sec-2"
+    number: 2
+    title: "Dịch Tễ Viêm Phổi Cộng Đồng (CAP)"
+    icon: "fa-lungs"
+  - id: "sec-3"
+    number: 3
+    title: "Dịch Tễ HAP/VAP & Kháng Thuốc"
+    icon: "fa-hospital"
+  - id: "sec-4"
+    number: 4
+    title: "Yếu Tố Nguy Cơ & Tiên Lượng"
+    icon: "fa-chart-line"
+  - id: "sec-5"
+    number: 5
+    title: "Định Hướng Thực Hành Lâm Sàng"
+    icon: "fa-stethoscope"
+  - id: "sec-6"
+    number: 6
+    title: "Tài Liệu Tham Khảo (AMA)"
+    icon: "fa-book-medical"
+---
+
+# 🫁 PHÂN TÍCH DỊCH TỄ HỌC LÂM SÀNG CỦA VIÊM PHỔI: CĂN NGUYÊN VI SINH, GÁNH NẶNG TỬ VONG &amp; ĐỀ KHÁNG KHÁNG SINH
+
+<div class="module-badge-group">
+  <span class="badge badge-purple"><i class="fa-solid fa-lungs-virus"></i> DTH • Truyền Nhiễm &amp; Hô Hấp</span>
+  <span class="badge badge-blue"><i class="fa-solid fa-microscope"></i> CAP • HAP • VAP</span>
+  <span class="badge badge-red"><i class="fa-solid fa-biohazard"></i> Siêu Đa Kháng (MDR / XDR / CRGNB)</span>
+  <span class="badge badge-amber"><i class="fa-solid fa-book-medical"></i> BYT 2020–2023 • ATS/IDSA</span>
+</div>
+
+<EpiPillarsNav />
+
+<div class="infobox info">
+  <i class="fa-solid fa-user-doctor infobox-icon"></i>
+  <div class="infobox-body">
+    <strong class="infobox-title">Thông Tin Biên Soạn &amp; Trọng Tâm Chuyên Khảo</strong>
+    <p style="margin: 0 0 0.45rem 0;"><strong>Tác giả:</strong> Phân tích bởi Chuyên gia Y học Hô hấp &amp; Bệnh truyền nhiễm &nbsp;|&nbsp; <strong>Phân hệ:</strong> Truyền nhiễm &amp; Y học Nhiệt đới</p>
+    <p style="margin: 0;"><em>Phân tích dịch tễ học lâm sàng toàn diện cho 3 thực thể viêm phổi (CAP, HAP và VAP): sự chuyển dịch căn nguyên vi sinh trong kỷ nguyên vắc-xin phế cầu (PCV) và sinh học phân tử (Real-time PCR), dữ liệu kháng kháng sinh quốc gia tại Việt Nam, yếu tố nguy cơ nhiễm vi khuẩn đa kháng (MDR) và các chỉ số tiên lượng tử vong 30 ngày.</em></p>
+  </div>
+</div>
+
+{/* DẢI CHỈ SỐ NHANH DỊCH TỄ HỌC VIÊM PHỔI */}
+<section class="stats-strip theme-epi">
+  <div class="stats-grid">
+    <div class="stat-card">
+      <div class="stat-val indigo">248,3 / 1.000</div>
+      <div class="stat-lbl">Tỷ lệ mắc LRTI/CAP ở người ≥ 60 tuổi (≥ 75 tuổi: 375,1 người-năm)</div>
+    </div>
+    <div class="stat-card">
+      <div class="stat-val amber">&gt; 90% Kháng</div>
+      <div class="stat-lbl">Tỷ lệ <em>S. pneumoniae</em> kháng Macrolide tại Việt Nam (Giám sát BYT)</div>
+    </div>
+    <div class="stat-card">
+      <div class="stat-val rose">33% – 50%</div>
+      <div class="stat-lbl">Tỷ lệ tử vong HAP/VAP tại Việt Nam (đặc biệt do trực khuẩn CRGNB)</div>
+    </div>
+    <div class="stat-card">
+      <div class="stat-val emerald">OR = 5,17</div>
+      <div class="stat-lbl">Nguy cơ nhiễm vi khuẩn MDR nếu dùng kháng sinh IV trong 90 ngày</div>
+    </div>
+  </div>
+</section>
+
+---
+
+## 1. Dẫn Nhập &amp; Đặt Vấn Đề Dịch Tễ Học {#sec-1}
+
+**Viêm phổi (Pneumonia)** – bao gồm **Viêm phổi mắc phải cộng đồng** (*Community-Acquired Pneumonia* - **CAP**), **Viêm phổi bệnh viện** (*Hospital-Acquired Pneumonia* - **HAP**) và **Viêm phổi liên quan thở máy** (*Ventilator-Associated Pneumonia* - **VAP**) – tiếp tục là một trong những nguyên nhân tử vong hàng đầu do nhiễm trùng trên phạm vi toàn cầu và tại Việt Nam. Sự bùng nổ của các kỹ thuật sinh học phân tử (*molecular diagnostics*), sự triển khai diện rộng của vắc xin phòng vi khuẩn phế cầu (*Streptococcus pneumoniae*) cũng như áp lực chọn lọc kháng sinh (*antibiotic selection pressure*) tại các cơ sở điều trị đã và đang làm thay đổi sâu sắc bức tranh dịch tễ học căn nguyên vi sinh.
+
+Đối với bác sĩ thực hành lâm sàng (*clinical practitioners*), việc nắm vững dịch tễ học không chỉ dừng lại ở các con số thống kê đơn thuần, mà là cơ sở cốt lõi để xây dựng **phác đồ điều trị kháng sinh theo kinh nghiệm** (*empiric antibiotic therapy*) tối ưu, đánh giá nguy cơ nhiễm **vi khuẩn đa kháng thuốc** (*Multidrug-Resistant* - **MDR**) và dự đoán **tiên lượng tử vong** của người bệnh.
+
+<EpiTriangle
+  agent={{
+    title: "Hệ Vi Sinh Hô Hấp (CAP vs. HAP/VAP)",
+    subtitle: "Chuyển dịch căn nguyên & Áp lực chọn lọc kháng sinh",
+    items: [
+      "CAP: S. pneumoniae (58–81% bacteremic CAP), H. influenzae, CA-MRSA mang gen PVL, vi khuẩn không điển hình & vi rút hô hấp",
+      "HAP/VAP tại VN: Ưu thế tuyệt đối trực khuẩn Gram âm đa kháng (A. baumannii, P. aeruginosa, K. pneumoniae ESBL/CRE)",
+      "Kháng thuốc báo động: S. pneumoniae kháng Macrolide > 90%; A. baumannii kháng Carbapenem 70,4–100%"
+    ],
+    color: "#dc2626"
+  }}
+  host={{
+    title: "Vật Chủ & Gánh Nặng Lão Hóa",
+    subtitle: "Tuổi cao, bệnh đồng mắc & Phân tầng PSI",
+    items: [
+      "Tuổi ≥ 75: tỷ lệ mắc LRTI/CAP tăng vọt 375,1/1.000 người-năm (IRR = 1,8) và tử vong nội trú 12–14%",
+      "Bệnh nền (ĐTĐ, lọc máu chu kỳ, xơ gan, ung thư): tử vong 30 ngày đạt 25% vs 0% ở nhóm không bệnh nền",
+      "Bệnh phổi cấu trúc (COPD, giãn phế quản) thúc đẩy nhiễm H. influenzae và P. aeruginosa"
+    ],
+    color: "#0284c7"
+  }}
+  environment={{
+    title: "Bối Cảnh Cộng Đồng & Môi Trường ICU",
+    subtitle: "Chăm sóc y tế, phơi nhiễm kháng sinh & Vắc-xin",
+    items: [
+      "Triển khai rộng rãi vắc-xin PCV và sinh học phân tử (Real-time PCR) định hình lại phổ căn nguyên CAP",
+      "Tiền sử kháng sinh đường tĩnh mạch ≤ 90 ngày (OR = 5,17) và nằm viện ≥ 5 ngày thúc đẩy quần cư MDR",
+      "Thở máy xâm nhập (≥ 48h), ARDS và đơn vị ICU có tỷ lệ MDR > 20% làm tăng vọt tử vong HAP/VAP"
+    ],
+    color: "#0d9488"
+  }}
+  vectorOrBridge="VI HÍT HẦU HỌNG • GIỌT BẮN • ÁP LỰC KHÁNG SINH ICU"
+  centerTitle="PHÁC ĐỒ KINH NGHIỆM & KIỂM SOÁT MDR"
+/>
+
+---
+
+## 2. Dịch Tễ Học Viêm Phổi Mắc Phải Cộng Đồng (CAP) {#sec-2}
+
+### 2.1. Tỷ Lệ Mắc, Nhập Viện &amp; Gánh Nặng Tử Vong Theo Lứa Tuổi
+
+Các nghiên cứu theo dõi dọc tại cộng đồng (*longitudinal community-based cohort studies*) ở khu vực châu Á cho thấy tỷ lệ mắc nhiễm trùng hô hấp dưới cấp tính (*Acute Lower Respiratory Tract Infection* - **LRTI**) ở người lớn tuổi (**≥ 60 tuổi**) đạt mức **248,3 trên 1.000 người-năm** (*person-years*). Tỷ lệ mắc tăng lên rõ rệt theo từng nhóm tuổi:
+
+- **60–64 tuổi:** **144,7** trên 1.000 người-năm (nhóm tham chiếu, IRR = 1,0).
+- **65–74 tuổi:** Tỷ lệ rủi ro điều chỉnh (*Adjusted Incidence Rate Ratio* - **IRR**) tăng **1,6 lần** (95% CI: 1,3–2,0), tỷ lệ mắc dao động **211,0–291,9** trên 1.000 người-năm.
+- **≥ 75 tuổi:** Tỷ lệ mắc tăng vọt lên **375,1** trên 1.000 người-năm (**IRR = 1,8**; 95% CI: 1,4–2,4).
+
+Về tỷ lệ nhập viện, mức trung bình ở người lớn tuổi là **12,7 trên 1.000 người-năm** (ở nhóm 65–74 tuổi là **12,2** và nhóm ≥ 75 tuổi là **18,0** trên 1.000 người-năm). Tỷ lệ tử vong do mọi nguyên nhân trong vòng 30 ngày (*30-day all-cause mortality*) sau một biến cố LRTI/CAP ở bệnh nhân ngoại trú khoảng **3,5%**, nhưng ở nhóm bệnh nhân lớn tuổi phải nhập viện, tỷ lệ tử vong 30 ngày dao động trong khoảng **12% đến 14%**.
+
+<div class="table-card">
+  <div class="table-header">
+    <div class="table-title"><i class="fa-solid fa-table"></i> Gánh Nặng LRTI / CAP Theo Nhóm Tuổi Ở Người Lớn Tuổi (Châu Á)</div>
+    <span class="table-badge">Cohort Cộng Đồng ≥ 60 Tuổi</span>
+  </div>
+  <div class="table-responsive">
+    <table class="table-modern comparison-table">
+      <thead>
+        <tr>
+          <th style="width: 34%;">Chỉ Số Dịch Tễ Học</th>
+          <th style="width: 15%;">Nhóm 60–64</th>
+          <th style="width: 18%;">Nhóm 65–74</th>
+          <th style="width: 18%;">Nhóm ≥ 75</th>
+          <th style="width: 15%;">Chung (≥ 60)</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>Tỷ lệ mắc LRTI/CAP</strong> (trên 1.000 người-năm)</td>
+          <td>144,7</td>
+          <td class="cell-warning">211,0–291,9</td>
+          <td class="cell-danger"><strong>375,1</strong></td>
+          <td class="cell-info"><strong>248,3</strong></td>
+        </tr>
+        <tr>
+          <td><strong>Tỷ lệ nhập viện</strong> (trên 1.000 người-năm)</td>
+          <td>–</td>
+          <td>12,2</td>
+          <td class="cell-danger"><strong>18,0</strong></td>
+          <td class="cell-info"><strong>12,7</strong></td>
+        </tr>
+        <tr>
+          <td><strong>Tỷ lệ rủi ro điều chỉnh (IRR)</strong></td>
+          <td>1,0 (tham chiếu)</td>
+          <td class="cell-warning">1,6 (95% CI: 1,3–2,0)</td>
+          <td class="cell-danger"><strong>1,8 (95% CI: 1,4–2,4)</strong></td>
+          <td>–</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+</div>
+
+<div class="flowchart-card">
+  <div class="flowchart-header">
+    <div class="flowchart-title"><i class="fa-solid fa-chart-column" style="color: var(--color-primary, #0284c7);"></i> Động Học Gia Tăng Tỷ Lệ Mắc LRTI/CAP Theo Tuổi &amp; Tử Vong 30 Ngày</div>
+    <span class="mdx-diagram-badge">Pure Editorial SVG</span>
+  </div>
+  <div class="flowchart-svg-container">
+    <svg class="flowchart-svg" viewBox="0 0 880 270" width="880" height="270" xmlns="http://www.w3.org/2000/svg">
+      {/* Left Panel: Incidence by Age */}
+      <rect x="16" y="16" width="510" height="238" rx="14" fill="var(--color-surface-2, #f8fafc)" stroke="var(--color-border, #cbd5e1)" stroke-width="1.3" />
+      <text x="34" y="42" font-family="'Plus Jakarta Sans', sans-serif" font-size="12" font-weight="800" fill="var(--color-text, #0f172a)">TỶ LỆ MẮC LRTI/CAP (/1.000 NGƯỜI-NĂM)</text>
+
+      {/* Bar 1: 60-64 */}
+      <text x="34" y="82" font-family="'Plus Jakarta Sans', sans-serif" font-size="11" font-weight="700" fill="var(--color-text, #0f172a)">60–64 tuổi</text>
+      <rect x="122" y="65" width="128" height="26" rx="6" fill="#0284c7" opacity="0.88" />
+      <text x="258" y="82" font-family="'Plus Jakarta Sans', sans-serif" font-size="11" font-weight="800" fill="#0284c7">144,7 (IRR = 1,0)</text>
+
+      {/* Bar 2: 65-74 */}
+      <text x="34" y="128" font-family="'Plus Jakarta Sans', sans-serif" font-size="11" font-weight="700" fill="var(--color-text, #0f172a)">65–74 tuổi</text>
+      <rect x="122" y="111" width="222" height="26" rx="6" fill="#d97706" opacity="0.9" />
+      <text x="352" y="128" font-family="'Plus Jakarta Sans', sans-serif" font-size="11" font-weight="800" fill="#d97706">211,0–291,9 (IRR = 1,6)</text>
+
+      {/* Bar 3: >=75 */}
+      <text x="34" y="174" font-family="'Plus Jakarta Sans', sans-serif" font-size="11" font-weight="700" fill="var(--color-text, #0f172a)">≥ 75 tuổi</text>
+      <rect x="122" y="157" width="332" height="26" rx="6" fill="#dc2626" opacity="0.92" />
+      <text x="288" y="174" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-size="11" font-weight="800" fill="#ffffff">375,1 • IRR = 1,8 (95% CI: 1,4–2,4)</text>
+
+      {/* Bar 4: Overall >=60 */}
+      <text x="34" y="220" font-family="'Plus Jakarta Sans', sans-serif" font-size="11" font-weight="700" fill="var(--color-text, #0f172a)">Chung ≥ 60t</text>
+      <rect x="122" y="203" width="220" height="26" rx="6" fill="#0d9488" opacity="0.9" />
+      <text x="350" y="220" font-family="'Plus Jakarta Sans', sans-serif" font-size="11" font-weight="800" fill="#0d9488">248,3 • Nhập viện 12,7</text>
+
+      {/* Right Panel: 30-day Mortality Comparison */}
+      <rect x="544" y="16" width="320" height="238" rx="14" fill="var(--color-surface-2, #f8fafc)" stroke="#dc2626" stroke-width="1.5" />
+      <rect x="562" y="28" width="214" height="20" rx="10" fill="#dc2626" />
+      <text x="669" y="41.5" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-size="9.5" font-weight="800" fill="#ffffff">TỬ VONG MỌI NGUYÊN NHÂN 30 NGÀY</text>
+
+      {/* Outpatient card */}
+      <rect x="562" y="64" width="284" height="72" rx="10" fill="var(--color-surface, #ffffff)" stroke="#0d9488" stroke-width="1.4" />
+      <text x="578" y="88" font-family="'Plus Jakarta Sans', sans-serif" font-size="11" font-weight="700" fill="var(--color-text-muted, #475569)">CAP / LRTI Ngoại Trú</text>
+      <text x="578" y="118" font-family="'Plus Jakarta Sans', sans-serif" font-size="24" font-weight="900" fill="#0d9488">~3,5%</text>
+      <text x="668" y="116" font-family="'Plus Jakarta Sans', sans-serif" font-size="10.5" font-weight="600" fill="var(--color-text-muted, #64748b)">Nguy cơ nền thấp hơn</text>
+
+      {/* Hospitalized Elderly card */}
+      <rect x="562" y="150" width="284" height="86" rx="10" fill="var(--color-danger-hl, rgba(239, 68, 68, 0.08))" stroke="#dc2626" stroke-width="1.6" />
+      <text x="578" y="174" font-family="'Plus Jakarta Sans', sans-serif" font-size="11" font-weight="800" fill="#dc2626">CAP Cao Tuổi Nhập Viện</text>
+      <text x="578" y="206" font-family="'Plus Jakarta Sans', sans-serif" font-size="25" font-weight="900" fill="#dc2626">12% – 14%</text>
+      <text x="578" y="225" font-family="'Plus Jakarta Sans', sans-serif" font-size="10" font-weight="600" fill="var(--color-text-muted, #475569)">Gấp ~4 lần ngoại trú • Nhập viện ≥ 75t: 18,0/1.000</text>
+    </svg>
+  </div>
+</div>
+
+### 2.2. Sự Biến Chuyển Căn Nguyên Vi Sinh CAP: Từ Nuôi Cấy Kinh Điển Đến Sinh Học Phân Tử
+
+Trong kỷ nguyên tiền kháng sinh, *Streptococcus pneumoniae* chiếm tới **75%** tổng số các trường hợp CAP. Tuy nhiên, các dữ liệu dịch tễ học hiện đại tại Hoa Kỳ và Châu Âu ghi nhận tỷ lệ phân lập *S. pneumoniae* qua nuôi cấy giảm xuống còn **5% – 15%**. Sự sụt giảm này phản ánh hai yếu tố:
+
+1. Việc áp dụng rộng rãi **vắc xin phế cầu cộng hợp** (*Pneumococcal Conjugate Vaccine* - **PCV**).
+2. **Tỷ lệ âm tính giả cao** của phương pháp nuôi cấy đờm kinh điển.
+
+<EpiAlert type="pearl" title="Vai Trò Thực Sự Của Streptococcus pneumoniae Trong CAP Nhiễm Trùng Huyết">
+  Mặc dù tỷ lệ phát hiện chung qua nuôi cấy đờm giảm, ***S. pneumoniae* vẫn là vi khuẩn hàng đầu trong các trường hợp CAP có nhiễm trùng huyết (*bacteremic CAP*)**, chiếm **58% – 81%** các chủng phân lập được từ cấy máu. Phân tích gộp chỉ ra rằng **cứ 1 trường hợp CAP có cấy máu dương tính với *S. pneumoniae* thì tương ứng có ít nhất 3 trường hợp CAP do *S. pneumoniae* không kèm nhiễm trùng huyết**.
+</EpiAlert>
+
+Bên cạnh *S. pneumoniae*, bức tranh các nhóm tác nhân vi sinh gây CAP bao gồm:
+
+<div class="matrix-grid">
+  <div class="matrix-card card-teal">
+    <div class="matrix-card-hdr">
+      <div class="matrix-card-title"><i class="fa-solid fa-bacterium"></i> <em>Haemophilus influenzae</em></div>
+      <span class="rx-tag preferred">COPD / Giãn PQ</span>
+    </div>
+    <div class="matrix-card-desc">
+      Tác nhân quan trọng ở <strong>bệnh nhân lớn tuổi</strong> và người có bệnh phổi mạn tính như <strong>Bệnh phổi tắc nghẽn mạn tính (COPD)</strong> hoặc <strong>Giãn phế quản (<em>Bronchiectasis</em>)</strong>.
+    </div>
+  </div>
+  <div class="matrix-card card-red">
+    <div class="matrix-card-hdr">
+      <div class="matrix-card-title"><i class="fa-solid fa-skull-crossbones"></i> <em>Staphylococcus aureus</em> &amp; CA-MRSA</div>
+      <span class="rx-tag danger">3% CAP • 51% MRSA</span>
+    </div>
+    <div class="matrix-card-desc">
+      Chiếm khoảng <strong>3% bệnh nhân CAP nhập viện</strong>, nhưng tỷ lệ <em>S. aureus</em> kháng Methicillin mắc phải cộng đồng (<strong>CA-MRSA</strong>) đạt tới <strong>51%</strong> trong các chủng phân lập. Chủng mang <strong>gen độc tố PVL</strong> (<em>Panton-Valentine Leukocidin</em>) gây <strong>viêm phổi hoại tử diện rộng</strong>, hoại tử bạch cầu và sốc nhiễm khuẩn kịch phát.
+    </div>
+  </div>
+  <div class="matrix-card card-purple">
+    <div class="matrix-card-hdr">
+      <div class="matrix-card-title"><i class="fa-solid fa-dna"></i> Vi Khuẩn Không Điển Hình</div>
+      <span class="rx-tag alternative">Atypical Pathogens</span>
+    </div>
+    <div class="matrix-card-desc">
+      Gồm <em>Mycoplasma pneumoniae</em> (<strong>3%–15%</strong>), <em>Chlamydophila pneumoniae</em> (<strong>&lt; 1%–10,6%</strong>) và <em>Legionella pneumophila</em> (<strong>1%–10%</strong>). Tại Hoa Kỳ, dịch tễ <em>Legionella</em> <strong>gia tăng gấp 4 lần kể từ năm 2000</strong>, với nhóm tuổi <strong>45–64</strong> có nguy cơ cao nhất.
+    </div>
+  </div>
+  <div class="matrix-card card-orange">
+    <div class="matrix-card-hdr">
+      <div class="matrix-card-title"><i class="fa-solid fa-virus"></i> Vi Rút Hô Hấp &amp; Đồng Nhiễm</div>
+      <span class="rx-tag warn">Cúm 27% • RSV 29%</span>
+    </div>
+    <div class="matrix-card-desc">
+      Gồm Cúm A/B, RSV, Rhinovirus, Adenovirus và SARS-CoV-2. Tỷ lệ <strong>đồng nhiễm vi khuẩn</strong> khác biệt lớn giữa các tác nhân vi rút: <strong>27% ở bệnh nhân mắc Cúm</strong>, <strong>29% ở bệnh nhân mắc RSV</strong>, nhưng chỉ khoảng <strong>4% ở bệnh nhân mắc COVID-19</strong>.
+    </div>
+  </div>
+</div>
+
+### 2.3. Dữ Liệu Dịch Tễ Học CAP &amp; Tình Hình Đề Kháng Kháng Sinh Tại Việt Nam
+
+Tại Việt Nam, mô hình căn nguyên vi khuẩn CAP có sự khác biệt đáng kể giữa các vùng miền và kỹ thuật chẩn đoán:
+
+<div class="matrix-grid">
+  <div class="matrix-card card-teal">
+    <div class="matrix-card-hdr">
+      <div class="matrix-card-title"><i class="fa-solid fa-hospital"></i> Khánh Hòa (n = 154 CAP nhập viện)</div>
+      <span class="rx-tag preferred">Nuôi Cấy</span>
+    </div>
+    <div class="matrix-card-desc">
+      Phương pháp nuôi cấy ghi nhận các tác nhân phổ biến nhất là <em>H. influenzae</em>, <em>S. pneumoniae</em>, <em>Moraxella catarrhalis</em>, <em>Pseudomonas aeruginosa</em>, <em>S. aureus</em> và <em>Klebsiella pneumoniae</em>.
+    </div>
+  </div>
+  <div class="matrix-card card-purple">
+    <div class="matrix-card-hdr">
+      <div class="matrix-card-title"><i class="fa-solid fa-hospital-user"></i> Đa Trung Tâm Miền Bắc (n = 142)</div>
+      <span class="rx-tag alternative">NĐTW • Đống Đa • Đức Giang</span>
+    </div>
+    <div class="matrix-card-desc">
+      Tác nhân chiếm tỷ lệ cao nhất gồm <strong><em>Mycoplasma pneumoniae</em> (16,2%)</strong>, <strong><em>Klebsiella pneumoniae</em> (14,8%)</strong>, <strong><em>Chlamydia pneumoniae</em> (10,6%)</strong> và <strong><em>Streptococcus pneumoniae</em> (9,9%)</strong>.
+    </div>
+  </div>
+  <div class="matrix-card card-orange">
+    <div class="matrix-card-hdr">
+      <div class="matrix-card-title"><i class="fa-solid fa-vial-virus"></i> TP. Hồ Chí Minh (Ngoại Trú)</div>
+      <span class="rx-tag warn">Real-time PCR</span>
+    </div>
+    <div class="matrix-card-desc">
+      <em>Streptococcus pneumoniae</em> chiếm tỷ lệ cao nhất <strong>71,3%</strong>, tiếp đến là <em>H. influenzae</em> (<strong>63,1%</strong> qua nuôi cấy) và vi rút hô hấp (<strong>21,7%</strong>). Đáng chú ý, tỷ lệ <strong>đồng nhiễm đa tác nhân (<em>polymicrobial</em>) lên tới 76,4%</strong>.
+    </div>
+  </div>
+</div>
+
+<EpiAlert type="danger" title="Thực Trạng Đề Kháng Kháng Sinh CAP Tại Việt Nam (Giám Sát Quốc Gia Bộ Y Tế)">
+  - ***Streptococcus pneumoniae*:** Đã đề kháng nhóm **Macrolide** (Azithromycin, Clarithromycin) ở mức rất cao (**&gt; 90%**), mặc dù vẫn còn nhạy cảm cao với **Penicillin đường tiêm (86,9% – 92%)**.
+  - ***Haemophilus influenzae*:** Hơn **95%** chủng nhạy cảm với **Amoxicillin/Clavulanic acid** theo tiêu chuẩn **CLSI**, nhưng tỷ lệ này giảm xuống khi phân tích theo tiêu chuẩn **EUCAST** (đòi hỏi thử nghiệm nồng độ ức chế tối thiểu MIC chính xác).
+</EpiAlert>
+
+---
+
+## 3. Dịch Tễ Học Viêm Phổi Bệnh Viện (HAP) &amp; Viêm Phổi Liên Quan Thở Máy (VAP) {#sec-3}
+
+### 3.1. Định Nghĩa Dịch Tễ Học &amp; Tỷ Lệ Tử Vong
+
+- **Viêm phổi bệnh viện (HAP):** Tình trạng viêm phổi xuất hiện **sau khi nhập viện ≥ 48 giờ** mà không có biểu hiện hoặc đang trong thời kỳ ủ bệnh tại thời điểm nhập viện.
+- **Viêm phổi liên quan đến thở máy (VAP):** Xuất hiện **sau khi đặt ống nội khí quản ≥ 48 giờ**.
+
+<EpiAlert type="danger" title="Gánh Nặng Tử Vong Đỉnh Cao Của HAP / VAP Tại Việt Nam">
+  Tại Việt Nam, HAP và VAP đại diện cho nhóm nhiễm trùng bệnh viện nặng nhất với **tỷ lệ tử vong duy trì ở mức rất cao, dao động từ 33% đến 50%**, đặc biệt nghiêm trọng ở các trường hợp nhiễm **vi khuẩn Gram âm kháng Carbapenem** (*Carbapenem-Resistant Gram-Negative Bacilli* - **CRGNB**).
+</EpiAlert>
+
+### 3.2. So Sánh Mô Hình Vi Sinh HAP/VAP: Quốc Tế vs. Việt Nam
+
+Có sự khác biệt mang tính bản chất về mô hình vi sinh gây VAP giữa các quốc gia phát triển và các khoa Hồi sức tích cực (ICU) tại Việt Nam. Bảng dưới đây tổng hợp phân bố tỷ lệ vi khuẩn gây HAP/VAP tại 5 bệnh viện trọng điểm của Việt Nam theo các nghiên cứu giám sát lâm sàng:
+
+<div class="table-card">
+  <div class="table-header">
+    <div class="table-title"><i class="fa-solid fa-bacteria"></i> Phân Bố Tỷ Lệ Tác Nhân Gây HAP / VAP Tại Các Bệnh Viện Trọng Điểm Việt Nam</div>
+    <span class="table-badge">Giám Sát Lâm Sàng ICU</span>
+  </div>
+  <div class="table-responsive">
+    <table class="table-modern comparison-table">
+      <thead>
+        <tr>
+          <th style="width: 24%;">Tác Nhân Vi Khuẩn</th>
+          <th style="width: 17%;">ICU BV Bạch Mai (2004–2015)</th>
+          <th style="width: 17%;">BV Chợ Rẫy (2013–2015)</th>
+          <th style="width: 14%;">BV Trưng Vương</th>
+          <th style="width: 14%;">BV Thống Nhất</th>
+          <th style="width: 14%;">BV Nhân Dân Gia Định</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong><em>Acinetobacter baumannii</em></strong></td>
+          <td class="cell-danger"><strong>41,0% – 61,0%</strong></td>
+          <td class="cell-danger"><strong>56,7% – 66,2%</strong></td>
+          <td class="cell-danger"><strong>32,3%</strong></td>
+          <td class="cell-warning">18,5%</td>
+          <td class="cell-warning">27,7%</td>
+        </tr>
+        <tr>
+          <td><strong><em>Pseudomonas aeruginosa</em></strong></td>
+          <td>7,0% – 27,9%</td>
+          <td>8,8% – 11,7%</td>
+          <td>7,7%</td>
+          <td class="cell-danger"><strong>38,1%</strong></td>
+          <td class="cell-warning">25,0%</td>
+        </tr>
+        <tr>
+          <td><strong><em>Klebsiella pneumoniae</em></strong></td>
+          <td>10,4% – 17,0%</td>
+          <td>10,4% – 11,8%</td>
+          <td>13,8%</td>
+          <td class="cell-warning">28,2%</td>
+          <td class="cell-danger"><strong>33,3%</strong></td>
+        </tr>
+        <tr>
+          <td><strong><em>Staphylococcus aureus</em></strong></td>
+          <td>2,9% – 11,7%</td>
+          <td>2,9% – 11,7%</td>
+          <td class="cell-info">15,4%</td>
+          <td>13,2%</td>
+          <td>0,0%</td>
+        </tr>
+        <tr>
+          <td><strong><em>Escherichia coli</em></strong></td>
+          <td>1,4% – 6,9%</td>
+          <td>0,0% – 5,2%</td>
+          <td>9,7%</td>
+          <td>3,7%</td>
+          <td>8,3%</td>
+        </tr>
+        <tr>
+          <td><strong>Nấm (<em>Candida</em> spp.)</strong></td>
+          <td>0,0% – 13,0%</td>
+          <td>11,7%</td>
+          <td>–</td>
+          <td>–</td>
+          <td>–</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+</div>
+
+<div class="flowchart-card">
+  <div class="flowchart-header">
+    <div class="flowchart-title"><i class="fa-solid fa-chart-bar" style="color: var(--color-danger, #dc2626);"></i> Đỉnh Tỷ Lệ Phân Lập Tác Nhân Gram Âm Chủ Lực Trong HAP/VAP Tại ICU Việt Nam</div>
+    <span class="mdx-diagram-badge">Bạch Mai • Chợ Rẫy • Thống Nhất • Gia Định</span>
+  </div>
+  <div class="flowchart-svg-container">
+    <svg class="flowchart-svg" viewBox="0 0 880 250" width="880" height="250" xmlns="http://www.w3.org/2000/svg">
+      {/* Vertical Axis & Grid */}
+      <line x1="230" y1="22" x2="230" y2="202" stroke="var(--color-border, #cbd5e1)" stroke-width="1.5" />
+      <line x1="230" y1="202" x2="830" y2="202" stroke="var(--color-border, #cbd5e1)" stroke-width="1.5" />
+      <line x1="380" y1="22" x2="380" y2="202" stroke="var(--color-border, #e2e8f0)" stroke-width="1" stroke-dasharray="4 4" />
+      <line x1="530" y1="22" x2="530" y2="202" stroke="var(--color-border, #e2e8f0)" stroke-width="1" stroke-dasharray="4 4" />
+      <line x1="680" y1="22" x2="680" y2="202" stroke="var(--color-border, #e2e8f0)" stroke-width="1" stroke-dasharray="4 4" />
+      <line x1="830" y1="22" x2="830" y2="202" stroke="var(--color-border, #e2e8f0)" stroke-width="1" stroke-dasharray="4 4" />
+
+      <text x="230" y="222" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-size="10.5" font-weight="700" fill="var(--color-text-muted, #64748b)">0%</text>
+      <text x="380" y="222" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-size="10.5" font-weight="700" fill="var(--color-text-muted, #64748b)">20%</text>
+      <text x="530" y="222" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-size="10.5" font-weight="700" fill="var(--color-text-muted, #64748b)">40%</text>
+      <text x="680" y="222" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-size="10.5" font-weight="700" fill="var(--color-text-muted, #64748b)">60%</text>
+      <text x="830" y="222" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-size="10.5" font-weight="700" fill="var(--color-text-muted, #64748b)">80%</text>
+      <text x="530" y="242" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-size="10.5" font-weight="700" fill="var(--color-text-muted, #64748b)">Khoảng tỷ lệ phân lập ghi nhận cao nhất tại 5 bệnh viện trọng điểm (%)</text>
+
+      {/* Row 1: A. baumannii (up to 66.2%) */}
+      <text x="216" y="54" text-anchor="end" font-family="'Plus Jakarta Sans', sans-serif" font-size="12" font-weight="800" fill="var(--color-text, #0f172a)">A. baumannii</text>
+      <rect x="230" y="34" width="496" height="30" rx="7" fill="#dc2626" opacity="0.92" />
+      <text x="478" y="53" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-size="11.5" font-weight="800" fill="#ffffff">18,5% – 66,2% (Đỉnh: BV Chợ Rẫy 66,2% • Bạch Mai 61,0%)</text>
+
+      {/* Row 2: P. aeruginosa (up to 38.1%) */}
+      <text x="216" y="99" text-anchor="end" font-family="'Plus Jakarta Sans', sans-serif" font-size="12" font-weight="800" fill="var(--color-text, #0f172a)">P. aeruginosa</text>
+      <rect x="230" y="79" width="286" height="30" rx="7" fill="#d97706" opacity="0.9" />
+      <text x="526" y="98" font-family="'Plus Jakarta Sans', sans-serif" font-size="11.5" font-weight="800" fill="#d97706">7,0% – 38,1% (Đỉnh: BV Thống Nhất)</text>
+
+      {/* Row 3: K. pneumoniae (up to 33.3%) */}
+      <text x="216" y="144" text-anchor="end" font-family="'Plus Jakarta Sans', sans-serif" font-size="12" font-weight="800" fill="var(--color-text, #0f172a)">K. pneumoniae</text>
+      <rect x="230" y="124" width="250" height="30" rx="7" fill="#7c3aed" opacity="0.9" />
+      <text x="490" y="143" font-family="'Plus Jakarta Sans', sans-serif" font-size="11.5" font-weight="800" fill="#7c3aed">10,4% – 33,3% (Đỉnh: BV ND Gia Định)</text>
+
+      {/* Row 4: S. aureus (up to 15.4%) */}
+      <text x="216" y="189" text-anchor="end" font-family="'Plus Jakarta Sans', sans-serif" font-size="12" font-weight="800" fill="var(--color-text, #0f172a)">S. aureus</text>
+      <rect x="230" y="169" width="116" height="30" rx="7" fill="#0284c7" opacity="0.9" />
+      <text x="356" y="188" font-family="'Plus Jakarta Sans', sans-serif" font-size="11.5" font-weight="800" fill="#0284c7">0,0% – 15,4% (BV Trưng Vương 15,4%)</text>
+    </svg>
+  </div>
+</div>
+
+### 3.3. Thực Trạng Đề Kháng Kháng Sinh Siêu Đa Kháng (MDR / XDR / PDR)
+
+Dữ liệu báo cáo giám sát kháng kháng sinh của **Bộ Y tế tại 16 bệnh viện đại diện cho 3 miền** ghi nhận tình trạng đề kháng của vi khuẩn Gram âm gây HAP/VAP đã đạt **mức báo động đỏ (*critical status*)**:
+
+<div class="matrix-grid">
+  <div class="matrix-card card-red">
+    <div class="matrix-card-hdr">
+      <div class="matrix-card-title"><i class="fa-solid fa-biohazard"></i> 1. <em>Acinetobacter baumannii</em></div>
+      <span class="rx-tag danger">Carbapenem-R: 70,4–100%</span>
+    </div>
+    <div class="matrix-card-desc">
+      Gần như đã <strong>kháng hoàn toàn</strong> với các Cephalosporin phổ rộng (Ceftriaxone, Ceftazidime, Cefepime tỷ lệ nhạy cảm <strong>0%</strong>), Fluoroquinolone (Levofloxacin <strong>0%</strong>) và Piperacillin/Tazobactam (<strong>0%</strong>). Tỷ lệ kháng Carbapenem (Imipenem/Meropenem) dao động từ <strong>70,4% đến 100%</strong> (tỷ lệ nhạy cảm tại BV Bạch Mai, Chợ Rẫy, Phạm Ngọc Thạch chỉ từ <strong>0% đến 17%</strong>). <strong>Colistin</strong> là kháng sinh duy nhất còn giữ được hoạt tính nhạy cảm cao (<strong>83,7% – 100%</strong>).
+    </div>
+  </div>
+  <div class="matrix-card card-orange">
+    <div class="matrix-card-hdr">
+      <div class="matrix-card-title"><i class="fa-solid fa-triangle-exclamation"></i> 2. <em>K. pneumoniae</em> &amp; <em>E. coli</em></div>
+      <span class="rx-tag warn">ESBL &amp; CRE Phổ Biến</span>
+    </div>
+    <div class="matrix-card-desc">
+      Tỷ lệ tiết <strong>Beta-lactamase phổ mở rộng (ESBL)</strong> đạt mức rất cao. Tỷ lệ chủng sinh men Carbapenemase (<strong><em>Carbapenem-Resistant Enterobacterales</em> - CRE</strong>) đã trở nên phổ biến tại tất cả các ICU tuyến trung ương và tuyến tỉnh.
+    </div>
+  </div>
+  <div class="matrix-card card-purple">
+    <div class="matrix-card-hdr">
+      <div class="matrix-card-title"><i class="fa-solid fa-shield-virus"></i> 3. <em>Staphylococcus aureus</em> (MRSA)</div>
+      <span class="rx-tag alternative">MIC Vancomycin &gt; 1 mg/L</span>
+    </div>
+    <div class="matrix-card-desc">
+      Tỷ lệ <strong>MRSA</strong> gia tăng liên tục. Đáng lo ngại, các chủng MRSA có nồng độ ức chế tối thiểu (<em>Minimum Inhibitory Concentration</em> - <strong>MIC</strong>) với vancomycin tăng cao (<strong>MIC &gt; 1 mg/L</strong>) xuất hiện ngày càng nhiều, làm gia tăng nguy cơ thất bại điều trị lâm sàng khi sử dụng Vancomycin đơn trị liệu.
+    </div>
+  </div>
+</div>
+
+---
+
+## 4. Phân Tích Yếu Tố Nguy Cơ Dịch Tễ &amp; Chỉ Số Tiên Lượng Tử Vong {#sec-4}
+
+### 4.1. Yếu Tố Nguy Cơ Nhiễm Vi Khuẩn Đa Kháng (MDR Risk Factors)
+
+<EpiAlert type="surveillance" title="Yếu Tố Nguy Cơ Độc Lập Mạnh Nhất Gây Nhiễm Vi Khuẩn Đa Kháng Ở HAP / VAP">
+  Phân tích gộp các yếu tố nguy cơ nhiễm vi khuẩn đa kháng (*MDR pathogens*) ở bệnh nhân HAP/VAP xác định yếu tố nguy cơ độc lập quan trọng nhất là **tiền sử điều trị kháng sinh đường tĩnh mạch trong vòng 90 ngày trước đó**: tỷ suất chênh **OR = 5,17 (95% CI: 2,11–12,67)**.
+</EpiAlert>
+
+Các yếu tố nguy cơ bổ sung thúc đẩy nhiễm tác nhân MDR bao gồm:
+
+<div class="matrix-grid">
+  <div class="matrix-card card-red">
+    <div class="matrix-card-hdr">
+      <div class="matrix-card-title"><i class="fa-solid fa-bolt"></i> Sốc Nhiễm Khuẩn Tại Thời Điểm VAP</div>
+      <span class="rx-tag danger">Septic Shock</span>
+    </div>
+    <div class="matrix-card-desc">
+      Sự xuất hiện sốc nhiễm khuẩn ngay khi khởi phát VAP làm tăng mạnh xác suất căn nguyên Gram âm đa kháng và đòi hỏi phối hợp kháng sinh sớm.
+    </div>
+  </div>
+  <div class="matrix-card card-orange">
+    <div class="matrix-card-hdr">
+      <div class="matrix-card-title"><i class="fa-solid fa-lungs"></i> ARDS Trước Khi Bị VAP</div>
+      <span class="rx-tag warn">ARDS</span>
+    </div>
+    <div class="matrix-card-desc">
+      Hội chứng suy hô hấp cấp tiến triển (<em>Acute Respiratory Distress Syndrome</em>) trước khởi phát VAP làm tổn thương hàng rào phế nang – mao mạch và kéo dài thông khí cơ học.
+    </div>
+  </div>
+  <div class="matrix-card card-purple">
+    <div class="matrix-card-hdr">
+      <div class="matrix-card-title"><i class="fa-solid fa-bed-pulse"></i> Thời Gian Nằm Viện ≥ 5 Ngày</div>
+      <span class="rx-tag alternative">Late-Onset ≥ 5d</span>
+    </div>
+    <div class="matrix-card-desc">
+      Thời gian nằm viện trước khi xuất hiện VAP <strong>≥ 5 ngày</strong> thúc đẩy quá trình quần cư (<em>colonization</em>) hầu họng bởi vi khuẩn bệnh viện đa kháng.
+    </div>
+  </div>
+  <div class="matrix-card card-teal">
+    <div class="matrix-card-hdr">
+      <div class="matrix-card-title"><i class="fa-solid fa-hospital"></i> Bối Cảnh Vi Sinh Tại ICU</div>
+      <span class="rx-tag preferred">MDR &gt; 20%</span>
+    </div>
+    <div class="matrix-card-desc">
+      Điều trị tại đơn vị Hồi sức tích cực (ICU) có <strong>tỷ lệ vi khuẩn đa kháng &gt; 20%</strong> (hoặc không rõ dữ liệu kháng sinh đồ địa phương).
+    </div>
+  </div>
+</div>
+
+### 4.2. Mô Hình Tiên Lượng Tử Vong 30 Ngày
+
+Nghiên cứu đa biến ở bệnh nhân viêm phổi do *S. pneumoniae* và *S. aureus* xác định hai yếu tố phân tầng nguy cơ tử vong 30 ngày quan trọng nhất:
+
+1. **Sự có mặt của Bệnh đồng mắc (*Comorbidities*):** Tỷ lệ tử vong 30 ngày ở bệnh nhân có bệnh nền đạt **25%**, trong khi ở nhóm không có bệnh nền là **0%** (kiểm định Log-rank **p = 0,012**). Các bệnh nền nguy cơ cao nhất gồm: **Đái tháo đường (DM)**, **Lọc máu chu kỳ (*Chronic Hemodialysis*)**, **Xơ gan (*Cirrhosis*)**, và **Ung thư (*Cancer*)**.
+2. **Chỉ số Bệnh nặng PSI (*Pneumonia Severity Index*):** Bệnh nhân có phân loại nguy cơ **PSI Class IV hoặc Class V** có tỷ lệ tử vong lên tới **31%** (so với **0%** ở nhóm **PSI Class I–III**, **p = 0,029**).
+
+<div class="flowchart-card">
+  <div class="flowchart-header">
+    <div class="flowchart-title"><i class="fa-solid fa-heart-pulse" style="color: var(--color-danger, #dc2626);"></i> Phân Tầng Tỷ Lệ Tử Vong 30 Ngày Theo Bệnh Đồng Mắc &amp; Chỉ Số PSI</div>
+    <span class="mdx-diagram-badge">Log-Rank &amp; Cox Regression</span>
+  </div>
+  <div class="flowchart-svg-container">
+    <svg class="flowchart-svg" viewBox="0 0 880 230" width="880" height="230" xmlns="http://www.w3.org/2000/svg">
+      {/* Left Card: Comorbidities */}
+      <rect x="20" y="18" width="405" height="194" rx="14" fill="var(--color-surface-2, #f8fafc)" stroke="#d97706" stroke-width="1.6" />
+      <rect x="38" y="32" width="215" height="20" rx="10" fill="#d97706" />
+      <text x="145" y="45.5" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-size="9.5" font-weight="800" fill="#ffffff">1. BỆNH ĐỒNG MẮC (p = 0,012)</text>
+
+      <text x="38" y="88" font-family="'Plus Jakarta Sans', sans-serif" font-size="11.5" font-weight="700" fill="var(--color-text, #0f172a)">Có bệnh nền</text>
+      <rect x="148" y="70" width="188" height="26" rx="6" fill="#dc2626" opacity="0.92" />
+      <text x="242" y="87" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-size="12" font-weight="800" fill="#ffffff">25% tử vong 30 ngày</text>
+
+      <text x="38" y="132" font-family="'Plus Jakarta Sans', sans-serif" font-size="11.5" font-weight="700" fill="var(--color-text, #0f172a)">Không bệnh nền</text>
+      <rect x="148" y="114" width="18" height="26" rx="5" fill="#059669" opacity="0.9" />
+      <text x="176" y="131" font-family="'Plus Jakarta Sans', sans-serif" font-size="12" font-weight="800" fill="#059669">0% tử vong 30 ngày</text>
+
+      <text x="38" y="172" font-family="'Plus Jakarta Sans', sans-serif" font-size="10.5" font-weight="700" fill="var(--color-text-muted, #475569)">Nhóm nền nguy cơ cao nhất:</text>
+      <text x="38" y="192" font-family="'Plus Jakarta Sans', sans-serif" font-size="10.5" fill="var(--color-text-muted, #475569)">Đái tháo đường • Lọc máu chu kỳ • Xơ gan • Ung thư</text>
+
+      {/* Right Card: PSI Score */}
+      <rect x="455" y="18" width="405" height="194" rx="14" fill="var(--color-surface-2, #f8fafc)" stroke="#dc2626" stroke-width="1.6" />
+      <rect x="473" y="32" width="215" height="20" rx="10" fill="#dc2626" />
+      <text x="580" y="45.5" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-size="9.5" font-weight="800" fill="#ffffff">2. CHỈ SỐ PSI (p = 0,029)</text>
+
+      <text x="473" y="88" font-family="'Plus Jakarta Sans', sans-serif" font-size="11.5" font-weight="700" fill="var(--color-text, #0f172a)">PSI Class IV–V</text>
+      <rect x="583" y="70" width="232" height="26" rx="6" fill="#dc2626" opacity="0.92" />
+      <text x="699" y="87" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-size="12" font-weight="800" fill="#ffffff">31% tử vong 30 ngày</text>
+
+      <text x="473" y="132" font-family="'Plus Jakarta Sans', sans-serif" font-size="11.5" font-weight="700" fill="var(--color-text, #0f172a)">PSI Class I–III</text>
+      <rect x="583" y="114" width="18" height="26" rx="5" fill="#059669" opacity="0.9" />
+      <text x="611" y="131" font-family="'Plus Jakarta Sans', sans-serif" font-size="12" font-weight="800" fill="#059669">0% tử vong 30 ngày</text>
+
+      <text x="473" y="172" font-family="'Plus Jakarta Sans', sans-serif" font-size="10.5" font-weight="700" fill="var(--color-text-muted, #475569)">Cảnh báo đỏ Cox đa biến:</text>
+      <text x="473" y="192" font-family="'Plus Jakarta Sans', sans-serif" font-size="10.5" fill="var(--color-text-muted, #475569)">Ho ra máu (PVL) • pH &lt; 7,35 • Tạo hang đa ổ • Sốc</text>
+    </svg>
+  </div>
+</div>
+
+Các **chỉ số tiên lượng tử vong độc lập** (*independent prognostic predictors*) bổ sung qua mô hình hồi quy đa biến Cox (*Cox proportional hazards model*) bao gồm:
+
+<div class="infobox danger">
+  <i class="fa-solid fa-triangle-exclamation infobox-icon"></i>
+  <div class="infobox-body">
+    <strong class="infobox-title">4 Dấu Hiệu Cảnh Báo Đỏ Tiên Lượng Tử Vong Độc Lập (Mô Hình Cox Đa Biến)</strong>
+    <ul class="criteria-list" style="margin: 0.5rem 0 0 0;">
+      <li><span class="rx-tag danger">Red Flag 1</span> <span><strong>Ho ra máu (<em>Hemoptysis</em>):</strong> Dấu hiệu đặc trưng gợi ý viêm phổi hoại tử do độc tố <strong>PVL</strong> của <em>S. aureus</em> (CA-MRSA).</span></li>
+      <li><span class="rx-tag danger">Red Flag 2</span> <span><strong>Toan máu (<em>Acidosis</em>):</strong> Khí máu động mạch có <strong>pH &lt; 7,35</strong>.</span></li>
+      <li><span class="rx-tag danger">Red Flag 3</span> <span><strong>Hình ảnh học nặng:</strong> Tổn thương thâm nhiễm hai bên phổi (<em>Bilateral lung infiltrates</em>) hoặc tổn thương tạo hang đa ổ (<em>Multiple cavitary nodules</em>).</span></li>
+      <li><span class="rx-tag danger">Red Flag 4</span> <span><strong>Suy tuần hoàn &amp; thần kinh:</strong> Sốc nhiễm khuẩn và Rối loạn ý thức (<em>Altered mental status</em>).</span></li>
+    </ul>
+  </div>
+</div>
+
+---
+
+## 5. Kết Luận &amp; Định Hướng Thực Hành Lâm Sàng {#sec-5}
+
+Dữ liệu dịch tễ học y học hiện đại khẳng định viêm phổi không phải là một thực thể bệnh lý đơn độc mà là một tập hợp các nhiễm trùng phức tạp với sự biến đổi căn nguyên liên tục:
+
+<div class="timeline-container">
+  <div class="timeline-step-card">
+    <div class="timeline-badge step-1">CAP</div>
+    <div class="timeline-content">
+      <h4>Định Hướng Kháng Sinh Kinh Nghiệm Viêm Phổi Cộng Đồng <span class="rx-tag warn">Kháng Macrolide &gt; 90%</span></h4>
+      <p>Cần lưu ý sự gia tăng đề kháng Macrolide của <em>S. pneumoniae</em> (<strong>&gt; 90% tại Việt Nam</strong>) và vai trò của vi rút / vi khuẩn không điển hình. Việc <strong>phối hợp Beta-lactam với Macrolide</strong> hoặc sử dụng <strong>Fluoroquinolone hô hấp đơn trị liệu</strong> cần được cân nhắc kỹ dựa trên phân tầng <strong>PSI / CURB-65</strong> và yếu tố nguy cơ của từng bệnh nhân.</p>
+    </div>
+  </div>
+
+  <div class="timeline-step-card">
+    <div class="timeline-badge step-2">HAP/VAP</div>
+    <div class="timeline-content">
+      <h4>Chiến Lược Tiếp Cận Viêm Phổi Bệnh Viện &amp; Thở Máy <span class="rx-tag danger">Local Antibiogram</span></h4>
+      <p><em>Acinetobacter baumannii</em> và các trực khuẩn Gram âm đa kháng (<em>P. aeruginosa</em>, <em>K. pneumoniae</em> ESBL/CRE) hiện chiếm ưu thế tuyệt đối tại Việt Nam. Việc lựa chọn phác đồ kinh nghiệm ban đầu <strong>bắt buộc dựa trên Dữ liệu vi sinh địa phương (<em>Local antibiogram</em>) của từng bệnh viện</strong>, ưu tiên <strong>phác đồ phối hợp 2 kháng sinh chống <em>Pseudomonas</em></strong> kết hợp <strong>phủ MRSA</strong> khi có yếu tố nguy cơ.</p>
+    </div>
+  </div>
+</div>
+
+<EpiAlert type="pearl" title="Điểm Chốt Thực Hành Lâm Sàng (Clinical Synthesis)">
+  Luôn khai thác **tiền sử kháng sinh đường tĩnh mạch trong 90 ngày** (OR = 5,17), **thời gian nằm viện ≥ 5 ngày** và **kháng sinh đồ tại khoa ICU** trước khi đặt bút kê đơn theo kinh nghiệm. Ở bệnh nhân CAP diễn tiến nhanh kèm **ho ra máu, tạo hang đa ổ hoặc sốc nhiễm khuẩn**, cần cảnh giác ngay **CA-MRSA sinh độc tố PVL** để bổ sung thuốc phủ MRSA sớm.
+</EpiAlert>
+
+---
+
+## 6. Tài Liệu Tham Khảo (Theo Chuẩn AMA Manual of Style) {#sec-6}
+
+<div class="citation-box" style="margin-top: 1.5rem; padding: 1.25rem 1.5rem; background: var(--color-surface, #ffffff); border: 1px solid var(--color-border, #cbd5e1); border-left: 4px solid var(--color-primary, #0284c7); border-radius: 12px; font-size: 0.88rem; line-height: 1.8; color: var(--color-text-muted, #475569);">
+  <strong style="color: var(--color-text, #0f172a); font-size: 0.95rem;"><i class="fa-solid fa-book-medical"></i> Trích Dẫn Y Văn &amp; Tài Liệu Tham Khảo Chuẩn AMA:</strong>
+  <ol style="margin: 0.65rem 0 0 0; padding-left: 1.25rem;">
+    <li>Bộ Y tế Việt Nam. <em>Hướng dẫn chẩn đoán và điều trị viêm phổi mắc phải cộng đồng ở người lớn</em> (Ban hành kèm theo Quyết định số 4815/QĐ-BYT). NXB Y học; 2020.</li>
+    <li>Bộ Y tế Việt Nam. <em>Hướng dẫn chẩn đoán và điều trị viêm phổi bệnh viện và viêm phổi liên quan đến thở máy</em> (Ban hành năm 2023). NXB Y học; 2023.</li>
+    <li>Metlay JP, Waterer GW, Long AC, et al. Diagnosis and treatment of adults with community-acquired pneumonia: an official clinical practice guideline of the American Thoracic Society and Infectious Diseases Society of America. <em>Am J Respir Crit Care Med</em>. 2019;200(7):e45-e67.</li>
+    <li>Kalil AC, Metersky ML, Klompas M, et al. Management of adults with hospital-acquired and ventilator-associated pneumonia: 2016 clinical practice guidelines by the Infectious Diseases Society of America and the American Thoracic Society. <em>Clin Infect Dis</em>. 2016;63(5):e61-e111.</li>
+    <li>Kumar R, Kumar A, Sankar MJ, et al. Incidence, etiology and risk factors of acute lower respiratory tract infections among older adults in rural India: a prospective cohort study. <em>J Glob Health</em>. 2021;11:04027.</li>
+    <li>Vũ Đình Phú, Nguyễn Quốc Anh, Bùi Văn Cường, và cs. Tác nhân vi khuẩn gây viêm phổi bệnh viện và viêm phổi liên quan đến thở máy tại các khoa hồi sức tích cực Việt Nam. <em>Tạp chí Y học Lâm sàng</em>. 2016;35:12-20.</li>
+    <li>Restrepo MI, Babu BL, Reyes LF, et al. Burden and risk factors for <em>Pseudomonas aeruginosa</em> community-acquired pneumonia: a multinational point prevalence study of hospitalised patients. <em>Eur Respir J</em>. 2018;52(2):1701191.</li>
+    <li>Lin YT, Tseng FC, Lu PL, et al. Clinical characteristics and risk factors for mortality in <em>Staphylococcus aureus</em> and <em>Streptococcus pneumoniae</em> pneumonia. <em>Sci Rep</em>. 2022;12(1):18542.</li>
+    <li>Cilloniz C, Ewig S, Polverino E, et al. Microbial aetiology of community-acquired pneumonia and its relation to severity. <em>Thorax</em>. 2011;66(4):340-346.</li>
+    <li>Gillet Y, Issartel B, Vanhems P, et al. Association between <em>Staphylococcus aureus</em> strains carrying gene for Panton-Valentine leukocidin and highly lethal necrotising pneumonia in young immunocompetent patients. <em>Lancet</em>. 2002;359(9308):753-759.</li>
+  </ol>
+</div>
+
+{/* HÀNG NÚT ĐIỀU HƯỚNG SPA */}
+<div class="btn-row" style="display: flex; gap: 1rem; margin-top: 2rem; flex-wrap: wrap;">
+  <a href="#/basic-medical/dich-te-hoc" class="btn btn-primary">
+    <i class="fa-solid fa-arrow-left"></i> Quay lại Mục Lục Dịch Tễ Học
+  </a>
+  <a href="#sec-1" class="btn">
+    <i class="fa-solid fa-arrow-up"></i> Lên đầu trang
+  </a>
+</div>
